@@ -294,6 +294,18 @@ a.card b,.rel a .gt{transition:color .15s cubic-bezier(.4,0,.2,1)}
  a.card:hover .ico{transform:scale(1.1) rotate(6deg)}
 }
 @media (prefers-reduced-motion:reduce){a.card:hover,.rel a:hover,a.card:hover .ico{transform:none}}
+/* Buttons, as on toolindex.net (29/11/2026, Chú): the main button lifts 2 px with a deeper green shadow and no ring;
+   the outline button turns its text and border green. Same gap strip as the cards, so the edge never flickers. */
+.btn{position:relative;transition:transform .2s cubic-bezier(.4,0,.2,1),box-shadow .2s cubic-bezier(.4,0,.2,1),border-color .2s ease,background-color .2s ease,color .2s ease}
+.btn::after{content:"";position:absolute;left:0;right:0;top:100%;height:4px}
+@media (hover:hover){
+ body .btn.primary:hover{transform:translateY(-2px);box-shadow:0 12px 24px -6px #0f8f68aa}
+ html[data-theme=light] body .btn.primary:hover{box-shadow:0 20px 25px -5px #1665344d,0 8px 10px -6px #1665344d}
+ body .btn.ghost:hover{color:var(--leaf);border-color:#2fd39f80;background-color:#2fd39f0d;box-shadow:none}
+ html[data-theme=light] body .btn.ghost:hover{color:var(--leaf);border-color:#1665344d;background-color:#fff;box-shadow:0 1px 2px #00000008}
+ body .btn:active{transform:none}
+}
+@media (prefers-reduced-motion:reduce){body .btn.primary:hover{transform:none}}
 @media (min-width:1101px){.topnav nav{position:relative}.topnav nav .links{position:absolute;left:50%;transform:translateX(-50%)}}
 html[data-theme=light]{color-scheme:light;--bg:#ffffff;--bg2:#f6faf8;--card:#ffffff;--line:#e5e5e5;--text:#0a0a0a;--sub:#525252;--mint:#059669;--mint2:#166534;--leaf:#166534;--tint:#1665340d;--tint2:#1665341a;--edge:#16653433;--shadow:0 10px 15px -3px #0000000d,0 4px 6px -4px #0000000d}
 html[data-theme=light] body{background:linear-gradient(#fff,#fff,#f0fdf433) fixed,#fff}
