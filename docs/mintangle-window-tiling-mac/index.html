@@ -262,17 +262,32 @@ html{color-scheme:dark}
 @media (hover:hover){.thm button:hover{color:var(--text);background-color:#ffffff14}}
 @media (max-width:1100px){.thm button:not([aria-pressed=true]){display:none}}
 nav .links a,.navcta{white-space:nowrap}
+/* Clickable cards lift on hover, as on toolindex.net (29/11/2026, Chú). The box that takes the pointer does not leave it:
+   a strip under the card (::after) moves up with it and fills the gap, so the pointer never slips off the bottom edge
+   (why nothing moved on hover before, see EXTRA_CSS). Title turns green, the icon grows and tilts, the arrow nudges. */
+a.card,.rel a{position:relative;transition:transform .5s cubic-bezier(.4,0,.2,1),box-shadow .5s cubic-bezier(.4,0,.2,1),border-color .2s ease}
+a.card::after,.rel a::after{content:"";position:absolute;left:0;right:0;top:100%;height:10px}
+a.card .ico{transition:transform .5s cubic-bezier(.4,0,.2,1)}
+a.card b,.rel a .gt{transition:color .15s cubic-bezier(.4,0,.2,1)}
+@media (hover:hover){
+ a.card:hover,.rel a:hover{transform:translateY(-8px);box-shadow:0 22px 44px -12px #000a;text-decoration:none}
+ html[data-theme=light] body a.card:hover,html[data-theme=light] body .rel a:hover{box-shadow:0 25px 50px -12px #16653440}
+ a.card:hover b,.rel a:hover .gt{color:var(--leaf)}
+ a.card:hover .ico{transform:scale(1.1) rotate(6deg)}
+}
+@media (prefers-reduced-motion:reduce){a.card:hover,.rel a:hover,a.card:hover .ico{transform:none}}
+@media (min-width:1101px){.topnav nav{position:relative}.topnav nav .links{position:absolute;left:50%;transform:translateX(-50%)}}
 html[data-theme=light]{color-scheme:light;--bg:#ffffff;--bg2:#f6faf8;--card:#ffffff;--line:#e5e5e5;--text:#0a0a0a;--sub:#525252;--mint:#059669;--mint2:#166534;--leaf:#166534;--tint:#1665340d;--tint2:#1665341a;--edge:#16653433;--shadow:0 10px 15px -3px #0000000d,0 4px 6px -4px #0000000d}
 html[data-theme=light] body{background:linear-gradient(#fff,#fff,#f0fdf433) fixed,#fff}
 .mesh{display:none}
 html[data-theme=light] .mesh{display:block;position:fixed;inset:0;z-index:-1;overflow:hidden;pointer-events:none}
-.mesh i{position:absolute;border-radius:50%;filter:blur(64px);transform:translate(-50%,var(--y,0px));transition:transform .1s ease-out;will-change:transform}
-.mesh i:nth-child(1){width:700px;height:700px;left:-10%;top:0;background:#16653433}
-.mesh i:nth-child(2){width:500px;height:500px;left:85%;top:5%;background:#0d948826}
-.mesh i:nth-child(3){width:550px;height:550px;left:95%;top:25%;background:#34d3991a}
-.mesh i:nth-child(4){width:400px;height:400px;left:70%;top:48%;background:#0d94881a}
-.mesh i:nth-child(5){width:450px;height:450px;left:90%;top:72%;background:#16653426}
-.mesh i:nth-child(6){width:400px;height:400px;left:-5%;top:92%;background:#34d3991a}
+.mesh i{position:absolute;border-radius:50%;filter:blur(max(64px,5vw));transform:translate(-50%,var(--y,0px));transition:transform .1s ease-out;will-change:transform}
+.mesh i:nth-child(1){width:max(700px,54.7vw);height:max(700px,54.7vw);left:-10%;top:0;background:#16653433}
+.mesh i:nth-child(2){width:max(500px,39.1vw);height:max(500px,39.1vw);left:85%;top:5%;background:#0d948826}
+.mesh i:nth-child(3){width:max(550px,43.0vw);height:max(550px,43.0vw);left:95%;top:25%;background:#34d3991a}
+.mesh i:nth-child(4){width:max(400px,31.2vw);height:max(400px,31.2vw);left:70%;top:48%;background:#0d94881a}
+.mesh i:nth-child(5){width:max(450px,35.2vw);height:max(450px,35.2vw);left:90%;top:72%;background:#16653426}
+.mesh i:nth-child(6){width:max(400px,31.2vw);height:max(400px,31.2vw);left:-5%;top:92%;background:#34d3991a}
 @media (prefers-reduced-motion:reduce){.mesh i{transition:none}}
 html[data-theme=light] .thm,html[data-theme=light] .lang,html[data-theme=light] .mbtn,html[data-theme=light] .demo-sw{border-color:var(--line)}
 html[data-theme=light] .thm button[aria-pressed=true],html[data-theme=light] .lang a.on,html[data-theme=light] .demo-sw button[aria-pressed=true]{background:var(--tint2);color:var(--leaf)}
