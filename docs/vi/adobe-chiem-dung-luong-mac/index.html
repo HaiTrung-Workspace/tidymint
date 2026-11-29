@@ -288,6 +288,15 @@ a.card b,.rel a .gt{transition:color .15s cubic-bezier(.4,0,.2,1)}
  body .btn:active{transform:none}
 }
 @media (prefers-reduced-motion:reduce){body .btn.primary:hover{transform:none}}
+/* Chips and small buttons on every page (Plus page tool tabs, Free / Plus switch and Replay, Back to top): hover like the
+   outline button, text and border green, no glow ring; the round Back to top button lifts like the main button. */
+.demo-tab,.demo-sw button,.again,.topbar a{transition:color .2s ease,border-color .2s ease,background-color .2s ease,box-shadow .2s ease}
+@media (hover:hover){
+ body .demo-tab:not([aria-selected=true]):hover,body .demo-sw button:not([aria-pressed=true]):hover,body .again:hover,body .topbar a:hover{color:var(--leaf);border-color:#2fd39f80;background-color:#2fd39f0d;box-shadow:none}
+ html[data-theme=light] body .demo-tab:not([aria-selected=true]):hover,html[data-theme=light] body .demo-sw button:not([aria-pressed=true]):hover,html[data-theme=light] body .again:hover,html[data-theme=light] body .topbar a:hover{border-color:#1665344d;background-color:#fff}
+ body .up.show:hover{transform:translate(-50%,-2px)}
+}
+@media (prefers-reduced-motion:reduce){body .up.show:hover{transform:translate(-50%,0)}}
 @media (min-width:1101px){.topnav nav{position:relative}.topnav nav .links{position:absolute;left:50%;transform:translateX(-50%)}}
 html[data-theme=light]{color-scheme:light;--bg:#ffffff;--bg2:#f6faf8;--card:#ffffff;--line:#e5e5e5;--text:#0a0a0a;--sub:#525252;--mint:#059669;--mint2:#166534;--leaf:#166534;--tint:#1665340d;--tint2:#1665341a;--edge:#16653433;--shadow:0 10px 15px -3px #0000000d,0 4px 6px -4px #0000000d}
 html[data-theme=light] body{background:linear-gradient(#fff,#fff,#f0fdf433) fixed,#fff}
