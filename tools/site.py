@@ -267,6 +267,7 @@ nav .links a,.navcta{white-space:nowrap}
 @L .trust>div.lstc{box-shadow:var(--shadow)}
 @L .vs .col.good,@L .fpv .col.pl,@L .plan.full,@L .stat,@L .tldr,@L .signup,@L .box,@L .band{background:radial-gradient(600px 240px at 50% 0%,#34d3991f,transparent),linear-gradient(135deg,#1665340f,#0d94880d,#0596690f),#fff;border-color:var(--edge);box-shadow:0 10px 15px -3px #1665340d,0 4px 6px -4px #1665340d}
 @L .hero h1 span,@L .stat .big{background-image:linear-gradient(90deg,#166534,#059669,#0d9488)}
+.card .ico{color:var(--leaf)}
 @L .ico,@L .pair-arrow{background:var(--tint);border-color:#16653426}
 @L .hero .eyebrow,@L .relv li .rl.new,@L .plan .only{background:var(--tint);border-color:var(--edge)}
 @L .hero .eyebrow i{box-shadow:0 0 8px #34d399}
