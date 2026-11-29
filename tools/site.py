@@ -225,6 +225,99 @@ HOME_CSS = """
  .strip,.strip.two{grid-template-columns:1fr}.strip div{border-left:0;border-top:1px solid var(--line);padding:12px 14px}.strip div:first-child{border-top:0}}
 """
 
+# Light theme (29/11/2026, Chú): colours read from toolindex.net's CSS (white page, forest green 166534, gradient to 059669,
+# cards tinted 166534 at 5-10%, soft shadows), no logo, text or layout taken. Dark stays the default look's colours.
+# The switch Light / Dark / System sits in the nav; System (the default) follows prefers-color-scheme; the choice is kept
+# in localStorage "tm-theme". The head script sets html[data-theme] before the page paints, so there is no flash.
+THEME_CSS = """
+html{color-scheme:dark}
+.thm{display:inline-flex;border:1px solid #ffffff33;border-radius:8px;padding:2px;gap:2px}
+.thm button{display:inline-flex;align-items:center;justify-content:center;width:28px;height:24px;padding:0;border:0;border-radius:6px;background:none;color:var(--sub);cursor:pointer;transition:background-color .15s cubic-bezier(.4,0,.2,1),color .15s cubic-bezier(.4,0,.2,1)}
+.thm button[aria-pressed=true]{background:#ffffff26;color:var(--text)}
+@media (hover:hover){.thm button:hover{color:var(--text);background-color:#ffffff14}}
+@media (max-width:600px){.thm button:not([aria-pressed=true]){display:none}}
+@L{color-scheme:light;--bg:#ffffff;--bg2:#f6faf8;--card:#ffffff;--line:#e5e5e5;--text:#0a0a0a;--sub:#525252;--mint:#059669;--mint2:#166534;--leaf:#166534;--tint:#1665340d;--tint2:#1665341a;--edge:#16653433;--shadow:0 10px 15px -3px #0000000d,0 4px 6px -4px #0000000d}
+@L body{background:linear-gradient(#fff,#fff,#f0fdf433) fixed,#fff}
+.mesh{display:none}
+@L .mesh{display:block;position:fixed;inset:0;z-index:-1;overflow:hidden;pointer-events:none}
+.mesh i{position:absolute;border-radius:50%;filter:blur(64px);transform:translate(-50%,var(--y,0px));transition:transform .1s ease-out;will-change:transform}
+.mesh i:nth-child(1){width:700px;height:700px;left:-10%;top:0;background:#16653433}
+.mesh i:nth-child(2){width:500px;height:500px;left:85%;top:5%;background:#0d948826}
+.mesh i:nth-child(3){width:550px;height:550px;left:95%;top:25%;background:#34d3991a}
+.mesh i:nth-child(4){width:400px;height:400px;left:70%;top:48%;background:#0d94881a}
+.mesh i:nth-child(5){width:450px;height:450px;left:90%;top:72%;background:#16653426}
+.mesh i:nth-child(6){width:400px;height:400px;left:-5%;top:92%;background:#34d3991a}
+@media (prefers-reduced-motion:reduce){.mesh i{transition:none}}
+@L .thm,@L .lang,@L .mbtn,@L .demo-sw{border-color:var(--line)}
+@L .thm button[aria-pressed=true],@L .lang a.on,@L .demo-sw button[aria-pressed=true]{background:var(--tint2);color:var(--leaf)}
+@media (hover:hover){@L .thm button:hover,@L .lang a:hover{background-color:var(--tint)}}
+@L .topnav{background:#ffffffd9;-webkit-backdrop-filter:blur(12px);backdrop-filter:blur(12px);border-bottom-color:var(--line)}
+@L .btn.primary,@L .ck button.yes{background:linear-gradient(90deg,var(--mint2),var(--mint));box-shadow:0 4px 6px -1px #1665344d,0 2px 4px -2px #1665344d}
+@L .btn.ghost{border-color:var(--line);background:#fff;color:var(--text);box-shadow:0 1px 2px #00000008}
+@L .topbar a{border-color:var(--line);background:#fff}
+@media (hover:hover){
+ @L .btn.primary:hover{box-shadow:0 0 0 3px #16653426,0 10px 15px -3px #16653440}
+ @L .btn.ghost:hover,@L .topbar a:hover{border-color:var(--edge);background-color:var(--bg2);box-shadow:0 0 0 3px #1665341a}
+ @L details:hover,@L .open a.card:hover,@L .rel a:hover{border-color:var(--edge);box-shadow:0 10px 15px -3px #1665340d,0 4px 6px -4px #1665340d}
+ @L .fcols .soc a:hover{border-color:var(--edge);background-color:var(--tint)}
+ @L .up:hover{border-color:var(--leaf);box-shadow:0 10px 15px -3px #16653440}
+}
+@L .card,@L details,@L .toc,@L .rel a,@L .vs .col,@L .fpv .col,@L .plan,@L .strip,@L .trust div,@L .steps li{background:#fff;border-color:var(--line);box-shadow:var(--shadow)}
+@L .trust>div.lstc{box-shadow:var(--shadow)}
+@L .vs .col.good,@L .fpv .col.pl,@L .plan.full,@L .stat,@L .tldr,@L .signup,@L .box,@L .band{background:radial-gradient(600px 240px at 50% 0%,#34d3991f,transparent),linear-gradient(135deg,#1665340f,#0d94880d,#0596690f),#fff;border-color:var(--edge);box-shadow:0 10px 15px -3px #1665340d,0 4px 6px -4px #1665340d}
+@L .hero h1 span,@L .stat .big{background-image:linear-gradient(90deg,#166534,#059669,#0d9488)}
+@L .ico,@L .pair-arrow{background:var(--tint);border-color:#16653426}
+@L .hero .eyebrow,@L .relv li .rl.new,@L .plan .only{background:var(--tint);border-color:var(--edge)}
+@L .hero .eyebrow i{box-shadow:0 0 8px #34d399}
+@L .how .n{color:#16653438}
+@L .vs .bad li:before{color:#dc2626}
+@L .art td.n{color:#b91c1c}
+@L .note,@L .warn{background:#fffbeb;border-color:#fcd34d}
+@L pre{background:#f6faf8;border-color:var(--line);color:#14532d}
+@L .art p,@L .art li,@L .art th,@L .art td{color:#404040}
+@L .art th{background:#fafafa;color:var(--text)}
+@L .signup input,@L .endcard input,@L .gsearch input{background:#fff;border-color:var(--line);color:var(--text)}
+@L .signup input:focus,@L .endcard input:focus,@L .gsearch input:focus{border-color:var(--leaf);outline:none}
+@L .cpb{background:#fafafa}
+@L .up,@L .ck{background:#fffffff2;border-color:var(--line);box-shadow:0 10px 15px -3px #0000001a,0 4px 6px -4px #0000001a;-webkit-backdrop-filter:blur(12px);backdrop-filter:blur(12px)}
+@L .ck button{border-color:var(--line)}
+@L .fcols .soc a{border-color:var(--line)}
+@L footer span a,@L .trust .lst a{text-decoration-color:#16653440}
+@L .fx{border-top-color:#0000000d}
+@L .endcard .sep{background:var(--edge)}
+@L .shot:before,@L .fx-i:before,@L .fig-app:before{background:radial-gradient(closest-side,#34d39947,transparent)}
+@L .shot img,@L .fx-i img,@L .fig-app img{box-shadow:0 24px 50px -12px #0f3d3040}
+@L .bars img{box-shadow:0 14px 30px -10px #0f3d3033}
+@L .mq .r2 a.chip{background:#fff;border-color:var(--line)}
+@L .sums,@L .plan .freenote,@L .colhead .b,@L .singles:before,@L .demo-tab[aria-selected=true]{background:var(--tint)}
+@L .sub .r:not(.h){border-top-color:var(--line)}
+@L .demo-v .again{border-color:var(--line)}
+@media (max-width:820px){@L .topnav.open nav .links{background:#fff;border-bottom-color:var(--line);box-shadow:0 18px 30px #0000001a}@L .topnav.open nav .links a{border-bottom-color:var(--line)}}
+@media (max-width:600px){@L #features .grid .card,@L #tinh-nang .grid .card{background:none;box-shadow:none}}
+""".replace("@L", "html[data-theme=light]")
+MESH = '<div class="mesh" aria-hidden="true"><i></i><i></i><i></i><i></i><i></i><i></i></div>'
+THEME_HEAD = """<script>(function(){var d=document.documentElement,q=matchMedia('(prefers-color-scheme: light)');
+function get(){try{return localStorage.getItem('tm-theme')||'system'}catch(e){return 'system'}}
+function apply(m){d.setAttribute('data-theme',m==='system'?(q.matches?'light':'dark'):m);var b=document.querySelectorAll('.thm button');for(var i=0;i<b.length;i++)b[i].setAttribute('aria-pressed',b[i].getAttribute('data-m')===m);
+var p=document.querySelectorAll('source[data-light]');for(i=0;i<p.length;i++)p[i].media=m==='system'?'(prefers-color-scheme: light)':(m==='light'?'all':'not all')}
+apply(get());if(q.addEventListener)q.addEventListener('change',function(){if(get()==='system')apply('system')});
+document.addEventListener('DOMContentLoaded',function(){apply(get());
+var ms=document.querySelectorAll('.mesh i'),k=[.05,.08,.04,.05,.04,.07],tk=0;
+if(ms.length&&!matchMedia('(prefers-reduced-motion: reduce)').matches)addEventListener('scroll',function(){if(tk)return;tk=requestAnimationFrame(function(){tk=0;var y=Math.min(scrollY,3000);for(var i=0;i<ms.length;i++)ms[i].style.setProperty('--y',-Math.round(y*k[i])+'px')})},{passive:true});document.querySelectorAll('.thm button').forEach(function(b){b.addEventListener('click',function(){var m=b.getAttribute('data-m'),o=['system','light','dark'];
+if(matchMedia('(max-width:600px)').matches)m=o[(o.indexOf(get())+1)%3];
+try{if(m==='system')localStorage.removeItem('tm-theme');else localStorage.setItem('tm-theme',m)}catch(e){}apply(m)})})})})();</script>"""
+_THM_SVG = {
+ "light": '<circle cx="12" cy="12" r="4"/><path d="M12 2v2M12 20v2M4.9 4.9l1.4 1.4M17.7 17.7l1.4 1.4M2 12h2M20 12h2M4.9 19.1l1.4-1.4M17.7 6.3l1.4-1.4"/>',
+ "dark": '<path d="M20 14.5A8 8 0 0 1 9.5 4a8 8 0 1 0 10.5 10.5z"/>',
+ "system": '<rect x="3" y="4" width="18" height="12" rx="2"/><path d="M8 20h8M12 16v4"/>',
+}
+def theme_switch(k):
+    names = {"en": ("Theme", {"light": "Light", "dark": "Dark", "system": "System"}),
+             "vi": ("Giao diện", {"light": "Sáng", "dark": "Tối", "system": "Theo hệ thống"})}[k]
+    return '<div class="thm" role="group" aria-label="%s">%s</div>' % (names[0], "".join(
+        '<button type="button" data-m="%s" aria-label="%s" title="%s"><svg width="15" height="15" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">%s</svg></button>'
+        % (m, names[1][m], names[1][m], _THM_SVG[m]) for m in ("light", "dark", "system")))
+
 T = {
 "en": dict(
   lang="en", path="", other="vi/", title="Free Mac Cleaner That Also Tidies Your Menu Bar | Tidymint",
@@ -647,6 +740,7 @@ def page(k):
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
+{THEME_HEAD}
 <title>{t["title"]}</title>
 <meta name="description" content="{t["desc"]}">
 <link rel="canonical" href="{url}">
@@ -671,12 +765,13 @@ gtag('js',new Date());gtag('config','{GA_ID}');
 </script>
 <script async src="https://www.googletagmanager.com/gtag/js?id={GA_ID}"></script>
 <script type="application/ld+json">{json.dumps(ld, ensure_ascii=False)}</script>
-<style>{BASE_CSS}{EXTRA_CSS}{HOME_CSS}</style>
+<style>{BASE_CSS}{EXTRA_CSS}{HOME_CSS}{THEME_CSS}</style>
 </head>
 <body id="top">
+{MESH}
 <div class="topnav"><div class="wrap"><nav>
   <a class="brand" href="./"><img src="{img}logo.svg" alt="" width="36" height="36"><span>Tidy<span class="mint">mint</span></span></a>
-  <div class="navr"><div class="links">{nav}</div><a class="btn primary navcta" href="#{i["i"]}">{t["navcta"]}</a><div class="lang" role="group" aria-label="{t["aria_lang"]}"><a {vi_on}href="{vi_href}" data-l="vi">VI</a><a {en_on}href="{en_href}" data-l="en">EN</a></div><button class="mbtn" id="mbtn" type="button" aria-label="Menu" aria-expanded="false">☰</button></div>
+  <div class="navr"><div class="links">{nav}</div><a class="btn primary navcta" href="#{i["i"]}">{t["navcta"]}</a>{theme_switch(k)}<div class="lang" role="group" aria-label="{t["aria_lang"]}"><a {vi_on}href="{vi_href}" data-l="vi">VI</a><a {en_on}href="{en_href}" data-l="en">EN</a></div><button class="mbtn" id="mbtn" type="button" aria-label="Menu" aria-expanded="false">☰</button></div>
 </nav></div></div>
 <div class="wrap">
 
