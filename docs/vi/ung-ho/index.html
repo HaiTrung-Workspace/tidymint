@@ -11,7 +11,7 @@ apply(get());if(q.addEventListener)q.addEventListener('change',function(){if(get
 document.addEventListener('DOMContentLoaded',function(){apply(get());
 var ms=document.querySelectorAll('.mesh i'),k=[.05,.08,.04,.05,.04,.07],tk=0;
 if(ms.length&&!matchMedia('(prefers-reduced-motion: reduce)').matches)addEventListener('scroll',function(){if(tk)return;tk=requestAnimationFrame(function(){tk=0;var y=Math.min(scrollY,3000);for(var i=0;i<ms.length;i++)ms[i].style.setProperty('--y',-Math.round(y*k[i])+'px')})},{passive:true});document.querySelectorAll('.thm button').forEach(function(b){b.addEventListener('click',function(){var m=b.getAttribute('data-m'),o=['system','light','dark'];
-if(matchMedia('(max-width:600px)').matches)m=o[(o.indexOf(get())+1)%3];
+if(matchMedia('(max-width:1100px)').matches)m=o[(o.indexOf(get())+1)%3];
 try{if(m==='system')localStorage.removeItem('tm-theme');else localStorage.setItem('tm-theme',m)}catch(e){}apply(m)})})})})();</script>
 <title>Ủng hộ Tidymint</title>
 <meta name="description" content="Dọn dẹp bằng Tidymint miễn phí. Ủng hộ là tự nguyện, không mở khoá thêm tính năng nào.">
@@ -260,7 +260,8 @@ html{color-scheme:dark}
 .thm button{display:inline-flex;align-items:center;justify-content:center;width:28px;height:24px;padding:0;border:0;border-radius:6px;background:none;color:var(--sub);cursor:pointer;transition:background-color .15s cubic-bezier(.4,0,.2,1),color .15s cubic-bezier(.4,0,.2,1)}
 .thm button[aria-pressed=true]{background:#ffffff26;color:var(--text)}
 @media (hover:hover){.thm button:hover{color:var(--text);background-color:#ffffff14}}
-@media (max-width:600px){.thm button:not([aria-pressed=true]){display:none}}
+@media (max-width:1100px){.thm button:not([aria-pressed=true]){display:none}}
+nav .links a,.navcta{white-space:nowrap}
 html[data-theme=light]{color-scheme:light;--bg:#ffffff;--bg2:#f6faf8;--card:#ffffff;--line:#e5e5e5;--text:#0a0a0a;--sub:#525252;--mint:#059669;--mint2:#166534;--leaf:#166534;--tint:#1665340d;--tint2:#1665341a;--edge:#16653433;--shadow:0 10px 15px -3px #0000000d,0 4px 6px -4px #0000000d}
 html[data-theme=light] body{background:linear-gradient(#fff,#fff,#f0fdf433) fixed,#fff}
 .mesh{display:none}
