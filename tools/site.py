@@ -273,7 +273,7 @@ a.card b,.rel a .gt{transition:color .15s cubic-bezier(.4,0,.2,1)}
 }
 @media (prefers-reduced-motion:reduce){body .up.show:hover{transform:translate(-50%,0)}}
 @media (min-width:1101px){.topnav nav{position:relative}.topnav nav .links{position:absolute;left:50%;transform:translateX(-50%)}}
-@L{color-scheme:light;--bg:#ffffff;--bg2:#f6faf8;--card:#ffffff;--line:#e5e5e5;--text:#0a0a0a;--sub:#525252;--mint:#059669;--mint2:#166534;--leaf:#166534;--tint:#1665340d;--tint2:#1665341a;--edge:#16653433;--shadow:0 10px 15px -3px #0000000d,0 4px 6px -4px #0000000d}
+@L{color-scheme:light;--bg:#ffffff;--bg2:#f6faf8;--card:#ffffff;--line:#e5e5e5;--text:#0a0a0a;--sub:#525252;--mint:#047857;--mint2:#166534;--leaf:#166534;--tint:#1665340d;--tint2:#1665341a;--edge:#16653433;--shadow:0 10px 15px -3px #0000000d,0 4px 6px -4px #0000000d}
 @L body{background:linear-gradient(#fff,#fff,#f0fdf433) fixed,#fff}
 .mesh{display:none}
 @L .mesh{display:block;position:fixed;inset:0;z-index:-1;overflow:hidden;pointer-events:none}
