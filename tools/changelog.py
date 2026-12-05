@@ -7,6 +7,7 @@ RELEASES = [
     dict(ver="1.0.1", date="2026-12-05", status="released",
          intro=dict(en="From 1.0.1, Tidymint updates itself in one click, and shows what has been filling your disk.",
                     vi="Từ 1.0.1, Tidymint tự cập nhật bằng một cú bấm và cho bạn thấy thứ gì đang làm đầy ổ."),
+         vt=dict(score="0/66", date="2026-12-05", sha="745f73d0a0e471952e8225fdfacbd774837343847ae84806d3658107614c167d"),
          en=["New: from this version, Tidymint updates in one click. It checks the download's signature and Apple notarization before replacing the app. By default the update installs when you quit; you can turn this off in Settings",
              "New: What grew, on the Statistics page, lists the folders that grew by 100 MB or more over 1, 7 or 30 days. Measured once a day, and the record stays on your Mac. On a laptop running on battery, it waits for the charger",
              "New: Clean by App lists Claude. Scratch folders of old Claude Code sessions are shown for you to review, never ticked. Conversation history and the Cowork virtual machine stay locked",
