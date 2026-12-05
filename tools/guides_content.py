@@ -1954,7 +1954,7 @@ dict(
 ]
 
 GUIDES.append(dict(
-  lang="vi", slug="quyen-rieng-tu-tidymint", topic="start", date="2026-11-22", read="6 phút đọc",
+  lang="vi", slug="quyen-rieng-tu-tidymint", topic="start", date="2026-12-05", read="6 phút đọc",
   title="Tidymint có gửi dữ liệu của bạn đi không? | Tidymint",
   desc="App dọn máy được đọc cả ổ đĩa. Tidymint quét và dọn không cần mạng, không tài khoản. Xem app gửi gì, lúc nào, và Plus cần biết gì.",
   crumb="Quyền riêng tư",
@@ -2026,7 +2026,7 @@ GUIDES.append(dict(
 ))
 
 GUIDES.append(dict(
-  lang="en", slug="tidymint-privacy", topic="start", date="2026-11-22", read="6 min read",
+  lang="en", slug="tidymint-privacy", topic="start", date="2026-12-05", read="6 min read",
   title="Does Tidymint Send Your Data Anywhere? | Tidymint",
   desc="A Mac cleaner can read your whole disk. Tidymint scans and cleans offline, with no account. See what the app sends, when, and what Plus needs to know.",
   crumb="Privacy",
