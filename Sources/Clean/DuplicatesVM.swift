@@ -15,7 +15,7 @@ import AVFoundation
 extension VM {
     func scanDupes() {
         CheckIn.shared.used()
-        dupBusy = true; dupMsg = ""; dupCount = 0; dupes = []
+        dupBusy = true; dupMsg = ""; dupCount = 0; dupes = []; dupUndo = nil
         if doneInfo?.page == .dupes { doneInfo = nil }
         Task.detached {
             let g = Dupes.scan { n in DispatchQueue.main.async { self.dupCount = n } }
@@ -187,7 +187,9 @@ extension VM {
                                        : t("Nothing left to delete.", "Không còn file nào để xoá.")
             return
         }
+        let before = dupes
         let (ok, fail) = trash(picked.map(\.url), sizes: Dictionary(picked.map { ($0.url, $0.size) }, uniquingKeysWith: { a, _ in a }))
+        if ok > 0, let d = undoable?.date { dupUndo = (d, before, Set(lastOK.map(\.path))) }
         let size = okSize(picked)
         dupMsg = t("Moved \(plural(ok, "duplicate")) (\(fmt(size))) to the Trash.", "Đã chuyển \(ok) file trùng (\(fmt(size))) vào Thùng rác.") + (fail > 0 ? t(" \(fail) failed.", " \(fail) file lỗi.") + failNote : "")
             + (skippedGroups > 0 ? t(" Skipped \(plural(skippedGroups, "group")) whose kept copy is gone.", " Bỏ qua \(skippedGroups) nhóm vì bản giữ lại không còn.") : "")
@@ -197,5 +199,35 @@ extension VM {
         for i in dupes.indices { dupes[i].items.removeAll { gone.contains($0.url) } }
         dupes.removeAll { $0.items.count < 2 }
         refreshTrash(); refreshDisk()
+    }
+
+    /// After the Undo of a Duplicates clean: the copies Undo really put back (`back`) return to their groups, with the
+    /// ticks they had before the clean, so the list matches the disk without a new scan.
+    /// - A group still listed keeps what it shows now (ticks changed since the clean, the keep order); only the copies that
+    ///   came back are added at their old place. A group the clean did not touch stays as it is (review 03/12/2026, N2).
+    /// - A file found at the old place of a moved copy that Undo did not put back is something new, not that copy: it never
+    ///   joins the group (review 03/12/2026, V1). A copy the clean did not move must still be there, same size.
+    /// - `settled`: nothing is left to undo. Until then the list from before the clean is kept, so a second try still
+    ///   rebuilds it (review 03/12/2026, N1).
+    func dupAfterUndo(_ date: Date, back: Set<String>, settled: Bool) {
+        guard let u = dupUndo, u.date == date else { return }
+        if settled { dupUndo = nil }
+        let fm = FileManager.default
+        func sameSize(_ it: CleanItem, _ size: Int64) -> Bool { ((try? fm.attributesOfItem(atPath: it.url.path)[.size]) as? NSNumber)?.int64Value == size }
+        let now = Dictionary(dupes.map { ($0.id, $0) }, uniquingKeysWith: { a, _ in a })
+        var out: [DupGroup] = []
+        for g in u.groups {
+            if var cur = now[g.id] {
+                for (k, it) in g.items.enumerated() where back.contains(it.url.path) && !cur.items.contains(where: { $0.url == it.url }) {
+                    cur.items.insert(it, at: min(max(k, 1), cur.items.count))
+                }
+                out.append(cur)
+            } else {
+                let items = g.items.filter { back.contains($0.url.path) || (!u.moved.contains($0.url.path) && sameSize($0, g.size)) }
+                if items.count > 1 { var ng = g; ng.items = items; out.append(ng) }
+            }
+        }
+        let had = Set(u.groups.map(\.id))
+        dupes = out + dupes.filter { !had.contains($0.id) }
     }
 }

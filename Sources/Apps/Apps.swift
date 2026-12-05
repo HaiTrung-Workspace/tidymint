@@ -62,6 +62,7 @@ enum FinderOps {
         p.waitUntilExit()
         if p.terminationStatus == 0 { return .ok(o) }
         if e.contains("-128") { return .cancelled }
+        Usage.count("finder_err")
         if e.contains("-1743") { return .notAllowed }
         return .failed(e.trimmingCharacters(in: .whitespacesAndNewlines))
     }
@@ -325,7 +326,7 @@ struct AppsView: View {
                 listTab(vm.appsTab)
             }
         }
-        .onAppear { if vm.apps.isEmpty && !vm.appsBusy { vm.scanApps() } }
+        .onAppear { if vm.apps.isEmpty && !vm.appsBusy { vm.scanApps() } else { vm.pruneGoneApps() } }
     }
 
     var appsTab: some View {

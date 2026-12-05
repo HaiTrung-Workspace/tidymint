@@ -120,6 +120,13 @@ enum SelfTest {
                 }
                 say("done"); exit(0)
             }
+        case "dupes-clean": CleanTest.dupes(URL(fileURLWithPath: a[1]))   // dupes-clean <test folder> <out>: Duplicates, Move to Trash, on its own files
+        case "junk-clean": CleanTest.junk(URL(fileURLWithPath: a[1]))   // junk-clean <test folder> <out>: Clean, the 7 ordinary junk groups, on its own files
+        case "byapp-clean": CleanTest.byApp(URL(fileURLWithPath: a[1]))   // byapp-clean <test folder in ~> <out>: Clean by App, Move to Trash, on a rule of its own
+        case "uninstall": CleanTest.uninstall(URL(fileURLWithPath: a[1]))   // uninstall <test folder> <out>: Uninstall a test app and its related files
+        case "emptytrash-cancel": CleanTest.emptyTrashCancel(URL(fileURLWithPath: a[1]))   // emptytrash-cancel <test folder> <out>: Empty Trash alert and Cancel only (never empties)
+        case "usage-days": UsageTest.run(URL(string: a[1])!)   // usage-days <dev server base URL> <out>: per-day usage counts against backend/update-dev-server.mjs
+        case "emptytrash-after": CleanTest.emptyTrashAfter(URL(fileURLWithPath: a[1]))   // emptytrash-after <test folder> <out>: what the page shows after each answer Finder can give (never empties)
         case "junk":      // junk <path prefix> <out>: scan, tick only test items under the prefix, clean, then Undo
             let prefix = a[1]
             vm.scanJunk(thenReview: true)

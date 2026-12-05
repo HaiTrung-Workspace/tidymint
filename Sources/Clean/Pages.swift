@@ -46,20 +46,15 @@ struct SmartView: View {
                     GhostButton(title: t("Open System Settings", "Mở Cài đặt")) { NSWorkspace.shared.open(VM.fdaSettings) }
                 }.padding(12).background(RoundedRectangle(cornerRadius: 12).fill(Theme.warn.opacity(0.12))).frame(maxWidth: 620)
             }
-            switch vm.phase {
+            switch vm.smartPhase {
             case .scanning:
                 ScanSteps(title: t("Scanning your Mac...", "Đang quét máy..."), steps: VM.junkSteps + [t("Large files", "File lớn")], current: vm.scanStep, detail: vm.scanDetail)
             case .idle:
+                JustUpdatedCard()   // once, after an update (App/UpdateUI.swift)
                 CheckInCard()
                 Header(title: t("Tidy up a little?", "Dọn máy chút nhé?"),
                        sub: t("Everything goes to the Trash first.", "Mọi thứ vào Thùng rác trước."))
-                if let v = vm.newVersion {
-                    Button { NSWorkspace.shared.open(Updates.download) } label: {
-                        Label(t("Tidymint \(v) is available. Download", "Đã có Tidymint \(v). Tải về"), systemImage: "arrow.down.circle")
-                            .font(.system(size: fs(12), weight: .medium)).foregroundColor(Theme.text)
-                            .padding(.horizontal, 12).padding(.vertical, 6).background(Capsule().fill(Theme.ink.opacity(0.12)))
-                    }.buttonStyle(.plain).hoverLift()
-                }
+                if let v = vm.newVersion { UpdateLineButton(version: v).hoverLift() }
                 BigScanButton(label: t("Scan", "Quét")) { vm.smartScan() }
                     .onAppear { CheckIn.shared.refresh() }   // the card itself is empty while hidden, so it cannot carry onAppear
                 HStack(spacing: 14) {
@@ -133,12 +128,14 @@ struct HomeCard: View {
         Button(action: action) {
             VStack(alignment: .leading, spacing: 4) {
                 Text(title).foregroundColor(Theme.sub).font(.system(size: fs(11))).lineLimit(1)
-                Text(value).foregroundColor(Theme.text).font(.system(size: fs(16), weight: .semibold))
+                Text(value).foregroundColor(hover.v ? Theme.link : Theme.text).font(.system(size: fs(16), weight: .semibold))
                 if !sub.isEmpty { Text(sub).foregroundColor(Theme.sub).font(.system(size: fs(11))) }
             }
             .padding(14).frame(width: 190 * uiScale, alignment: .leading)
             .background(RoundedRectangle(cornerRadius: 14).fill(hover.v ? Theme.cardHi : Theme.card))
-        }.buttonStyle(.plain).onHover { hover.v = $0 }
+            .cardLift(hover.v)
+        }.buttonStyle(.plain).onHover { v in withAnimation(.easeOut(duration: 0.3)) { hover.v = v } }   // 0.3 s as the lift
+        .zIndex(hover.v ? 1 : 0)   // the raised card's shadow over its neighbours
     }
 }
 
@@ -342,7 +339,7 @@ struct AppList: View {
                                 else if !r.rule.noApp && !appInstalled(r.rule.bundleIDs) { StatusTag(t("App removed", "App đã gỡ"), Theme.sub).tip(t("The app is gone but its data is still here.", "App đã gỡ nhưng dữ liệu vẫn còn.")) }
                                 VStack(alignment: .trailing, spacing: 2) {
                                     Text(fmt(r.total)).foregroundColor(Theme.text).font(.system(size: fs(13), weight: .semibold).monospacedDigit())
-                                    Text(t("\(fmt(r.cleanable)) cleanable", "dọn được \(fmt(r.cleanable))")).font(.system(size: fs(11))).foregroundColor(Theme.sub)
+                                    Text(r.cleanable > 0 ? t("\(fmt(r.cleanable)) cleanable", "dọn được \(fmt(r.cleanable))") : t("Nothing to clean", "Không có gì để dọn")).font(.system(size: fs(11))).foregroundColor(Theme.sub)
                                 }.frame(minWidth: 110 * uiScale, alignment: .trailing)
                                 Image(systemName: "chevron.right").foregroundColor(Theme.sub)
                             }

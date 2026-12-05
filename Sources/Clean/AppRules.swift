@@ -44,6 +44,9 @@ struct AppRule: Identifiable {
     var exists: (() -> Bool)? = nil
     /// Command-line programs that count as "open" (a Homebrew `ollama serve` has no bundle id).
     var processNames: [String] = []
+    /// Listed even when nothing of it can be cleaned: its locked rows say what the big folders are (Claude: the Cowork
+    /// virtual machine, the conversation history). Every other app is left out when it has only locked rows.
+    var showLockedOnly = false
     var name: String { t(nameEN, nameVI) }
 }
 
@@ -292,6 +295,23 @@ enum AppRules {
             AppSection(id: "engines", titleEN: "Engines in use", titleVI: "Bộ máy đang dùng", paths: [],
                        safety: .locked, whyEN: "LM Studio needs these to run models. Tidymint never touches them.", whyVI: "LM Studio cần chúng để chạy model. Tidymint không bao giờ đụng vào.", dbGuard: false, custom: { AIModels.lmsEngines().kept }),
         ], noApp: true, exists: { AIModels.lmsPresent }),
+        // Claude (the app and Claude Code): rows built by code (ClaudeApp.swift). No bundle id on purpose: the app being
+        // open does not matter, a scratch folder is listed only after 3 days without a change, and asking the user to
+        // quit Claude would stop every session that is working.
+        AppRule(id: "claude", nameEN: "Claude", nameVI: "Claude", bundleIDs: [], marker: ".claude", sections: [
+            AppSection(id: "scratch", titleEN: "Scratch folders of past sessions", titleVI: "Thư mục nháp của các phiên cũ", paths: [], safety: .review,
+                       whyEN: "Temporary files of Claude Code sessions. macOS removes them when the Mac restarts, and may remove files unused for 3 days. Look inside first: a file you asked for may exist only here.",
+                       whyVI: "File tạm của các phiên Claude Code. macOS xoá khi máy khởi động lại, và có thể xoá file 3 ngày không dùng. Mở xem trước: file bạn nhờ làm có thể chỉ nằm ở đây.",
+                       dbGuard: false, custom: { ClaudeApp.scratchRows() }),
+            AppSection(id: "history", titleEN: "Conversation history", titleVI: "Lịch sử trò chuyện", paths: [], safety: .locked,
+                       whyEN: "Tidymint never touches it. To remove a project's history, run claude purge in Terminal.",
+                       whyVI: "Tidymint không bao giờ đụng vào. Muốn xoá lịch sử một dự án, chạy lệnh claude purge trong Terminal.",
+                       dbGuard: false, custom: { ClaudeApp.historyRows() }),
+            AppSection(id: "vm", titleEN: "Cowork virtual machine", titleVI: "Máy ảo của Cowork", paths: [], safety: .locked,
+                       whyEN: "Where Cowork runs, with the files of your Cowork sessions. Tidymint never touches it. To free space, type /storage in the Claude app.",
+                       whyVI: "Nơi Cowork chạy, kèm file của các phiên Cowork. Tidymint không bao giờ đụng vào. Muốn lấy lại chỗ, gõ /storage trong app Claude.",
+                       dbGuard: false, custom: { ClaudeApp.vmRows() }),
+        ], noApp: true, exists: { ClaudeApp.present }, showLockedOnly: true),
     ]
 }
 
@@ -400,7 +420,7 @@ extension AppRules {
     static func scan() -> [AppReport] {
         installed().compactMap { rule in
             let groups = rule.sections.map { AppGroup(id: $0.id, section: $0, rows: rows($0)) }.filter { !$0.rows.isEmpty }
-            guard groups.contains(where: { $0.section.safety != .locked }) else { return nil }
+            guard groups.contains(where: { $0.section.safety != .locked }) || (rule.showLockedOnly && !groups.isEmpty) else { return nil }
             return AppReport(rule: rule, groups: groups, running: isRunning(rule))
         }
     }

@@ -34,6 +34,22 @@ extension VM {
             }
         }
     }
+    /// Drop what is no longer on disk from the three lists: an app removed outside Tidymint (Finder, `sudo rm`) stayed listed
+    /// until the next scan (seen 02/12/2026 with a test app). Runs when the page opens; cheap, one stat per entry.
+    func pruneGoneApps() {
+        let fm = FileManager.default
+        let gone = Set(apps.filter { !fm.fileExists(atPath: $0.url.path) }.map(\.id))
+        let goneL = leftovers.contains { !fm.fileExists(atPath: $0.url.path) }
+        let goneI = installers.contains { !fm.fileExists(atPath: $0.url.path) }
+        guard !gone.isEmpty || goneL || goneI else { return }
+        if let s = selApp, gone.contains(s) { selApp = nil }
+        // Next turn of the run loop, as in dropApp: rows may still hold bindings to the old array positions.
+        DispatchQueue.main.async {
+            if !gone.isEmpty { self.apps.removeAll { gone.contains($0.id) } }
+            if goneL { self.leftovers.removeAll { !fm.fileExists(atPath: $0.url.path) } }
+            if goneI { self.installers.removeAll { !fm.fileExists(atPath: $0.url.path) } }
+        }
+    }
     /// Close the detail pane first, then drop the app from the list on the next turn of the run loop. Removing it in the
     /// same update crashed (index out of range): the detail pane still held bindings to the old array position.
     func dropApp(_ id: UUID) {
@@ -141,6 +157,7 @@ extension VM {
         appsMsgErr = false
         appsMsg = t("Moved \(plural(ok, "item")) (\(fmt(okSize(sel)))) to the Trash.", "Đã chuyển \(ok) mục (\(fmt(okSize(sel)))) vào Thùng rác.") + (fail > 0 ? t(" \(fail) failed.", " \(fail) mục lỗi.") + failNote : "")
         log(appsMsg)
+        if ok > 0 { Usage.cleaned("apps") }
         finished(.apps, ok, okSize(sel), fail); appsMsg = ""
         if let a = trashHints.firstIndex(where: { $0.id == id }) {
             trashHints[a].items.removeAll { lastOK.contains($0.url) }
@@ -155,6 +172,7 @@ extension VM {
         let (ok, fail) = trash(sel.map(\.url)); _ = size
         appsMsg = t("Moved \(plural(ok, "item")) (\(fmt(okSize(sel)))) to the Trash.", "Đã chuyển \(ok) mục (\(fmt(okSize(sel)))) vào Thùng rác.") + (fail > 0 ? t(" \(fail) failed.", " \(fail) mục lỗi.") + failNote : "")
         log(appsMsg)
+        if ok > 0 { Usage.cleaned("apps") }
         finished(.apps, ok, okSize(sel), fail); appsMsg = ""
         if which == 1 { leftovers.removeAll { lastOK.contains($0.url) } } else { installers.removeAll { lastOK.contains($0.url) } }
         refreshTrash(); refreshDisk()

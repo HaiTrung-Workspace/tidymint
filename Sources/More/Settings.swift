@@ -143,6 +143,7 @@ struct SettingsView: View {
     /// Groups start folded (chốt 04/11/2026); a group shows a badge in its header when something inside needs attention.
     // Shared, not per view: changing text size or theme rebuilds every view, and the open group must stay open.
     @ObservedObject private var groups = OpenGroups.shared
+    @ObservedObject private var updater = Updater.shared   // the update rows (Core/Updater.swift)
     /// The disk/RAM icon in the menu bar (same key as the MenuBarExtra in the App). Off: no icon; the app stays reachable
     /// from the Dock and Applications, and the low disk / RAM alerts still arrive as notifications.
     @AppStorage("showMenuBar") private var showMenuBar = true
@@ -173,7 +174,7 @@ struct SettingsView: View {
                     Toggle("", isOn: Binding(get: { vm.openAtLogin }, set: { vm.setOpenAtLogin($0) })).toggleStyle(.switch).labelsHidden().controlSize(.mini)
                 }
                 }
-                settingRow(t("Tidymint icon in the menu bar", "Icon Tidymint trên thanh menu"),
+                settingRow(t("Tidymint icon in the menu bar", "Icon Tidymint trên menu bar"),
                            ownGroups.isEmpty
                            ? t("Free disk space and memory at a glance. It can go into a Mintbar group. Off: alerts still arrive as notifications; open Tidymint from the Dock or Applications.",
                                "Xem nhanh dung lượng trống và bộ nhớ. Cho vào một nhóm của Mintbar được. Tắt: cảnh báo vẫn hiện thành thông báo; mở Tidymint từ Dock hoặc Applications.")
@@ -318,12 +319,25 @@ struct SettingsView: View {
                           summary: t("Version \(Updates.current), privacy, support", "Phiên bản \(Updates.current), quyền riêng tư, ủng hộ"),
                           badge: vm.newVersion != nil ? t("New version", "Có bản mới") : nil, groups: groups) {
                 settingRow(t("Version \(Updates.current)", "Phiên bản \(Updates.current)") + privateVersionNote,
-                           vm.newVersion != nil ? t("Version \(vm.newVersion!) is available on GitHub. Download it and drag it over the old one.", "Đã có bản \(vm.newVersion!) trên GitHub. Tải về rồi kéo đè lên bản cũ.")
-                                                : vm.updResult ?? "", attention: vm.newVersion != nil, boxed: true) {
+                           versionNote, attention: vm.newVersion != nil, boxed: true) {
                     HStack(spacing: 10) {
                         if vm.updChecking { ProgressView().controlSize(.small).tint(Theme.text) }
-                        if vm.newVersion != nil { PrimaryButton(title: t("Download", "Tải về"), action: { NSWorkspace.shared.open(Updates.download) }, compact: true) }
+                        if vm.newVersion != nil {
+                            PrimaryButton(title: updater.showsOneClick && updater.manifest != nil ? t("Update", "Cập nhật") : t("Download", "Tải về"),
+                                          action: { updater.open() }, compact: true)
+                        }
                         else { GhostButton(title: t("Check Now", "Kiểm tra"), action: { vm.checkUpdates(force: true) }, compact: true) }
+                    }
+                }
+                // Also on a Dev build (26/11/2026), so the switch can be seen and tried there; a Dev build
+                // never replaces itself, and says so.
+                if updater.showsOneClick {
+                    settingRow(t("Install updates when Tidymint quits", "Tự cài bản mới khi thoát Tidymint"),
+                               t("Downloads the new version in the background and swaps it in the next time you quit Tidymint. It never quits on its own.",
+                                 "Tải bản mới trong nền, thay vào lần tới bạn thoát Tidymint. Không bao giờ tự thoát app.")
+                               + (isDevBuild ? t(" A Dev build does not update itself.", " Bản Dev không tự cập nhật.") : ""),
+                               boxed: true) {
+                        Toggle("", isOn: Binding(get: { updater.auto }, set: { updater.auto = $0 })).toggleStyle(.switch).labelsHidden().controlSize(.mini)
                     }
                 }
                 settingRow(t("Privacy", "Quyền riêng tư"), "", boxed: true) {
@@ -404,5 +418,17 @@ struct SettingsView: View {
             if sub.isEmpty { if boxed { SettingsBox { row } } else { row } }
             else { VStack(alignment: .leading, spacing: 6) { SettingsBox { row }; SettingNote(sub) } }
         }
+    }
+}
+
+extension SettingsView {
+    /// The line under the version: what is new and how it gets installed, or the result of the last manual check.
+    var versionNote: String {
+        guard let v = vm.newVersion else { return vm.updResult ?? "" }
+        if !updater.showsOneClick || updater.manifest == nil {
+            return t("Version \(v) is available on GitHub. Download it and drag it over the old one.", "Đã có bản \(v) trên GitHub. Tải về rồi kéo đè lên bản cũ.")
+        }
+        if updater.auto && updater.phase == .ready { return t("Version \(v) installs the next time you quit Tidymint.", "Bản \(v) sẽ được cài lần tới bạn thoát Tidymint.") }
+        return t("Version \(v) is available.", "Đã có bản \(v).")
     }
 }

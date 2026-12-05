@@ -21,15 +21,18 @@ struct Palette {
     let link: UInt32          // small text buttons
     let bubbles: [UInt32]     // Space Lens
     let icon: [UInt32]        // app icon background, top to bottom
-    var leaf: UInt32 = 0x5ff0c0   // mint leaf on the app icon
+    var leaf: UInt32 = 0x5ff0c0   // mint leaf on the app icon, and "mint" of the wordmark on dark themes
+    var iconLeaf: UInt32? = nil   // leaf (and plus) on the app icon only, when it differs from the app's (Pride, 01/12/2026)
     var light = false             // light background: text and overlays flip to dark ink
+    var rim: UInt32? = nil        // rim of a light icon tile; a dark tile's rim is its brightest icon colour, Pride has none
+    var appLeaf: UInt32 { iconLeaf ?? leaf }
 }
 
 let palettes: [Palette] = [
     Palette(id: "mint", nameEN: "Mint", nameVI: "Mint (xanh bạc hà)",
             bg: [0x030c09, 0x061712, 0x0a2a21], accent: [0x2fd39f, 0x0f8f68], link: 0x7ef2c8,
             bubbles: [0x14a57a, 0x7ef2c8, 0x3ec7a0, 0xb8fbe3, 0x5fb4ff, 0xa3e48a, 0x2e8f74, 0xd6f5c9],
-            icon: [0x0d2b24, 0x145c47, 0x1d7a5d], leaf: 0x5ff0c0),
+            icon: [0x0d2b24, 0x145c47, 0x2fa47e], leaf: 0x5ff0c0),
     Palette(id: "nightsky", nameEN: "Night Sky", nameVI: "Night Sky (xanh đêm)",
             bg: [0x05070f, 0x0f1a33, 0x1d2f5a], accent: [0x9fd3ff, 0x4f7cff], link: 0x9fd3ff,
             bubbles: [0x4f7cff, 0x9fd3ff, 0x6c5ce7, 0x5fd3c6, 0xa29bfe, 0x74b9ff, 0x81ecec, 0xdfe6e9],
@@ -45,11 +48,12 @@ let palettes: [Palette] = [
     Palette(id: "pride", nameEN: "Pride", nameVI: "Pride (cầu vồng)",
             bg: [0x14111c, 0x1f1830, 0x2b2044], accent: [0xff5e5e, 0xffa94d, 0xffe066, 0x69db7c, 0x4dabf7, 0xb197fc], link: 0xffe066,
             bubbles: [0xff5e5e, 0xffa94d, 0xffe066, 0x69db7c, 0x4dabf7, 0xb197fc, 0xf783ac, 0x63e6be],
-            icon: [0xe8414a, 0xf5902e, 0xf7d33a, 0x3fb36b, 0x3c7bf0, 0x8e4fd6]),
+            icon: [0xe8414a, 0xf5902e, 0xf7d33a, 0x3fb36b, 0x3c7bf0, 0x8e4fd6], iconLeaf: 0x166534),
     Palette(id: "starwhite", nameEN: "Star White", nameVI: "Star White (trắng ánh sao)",
-            bg: [0xfafaf8, 0xeef0ee, 0xdfe4e1], accent: [0x0a7556, 0x086b4e], link: 0x086b4e,
+            // bg: kept for completeness only; the light theme's window draws ThemeBackdrop (white with blurred spots).
+            bg: [0xffffff, 0xf4faf7, 0xdcf2e8], accent: [0x047857, 0x166534], link: 0x166534,
             bubbles: [0x0f8f68, 0x2fd39f, 0x3b82f6, 0x8b5cf6, 0xf59e0b, 0x14b8a6, 0x6366f1, 0x84cc16],
-            icon: [0xe9fbf3, 0xcdf1e2, 0xa8e3cd], leaf: 0x2fd39f, light: true),
+            icon: [0xf7fbf9, 0xe5f3ec, 0xd3ebdf], leaf: 0x166534, light: true, rim: 0x8cc9ae),
 ]
 
 /// Text size setting: Small / Default / Large (macOS wording). One multiplier applied to every font size in the app.
@@ -72,26 +76,54 @@ enum Theme {
     static var p: Palette { palettes.first { $0.id == appTheme } ?? palettes[0] }
     static var bg: LinearGradient { LinearGradient(colors: p.bg.map { Color(hex: $0) }, startPoint: .topLeading, endPoint: .bottomTrailing) }
     /// Text and overlay colour: white on dark themes, near-black on light ones.
-    static var ink: Color { p.light ? Color(hex: 0x0b1f18) : .white }
+    static var ink: Color { p.light ? Color(hex: 0x0a0a0a) : .white }
     static var text: Color { ink }
     /// Dark overlay for bars and the sidebar (a light theme uses a soft grey instead of black).
-    static var shade: Color { p.light ? Color(hex: 0x9aa39f) : .black }
+    static var shade: Color { p.light ? Color(hex: 0xb7d3c6) : .black }
     static var sidebar: Color { shade.opacity(p.light ? 0.16 : 0.22) }
-    static var card: Color { ink.opacity(p.light ? 0.06 : 0.08) }
-    static var cardHi: Color { ink.opacity(p.light ? 0.11 : 0.14) }
+    static var card: Color { p.light ? link.opacity(0.05) : ink.opacity(0.08) }
+    static var cardHi: Color { p.light ? link.opacity(0.10) : ink.opacity(0.14) }
     /// Dark core of the Scan button: the brand "tile" green on dark themes, a soft white on light ones.
-    static var tile: Color { p.light ? Color(hex: 0xf3faf6) : Color(hex: 0x0d2b24) }
+    static var tile: Color { p.light ? .white : Color(hex: 0x0d2b24) }
     static var accent: LinearGradient { LinearGradient(colors: p.accent.map { Color(hex: $0) }, startPoint: .leading, endPoint: .trailing) }
     static var accentSolid: Color { Color(hex: p.accent[p.accent.count - 1]) }
     static var link: Color { Color(hex: p.link) }
     /// Status colours: pastel on dark themes, deeper on light ones so they keep contrast on a pale background.
-    static var green: Color { p.light ? Color(hex: 0x0a7556) : Color(hex: 0x6ee7a8) }
+    static var green: Color { p.light ? Color(hex: 0x166534) : Color(hex: 0x6ee7a8) }
     static var warn: Color { p.light ? Color(hex: 0xa15c00) : Color(hex: 0xffc56b) }
     static var danger: Color { p.light ? Color(hex: 0xb91c1c) : Color(hex: 0xff6b6b) }
-    static var sub: Color { ink.opacity(p.light ? 0.7 : 0.62) }
+    static var sub: Color { ink.opacity(p.light ? 0.68 : 0.62) }
     /// "mint" in the wordmark: the leaf colour on dark themes, the (darker) link green on light ones so it stays readable.
+    /// Pride's leaf is forest green on the app icon only (`iconLeaf`, 01/12/2026: mint on the rainbow was glaring); here it stays mint.
     static var brandMint: Color { p.light ? link : Color(hex: p.leaf) }
     static var bubbles: [Color] { p.bubbles.map { Color(hex: $0) } }
+    /// Row hover: forest-green tint on the light theme (toolindex.net feel, 29/11/2026), white overlay on dark ones.
+    static var hover: Color { p.light ? link.opacity(0.08) : ink.opacity(0.08) }
+}
+
+/// Window background. Dark themes: the palette's gradient. The light theme (29/11/2026): white with large blurred
+/// mint, teal and forest-green spots, as tidymint.app and its reference site toolindex.net draw theirs
+/// (6 spots: size in points, centre x as a share of the width, top edge as a share of the height, colour, opacity).
+struct ThemeBackdrop: View {
+    private static let spots: [(CGFloat, CGFloat, CGFloat, UInt32, Double)] = [
+        (700, -0.10, 0.00, 0x166534, 0.20), (500, 0.85, 0.05, 0x0d9488, 0.15), (550, 0.95, 0.25, 0x34d399, 0.10),
+        (400, 0.70, 0.48, 0x0d9488, 0.10), (450, 0.90, 0.72, 0x166534, 0.15), (400, -0.05, 0.92, 0x34d399, 0.10)]
+    var body: some View {
+        if Theme.p.light {
+            GeometryReader { g in
+                ZStack(alignment: .topLeading) {
+                    LinearGradient(colors: [.white, .white, Color(hex: 0xf0fdf4).opacity(0.2)], startPoint: .top, endPoint: .bottom)
+                    ForEach(0..<Self.spots.count, id: \.self) { i in
+                        let s = Self.spots[i]
+                        Circle().fill(Color(hex: s.3).opacity(s.4)).frame(width: s.0, height: s.0)
+                            .position(x: s.1 * g.size.width, y: s.2 * g.size.height + s.0 / 2)
+                    }.blur(radius: 64)
+                }.background(Color.white)
+            }.allowsHitTesting(false)
+        } else {
+            Theme.bg
+        }
+    }
 }
 
 extension Color {
@@ -262,7 +294,7 @@ extension View {
 /// macOS-style hover: soft highlight behind the row.
 struct HoverBG: ViewModifier {
     var radius: CGFloat = 8
-    var color: Color = Theme.ink.opacity(0.08)
+    var color: Color = Theme.hover
     @StateObject private var h = Flag()
     func body(content: Content) -> some View {
         content
@@ -280,6 +312,23 @@ struct HoverLift: ViewModifier {
             .onHover { v in withAnimation(.easeOut(duration: 0.12)) { h.v = v } }
     }
 }
+/// Hover of the website, for clickable cards (trial 01/12/2026): the card lifts 4 pt over 0.3 s with a deeper
+/// shadow in the theme's green. Reduce Motion keeps the shadow only. The title turning green is up to the card (`h`).
+struct CardLift: ViewModifier {
+    let on: Bool
+    func body(content: Content) -> some View {
+        let still = NSWorkspace.shared.accessibilityDisplayShouldReduceMotion
+        content
+            .shadow(color: Theme.accentSolid.opacity(on ? (Theme.p.light ? 0.22 : 0.35) : 0), radius: on ? 18 : 0, y: on ? 10 : 0)
+            .offset(y: on && !still ? -4 : 0)
+            // The lift moves what is drawn, not where it is clicked: the card's own place stays clickable and hovered,
+            // so its lower edge neither flickers nor misses a click while the card is up.
+            .contentShape(Rectangle())
+            .animation(.easeOut(duration: 0.3), value: on)
+    }
+}
+extension View { func cardLift(_ on: Bool) -> some View { modifier(CardLift(on: on)) } }
+
 /// Soft tile behind a small control on hover, hand cursor: shows it is clickable without a permanent border.
 struct HoverTile: ViewModifier {
     var enabled = true
@@ -342,7 +391,7 @@ struct LinkHover: ViewModifier {
     }
 }
 extension View {
-    func hoverBG(_ radius: CGFloat = 8, _ color: Color = Theme.ink.opacity(0.08)) -> some View { modifier(HoverBG(radius: radius, color: color)) }
+    func hoverBG(_ radius: CGFloat = 8, _ color: Color = Theme.hover) -> some View { modifier(HoverBG(radius: radius, color: color)) }
     func hoverLift() -> some View { modifier(HoverLift()) }
     func linkHover() -> some View { modifier(LinkHover()) }
 }

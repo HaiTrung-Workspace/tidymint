@@ -97,12 +97,13 @@ enum Phase { case idle, scanning, summary, review, done }
             fresh.remove(page)
             hoverFile = nil; fileQL = nil   // a row of the old page may never report the pointer leaving
             if page == .settings { seenVersion = newVersion }
+            if page != oldValue { Usage.opened(String(describing: page)) }
         }
     }
     /// Sidebar badges: pages whose scan finished while another page was open, until they are opened.
     @Published var fresh = Set<Page>()
     @Published var seenVersion: String? = nil
-    func markDone(_ p: Page) { if page != p { fresh.insert(p) } }
+    func markDone(_ p: Page) { if page != p { fresh.insert(p) }; Usage.scanned(String(describing: p)) }
     func isBusy(_ p: Page) -> Bool {
         switch p {
         case .smart, .cleanup: return phase == .scanning
@@ -282,6 +283,10 @@ enum Phase { case idle, scanning, summary, review, done }
 
     // Duplicates
     @Published var dupes: [DupGroup] = []
+    /// The Duplicates list as it was right before the last clean there, kept with that clean's Undo date, so Undo can
+    /// put the copies that come back into their groups again (the list stayed empty after Undo, found 01/12/2026).
+    /// `moved`: the paths that clean moved to the Trash.
+    var dupUndo: (date: Date, groups: [DupGroup], moved: Set<String>)? = nil
     @Published var dupBusy = false
     @Published var dupCount = 0
     @Published var dupMsg = ""
@@ -368,30 +373,45 @@ enum Phase { case idle, scanning, summary, review, done }
         if abs(f - freeGB) >= 0.05 { freeGB = f }
         if abs(tot - totalGB) >= 0.05 { totalGB = tot }
         if freeGB > 0 { DiskHistory.record(freeGB) }
+        GrowthLog.recordIfDue()   // the sizes of the big folders, once a day, in the background
     }
 
     var trashGen = 0   // used by refreshTrash (Trash.swift)
 
     @Published var lastFreed: Int64 = 0
     @Published var lastCount = 0
+    /// The Undo date of the clean `lastFreed` reports, so Undo of that clean can take it back (Trash.swift `undoLast`).
+    var lastFreedSession: Date? = nil
     struct DoneInfo { let page: Page; let count: Int; let size: Int64; let fail: Int; var session: Date? = nil }
     @Published var doneInfo: DoneInfo? = nil
     /// What the last Undo put back, shown on the page it was started from (and on the Trash page) until the next clean.
     @Published var undoNote: (page: Page, text: String)? = nil
-    func finished(_ p: Page, _ count: Int, _ size: Int64, _ fail: Int) { undoNote = nil; doneInfo = count > 0 ? DoneInfo(page: p, count: count, size: size, fail: fail, session: undoable?.date) : nil }
+    func finished(_ p: Page, _ count: Int, _ size: Int64, _ fail: Int) {
+        undoNote = nil; doneInfo = count > 0 ? DoneInfo(page: p, count: count, size: size, fail: fail, session: undoable?.date) : nil
+        // One clean for the usage counts. The Uninstaller counts its own (an uninstall is not a clean, its leftovers are).
+        if count > 0, p != .apps { Usage.cleaned(String(describing: p)) }
+    }
+    /// Set when Undo put back everything of the clean `lastFreed` reports; a new clean clears it.
+    @Published var lastFreedUndone = false
+    /// The step Clean Now shows (`SmartView`): its start once that clean is undone. Junk Details keeps `phase` (its Done
+    /// page says "All done!" and what came back).
+    var smartPhase: Phase { phase == .done && lastFreedUndone ? .idle : phase }
     /// The banner's Undo only belongs to the clean it reports: a later clean elsewhere replaces the Undo journal.
     var bannerCanUndo: Bool { guard let d = doneInfo, let u = undoable else { return false }; return d.session == nil || d.session == u.date }
     /// Undo from a list page: put the files back, then measure that page again so the list shows them.
     func undoFromBanner() {
         guard let d = doneInfo else { return }
         let before = undoable
+        // Duplicates keeps its list from before the clean (dupUndo): Undo rebuilds the groups at once with the ticks as
+        // they were, so no new scan (a full scan left the page empty for about 45 s and ticked every extra copy again).
+        let dupKept = d.page == .dupes && before != nil && dupUndo?.date == before?.date
         undoLast()
         // Nothing came back (cancelled, or every move failed): the banner and its Undo stay as they are.
         guard let before, undoable?.entries.count != before.entries.count else { return }
         doneInfo = nil
         switch d.page {
         case .large: scanLarge()
-        case .dupes: scanDupes()
+        case .dupes: if !dupKept { scanDupes() }
         case .apps: scanApps()
         case .byapp: scanByApp()
         case .lens: if sysOpen { scanSys() } else { rescanLens() }
@@ -463,11 +483,12 @@ enum Phase { case idle, scanning, summary, review, done }
         var denied = false
         defer { Scanner.limited = !fullDiskAccess }
         for p in probes where FileManager.default.fileExists(atPath: p) {
-            do { _ = try FileManager.default.contentsOfDirectory(atPath: p); fullDiskAccess = true; return }
+            do { _ = try FileManager.default.contentsOfDirectory(atPath: p); fullDiskAccess = true; Usage.fullDisk = true; return }
             catch { denied = true }
         }
         // No protected folder exists at all (fresh account): nothing to prove either way, do not nag.
         fullDiskAccess = !denied
+        Usage.fullDisk = !denied
     }
 
     // Updates
@@ -480,12 +501,14 @@ enum Phase { case idle, scanning, summary, review, done }
         updChecking = true; if force { updResult = nil }
         let started = Date()
         Updates.check(force: force, source: source) { v in
-            self.newVersion = v; self.updChecking = false
+            self.newVersion = v ?? Updater.shared.testVersion; self.updChecking = false
+            Updater.shared.found(v)   // the manifest, and the background download when updates install on quit
             // A macOS notification once for each new version, for those who only use Tidymint from the menu bar.
             if let v, UserDefaults.standard.string(forKey: "upd-notified") != v, !CommandLine.arguments.contains("--demo") {
                 UserDefaults.standard.set(v, forKey: "upd-notified")
                 self.notify(t("Tidymint \(v) is available", "Đã có Tidymint \(v)"),
-                            t("Open Tidymint to download it.", "Mở Tidymint để tải về."))
+                            Updater.shared.showsOneClick ? t("Open Tidymint to update.", "Mở Tidymint để cập nhật.")
+                                                         : t("Open Tidymint to download it.", "Mở Tidymint để tải về."))
             }
             guard force, v == nil else { return }
             // Manual check with nothing newer: say so, and tell "up to date" apart from "no answer" (record() stamps upd-last).
@@ -538,7 +561,9 @@ enum Phase { case idle, scanning, summary, review, done }
     @Published var lensCurrent = ""
     // Main window lifecycle (SwiftUI tears the view down when the window closes).
     private var trimLater: DispatchWorkItem?
-    func windowShown() { trimLater?.cancel(); trimLater = nil }
+    /// The main window appeared: also counts the page it shows, which `page.didSet` does not see (Clean Now is the first
+    /// page, and the window reopens on the page it had).
+    func windowShown() { trimLater?.cancel(); trimLater = nil; Usage.opened(String(describing: page)) }
     func windowGone() {
         trimLater?.cancel()
         trimMemory(deep: false)

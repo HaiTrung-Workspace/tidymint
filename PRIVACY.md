@@ -18,7 +18,9 @@ Submissions are stored in a private Google Sheet owned by the developer. If you 
 
 ## Update check and usage statistics
 
-The app checks for updates by itself and adds a few usage numbers once a day: the app and macOS version, your language and country, which tools you use and how much, how long it has been installed, and whether this copy is free, on trial or paid. They travel under a random id for this install, never your name. Never files, file names, or anything you type or copy. Nothing is installed by itself, and requests are kept with their IP address for up to three months.
+The app checks for updates by itself and adds a few usage numbers once a day: the app and macOS version, your language and country, how long it has been installed, which tools are switched on, whether it opens at login and shows in the menu bar, whether this is the first report and whether it was sent on a timer, which tools you use and how much (each kind of clean, uninstalls, Undo, Empty Trash), how much was cleaned, whether the Mint tools introduction was shown and how many tools were switched on from it, and whether this copy is free, on trial or paid. From 1.0.1 it also counts, per day by the Mac's own calendar, which pages of the app you open, which tools you use, whether the Plus window was shown and a link to the plans was clicked, which scans finish, how much junk a scan finds (as one of three sizes), how many minutes the window is in use (in front, with a key press or pointer move in the last two minutes), how many items a clean could not move and how many Finder steps failed. It also says whether Full Disk Access, Accessibility and Screen Recording are on, which color theme you use, whether updates install on quit, and whether the Mac has an Apple or Intel chip. They travel under a random id for this install, never your name. Never files, file names, or anything you type or copy. Requests are kept with their IP address for up to three months.
+
+From 1.0.1, a new version is downloaded in the background and installed when you quit Tidymint, unless you turn this off in Settings. The download goes through update.tidymint.app, which counts it, then comes from GitHub.
 
 ## Tidymint Plus: trial, keys and purchases
 
@@ -69,6 +71,7 @@ The website uses Google Analytics 4 to count visits, see which pages are read, w
 
 - Settings: `~/Library/Preferences/com.haitrung.diskcleanup.plist`
 - Activity log: `~/Library/Application Support/Tidymint/activity.log`
+- Free space per day, and the size of the big folders per day (folder names and sizes only, 35 days), for the Statistics page: `disk-history.json` and `folder-history.json` in the same folder. They never leave your Mac
 - Plus keys and their last check: the Keychain of this Mac (not synced)
 - Mintbar icon pictures (only while Mintbar is on, macOS 27): `~/Library/Application Support/Tidymint/mintbar-icons/`
 

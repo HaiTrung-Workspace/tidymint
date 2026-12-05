@@ -132,6 +132,7 @@ struct StatsView: View {
                 statCard(t("Trash now", "Thùng rác"), fmt(vm.trashSize))
             }
             FreeSpaceChart(vm: vm, log: log)
+            GrowthCard()
             HStack {
                 Text(t("Recent activity", "Hoạt động gần đây")).font(.system(size: fs(12), weight: .semibold)).foregroundColor(Theme.sub)
                 Spacer()

@@ -369,7 +369,7 @@ struct RootView: View {
             .id(vm.lang)
             .frame(maxWidth: .infinity, maxHeight: .infinity)
         }
-        .background(Theme.bg)
+        .background(ThemeBackdrop())
         .frame(minWidth: 980 * uiScale, minHeight: 600)
         .background(WindowGrabber(vm: vm))
         .id(vm.theme + vm.textSize)
@@ -377,7 +377,7 @@ struct RootView: View {
         .ignoresSafeArea()
         .quickLookPreview(Binding(get: { vm.fileQL }, set: { vm.fileQL = $0 }))
         .onAppear {
-            vm.checkUpdates(); vm.windowShown(); Usage.count("opens")
+            vm.checkUpdates(); vm.windowShown(); Usage.count("opens"); Usage.windowOpen = true
             // Space over a file row shows it (Quick Look), Space again closes it, like Finder.
             // Not while typing in a field, and not in the month viewer (it has its own Space).
             keys.start { e in
@@ -390,7 +390,13 @@ struct RootView: View {
                 }
             }
         }
-        .onDisappear { vm.windowGone(); keys.stop() }
+        .onDisappear { vm.windowGone(); keys.stop(); Usage.windowOpen = false }
+        // Last in the chain, outside the .id(...) above, so a theme or text size change does not drop the card.
+        .modifier(CoverHost())    // the window under any card: off, faded, hidden from VoiceOver (App/UpdateUI.swift)
+        .modifier(UpdateHost())   // the update card (App/UpdateUI.swift)
+        #if TIDYMINT_PRIVATE
+        .modifier(MintIntroHost())   // the Mint tools introduction, once (Private/MintIntro.swift)
+        #endif
     }
 }
 

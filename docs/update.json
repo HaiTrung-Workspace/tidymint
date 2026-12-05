@@ -1,0 +1,22 @@
+{
+  "version": "1.0.1",
+  "zip": "https://github.com/HaiTrung-Workspace/tidymint/releases/download/v1.0.1/Tidymint.zip",
+  "sha256": "745f73d0a0e471952e8225fdfacbd774837343847ae84806d3658107614c167d",
+  "size": 10300258,
+  "min_macos": "14.0",
+  "inapp": true,
+  "notes_en": [
+    "New: from this version, Tidymint updates in one click. It checks the download's signature and Apple notarization before replacing the app. By default the update installs when you quit; you can turn this off in Settings",
+    "New: What grew, on the Statistics page, lists the folders that grew by 100 MB or more over 1, 7 or 30 days. Measured once a day, and the record stays on your Mac. On a laptop running on battery, it waits for the charger",
+    "New: Clean by App lists Claude. Scratch folders of old Claude Code sessions are shown for you to review, never ticked. Conversation history and the Cowork virtual machine stay locked",
+    "New: System Data shows apps' temporary files and suggests a restart when the Mac has been on for a week with 10 GB or more of them. Tidymint never restarts the Mac",
+    "New: Clean Now offers the compiler module cache (clang, Swift)"
+  ],
+  "notes_vi": [
+    "Mới: từ bản này, Tidymint cập nhật bằng một cú bấm. App kiểm chữ ký và công chứng Apple của file tải về rồi mới thay. Mặc định bản mới được cài khi bạn thoát app; tắt được trong Cài đặt",
+    "Mới: Cái gì tăng ở trang Thống kê liệt kê thư mục tăng từ 100 MB trở lên trong 1, 7 hoặc 30 ngày. Đo mỗi ngày một lần, sổ đo nằm trên máy bạn. Laptop đang chạy pin thì chờ cắm sạc mới đo",
+    "Mới: Dọn theo ứng dụng có Claude. Thư mục nháp của các phiên Claude Code cũ hiện ra để bạn xem, không tick sẵn. Lịch sử trò chuyện và máy ảo của Cowork luôn bị khoá",
+    "Mới: System Data hiện file tạm của các app và gợi ý khởi động lại khi máy chạy liền một tuần mà file tạm từ 10 GB trở lên. Tidymint không bao giờ tự khởi động lại máy",
+    "Mới: Dọn ngay có bộ nhớ đệm trình biên dịch (clang, Swift)"
+  ]
+}

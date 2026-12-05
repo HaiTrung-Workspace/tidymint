@@ -14,7 +14,9 @@ import AVFoundation
 // Trash and Undo: every clean goes through here. Items only move to the Trash, each run is recorded so it can be put back.
 
 extension Scanner {
-    /// Refuse paths that resolve outside the user's home (symlink escape), or that are too shallow to be junk.
+    /// Refuse paths that resolve outside the user's home (symlink escape), or that are too shallow to be junk. Two places
+    /// outside the home are allowed, each only below its root: this user's folders under /private/var/folders, and the
+    /// scratch folders Claude Code gives a session under /private/tmp/claude-<uid>.
     /// `_CS_DARWIN_USER_CACHE_DIR` and `_CS_DARWIN_USER_TEMP_DIR`, symlinks resolved, without the trailing slash.
     static let userVarDirs: [String] = [_CS_DARWIN_USER_CACHE_DIR, _CS_DARWIN_USER_TEMP_DIR].compactMap { key in
         var buf = [CChar](repeating: 0, count: 1024)
@@ -43,6 +45,16 @@ extension Scanner {
         let homeReal = home.resolvingSymlinksInPath().path
         // This user's own cache and temp folders under /private/var/folders (confstr(3)): only items inside them.
         if userVarDirs.contains(where: { real.hasPrefix($0 + "/") }) { return true }
+        // The scratch folder Claude Code gives a session: /private/tmp/claude-<this user's id>/<project>/<session>/scratchpad,
+        // and what is inside it. Nothing else under /private/tmp. Source: research/nguon-chinh-thuc/claude-app.md
+        // (Foundation writes a resolved /private/tmp path as /tmp, so both spellings are read.)
+        // The root claude-<uid> must be a real folder owned by this user: /tmp is shared, another account could make it first.
+        var tmp = real.split(separator: "/")
+        if tmp.first == "private" { tmp.removeFirst() }
+        if tmp.count >= 5, tmp[0] == "tmp", tmp[1] == "claude-\(getuid())", tmp[4] == "scratchpad" {
+            var st = stat()
+            return lstat("/private/tmp/claude-\(getuid())", &st) == 0 && (st.st_mode & S_IFMT) == S_IFDIR && st.st_uid == getuid()
+        }
         guard real.hasPrefix(homeReal + "/") || real.hasPrefix("/Volumes/") else { return false }
         let depth = real.split(separator: "/").count
         guard depth >= 3 else { return false }   // /Users/name/x is the shallowest thing allowed
@@ -109,7 +121,8 @@ extension VM {
     }
 
     /// Move items to the Trash and remember where each one went, so the whole run can be undone.
-    /// `strict` refuses paths outside the home folder or too close to its root (off only for a folder the user picked by hand).
+    /// `strict` refuses what `Scanner.safeToTrash` refuses: outside the home folder (but for its two allowed places) or too
+    /// close to its root (off only for a folder the user picked by hand).
     func trash(_ urls: [URL], label: String = "", strict: Bool = true, alsoUndo: [Journal.Entry] = [], sizes: [URL: Int64] = [:]) -> (Int, Int) {
         var ok = 0, fail = 0
         var errDetail = ""
@@ -168,6 +181,7 @@ extension VM {
             }
         }
         if !lastErr.isEmpty { log("ERROR trash: \(lastErr)" + (errDetail.isEmpty ? "" : " [\(errDetail)]")) }
+        Usage.count("refused", fail)
         if !moved.isEmpty { undoable = Journal.save(Journal.Session(date: Date(), label: label, entries: moved)) }
         return (ok, fail)
     }
@@ -205,9 +219,25 @@ extension VM {
                         + (needsPassword ? t(" macOS will ask for an administrator password.", " macOS sẽ hỏi mật khẩu quản trị.") : ""),
                       t("Put Back", "Trả về chỗ cũ")) else { return }
         let r = Journal.restore(s)
+        dupAfterUndo(s.date, back: Set(r.back.map(\.from)), settled: r.failed.isEmpty)
         lastResult = t("Put back \(plural(r.ok, "item"))\(sessionName(s)).", "Đã trả về \(r.ok) mục\(sessionName(s)).") + (r.skipped > 0 ? t(" \(r.skipped) were already gone or replaced.", " \(r.skipped) mục đã mất hoặc đã có file mới ở chỗ cũ.") : "")
             + (r.failed.isEmpty ? "" : t(" \(r.failed.count) could not be put back and are still in the Trash.", " \(r.failed.count) mục chưa trả về được, vẫn nằm trong Thùng rác."))
-        undoNote = (page == .trash ? .trash : (doneInfo?.page ?? page), lastResult)
+        // What that clean reported is no longer true once its files are back (found on Ultra 02/12/2026): its result card
+        // on a list page still said "2 items moved to the Trash" after Undo on the Trash page, and the Done page still said
+        // "442 KB tidier". The card closes and its page says what came back instead; the Done page counts only what is
+        // still in the Trash. Nothing came back (all failed): both stay as they are.
+        let cardPage = doneInfo?.session == s.date ? doneInfo?.page : nil
+        undoNote = (page == .trash ? (cardPage ?? .trash) : (doneInfo?.page ?? page), lastResult)
+        if r.ok > 0 {
+            Usage.count("undo")
+            if cardPage != nil { doneInfo = nil }
+            if lastFreedSession == s.date {
+                lastFreed = r.failed.reduce(0) { $0 + $1.size }; lastCount = r.failed.count
+                // Everything came back: Clean Now goes back to its start, as its own Undo button does, instead of
+                // "Already tidy, nothing safe to clean" over the junk that just came back (review 03/12/2026).
+                lastFreedUndone = r.failed.isEmpty
+            }
+        }
         log(t("Undo: put back \(plural(r.ok, "item")), skipped \(r.skipped), failed \(r.failed.count).", "Hoàn tác: đã trả về \(r.ok) mục, bỏ qua \(r.skipped), chưa trả được \(r.failed.count)."))
         // What could not be moved back (a cancelled password prompt, for one) keeps its record, so Undo can be tried again.
         if r.failed.isEmpty { undoable = nil; Journal.clear() }
@@ -226,7 +256,9 @@ extension VM {
         }
     }
 
-    private func afterEmptyTrash(_ r: FinderOps.Result, before: Int64) {
+    /// What the page shows after Finder answered Empty Trash. Internal, not private, so the self-test `emptytrash-after`
+    /// can give it each answer Finder can give without emptying anything (02/12/2026).
+    func afterEmptyTrash(_ r: FinderOps.Result, before: Int64) {
         switch r {
         case .cancelled:
             break   // The person cancelled Finder's own confirmation: nothing happened, nothing to report.
@@ -244,9 +276,13 @@ extension VM {
                         t("Finder did not empty it (\(msg)). Try again, or empty it from Finder.", "Finder chưa đổ (\(msg)). Thử lại, hoặc đổ từ Finder."), "OK")
         case .ok:
             log(t("Emptied Trash: \(fmt(before))", "Đã dọn sạch Thùng rác: \(fmt(before))"))
+            Usage.count("empty_trash")
             // Finder can leave items behind (seen 04/11/2026). Check again once Finder is done: if the Trash is empty,
             // Undo can no longer put anything back; if not, say what is left and keep Undo.
             trashLeftNote = nil
+            // A "Put back" note from an earlier Undo no longer fits once the Trash is emptied (seen 02/12/2026: the Trash
+            // page said "Put back 1 item" under "The Trash is empty").
+            undoNote = nil
             DispatchQueue.main.asyncAfter(deadline: .now() + 2) { [weak self] in
                 self?.refreshTrash { [weak self] in
                     guard let self else { return }
@@ -350,8 +386,9 @@ enum Journal {
     static func clear() { try? FileManager.default.removeItem(atPath: path) }
     /// `skipped`: gone from the Trash, or something new sits at the old place. `failed`: still in the Trash with the
     /// old place free, but the move back did not happen.
-    static func restore(_ s: Session) -> (ok: Int, skipped: Int, failed: [Entry]) {
-        var ok = 0, skipped = 0, failed: [Entry] = []
+    /// `back`: the entries that really went back to their old place (Duplicates rebuilds its list from these).
+    static func restore(_ s: Session) -> (ok: Int, skipped: Int, failed: [Entry], back: [Entry]) {
+        var ok = 0, skipped = 0, failed: [Entry] = [], back: [Entry] = []
         let fm = FileManager.default
         // Parents first: putting a child back creates its parent folder, and the parent's own entry would then be skipped.
         let entries = s.entries.enumerated().sorted { a, b in
@@ -363,14 +400,18 @@ enum Journal {
             // (seen 10/11/2026: Ollama's manifests-v2 link was skipped on Undo).
             func present(_ p: String) -> Bool { (try? fm.attributesOfItem(atPath: p)) != nil }
             guard present(e.to), !present(e.from) else { skipped += 1; continue }
-            try? fm.createDirectory(atPath: (e.from as NSString).deletingLastPathComponent, withIntermediateDirectories: true)
-            do { try fm.moveItem(atPath: e.to, toPath: e.from); ok += 1 } catch {
+            // After a restart /tmp is empty: the folders above a Claude scratch folder are made again private (700), as Claude
+            // Code makes them, or other accounts could read the project names (review 27/11/2026).
+            let parent = (e.from as NSString).deletingLastPathComponent
+            let claudeTmp = ["/private/tmp/claude-\(getuid())/", "/tmp/claude-\(getuid())/"].contains { e.from.hasPrefix($0) }
+            try? fm.createDirectory(atPath: parent, withIntermediateDirectories: true, attributes: claudeTmp ? [.posixPermissions: 0o700] : nil)
+            do { try fm.moveItem(atPath: e.to, toPath: e.from); ok += 1; back.append(e) } catch {
                 // An app owned by root needs a password to go back too: Finder moves it and macOS asks. Same name only.
                 let folder = (e.from as NSString).deletingLastPathComponent
                 if (e.to as NSString).lastPathComponent == (e.from as NSString).lastPathComponent,
-                   case .ok = FinderOps.move(e.to, into: folder), fm.fileExists(atPath: e.from) { ok += 1 } else { failed.append(e) }
+                   case .ok = FinderOps.move(e.to, into: folder), fm.fileExists(atPath: e.from) { ok += 1; back.append(e) } else { failed.append(e) }
             }
         }
-        return (ok, skipped, failed)
+        return (ok, skipped, failed, back)
     }
 }

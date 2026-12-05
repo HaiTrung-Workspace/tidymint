@@ -2,6 +2,20 @@
 
 All notable changes to Tidymint. Dates are release dates.
 
+## 1.0.1 (2026-12-05)
+
+- New: from this version, Tidymint updates in one click. It checks the download's signature and Apple notarization before replacing the app. By default the update installs when you quit; you can turn this off in Settings
+- New: What grew, on the Statistics page, lists the folders that grew by 100 MB or more over 1, 7 or 30 days. Measured once a day, and the record stays on your Mac. On a laptop running on battery, it waits for the charger
+- New: Clean by App lists Claude. Scratch folders of old Claude Code sessions are shown for you to review, never ticked. Conversation history and the Cowork virtual machine stay locked
+- New: System Data shows apps' temporary files and suggests a restart when the Mac has been on for a week with 10 GB or more of them. Tidymint never restarts the Mac
+- New: Clean Now offers the compiler module cache (clang, Swift)
+- New: a card introduces Mintangle, Mintbar, Mintdrop and Mintclip once, each with its own switch
+- Fix: System Data shows swap again
+- Fix: a Mintbar group shows the current state of an icon, such as a VPN or Wi-Fi icon, instead of an old picture
+- Fix: Siri in a Mintbar group opens its small chat panel instead of full-screen voice mode
+- Fix: Undo on Duplicates and Clean Now puts the list back as it was, with only the files that really came back. After Empty Trash, the old "Put back" line goes away, and an app removed outside Tidymint leaves the Uninstall list
+- Fix: with Hold keys and drag on, removing Tidymint from Accessibility and adding it back while it runs no longer stops the mouse on the whole Mac. The option comes back by itself once macOS allows it again
+
 ## 1.0.0 (2026-11-22)
 
 - New: Tidymint is now notarized by Apple, with no "Open Anyway" step

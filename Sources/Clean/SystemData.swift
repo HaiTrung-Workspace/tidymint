@@ -75,6 +75,56 @@ enum SysData {
         return (n, total)
     }
 
+    /// Folders macOS writes swap files to. `vm.swapfileprefix` names the current one (/System/Volumes/VM/swapfile on
+    /// macOS 27); /private/var/vm is where older systems kept them and is empty on current ones.
+    /// Source: research/nguon-chinh-thuc/macos-thu-muc-tam.md (measured 27/11/2026).
+    static func swapDirs() -> [URL] {
+        var dirs = [URL(fileURLWithPath: "/private/var/vm")]
+        var len = 0
+        guard sysctlbyname("vm.swapfileprefix", nil, &len, nil, 0) == 0, len > 1 else { return dirs }
+        var buf = [CChar](repeating: 0, count: len + 1)
+        guard sysctlbyname("vm.swapfileprefix", &buf, &len, nil, 0) == 0 else { return dirs }
+        let d = URL(fileURLWithPath: String(cString: buf)).deletingLastPathComponent().standardizedFileURL
+        if d.path.count > 1, !dirs.contains(where: { $0.path == d.path }) { dirs.insert(d, at: 0) }
+        return dirs
+    }
+
+    /// Whole days since the Mac started (`kern.boottime`); 0 when that cannot be read.
+    static func uptimeDays() -> Int {
+        var tv = timeval(); var len = MemoryLayout<timeval>.size
+        guard sysctlbyname("kern.boottime", &tv, &len, nil, 0) == 0, tv.tv_sec > 0 else { return 0 }
+        return max(0, Int((Date().timeIntervalSince1970 - Double(tv.tv_sec)) / 86400))
+    }
+    /// What macOS empties when the Mac restarts, out of the rows shown: /tmp, the user's temp folder and the browser
+    /// copies. Swap is left out: that a restart returns it is not in any Apple document.
+    /// Source: research/nguon-chinh-thuc/macos-thu-muc-tam.md (Apple Secure Coding Guide, dirhelper.c, Chromium).
+    static func restartFrees(_ parts: [SysPart]) -> Int64 {
+        parts.filter { ["browserclones", "tmp", "apptmp"].contains($0.id) }.reduce(0) { $0 + max(0, $1.size) }
+    }
+
+    /// This user's temporary folder under /private/var/folders (`_CS_DARWIN_USER_TEMP_DIR`).
+    static func userTempDir() -> URL? {
+        var buf = [CChar](repeating: 0, count: 1024)
+        guard confstr(_CS_DARWIN_USER_TEMP_DIR, &buf, buf.count) > 0 else { return nil }
+        let p = String(cString: buf)
+        return p.count > 20 ? URL(fileURLWithPath: p) : nil
+    }
+
+    /// Total size of a folder's direct children and the largest few, by name. What cannot be read counts as nothing.
+    static func biggest(_ dir: URL, top: Int = 3) -> (total: Int64, top: [(name: String, size: Int64)]) {
+        var all: [(name: String, size: Int64)] = []
+        for u in Scanner.children(dir, hidden: true) {
+            let s = Scanner.size(u)
+            if s > 0 { all.append((u.lastPathComponent, s)) }
+        }
+        all.sort { $0.size > $1.size }
+        return (all.reduce(0) { $0 + $1.size }, Array(all.prefix(top)))
+    }
+    static func largestLine(_ top: [(name: String, size: Int64)]) -> String {
+        guard !top.isEmpty else { return "" }
+        return " " + t("Largest now: ", "Lớn nhất lúc này: ") + top.map { "\($0.name.count > 28 ? String($0.name.prefix(27)) + "…" : $0.name) (\(fmt($0.size)))" }.joined(separator: ", ") + "."
+    }
+
     /// Space macOS counts as free for big jobs (updates, installs) but is still held by purgeable data such as snapshots.
     static func purgeable() -> Int64 {
         let v = try? Scanner.home.resourceValues(forKeys: [.volumeAvailableCapacityKey, .volumeAvailableCapacityForImportantUsageKey])
@@ -188,9 +238,33 @@ enum SysData {
                              detail: snaps.isEmpty ? "" : t("\(plural(snaps.count, "snapshot"))", "\(snaps.count) bản") + (last.map { t(", newest ", ", mới nhất ") + shortDate($0) } ?? ""),
                              actionTitle: t("Time Machine Settings", "Mở cài đặt Time Machine"), action: .url(tmURL)))
 
+        // Temporary folders. Shown, never offered for removal: a running app or tool may still be using its files.
+        // macOS removes what went unused for 3 days and empties both folders when the Mac restarts.
+        // Source: research/nguon-chinh-thuc/macos-thu-muc-tam.md (Apple tmp_cleaner, dirhelper, File System Programming Guide).
+        let shared = biggest(URL(fileURLWithPath: "/private/tmp"))
+        if shared.total >= 500_000_000 {
+            other.append(SysPart(id: "tmp", icon: "hourglass", title: t("Shared temporary files", "File tạm chung"),
+                                 note: t("Apps and command-line tools leave working files in /tmp. Once a day macOS removes what has not been used for 3 days, and it empties the folder when the Mac restarts. Tidymint leaves it alone: a running tool may still be using its files.",
+                                         "App và công cụ dòng lệnh để file làm việc trong /tmp. Mỗi ngày macOS bỏ những gì hơn 3 ngày không dùng, và xoá sạch thư mục này khi máy khởi động lại. Tidymint không đụng tới: công cụ đang chạy có thể vẫn dùng file của nó.")
+                                    + largestLine(shared.top),
+                                 size: shared.total, kind: .system))
+        }
+        if let tdir = userTempDir() {
+            let own = biggest(tdir)
+            if own.total >= 1_000_000_000 {
+                other.append(SysPart(id: "apptmp", icon: "square.dashed", title: t("Temporary files of apps", "File tạm của các app"),
+                                     note: t("Working files apps keep while they run, for example Photoshop's scratch files. macOS removes them when the Mac restarts, and may remove files unused for 3 days.",
+                                             "File làm việc app giữ trong lúc chạy, ví dụ file tạm của Photoshop. macOS xoá khi máy khởi động lại, và có thể bỏ file hơn 3 ngày không dùng.")
+                                        + largestLine(own.top),
+                                     size: own.total, kind: .system))
+            }
+        }
+
         var vm: Int64 = 0
-        for u in Scanner.children(URL(fileURLWithPath: "/private/var/vm"), hidden: true) {
-            vm += Int64((try? u.resourceValues(forKeys: [.totalFileAllocatedSizeKey]).totalFileAllocatedSize) ?? 0)
+        for dir in swapDirs() {
+            for u in Scanner.children(dir, hidden: true) {
+                vm += Int64((try? u.resourceValues(forKeys: [.totalFileAllocatedSizeKey]).totalFileAllocatedSize) ?? 0)
+            }
         }
         if vm > 0 {
             other.append(SysPart(id: "vm", icon: "memorychip", title: t("Swap and sleep files", "Bộ nhớ ảo và file ngủ"),
@@ -298,11 +372,23 @@ struct SysDataView: View {
                                 Spacer(minLength: 0)
                             }.padding(14).background(RoundedRectangle(cornerRadius: 14).fill(Theme.link.opacity(0.10)))
                         }
+                        // Shown only after a week without a restart and with 10 GB or more to get back. Tidymint never restarts the Mac.
+                        let days = SysData.uptimeDays(), frees = SysData.restartFrees(vm.sysParts)
+                        if days >= 7 && frees >= 10_000_000_000 {
+                            HStack(spacing: 10) {
+                                Image(systemName: "arrow.clockwise.circle").foregroundColor(Theme.link)
+                                Text(t("This Mac has been on for \(days) days. A restart frees up to about \(fmt(frees)): temporary files and browser copies, which macOS empties at startup. Save your work first.",
+                                       "Máy đã bật \(days) ngày chưa khởi động lại. Khởi động lại trả lại tối đa khoảng \(fmt(frees)): file tạm và bản sao tạm của trình duyệt, những thứ macOS xoá lúc khởi động. Nhớ lưu việc đang làm trước."))
+                                    .font(.system(size: fs(12))).foregroundColor(Theme.text).fixedSize(horizontal: false, vertical: true)
+                                Spacer(minLength: 0)
+                            }.padding(14).background(RoundedRectangle(cornerRadius: 14).fill(Theme.link.opacity(0.10)))
+                        }
                         ForEach($vm.sysParts) { $p in SysPartCard(part: $p, vm: vm, open: open) }
                         Text(t("The rest is data macOS manages itself: logs, caches and temporary files of the system. Tidymint does not touch it.",
                                "Phần còn lại là dữ liệu macOS tự quản: nhật ký, bộ nhớ đệm, file tạm của hệ thống. Tidymint không đụng tới."))
                             .font(.system(size: fs(11))).foregroundColor(Theme.sub).fixedSize(horizontal: false, vertical: true)
                             .frame(maxWidth: .infinity, alignment: .leading).padding(.top, 4)
+                        HStack { TextLink(t("See what grew lately", "Xem gần đây cái gì tăng"), size: fs(12), weight: .semibold) { vm.sysOpen = false; vm.page = .stats }; Spacer() }
                     }.padding(.horizontal, 24).padding(.bottom, 16)
                 }
             }

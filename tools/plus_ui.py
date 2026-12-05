@@ -2,7 +2,7 @@
 
 A scene is a Mac screen 720 x 450 points. Sizes are written in those points ("26p") and come out as cqw, so a scene is
 the same picture at any width and text stays sharp. Panels, rows and tiles use the app's own measures (read from
-dev/0.6.0-mintbar, 22/11/2026): check the Swift before changing one.
+dev branch of 1.0.0, 22/11/2026): check the Swift before changing one.
 
 A scene moves in steps. Each element has a base style and, per mode (free, plus), what changes from a step on; the page's
 script only adds the classes s1, s2... one after another, and CSS transitions do the moving."""

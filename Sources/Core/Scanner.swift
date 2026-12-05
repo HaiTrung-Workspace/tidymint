@@ -175,6 +175,41 @@ enum Scanner {
         return found
     }
 
+    /// The module cache of clang and Swift, in the user's cache folder under /private/var/folders
+    /// (`<DARWIN_USER_CACHE_DIR>/clang/ModuleCache`). The compiler builds modules again when it needs them; the next
+    /// build is slower. Listed from 100 MB, and not ticked while a compiler is running, which reads these files.
+    /// Source: research/nguon-chinh-thuc/macos-thu-muc-tam.md (clang Modules documentation; moved to the Trash on a
+    /// real Mac 27/11/2026, the next type-check rebuilt it).
+    static var moduleCacheURL: URL? {
+        var buf = [CChar](repeating: 0, count: 1024)
+        guard confstr(_CS_DARWIN_USER_CACHE_DIR, &buf, buf.count) > 0 else { return nil }
+        let base = String(cString: buf)
+        guard base.count > 20 else { return nil }
+        return URL(fileURLWithPath: base).appendingPathComponent("clang/ModuleCache")
+    }
+    static var buildRunningNote: String { t("A build is running. Clean this after it finishes.", "Đang có bản build chạy. Dọn sau khi build xong.") }
+    static func moduleCacheItem() -> [CleanItem] {
+        guard let u = moduleCacheURL, fm.fileExists(atPath: u.path), !skip(u.path) else { return [] }
+        let s = size(u)
+        guard s >= 100_000_000 else { return [] }
+        var it = CleanItem(url: u, size: s, selected: true)
+        it.label = t("Compiler module cache (clang, Swift)", "Bộ nhớ đệm trình biên dịch (clang, Swift)")
+        // running: the group box and Select all leave it unticked, like a cache of an open app. CleanVM.cleanJunk
+        // asks again at the moment of cleaning, since a build may start after the scan (review 27/11/2026).
+        if compilerRunning() { it.selected = false; it.running = true; it.building = true }
+        return [it]
+    }
+    /// True when a compiler or build tool is running, or when that cannot be told.
+    static func compilerRunning() -> Bool {
+        let p = Process(); p.executableURL = URL(fileURLWithPath: "/bin/ps"); p.arguments = ["-axo", "comm="]
+        let pipe = Pipe(); p.standardOutput = pipe; p.standardError = FileHandle.nullDevice
+        do { try p.run() } catch { return true }
+        let d = pipe.fileHandleForReading.readDataToEndOfFile(); p.waitUntilExit()
+        guard p.terminationStatus == 0, !d.isEmpty else { return true }
+        let tools: Set<String> = ["swift-frontend", "swiftc", "swift-build", "swift-driver", "clang", "clang++", "xcodebuild"]
+        return String(decoding: d, as: UTF8.self).split(separator: "\n").contains { tools.contains(($0 as NSString).lastPathComponent) }
+    }
+
     static func scanJunk(step: (Int, String) -> Void = { _, _ in }) -> [Category] {
         step(0, "~/Library/Caches")
         let run = runningKeys()
@@ -207,8 +242,8 @@ enum Scanner {
         let npm = home.appendingPathComponent(".npm/_cacache"); if fm.fileExists(atPath: npm.path) { dev.append(npm) }
         let aer = AS.appendingPathComponent("com.apple.wallpaper/aerials"); if fm.fileExists(atPath: aer.path) { dev.append(aer) }
         cats.append(Category(id: "dev", titleEN: "Developer & Wallpaper Junk", titleVI: "Công cụ và hình nền", icon: "hammer",
-                             descEN: "npm cache, downloaded aerial wallpapers", descVI: "Bộ nhớ đệm npm, hình nền động đã tải",
-                             items: make(dev, running: run)))
+                             descEN: "npm cache, compiler module cache, downloaded aerial wallpapers", descVI: "Bộ nhớ đệm npm, bộ nhớ đệm của trình biên dịch, hình nền động đã tải",
+                             items: (make(dev, running: run) + moduleCacheItem()).sorted { $0.size > $1.size }))
 
         let derived = lib.appendingPathComponent("Developer/Xcode/DerivedData")
         if fm.fileExists(atPath: derived.path) {

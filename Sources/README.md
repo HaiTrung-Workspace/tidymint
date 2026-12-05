@@ -56,6 +56,7 @@ How the app code is organised. Read this before adding a file or a feature.
 | `AppRules.swift` | Clean by App rules (Zalo, Telegram, Chrome...) |
 | `AIModels.swift` | Local AI models for Clean by App (Ollama, Hugging Face, LM Studio): one row per model |
 | `MonthViewer.swift` | Month-by-month viewer for Clean by App |
+| `ClaudeApp.swift` | Claude and Claude Code for Clean by App: scratch folders of past sessions (review), history and the Cowork virtual machine (locked) |
 | `DevDeps.swift` | Dependency and build folders of projects left alone (node_modules, venv, target...) for Cleanup |
 | `SpaceLens.swift` | Space Lens page, bubble layout, folder explanations |
 | `SystemData.swift` | System Data explainer |
@@ -88,6 +89,7 @@ Mintangle, Mintdrop and Mintbar live here from 0.6.0: the public tree holds the 
 | `MintanglePage.swift` | Mintangle: sidebar page, shortcut grid, Settings switch |
 | `Shelf.swift` | Drop shelf (Mintdrop): items, panel, shake and shortcut |
 | `ShelfPage.swift` | Mintdrop: dragging files out, panel content, sidebar page, Settings switch |
+| `MintIntro.swift` | The Mint tools introduction (1.0.1): a sheet shown once, a switch per tool calling the tool's own code, usage counts `intro` and `intro_on` |
 
 ### `More/` Settings, Stats and Contact pages
 
@@ -95,4 +97,5 @@ Mintangle, Mintdrop and Mintbar live here from 0.6.0: the public tree holds the 
 |---|---|
 | `Settings.swift` | Settings page |
 | `Stats.swift` | Activity log, free-space history, Stats page |
+| `Growth.swift` | Daily record of the size of the big folders, and the "What grew" block on the Stats page |
 | `Contact.swift` | Contact page, check-in card, invite, footer links |

@@ -47,6 +47,7 @@ extension VM {
     private func evictDone(_ u: URL, ok: Int, fail: Int) {
         cloudMsg = t("Removed local copies of \(plural(ok, "file")) (still in iCloud).", "Đã xoá bản trên máy của \(ok) file (vẫn còn trên iCloud).") + (fail > 0 ? t(" \(fail) failed.", " \(fail) file lỗi.") : "")
         log(t("Cloud: removed local copy of \(u.path), ok \(ok), failed \(fail)", "Đám mây: gỡ bản tải về của \(u.path), được \(ok), lỗi \(fail)"))
+        if ok > 0 { Usage.cleaned("cloud") }
         scanCloud(); refreshDisk()
     }
 
@@ -55,7 +56,7 @@ extension VM {
         let cb = stepCallback()
         Task.detached {
             let r = Scanner.scanJunk(step: cb)
-            await MainActor.run { self.cats = r; self.phase = thenReview ? .review : .summary; self.markDone(.cleanup) }
+            await MainActor.run { self.cats = r; self.phase = thenReview ? .review : .summary; self.markDone(.cleanup); Usage.found(r.flatMap(\.items).reduce(0) { $0 + $1.size }) }
         }
     }
 
@@ -82,6 +83,7 @@ extension VM {
             let l = withExtras ? [] : Scanner.scanLarge()
             await MainActor.run {
                 self.cats = j; self.phase = .summary
+                Usage.found(j.flatMap(\.items).reduce(0) { $0 + $1.size })
                 if !withExtras { self.large = l; self.largePhase = .review }
                 self.markDone(.smart)
             }
@@ -124,13 +126,22 @@ extension VM {
                 }
             }
         }
+        // The compiler module cache: a build that started after the scan reads these files right now.
+        var buildNow = false
+        if let mc = Scanner.moduleCacheURL, let i = cats.firstIndex(where: { $0.id == "dev" }),
+           let j = cats[i].items.firstIndex(where: { $0.selected && $0.url == mc }), Scanner.compilerRunning() {
+            cats[i].items[j].selected = false; cats[i].items[j].running = true; cats[i].items[j].building = true
+            buildNow = true
+        }
         let sel = cats.flatMap { $0.items.filter(\.selected) }
         let size = sel.reduce(0) { $0 + $1.size }
         let (ok, fail) = trash(sel.map(\.url), label: "cleanup", sizes: Dictionary(sel.map { ($0.url, $0.size) }, uniquingKeysWith: { a, _ in a })); _ = size
-        lastFreed = okSize(sel); lastCount = ok
+        lastFreed = okSize(sel); lastCount = ok; lastFreedSession = ok > 0 ? undoable?.date : nil; lastFreedUndone = false
         lastResult = t("Moved \(plural(ok, "item")) (\(fmt(okSize(sel)))) to the Trash.", "Đã chuyển \(ok) mục (\(fmt(okSize(sel)))) vào Thùng rác.") + (fail > 0 ? t(" Skipped \(plural(fail, "item")).", " Bỏ qua \(fail) mục.") + failNote : "")
             + (skippedNow > 0 ? t(" \(skippedNow) project items were left alone: the project changed or is in use since the scan.", " \(skippedNow) mục của dự án được để yên: dự án vừa thay đổi hoặc đang được dùng sau lần quét.") : "")
+            + (buildNow ? t(" The compiler module cache was left alone: a build is running.", " Bộ nhớ đệm trình biên dịch được để yên: đang có bản build chạy.") : "")
         log(lastResult)
+        if ok > 0 { Usage.cleaned(page == .smart ? "smart" : "junk") }
         phase = .done
         refreshTrash(); refreshDisk()
     }

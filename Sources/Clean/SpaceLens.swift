@@ -131,6 +131,14 @@ func folderInfo(_ u: URL) -> String? {
         "com.docker.docker": ("Docker data. Shrink it with 'docker system prune'; don't delete files by hand.", "Dữ liệu Docker. Thu gọn bằng 'docker system prune', đừng xoá tay."),
         "Docker.raw": ("Docker's disk image. Shrink it with 'docker system prune'; deleting it wipes all containers and images.", "Ổ đĩa ảo của Docker. Thu gọn bằng 'docker system prune'; xoá file này là mất hết container và image.")
     ]
+    // Claude. Source: research/nguon-chinh-thuc/claude-app.md
+    if p.hasSuffix("/Application Support/Claude/vm_bundles") {
+        return t("The virtual machine Claude's Cowork runs in, with the files of your Cowork sessions. Do not delete here; to free space, type /storage in the Claude app.",
+                 "Máy ảo mà Cowork của Claude chạy trong đó, kèm file của các phiên Cowork. Đừng xoá ở đây; muốn lấy lại chỗ, gõ /storage trong app Claude.")
+    }
+    if p.hasSuffix("/.claude/projects") {
+        return t("Claude Code conversation history. Remove a project's history with 'claude purge'.", "Lịch sử trò chuyện của Claude Code. Xoá lịch sử một dự án bằng lệnh 'claude purge'.")
+    }
     if p.hasSuffix("/Developer/Xcode/Archives") {
         return t("Xcode archives. Keep the ones you shipped: you need them to read crash reports.", "Bản archive Xcode. Giữ các bản đã phát hành: cần để đọc báo cáo lỗi.")
     }

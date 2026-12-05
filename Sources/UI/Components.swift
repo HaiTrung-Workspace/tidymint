@@ -42,8 +42,11 @@ struct CheckBox: View {
 // `width` fixes the pill width for places where several buttons sit in a column (Settings rows).
 enum Pill { static var font: Font { Font.system(size: fs(14), weight: .semibold) }; static let padH: CGFloat = 22; static let padV: CGFloat = 10; static var rowWidth: CGFloat { 150 * max(uiScale, 1) + (uiScale > 1 ? 12 : 0) } }   // never narrower than at default size, so labels fit at Small
 
+/// Hover as on the website (trial 01/12/2026): the pill lifts 2 pt with a deeper green shadow (Reduce Motion: shadow
+/// only); the small row button only brightens.
 struct PrimaryButton: View {
     let title: String; let action: () -> Void
+    @StateObject private var h = Flag()
     var disabled = false
     var width: CGFloat? = nil
     /// Small macOS-size button for list rows (Settings): 12 pt text, tight padding, width from the label.
@@ -54,24 +57,32 @@ struct PrimaryButton: View {
                 .frame(width: compact ? nil : width.map { $0 - 2 * Pill.padH })
                 .padding(.horizontal, compact ? 11 : Pill.padH).padding(.vertical, compact ? 4 : Pill.padV)
                 .background(compact ? AnyView(RoundedRectangle(cornerRadius: 6).fill(Theme.accentSolid)) : AnyView(Capsule().fill(Theme.accent))).opacity(disabled ? 0.4 : 1)
-                .shadow(color: Theme.accentSolid.opacity(compact ? 0 : 0.4), radius: 12, y: 4)
-        }.buttonStyle(.plain).disabled(disabled).hoverLift()
+                .shadow(color: Theme.accentSolid.opacity(compact || disabled ? 0 : (h.v ? 0.55 : 0.4)), radius: h.v ? 16 : 12, y: h.v ? 8 : 4)
+                .offset(y: h.v && !compact && !disabled && !NSWorkspace.shared.accessibilityDisplayShouldReduceMotion ? -2 : 0)
+                .contentShape(Rectangle())   // clicked where the pill sits, not where the lift draws it
+                .brightness(h.v && compact && !disabled ? 0.08 : 0)
+        }.buttonStyle(.plain).disabled(disabled)
+        .onHover { v in withAnimation(.easeOut(duration: 0.15)) { h.v = v } }
     }
 }
 
+/// Hover as on the website (trial 01/12/2026): the outline pill turns its text and border green and does not move;
+/// the small row button darkens its fill a little.
 struct GhostButton: View {
     let title: String; let action: () -> Void
+    @StateObject private var h = Flag()
     var width: CGFloat? = nil
     /// Small macOS-size button for list rows (Settings): 12 pt text, tight padding, width from the label.
     var compact = false
     var body: some View {
         Button(action: action) {
-            Text(title).font(.system(size: fs(13 + (compact ? 0 : 1)), weight: compact ? .regular : .medium)).foregroundColor(Theme.text).lineLimit(1)
+            Text(title).font(.system(size: fs(13 + (compact ? 0 : 1)), weight: compact ? .regular : .medium)).foregroundColor(h.v && !compact ? Theme.link : Theme.text).lineLimit(1)
                 .frame(width: compact ? nil : width.map { $0 - 2 * Pill.padH })
                 .padding(.horizontal, compact ? 11 : Pill.padH).padding(.vertical, compact ? 4 : Pill.padV)
-                .background(compact ? AnyView(RoundedRectangle(cornerRadius: 6).fill(Theme.ink.opacity(0.13))) : AnyView(Capsule().stroke(Theme.ink.opacity(0.35), lineWidth: 1)))
-                .hoverBG(compact ? 6 : 20, Theme.ink.opacity(0.1))
-        }.buttonStyle(.plain).hoverLift()
+                .background(compact ? AnyView(RoundedRectangle(cornerRadius: 6).fill(Theme.ink.opacity(h.v ? 0.2 : 0.13)))
+                            : AnyView(Capsule().stroke(h.v ? Theme.link.opacity(0.6) : Theme.ink.opacity(0.35), lineWidth: 1)))
+        }.buttonStyle(.plain)
+        .onHover { v in withAnimation(.easeOut(duration: 0.15)) { h.v = v } }
     }
 }
 
@@ -474,11 +485,13 @@ struct JunkCard: View {
                 HStack {
                     Image(systemName: cat.icon).font(.system(size: fs(17))).foregroundStyle(Theme.accent)
                         .frame(width: 34, height: 34).background(Circle().fill(Theme.accent.opacity(0.14)))
+                        .scaleEffect(hover.v && !NSWorkspace.shared.accessibilityDisplayShouldReduceMotion ? 1.1 : 1)
+                        .rotationEffect(.degrees(hover.v && !NSWorkspace.shared.accessibilityDisplayShouldReduceMotion ? -4 : 0))
                     Spacer()
                     SafetyBadge(level: cat.safety, why: cat.why)
                 }
                 Text(fmt(picked ? cat.selectedSize : cat.total)).font(.system(size: fs(24), weight: .bold).monospacedDigit()).foregroundColor(Theme.text)
-                Text(cat.title).font(.system(size: fs(13))).foregroundColor(Theme.text).lineLimit(2).fixedSize(horizontal: false, vertical: true)
+                Text(cat.title).font(.system(size: fs(13))).foregroundColor(hover.v ? Theme.link : Theme.text).lineLimit(2).fixedSize(horizontal: false, vertical: true)
                 Text(cat.desc).font(.system(size: fs(12))).foregroundColor(Theme.sub).lineLimit(2).fixedSize(horizontal: false, vertical: true)
                 Spacer(minLength: 0)
                 Text(picked ? t("Selected · Review", "Đã chọn · Xem") : t("Not selected · Review", "Chưa chọn · Xem"))
@@ -486,7 +499,9 @@ struct JunkCard: View {
             }
             .padding(16).frame(maxWidth: .infinity, minHeight: 168 * uiScale, alignment: .topLeading)
             .background(RoundedRectangle(cornerRadius: 12, style: .continuous).fill(hover.v ? Theme.cardHi : Theme.card))
-        }.buttonStyle(.plain).onHover { hover.v = $0 }
+            .cardLift(hover.v)
+        }.buttonStyle(.plain).onHover { v in withAnimation(.easeOut(duration: 0.3)) { hover.v = v } }
+        .zIndex(hover.v ? 1 : 0)   // the raised card's shadow over its neighbours, not under the row below
     }
 }
 

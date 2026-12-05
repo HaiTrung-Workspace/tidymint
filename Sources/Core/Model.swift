@@ -19,6 +19,7 @@ struct CleanItem: Identifiable, Hashable {
     var size: Int64                // 0 for an APFS clone of a copy kept above it in a duplicate group
     var selected: Bool
     var running = false
+    var building = false           // with running: the compiler module cache while a build runs (not an open app)
     var refStrong: [String] = []   // referenced by a script or skill
     var refWeak: [String] = []     // only mentioned in notes
     var nameMatch = false          // found by app name, not bundle id: could belong to something else
@@ -29,7 +30,7 @@ struct CleanItem: Identifiable, Hashable {
     /// Why the row is shown but not ticked, when none of the flags above says it (shared folder, app data, kept on purpose).
     var reason = ""
     var note: String {
-        if running { return t("App is open, quit it first", "App đang mở, tắt app rồi dọn") }
+        if running { return building ? Scanner.buildRunningNote : t("App is open, quit it first", "App đang mở, tắt app rồi dọn") }
         if hasDB { return t("Has a database inside, may be your data", "Có database bên trong, có thể là dữ liệu của bạn") }
         if nameMatch { return t("Matched by name only, check first", "Khớp theo tên app, kiểm tra trước") }
         if !refStrong.isEmpty { return t("Used by \(plural(refStrong.count, "script or skill", "scripts or skills"))", "Script/skill đang dùng (\(refStrong.count))") }

@@ -92,7 +92,15 @@ func makeLeafIcon(_ p: Palette) -> NSImage {
             let lo = p.light ? p.icon[p.icon.count - 1] : dim
             NSGradient(colors: [NSColor(hex: lo), NSColor(hex: hi)], atLocations: [0, 1], colorSpace: .sRGB)?.draw(in: tile, angle: 45)
         }
-        NSColor(hex: p.leaf).setFill(); leafPath(x0: 331.6, y0: 232, h: 560).fill()
+        // A light tile gets a thin mint-grey rim inside its edge: without it a near-white tile melts into a light Dock
+        // or Finder window (01/12/2026: Star White looked washed out). Inside the 824 px tile, so the icon stays on grid.
+        // A dark tile gets a rim in its theme's brightest icon colour, for the same reason on a dark Dock (chosen
+        // over a leaf in the theme's colour, 01/12/2026: the mint leaf stays on every theme). Pride's rainbow needs none.
+        let rim = NSBezierPath(roundedRect: NSRect(x: 106, y: 106, width: 812, height: 812), xRadius: 184, yRadius: 184)
+        rim.lineWidth = 12
+        if let c = p.rim { NSColor(hex: c).setStroke(); rim.stroke() }
+        else if !p.light, p.id != "pride", let c = p.icon.last { NSColor(hex: c).withAlphaComponent(0.8).setStroke(); rim.stroke() }
+        NSColor(hex: p.appLeaf).setFill(); leafPath(x0: 331.6, y0: 232, h: 560).fill()
         return true
     }
 }

@@ -13,7 +13,8 @@ import AVFoundation
 
 /// Update check, always on (the switch in Settings went on 20/11/2026): at most once a day while the app runs, asks
 /// update.tidymint.app (backup: tidymint.app, then GitHub) for the latest version number, with the usage counts; in
-/// between, every 6 hours, only the version file on tidymint.app. Shows a line if it is newer. No auto-install.
+/// between, every 6 hours, only the version file on tidymint.app. Shows a line if it is newer; Core/Updater.swift installs
+/// it (one click, or when the app quits).
 /// A copy that must stay out of every count: the Dev build, and any Mac of the team
 /// (`defaults write com.haitrung.diskcleanup internalUse -bool true`). Such a copy still learns about new versions,
 /// from tidymint.app, but adds nothing to the checks, the Download clicks, usage statistics or the check-in card.
@@ -103,18 +104,45 @@ enum Updates {
 
 /// A few counts a day, sent with the daily update check (always on since 20/11/2026: the switch was taken out of
 /// Settings). Never from an uncounted copy, a demo or a self-test run. Fields and their shapes: backend/update-worker.js.
+/// From 1.0.1 the counts are also kept by the Mac's own day: which pages were opened (`pageKeys`) and what was done
+/// (`actKeys`), so a copy that was not opened for three days still reports three days, not one (04/12/2026).
 enum Usage {
     static let endpoint = URL(string: "https://update.tidymint.app/usage")!
     /// A build with more tools adds their counts here at launch, and their switches to `moreTools`.
-    static var keys = ["opens", "cleans", "cleaned_mb", "uninstalls", "angle", "drop", "bar"]
+    static var keys = ["opens", "cleans", "cleaned_mb", "uninstalls", "angle", "drop", "bar", "intro", "intro_on"]
+    /// Per-day counts, in the order of PAGE_KEYS and ACT_KEYS in backend/update-worker.js (twenty at most each). A page
+    /// key is the name of a `Page` case. One clean is one press of a Clean button that moved something.
+    static let pageKeys = ["smart", "cleanup", "byapp", "large", "lens", "trash", "ignore", "cloud", "settings", "apps", "dupes",
+                           "startup", "stats", "contact", "menubar", "windows", "shelf", "organize", "clip"]
+    static let actKeys = ["opens", "clean_smart", "clean_junk", "clean_large", "clean_lens", "clean_dupes", "clean_byapp", "clean_apps",
+                          "clean_cloud", "cleaned_mb", "uninstalls", "undo", "empty_trash", "angle", "drop", "bar", "clip", "sort",
+                          "plus_view", "buy_click"]
+    /// More per-day counts (from 1.0.1, 04/12/2026), in the order of MORE_KEYS in backend/update-worker.js: a scan
+    /// finished on each page; how much the junk scan found (under 1 GB, 1 to 10 GB, over 10 GB); minutes the main window
+    /// was open while Tidymint was the app in front; items a clean could not move; Finder scripts that failed.
+    static let moreKeys = ["scan_smart", "scan_cleanup", "scan_large", "scan_lens", "scan_dupes", "scan_byapp", "scan_apps",
+                           "scan_cloud", "scan_startup", "found_lt1", "found_1_10", "found_gt10", "win_min", "refused", "finder_err"]
     static var moreTools: () -> [Bool] = { [] }
     /// One character a build may add to the check ("p"), empty when it has nothing to say.
     static var plan: () -> String = { "" }
-    private static let d = UserDefaults.standard
+    /// Whether Full Disk Access was granted at the last look (`VM.checkFullDiskAccess`); nil before the first one.
+    static var fullDisk: Bool? = nil
+    /// The chip: "a" Apple silicon, "x" Intel. Asked of macOS, so a copy running under Rosetta still says "a".
+    static let chip: String = {
+        var v: Int32 = 0; var n = MemoryLayout<Int32>.size
+        return sysctlbyname("hw.optional.arm64", &v, &n, nil, 0) == 0 && v == 1 ? "a" : "x"
+    }()
+    /// Self-test only (`usage-days`): its own settings, server and clock, and counting is on even in a Dev build.
+    static var test: (d: UserDefaults, base: URL, now: () -> Date)? = nil
+    private static var d: UserDefaults { test?.d ?? .standard }
     private static let q = DispatchQueue(label: "app.tidymint.usage")
-    private static var quiet: Bool { Uncounted.on || CommandLine.arguments.contains("--demo") || CommandLine.arguments.contains("--selftest") }
+    private static var quiet: Bool { test == nil && (Uncounted.on || CommandLine.arguments.contains("--demo") || CommandLine.arguments.contains("--selftest")) }
+    /// Days kept on the Mac until a report goes out.
+    static let keepDays = 14
 
     static var on: Bool { !quiet }
+    /// Self-test only: waits until every count queued so far is kept.
+    static func settle() { q.sync {} }
     /// A random number for this copy of the app.
     static var id: String {
         if let v = d.string(forKey: "usage.id"), v.count == 32 { return v }
@@ -123,7 +151,14 @@ enum Usage {
     }
     static var days: Int {
         guard let f = d.object(forKey: "firstOpenDate") as? Date else { return 0 }
-        return max(0, Int(Date().timeIntervalSince(f) / 86400))
+        return max(0, Int(now.timeIntervalSince(f) / 86400))
+    }
+    private static var now: Date { test?.now() ?? Date() }
+    /// The Mac's own day, "2026-12-12".
+    static var today: String {
+        let f = DateFormatter(); f.locale = Locale(identifier: "en_US_POSIX"); f.calendar = Calendar(identifier: .gregorian)
+        f.timeZone = .current; f.dateFormat = "yyyy-MM-dd"
+        return f.string(from: now)
     }
     /// Which tools are switched on: Mintangle, Mintdrop, Mintbar, open at login, menu bar icon.
     static var tools: String {
@@ -132,19 +167,58 @@ enum Usage {
                      d.object(forKey: "showMenuBar") as? Bool ?? true] + moreTools()
         return flags.map { $0 ? "1" : "0" }.joined()
     }
+    typealias Days = [String: [String: [String: Int]]]   // day -> "p" pages / "a" acts -> key -> count
+    /// Adds counts to what is kept, today's or given ones (a report that did not go out comes back here).
+    private static func add(_ totals: [String: Int], _ perDay: Days) {
+        var c = d.dictionary(forKey: "usage.counts") as? [String: Int] ?? [:]
+        for (k, n) in totals where n > 0 { c[k] = min((c[k] ?? 0) + n, 10_000_000) }
+        if !c.isEmpty { d.set(c, forKey: "usage.counts") }
+        guard !perDay.isEmpty else { return }
+        var all = d.dictionary(forKey: "usage.days") as? Days ?? [:]
+        for (day, parts) in perDay { for (part, kv) in parts { for (k, n) in kv where n > 0 {
+            all[day, default: [:]][part, default: [:]][k] = min((all[day]?[part]?[k] ?? 0) + n, 10_000_000)
+        } } }
+        for old in all.keys.sorted().dropLast(keepDays) { all.removeValue(forKey: old) }
+        d.set(all, forKey: "usage.days")
+    }
     /// One more use of a tool today. Nothing is kept while the automatic check is off.
     static func count(_ key: String, _ n: Int = 1) {
-        guard n > 0, keys.contains(key), on else { return }
-        q.async {
-            var c = d.dictionary(forKey: "usage.counts") as? [String: Int] ?? [:]
-            c[key] = min((c[key] ?? 0) + n, 10_000_000)
-            d.set(c, forKey: "usage.counts")
+        let total = keys.contains(key), part = actKeys.contains(key) ? "a" : moreKeys.contains(key) ? "m" : nil
+        guard n > 0, total || part != nil, on else { return }
+        let day = today
+        q.async { add(total ? [key: n] : [:], part.map { [day: [$0: [key: n]]] } ?? [:]) }
+    }
+    /// A scan finished on a page (`VM.markDone`).
+    static func scanned(_ page: String) { count("scan_" + page) }
+    /// What the junk scan found, as one of three sizes.
+    static func found(_ bytes: Int64) { count(bytes < 1_000_000_000 ? "found_lt1" : bytes <= 10_000_000_000 ? "found_1_10" : "found_gt10") }
+    /// The main window is on screen (`RootView` appears and goes). A minute counts when it is open, Tidymint is the app
+    /// in front and the Mac had a key press, click or pointer move in the last 2 minutes, looked at once a minute.
+    static var windowOpen = false { didSet { if windowOpen { startClock() } } }
+    private static var clock: Timer?
+    private static func startClock() {
+        guard clock == nil, on else { return }
+        clock = Timer.scheduledTimer(withTimeInterval: 60, repeats: true) { _ in
+            // Seconds since the last input of any kind; macOS answers without asking for a permission.
+            let idle = CGEventSource.secondsSinceLastEventType(.combinedSessionState, eventType: CGEventType(rawValue: ~0)!)
+            DispatchQueue.main.async { tick(active: NSApp.isActive, idle: idle) }
         }
     }
-    /// A line of the activity log: one clean or one uninstall, and how much it freed.
+    /// One look of the minute clock (the self-test calls it directly).
+    static func tick(active: Bool, idle: Double = 0) { if windowOpen && active && idle < 120 { count("win_min") } }
+    /// A page of the main window was opened (the name of its `Page` case).
+    static func opened(_ page: String) {
+        guard on, pageKeys.contains(page) else { return }
+        let day = today
+        q.async { add([:], [day: ["p": [page: 1]]]) }
+    }
+    /// A Clean button moved something to the Trash: smart (Clean Now), junk, large, lens, dupes, byapp, apps, cloud.
+    static func cleaned(_ kind: String) { count("cleans"); count("clean_" + kind) }
+    /// A line of the activity log: an uninstall, and how much a line freed. Cleans are counted where they happen
+    /// (`cleaned`): up to 1.0.0 every line counted as one, Undo and Mintdrop moves included.
     static func logged(_ line: String) {
         guard on, !line.hasPrefix("ERROR") else { return }
-        count(line.hasPrefix("Uninstalled") || line.hasPrefix("Đã gỡ") ? "uninstalls" : "cleans")
+        if line.hasPrefix("Uninstalled") || line.hasPrefix("Đã gỡ") { count("uninstalls") }
         count("cleaned_mb", Int(Stats.freedBytes(line) / 1_000_000))
     }
     /// The update check address with the few extra fields.
@@ -157,20 +231,40 @@ enum Usage {
                         URLQueryItem(name: "t", value: tools), URLQueryItem(name: "i", value: id)]
         let p = plan()
         if !p.isEmpty { c.queryItems?.append(URLQueryItem(name: "p", value: p)) }
+        if let f = fullDisk { c.queryItems?.append(URLQueryItem(name: "fda", value: f ? "1" : "0")) }
+        c.queryItems?.append(URLQueryItem(name: "cpu", value: chip))
+        // Permissions macOS has granted (asked without a prompt), the theme, and whether a new version installs on quit.
+        c.queryItems?.append(URLQueryItem(name: "ax", value: AXIsProcessTrusted() ? "1" : "0"))
+        c.queryItems?.append(URLQueryItem(name: "sr", value: CGPreflightScreenCaptureAccess() ? "1" : "0"))
+        c.queryItems?.append(URLQueryItem(name: "th", value: appTheme))
+        c.queryItems?.append(URLQueryItem(name: "au", value: (d.object(forKey: "upd-auto") as? Bool ?? true) ? "1" : "0"))
         return c.url ?? url
     }
-    /// After a check that reached update.tidymint.app: send the counts gathered since the last one, then start again from zero.
-    static func checked() {
-        guard on else { return }
+    /// The report `checked` sends: the totals since the last one, and each day kept (oldest first).
+    static func report() -> (body: [String: Any], totals: [String: Int], perDay: Days) {
+        var c = d.dictionary(forKey: "usage.counts") as? [String: Int] ?? [:]
+        let all = d.dictionary(forKey: "usage.days") as? Days ?? [:]
+        let totals = c
+        c["days"] = days
+        let list: [[String: Any]] = all.keys.sorted().suffix(keepDays).map { k in ["d": k, "p": all[k]?["p"] ?? [:], "a": all[k]?["a"] ?? [:], "m": all[k]?["m"] ?? [:]] }
+        return (["i": id, "d": c, "days": list], totals, all)
+    }
+    /// After a check that reached update.tidymint.app: send the counts gathered since the last one, then start again
+    /// from zero. When the report does not get through, its counts are kept for the next one.
+    static func checked(_ done: ((Bool) -> Void)? = nil) {
+        guard on else { done?(false); return }
         d.set(true, forKey: "usage.first")
         q.async {
-            var c = d.dictionary(forKey: "usage.counts") as? [String: Int] ?? [:]
-            c["days"] = days
-            guard let body = try? JSONSerialization.data(withJSONObject: ["i": id, "d": c]) else { return }
-            var req = URLRequest(url: endpoint); req.httpMethod = "POST"; req.timeoutInterval = 10; req.httpBody = body
+            let r = report()
+            guard let body = try? JSONSerialization.data(withJSONObject: r.body) else { done?(false); return }
+            var req = URLRequest(url: test.map { $0.base.appendingPathComponent("usage") } ?? endpoint)
+            req.httpMethod = "POST"; req.timeoutInterval = 10; req.httpBody = body
             req.setValue("application/json", forHTTPHeaderField: "Content-Type")
-            d.removeObject(forKey: "usage.counts")
-            URLSession.shared.dataTask(with: req) { _, _, _ in }.resume()
+            d.removeObject(forKey: "usage.counts"); d.removeObject(forKey: "usage.days")
+            URLSession.shared.dataTask(with: req) { _, resp, err in
+                let ok = err == nil && (200..<300).contains((resp as? HTTPURLResponse)?.statusCode ?? 0)
+                q.async { if !ok { add(r.totals, r.perDay) }; done?(ok) }
+            }.resume()
         }
     }
 }

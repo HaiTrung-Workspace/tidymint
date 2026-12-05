@@ -106,6 +106,14 @@ if [ "$1" = "--release" ]; then
     fi
     codesign --force --options runtime --timestamp -s "$SIGN_ID" "$APP" || { echo "STOP: codesign --release failed" >&2; exit 1; }
   fi
+elif { [ "$1" = "--dev" ] || [ "${TIDYMINT_DEV:-0}" = 1 ]; } && [ -n "${DEV_SIGN_ID:-}" ]; then
+  # A Dev build signed with a certificate (DEV_SIGN_ID, set by Sources/Private/build-flags.sh): the Keychain and the
+  # privacy settings then know the app by its signature, not by this one binary, so a rebuild does not ask for the
+  # Keychain password again. Not hardened, not timestamped, not notarized: it is not for handing out.
+  # Only for a Dev build: a DEV_SIGN_ID left in the shell must not sign a plain build, which has the bundle id of
+  # the app people use and would then pass for it on this Mac.
+  codesign --force -s "$DEV_SIGN_ID" "$APP" || { echo "STOP: codesign of the Dev build failed" >&2; exit 1; }
+  echo "Dev build signed with a certificate (DEV_SIGN_ID)"
 else
   codesign --force --deep -s - -r="designated => identifier \"$BUNDLE_ID\"" "$APP"
 fi

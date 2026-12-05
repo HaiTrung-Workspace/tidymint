@@ -12,8 +12,13 @@
 // "your IP address is not stored" must change BEFORE this version of the Worker is deployed.
 // Workers Logs and Logpush stay off for this Worker.
 //
-// /update?from=<version>: the Download button in the app. Counts the click and sends the browser to the latest release.
+// /update?from=<version>: the Download button in the app. Counts the click and sends the browser to the zip of the latest release.
+// /get?from=<version>&v=<version>: the app's one-click update downloading the zip (1.0.1). Counts it like a click
+//   of the Download button (blob3 "inapp") and sends the download on to that version's Tidymint.zip on GitHub.
 // /usage (POST): one small summary a day from apps that share usage statistics: how many times each tool was used.
+//   From 1.0.1 it also carries counts split by the Mac's own day ("days": [{d: "2026-12-12", p: {...}, a: {...}, m: {...}}]): which pages were opened
+//   (PAGE_KEYS) and what was done (ACT_KEYS), one "pages", one "acts" and one "more" point per day, with the install number and
+//   no IP address.
 // /checks: public totals of the update checks for the last 24 hours and 7 days, by app version and macOS version.
 // /stats/<name>: the daily report's tables (see STATS). Needs ?key= when the secret STATS_KEY is set.
 // scheduled(): once an hour, notes the download count GitHub shows for each file of the newest releases.
@@ -102,13 +107,28 @@ async function sql(env, q) {
 // What the daily report reads. Every table is a count per day (UTC) over the last 90 days (the dataset keeps 3 months).
 // Data point layout, by blob1:
 //   "Tidymint" (a check): blob2 version, blob3 Darwin, blob4 country, blob5 first check (1/0), blob6 days since
-//     install (d0, d1, d7, d30, d90), blob7 window or background (w/b), blob8 language, blob9 tools switched on (Mintangle, Mintdrop, Mintbar, open at login, menu bar icon, then from the release that opens sales Mintclip and Downloads kept tidy), blob10 install number, blob11 kind of copy (0 free, 1 trial, 2 tools bought, 3 bundle bought), blob12 IP address
-//   "click": blob2 version the Download button was pressed in, blob4 country
+//     install (d0, d1, d7, d30, d90), blob7 window or background (w/b), blob8 language, blob9 tools switched on (Mintangle, Mintdrop, Mintbar, open at login, menu bar icon, then from the release that opens sales Mintclip and Downloads kept tidy), blob10 install number, blob11 kind of copy (0 free, 1 trial, 2 tools bought, 3 bundle bought), blob12 IP address, blob13 Full Disk Access granted (1/0, from 1.0.1), blob14 chip (a Apple silicon, x Intel, from 1.0.1), blob15 Accessibility granted (1/0), blob16 Screen Recording granted (1/0), blob17 theme, blob18 install updates on quit (1/0) (blob15-18 from 1.0.1)
+//   "click": blob2 version the Download button was pressed in, blob3 "inapp" for the one-click update's download, blob4 country
 //   "usage": blob2 version, blob3 Darwin, blob4 country, blob10 install number, double1.. in the order of USAGE_KEYS
+//   "pages", "acts", "more" (from 1.0.1): blob2 version, blob3 Darwin, blob4 country, blob5 the Mac's day (YYYY-MM-DD), blob10
+//     install number, double1.. in the order of PAGE_KEYS, ACT_KEYS or MORE_KEYS
 //   "gh": blob2 release tag, blob3 file name, double1 the download count GitHub showed
 const DAY = "toStartOfInterval(timestamp, INTERVAL '1' DAY)";
 const D90 = "timestamp > NOW() - INTERVAL '90' DAY";
-const USAGE_KEYS = ["opens", "cleans", "cleaned_mb", "uninstalls", "angle", "drop", "bar", "days", "clip", "sort"];   // new keys go at the end
+const USAGE_KEYS = ["opens", "cleans", "cleaned_mb", "uninstalls", "angle", "drop", "bar", "days", "clip", "sort", "intro", "intro_on"];   // new keys go at the end
+// intro, intro_on (from 1.0.1): the Mint tools introduction was shown; how many tools were switched on from it.
+// Per-day counts (from 1.0.1). At most 20 each (Analytics Engine: twenty doubles a point). New keys go at the end.
+// PAGE_KEYS: a page of the main window was opened. ACT_KEYS: opens of the window, each kind of clean (one clean is one
+// press of a Clean button that moved something), MB moved to the Trash, apps uninstalled, Undo, Empty Trash, the Mint
+// tools, the Plus window shown and "See Plans" clicked.
+const PAGE_KEYS = ["smart", "cleanup", "byapp", "large", "lens", "trash", "ignore", "cloud", "settings", "apps", "dupes", "startup", "stats", "contact", "menubar", "windows", "shelf", "organize", "clip"];
+const ACT_KEYS = ["opens", "clean_smart", "clean_junk", "clean_large", "clean_lens", "clean_dupes", "clean_byapp", "clean_apps", "clean_cloud", "cleaned_mb", "uninstalls", "undo", "empty_trash", "angle", "drop", "bar", "clip", "sort", "plus_view", "buy_click"];
+// MORE_KEYS: a scan finished on each page; how much the junk scan found (under 1 GB, 1 to 10 GB, over 10 GB); minutes the
+// main window was open with Tidymint in front; items a clean could not move; Finder scripts that failed.
+const MORE_KEYS = ["scan_smart", "scan_cleanup", "scan_large", "scan_lens", "scan_dupes", "scan_byapp", "scan_apps", "scan_cloud", "scan_startup", "found_lt1", "found_1_10", "found_gt10", "win_min", "refused", "finder_err"];
+const sumKeys = (keys) => keys.map((k, i) => `SUM(_sample_interval * double${i + 1}) AS ${k}`).join(", ");
+const D7 = "timestamp > NOW() - INTERVAL '7' DAY";
+const D35 = "timestamp > NOW() - INTERVAL '35' DAY";   // a Mac's day can reach the server up to 14 days late
 const STATS = {
   "checks-daily": `SELECT ${DAY} AS day, blob2 AS version, blob3 AS darwin, SUM(_sample_interval) AS n FROM tidymint_checks WHERE ${D90} AND blob1 = 'Tidymint' GROUP BY day, version, darwin ORDER BY day`,
   "checks-country": `SELECT ${DAY} AS day, blob4 AS country, SUM(_sample_interval) AS n FROM tidymint_checks WHERE ${D90} AND blob1 = 'Tidymint' GROUP BY day, country ORDER BY day`,
@@ -132,10 +152,37 @@ const STATS = {
   "trials-day": `SELECT ${DAY} AS day, blob2 AS action, blob3 AS outcome, SUM(_sample_interval) AS n, count(DISTINCT blob6) AS machines FROM tidymint_license WHERE ${D90} AND blob1 = 'license' AND (blob2 = 'trial/start' OR blob2 = 'trial/status') GROUP BY day, action, outcome ORDER BY day`,
   "keys-day": `SELECT ${DAY} AS day, blob2 AS action, blob3 AS outcome, SUM(_sample_interval) AS n, count(DISTINCT blob5) AS keys, count(DISTINCT blob6) AS machines FROM tidymint_license WHERE ${D90} AND blob1 = 'license' AND blob2 != 'trial/start' AND blob2 != 'trial/status' GROUP BY day, action, outcome ORDER BY day`,
   "keys-added-day": `SELECT ${DAY} AS day, blob3 AS product, blob4 AS days_since_trial, SUM(_sample_interval) AS n FROM tidymint_license WHERE ${D90} AND blob1 = 'funnel' AND blob2 = 'trial_to_key' GROUP BY day, product, days_since_trial ORDER BY day`,
-  "clicks": `SELECT ${DAY} AS day, blob2 AS version, SUM(_sample_interval) AS n FROM tidymint_checks WHERE ${D90} AND blob1 = 'click' GROUP BY day, version ORDER BY day`,
+  // clicks: the Download button only. The one-click update's downloads (blob3 "inapp", mostly started by the app in
+  // the background, and again after a failed try) have their own table, or they would pass for people pressing Download.
+  "clicks": `SELECT ${DAY} AS day, blob2 AS version, SUM(_sample_interval) AS n FROM tidymint_checks WHERE ${D90} AND blob1 = 'click' AND blob3 != 'inapp' GROUP BY day, version ORDER BY day`,
+  "clicks-inapp": `SELECT ${DAY} AS day, blob2 AS version, SUM(_sample_interval) AS n FROM tidymint_checks WHERE ${D90} AND blob1 = 'click' AND blob3 = 'inapp' GROUP BY day, version ORDER BY day`,
   "usage": `SELECT ${DAY} AS day, blob2 AS version, SUM(_sample_interval) AS reports, ` +
            USAGE_KEYS.map((k, i) => `SUM(double${i + 1}) AS ${k}`).join(", ") +
            ` FROM tidymint_checks WHERE ${D90} AND blob1 = 'usage' GROUP BY day, version ORDER BY day`,
+  // One row per copy of the app (install number) over the 90 days the dataset keeps: when it was first and last seen,
+  // on how many days it checked, and what it had at its latest check. No IP address. (04/12/2026)
+  "machines": `SELECT blob10 AS id, min(timestamp) AS first_seen, max(timestamp) AS last_seen, count(DISTINCT ${DAY}) AS active_days, ` +
+              `SUM(_sample_interval) AS checks, countIf(blob5 = '1') AS first_reports, argMax(blob2, timestamp) AS version, argMax(blob11, timestamp) AS plan, ` +
+              `argMax(blob9, timestamp) AS tools, argMax(blob8, timestamp) AS lang, argMax(blob4, timestamp) AS country, ` +
+              `argMax(blob13, timestamp) AS fda, argMax(blob14, timestamp) AS cpu, argMax(blob15, timestamp) AS ax, ` +
+              `argMax(blob16, timestamp) AS sr, argMax(blob17, timestamp) AS theme, argMax(blob18, timestamp) AS auto_update ` +
+              `FROM tidymint_checks WHERE ${D90} AND blob1 = 'Tidymint' AND blob10 != '' GROUP BY id ORDER BY first_seen`,
+  // The last 7 days, one row per copy and day (UTC): what it had at that day's check. For the archive on the Mac.
+  "machine-days": `SELECT ${DAY} AS day, blob10 AS id, argMax(blob2, timestamp) AS version, argMax(blob11, timestamp) AS plan, ` +
+                  `argMax(blob9, timestamp) AS tools, argMax(blob6, timestamp) AS age, argMax(blob7, timestamp) AS source, ` +
+                  `argMax(blob8, timestamp) AS lang, argMax(blob4, timestamp) AS country, argMax(blob13, timestamp) AS fda, ` +
+                  `argMax(blob14, timestamp) AS cpu, argMax(blob15, timestamp) AS ax, argMax(blob16, timestamp) AS sr, ` +
+                  `argMax(blob17, timestamp) AS theme, argMax(blob18, timestamp) AS auto_update, SUM(_sample_interval) AS checks ` +
+                  `FROM tidymint_checks WHERE ${D7} AND blob1 = 'Tidymint' AND blob10 != '' GROUP BY day, id ORDER BY day`,
+  // Per-day counts (from 1.0.1), by the Mac's own day (blob5). "-machine": one row per copy and day, sent in the last 35
+  // days (a day can arrive in several reports, up to 14 days apart); "-day": totals per day and version, with how many
+  // copies did it.
+  "pages-machine": `SELECT blob5 AS day, blob10 AS id, argMax(blob2, timestamp) AS version, ${sumKeys(PAGE_KEYS)} FROM tidymint_checks WHERE ${D35} AND blob1 = 'pages' GROUP BY day, id ORDER BY day`,
+  "acts-machine": `SELECT blob5 AS day, blob10 AS id, argMax(blob2, timestamp) AS version, ${sumKeys(ACT_KEYS)} FROM tidymint_checks WHERE ${D35} AND blob1 = 'acts' GROUP BY day, id ORDER BY day`,
+  "more-machine": `SELECT blob5 AS day, blob10 AS id, argMax(blob2, timestamp) AS version, ${sumKeys(MORE_KEYS)} FROM tidymint_checks WHERE ${D35} AND blob1 = 'more' GROUP BY day, id ORDER BY day`,
+  "more-day": `SELECT blob5 AS day, blob2 AS version, count(DISTINCT blob10) AS machines, ${sumKeys(MORE_KEYS)} FROM tidymint_checks WHERE ${D90} AND blob1 = 'more' GROUP BY day, version ORDER BY day`,
+  "pages-day": `SELECT blob5 AS day, blob2 AS version, count(DISTINCT blob10) AS machines, ${sumKeys(PAGE_KEYS)} FROM tidymint_checks WHERE ${D90} AND blob1 = 'pages' GROUP BY day, version ORDER BY day`,
+  "acts-day": `SELECT blob5 AS day, blob2 AS version, count(DISTINCT blob10) AS machines, ${sumKeys(ACT_KEYS)} FROM tidymint_checks WHERE ${D90} AND blob1 = 'acts' GROUP BY day, version ORDER BY day`,
   "gh": `SELECT toStartOfInterval(timestamp, INTERVAL '1' HOUR) AS hour, blob2 AS tag, blob3 AS file, max(double1) AS downloads FROM tidymint_checks WHERE timestamp > NOW() - INTERVAL '30' DAY AND blob1 = 'gh' GROUP BY hour, tag, file ORDER BY hour`,
 };
 
@@ -154,18 +201,34 @@ async function stat(env, ctx, name) {
 function checkFields(q) {
   const pick = (k, re) => { const v = q.get(k) || ""; return re.test(v) ? v : ""; };
   return [pick("f", /^[01]$/), pick("a", /^d(0|1|7|30|90)$/), pick("s", /^[wb]$/), pick("l", /^[a-z]{2}$/),
-          pick("t", /^[01]{1,12}$/), pick("i", /^[0-9a-f]{32}$/), pick("p", /^[0-3]$/)];
+          pick("t", /^[01]{1,12}$/), pick("i", /^[0-9a-f]{32}$/), pick("p", /^[0-3]$/),
+          pick("fda", /^[01]$/), pick("cpu", /^[ax]$/), pick("ax", /^[01]$/), pick("sr", /^[01]$/),
+          pick("th", /^[a-z]{2,12}$/), pick("au", /^[01]$/)];
 }
 
 async function usage(request, env) {
   const p = parseUA(request.headers.get("User-Agent"));
   if (!p || !env.CHECKS) return;
   const text = await request.text();
-  if (text.length > 2000) return;
+  if (text.length > 16000) return;
   const j = JSON.parse(text);
   const id = /^[0-9a-f]{32}$/.test(String(j.i || "")) ? String(j.i) : "";
-  const nums = USAGE_KEYS.map(k => { const n = Number(j.d && j.d[k]); return Number.isFinite(n) ? Math.min(Math.max(0, Math.floor(n)), 1e7) : 0; });
+  const num = (o, k) => { const n = Number(o && o[k]); return Number.isFinite(n) ? Math.min(Math.max(0, Math.floor(n)), 1e7) : 0; };
+  const nums = USAGE_KEYS.map(k => num(j.d, k));
   env.CHECKS.writeDataPoint({ blobs: ["usage", p[1], p[2], country(request), "", "", "", "", "", id, "", ipOf(request)], doubles: nums, indexes: [id || p[1]] });
+  // Per-day counts (from 1.0.1): only with an install number, only days from the last 30, at most 14 of them.
+  if (!id || !Array.isArray(j.days)) return;
+  const now = Date.now();
+  for (const day of j.days.slice(0, 14)) {
+    const d = String(day && day.d || "");
+    if (!/^\d{4}-\d{2}-\d{2}$/.test(d)) continue;
+    const t = Date.parse(d + "T00:00:00Z");
+    if (!(t > now - 31 * 86400e3 && t < now + 2 * 86400e3)) continue;
+    for (const [kind, keys, part] of [["pages", PAGE_KEYS, day.p], ["acts", ACT_KEYS, day.a], ["more", MORE_KEYS, day.m]]) {
+      const v = keys.map(k => num(part, k));
+      if (v.some(n => n > 0)) env.CHECKS.writeDataPoint({ blobs: [kind, p[1], p[2], country(request), d, "", "", "", "", id], doubles: v, indexes: [id] });
+    }
+  }
 }
 
 // The address a request came from. Cloudflare's header reference (read 22/11/2026) gives CF-Connecting-IP as the
@@ -217,7 +280,7 @@ export default {
       const p = parseUA(request.headers.get("User-Agent"));
       if (p && env.CHECKS) {
         const x = checkFields(url.searchParams);
-        try { env.CHECKS.writeDataPoint({ blobs: [p[0], p[1], p[2], country(request), ...x, ipOf(request)], doubles: [1], indexes: [x[5] || p[1]] }); } catch (e) {}
+        try { env.CHECKS.writeDataPoint({ blobs: [p[0], p[1], p[2], country(request), ...x.slice(0, 7), ipOf(request), ...x.slice(7)], doubles: [1], indexes: [x[5] || p[1]] }); } catch (e) {}
       }
       try {
         return new Response(await latestVersion(ctx), { headers: { "Content-Type": "text/plain; charset=utf-8", "Cache-Control": "no-store" } });
@@ -230,7 +293,22 @@ export default {
       if (env.CHECKS && /^\d+(\.\d+){1,3}$/.test(from)) {
         try { env.CHECKS.writeDataPoint({ blobs: ["click", from, "", country(request)], doubles: [1], indexes: ["click"] }); } catch (e) {}
       }
-      return new Response(null, { status: 302, headers: { "Location": `https://github.com/${REPO}/releases/latest`, "Cache-Control": "no-store" } });
+      // Straight to the zip of the newest version (Chú, 26/11/2026: one page less for someone updating by hand). By
+      // version number, not releases/latest/download, which can still serve the previous zip for a minute or two after a
+      // release; version.txt only changes once the release is public and its zip downloads. GitHub still counts the
+      // download. Without a version: the release page, as before.
+      let to = `https://github.com/${REPO}/releases/latest`;
+      try { to = `https://github.com/${REPO}/releases/download/v${(await latestVersion(ctx)).replace(/^v/i, "")}/Tidymint.zip`; } catch (e) {}
+      return new Response(null, { status: 302, headers: { "Location": to, "Cache-Control": "no-store" } });
+    }
+    if (url.pathname === "/get") {
+      const from = url.searchParams.get("from") || "", v = url.searchParams.get("v") || "";
+      if (env.CHECKS && /^\d+(\.\d+){1,3}$/.test(from)) {
+        try { env.CHECKS.writeDataPoint({ blobs: ["click", from, "inapp", country(request)], doubles: [1], indexes: ["click"] }); } catch (e) {}
+      }
+      const to = /^\d+(\.\d+){1,3}$/.test(v) ? `https://github.com/${REPO}/releases/download/v${v}/Tidymint.zip`
+                                               : `https://github.com/${REPO}/releases/latest`;
+      return new Response(null, { status: 302, headers: { "Location": to, "Cache-Control": "no-store" } });
     }
     if (url.pathname === "/usage" && request.method === "POST") {
       try { await usage(request, env); } catch (e) {}

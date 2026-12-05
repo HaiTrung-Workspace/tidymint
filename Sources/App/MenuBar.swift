@@ -80,12 +80,7 @@ struct MenuView: View {
                 Spacer()
             }
             // A new version: one line here too, for those who never open the main window.
-            if let v = vm.newVersion {
-                Button { NSWorkspace.shared.open(Updates.download) } label: {
-                    Label(t("Tidymint \(v) is available · Download", "Đã có Tidymint \(v) · Tải về"), systemImage: "arrow.down.circle")
-                        .font(.system(size: fs(12), weight: .medium)).foregroundColor(Theme.brandMint)
-                }.buttonStyle(.plain)
-            }
+            if let v = vm.newVersion { UpdateLineButton(version: v, menu: true) }
             VStack(alignment: .leading, spacing: 4) {
                 HStack { Text(t("Disk", "Ổ đĩa")).foregroundColor(.secondary); Spacer()
                     Text(String(format: t("%.0f GB free / %.0f GB", "Trống %.0f / %.0f GB"), vm.freeGB, vm.totalGB)).fontWeight(.semibold) }
@@ -261,6 +256,11 @@ final class AppDelegate: NSObject, NSApplicationDelegate {
         else if a.contains("--selftest") { NSApp.setActivationPolicy(.accessory) }
     }
 
+    /// A checked update replaces the app as it quits, when "Install updates when Tidymint quits" is on (Core/Updater.swift).
+    func applicationWillTerminate(_ n: Notification) {
+        MainActor.assumeIsolated { Updater.shared.installOnQuit() }
+    }
+
     func applicationDidFinishLaunching(_ n: Notification) {
         ClickAway.install()
         // Developer helper: `Tidymint --export-icon <theme> <out.png>` writes the 1024px icon and quits.
@@ -312,6 +312,7 @@ final class AppDelegate: NSObject, NSApplicationDelegate {
         }
         #endif
         PreviewLinks.clear()   // leftovers from a run that quit with the month viewer open
+        if !a.contains("--demo") && !a.contains("--selftest") { Updater.shared.launched() }   // after an update: old copy out, notes once
         if !a.contains("--demo") { _ = CheckIn.shared.firstOpen }   // saved once, on the first launch
         // Developer helper for README screenshots: `--demo` fills every page with sample data (no real files),
         // `--page <name> --window <W>x<H>` opens a page at a fixed size.
@@ -338,7 +339,8 @@ final class AppDelegate: NSObject, NSApplicationDelegate {
         // A self-test only touches its own test files: no Trash watcher and no sorting of the real Downloads meanwhile.
         let testing = a.contains("--selftest")
         if !a.contains("--demo") && !testing { TrashHint.apply() }
-        if isDevBuild, let i = a.firstIndex(of: "--open-group"), i + 1 < a.count { OpenGroups.shared.ids.formUnion(a[i + 1].split(separator: ",").map(String.init)) }   // screenshots: a folded group open
+        // Screenshots: `--open-group id1,id2` shows those folded groups open (Dev build, or with `--demo`, like `--shelf-open`).
+        if isDevBuild || a.contains("--demo"), let i = a.firstIndex(of: "--open-group"), i + 1 < a.count { OpenGroups.shared.ids.formUnion(a[i + 1].split(separator: ",").map(String.init)) }
         if let i = a.firstIndex(of: "--page"), i + 1 < a.count,
            let pg = Page.allCases.first(where: { "\($0)" == a[i + 1] }),
            pageAvailable(pg) {   // a page that is not released yet cannot be opened from the command line either
