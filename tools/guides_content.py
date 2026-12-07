@@ -2784,7 +2784,8 @@ dict(
 
 <h2 id="story">A real cleanup that went wrong</h2>
 <p>This happened in early December 2026 (names and details removed). To free up space, a Google Drive folder was copied to an external SSD. The folder was then deleted on Drive and the Drive trash was emptied. It held 216 Google files, one of them an important spreadsheet.</p>
-<p>The copy on the SSD looked complete: same names, same folders. But every <code>.gsheet</code> in it pointed to a file that no longer existed. Part of the data came back from an older Google Takeout export, and a recovery request went to Google. At the time of writing, there is no answer yet.</p>
+<p>The copy on the SSD looked complete: same names, same folders. But every <code>.gsheet</code> in it pointed to a file that no longer existed. Part of the data first came back from an older Google Takeout export, and a recovery request went to Google.</p>
+<p><b>Update:</b> Google restored the files. With the data back, the account went over its storage plan, and Google added temporary storage for 14 days to sort it out. If this happens to you, use those days to export what you need or make room.</p>
 
 <h2 id="why">Why copying the Drive folder isn't a backup</h2>
 <ul>
@@ -2883,7 +2884,8 @@ dict(
 
 <h2 id="story">Một lần dọn ổ có thật</h2>
 <p>Chuyện xảy ra đầu tháng 12/2026 (đã bỏ tên và chi tiết riêng). Để lấy lại dung lượng, một thư mục Google Drive được chép sang SSD rời. Sau đó thư mục bị xoá trên Drive và thùng rác Drive được dọn sạch. Trong đó có 216 file Google, gồm một bảng tính quan trọng.</p>
-<p>Bản chép trên SSD trông đầy đủ: đúng tên, đúng thư mục. Nhưng mọi file <code>.gsheet</code> đều trỏ tới file không còn tồn tại. Một phần dữ liệu lấy lại được từ bản Google Takeout cũ, và yêu cầu khôi phục đã gửi Google. Lúc viết bài, Google chưa trả lời.</p>
+<p>Bản chép trên SSD trông đầy đủ: đúng tên, đúng thư mục. Nhưng mọi file <code>.gsheet</code> đều trỏ tới file không còn tồn tại. Một phần dữ liệu lấy lại trước từ bản Google Takeout cũ, và yêu cầu khôi phục đã gửi Google.</p>
+<p><b>Cập nhật:</b> Google đã khôi phục được file. Dữ liệu về lại làm tài khoản vượt dung lượng của gói, và Google cho thêm dung lượng tạm trong 14 ngày để xử lý. Gặp trường hợp này, hãy tranh thủ 14 ngày đó để xuất bản sao hoặc dọn bớt.</p>
 
 <h2 id="why">Vì sao chép thư mục Drive không phải sao lưu</h2>
 <ul>
