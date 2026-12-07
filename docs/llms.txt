@@ -47,6 +47,8 @@
 - How to free up space on Mac (incl. clearing cache): https://tidymint.app/free-up-space-mac/
 - How to clear cache on Mac (Safari, Chrome, ~/Library/Caches; what to leave alone): https://tidymint.app/clear-cache-mac/
 - (Vietnamese) 10 cách giải phóng dung lượng MacBook an toàn: https://tidymint.app/vi/giai-phong-dung-luong-macbook/
+- Recover permanently deleted Google Drive files (.gsheet/.gdoc on Mac are only links; check, export, request recovery within 25 days): https://tidymint.app/recover-deleted-google-drive-files/
+- (Vietnamese) Khôi phục file Google Drive đã xoá vĩnh viễn, file .gsheet chỉ là đường dẫn: https://tidymint.app/vi/khoi-phuc-file-google-drive-da-xoa/
 - How to uninstall apps on Mac completely: https://tidymint.app/uninstall-apps-mac/
 - Xcode, Docker, node_modules: cleaning developer files on Mac: https://tidymint.app/clean-developer-files-mac/
 - (Vietnamese) Dọn dữ liệu lập trình trên Mac: https://tidymint.app/vi/don-du-lieu-lap-trinh-mac/

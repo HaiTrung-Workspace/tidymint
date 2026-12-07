@@ -2764,3 +2764,205 @@ GUIDES.append(dict(
   related=[("How to split screen on Mac", "{HOME}mintangle-window-tiling-mac/"), ("Mintdrop: a drop shelf", "{HOME}mintdrop-drop-shelf-mac/"), ("Is Tidymint safe?", "{HOME}safety/")],
   alt="mintbar-gon-thanh-menu-mac",
 ))
+
+# Google Drive for desktop: .gsheet/.gdoc are links; recovering files deleted forever (07/12/2026)
+GUIDES.extend([
+dict(
+  lang="en", slug="recover-deleted-google-drive-files", topic="disk", date="2026-12-07", read="7 min read",
+  title="Recover Permanently Deleted Google Drive Files | Tidymint",
+  desc="Your .gsheet and .gdoc files on a Mac are only links. Check before cleaning Google Drive, export real copies, and request file recovery within 25 days.",
+  crumb="Recover deleted Google Drive files",
+  h1="Deleted Google Drive files by mistake? How to get them back",
+  tldr="On a Mac, the .gsheet, .gdoc and .gslides files in your Google Drive folder are tiny links, not your data, so copying them to another drive is not a backup. This guide shows how to check before you clean, how to make real copies, and how to ask Google to recover files deleted forever.",
+  toc=[("what","What a .gsheet file really is"),("story","A real cleanup that went wrong"),("why","Why copying the Drive folder isn't a backup"),
+       ("check","Check before you clean"),("export","Make real copies of Google files"),("recover","Deleted forever? Request file recovery"),
+       ("space","Free up space without deleting Drive files"),("tidymint","Where Tidymint stands"),("faq","FAQ")],
+  body="""
+<h2 id="what">What a .gsheet file really is</h2>
+<p>Google Drive for desktop shows your Google Docs, Sheets and Slides as files ending in <code>.gdoc</code>, <code>.gsheet</code> and <code>.gslides</code>. Google calls them <b>small shortcut files</b> that open in your browser. The document itself stays on Google's servers.</p>
+<p>On our test Mac, each one was 180 to 324 bytes. Open one in a text editor and you find only an ID, a key and an email address. No cells, no formulas, no text.</p>
+
+<h2 id="story">A real cleanup that went wrong</h2>
+<p>This happened in early December 2026 (names and details removed). To free up space, a Google Drive folder was copied to an external SSD. The folder was then deleted on Drive and the Drive trash was emptied. It held 216 Google files, one of them an important spreadsheet.</p>
+<p>The copy on the SSD looked complete: same names, same folders. But every <code>.gsheet</code> in it pointed to a file that no longer existed. Part of the data came back from an older Google Takeout export, and a recovery request went to Google. At the time of writing, there is no answer yet.</p>
+
+<h2 id="why">Why copying the Drive folder isn't a backup</h2>
+<ul>
+<li><b>The copy holds links, not data.</b> Google says these shortcut files point to cloud documents, so they can't be backed up or copied with third-party sync tools.</li>
+<li><b>Sync goes both ways.</b> In Google's words: if you edit, delete or move a file in one location, the same change happens in the other. Move a file out of the Drive folder, or delete the folder, and it leaves Drive too.</li>
+<li><b>The trash has a timer.</b> Files deleted from Drive for desktop go to the Drive trash and are deleted forever after 30 days. Empty the trash and they go at once.</li>
+</ul>
+<div class="warn"><p>PDFs, photos and Word files in Drive are real files and do copy. Only Google's own formats (Docs, Sheets, Slides, Forms, My Maps) are links.</p></div>
+
+<h2 id="check">Check before you clean</h2>
+<ol class="steps">
+<li>Open <b>Terminal</b> (in <b>Applications › Utilities</b>).</li>
+<li>Paste this line and press Return. It only counts files and changes nothing:<br><code>find ~/Library/CloudStorage/GoogleDrive-* \\( -name '*.gsheet' -o -name '*.gdoc' -o -name '*.gslides' \\) 2&gt;/dev/null | wc -l</code></li>
+<li>Any number above 0 means your Drive has Google files that only exist online. Make real copies first (next section), then move or delete.</li>
+</ol>
+<p>To check a copy you already made, swap the path for the copy's folder, for example <code>/Volumes/MySSD/Drive-copy</code>. If the count is above 0 there, those files are links, not backups.</p>
+
+<h2 id="export">Make real copies of Google files</h2>
+<p><b>A few files:</b> on drive.google.com, right-click the file and choose <b>Download</b>. Google Docs, Sheets and Slides can be saved as <code>.docx</code>, <code>.xlsx</code> and <code>.pptx</code>, which hold the actual content.</p>
+<p><b>Everything at once:</b> use Google Takeout.</p>
+<ol class="steps">
+<li>Go to <code>takeout.google.com</code> and sign in with the Drive account.</li>
+<li>Select only <b>Drive</b>.</li>
+<li>In the Drive options, choose the format for Docs, Sheets and Slides (for example <code>.docx</code>, <code>.xlsx</code>, <code>.pptx</code>).</li>
+<li>Create the export and download it. Open a few spreadsheets to check the data is really there.</li>
+</ol>
+<p>Google says Takeout downloads files that haven't been deleted. So export <b>before</b> you clean, not after.</p>
+
+<h2 id="recover">Deleted forever? Request file recovery</h2>
+<p>First, look in the trash on drive.google.com. Anything still there comes back with <b>Restore</b>.</p>
+<p>If the trash was already emptied, Google has a recovery request. These are the steps as we went through them on 7 December 2026, with a personal account:</p>
+<ol class="steps">
+<li>Open Google's help page <b>Recover a deleted file in Google Drive</b> (<code>support.google.com/drive/answer/1716222</code>). Sign in with the account that owned the files: the request only shows when you are signed in.</li>
+<li>A page titled <b>Unlock Secure File Recovery with Identity Verification</b> appears. Continue.</li>
+<li>At the question that starts with <b>Were you able to find</b>, answer <b>No</b>.</li>
+<li>Read the page <b>Review file recovery limitations</b>, then click <b>Request file recovery</b>.</li>
+<li>You get a case number on screen and a confirmation email. The email asks you not to empty your Google Drive trash while the request is open.</li>
+</ol>
+<p>The limitations page we saw listed, in short:</p>
+<ul>
+<li>Request within <b>25 days</b> of the files being deleted forever.</li>
+<li>Only files <b>you own</b>. Files someone shared with you need their owner to ask.</li>
+<li>Only files deleted from the Drive trash.</li>
+<li>Gmail and Google Photos are not covered.</li>
+</ul>
+<p><b>Work or school account?</b> Ask your admin. Google's admin help says admins can restore Drive items within 25 days after a user empties the trash, by date range rather than file by file. After that, Google purges the data.</p>
+<p>A request is not a promise. While you wait, look for other copies: old Takeout exports, files you sent by email, copies a colleague still has.</p>
+
+<h2 id="space">Free up space without deleting Drive files</h2>
+<p>If Google Drive takes too much room on your Mac, change how it syncs instead of deleting the folder.</p>
+<ul>
+<li><b>Stream instead of mirror.</b> Google says streaming uses almost no computer space, while mirroring downloads a full copy. You can switch in Drive for desktop's settings.</li>
+<li><b>Let sync finish first.</b> In mirror mode, Google warns that deleting a local folder before changes upload loses those changes.</li>
+</ul>
+
+<h2 id="tidymint">Where Tidymint stands</h2>
+<p>Google Drive is one place Tidymint's cleaning tools stay out of. You can check it in the code that does the cleaning.</p>
+<ul>
+<li>No cleaning page lists files inside <code>~/Library/CloudStorage</code>, where Google Drive, OneDrive and Dropbox keep their folders.</li>
+<li><b>Space Lens</b> skips that folder, so it never shows up as something to delete.</li>
+<li>The <b>Cloud</b> page shows how much space each Drive account takes on your Mac, with <b>Show in Finder</b>. It removes local downloads only for iCloud, never Google Drive files.</li>
+<li>Everything Tidymint cleans always goes to the Trash first.</li>
+</ul>
+<p>Tidymint does not back up or recover Google files. For that, use Takeout and Google's recovery request above.</p>
+{CTA}
+""",
+  faq=[("What is a .gsheet file?", "A small shortcut file that Google Drive for desktop creates for each Google Sheet. It holds an ID and opens the sheet in your browser. The data stays on Google's servers."),
+       ("Can I delete .gsheet or .gdoc files to free up space?", "There is nothing to gain: each is under 1 KB. Deleting one inside the Drive folder also deletes the real Google file."),
+       ("How long do I have to recover permanently deleted Google Drive files?", "25 days. Google's admin help gives 25 days after the trash is emptied for work and school accounts, and the personal recovery request we used on 7 December 2026 gave the same window. Ask as soon as you notice."),
+       ("Is a Google Takeout export a real backup?", "Yes, if your Docs, Sheets and Slides come out as .docx, .xlsx and .pptx files. Open a few to check. Takeout can't export files that were already deleted.")],
+  sources=[("Google Workspace: Set up Drive for desktop (Docs, Sheets and Slides pointer files)", "https://knowledge.workspace.google.com/admin/drive/set-up-drive-for-desktop-for-your-organization"),
+           ("Google: Install Drive for desktop (sync between cloud and computer)", "https://support.google.com/a/users/answer/13022292"),
+           ("Google: Stream and mirror files with Drive for desktop", "https://support.google.com/drive/answer/10838124"),
+           ("Google: Recover a deleted file in Google Drive", "https://support.google.com/drive/answer/1716222"),
+           ("Google Workspace: Recover deleted files and folders for Drive users (admins, 25 days)", "https://knowledge.workspace.google.com/admin/drive/recover-deleted-files-and-folders-for-drive-users"),
+           ("Google: Export your data from Google Docs, Sheets, Slides and Drive", "https://support.google.com/drive/answer/9759608"),
+           ("Google Developers: Export formats for Google Workspace documents", "https://developers.google.com/workspace/drive/api/guides/ref-export-formats"),
+           ("Google: Download a file", "https://support.google.com/drive/answer/2423534")],
+  related=[("How to free up space on Mac", "{HOME}free-up-space-mac/"), ("Why your Mac keeps filling up", "{HOME}mac-storage-keeps-filling-up/"), ("Is Tidymint safe?", "{HOME}safety/")],
+  alt="khoi-phuc-file-google-drive-da-xoa",
+),
+dict(
+  lang="vi", slug="khoi-phuc-file-google-drive-da-xoa", topic="disk", date="2026-12-07", read="7 phút đọc",
+  title="Khôi phục file Google Drive đã xoá vĩnh viễn | Tidymint",
+  desc="File .gsheet, .gdoc trên Mac chỉ là đường dẫn. Cách kiểm trước khi dọn Google Drive, xuất bản sao thật và gửi yêu cầu khôi phục file trong 25 ngày.",
+  crumb="Khôi phục file Google Drive",
+  h1="Lỡ xoá file Google Drive? Cách lấy lại và cách tránh từ đầu",
+  tldr="Trên Mac, file .gsheet, .gdoc, .gslides trong thư mục Google Drive chỉ là đường dẫn, không chứa dữ liệu, nên chép sang ổ khác không phải là sao lưu. Bài này chỉ cách kiểm trước khi dọn, cách xuất bản sao thật và cách nhờ Google khôi phục file đã xoá vĩnh viễn.",
+  toc=[("what","File .gsheet thật ra là gì"),("story","Một lần dọn ổ có thật"),("why","Vì sao chép thư mục Drive không phải sao lưu"),
+       ("check","Kiểm trước khi dọn"),("export","Xuất bản sao thật của file Google"),("recover","Đã xoá vĩnh viễn? Gửi yêu cầu khôi phục"),
+       ("space","Giải phóng dung lượng mà không xoá file Drive"),("tidymint","Tidymint làm gì với Google Drive"),("faq","Hỏi đáp")],
+  body="""
+<h2 id="what">File .gsheet thật ra là gì</h2>
+<p>Google Drive for desktop hiện Google Docs, Sheets, Slides thành file đuôi <code>.gdoc</code>, <code>.gsheet</code>, <code>.gslides</code>. Google gọi chúng là <b>file lối tắt nhỏ</b>, bấm vào thì mở trong trình duyệt. Tài liệu thật vẫn nằm trên máy chủ Google.</p>
+<p>Trên máy Mac chúng tôi đo, mỗi file chỉ 180 tới 324 byte. Mở bằng trình soạn chữ chỉ thấy một mã số, một khoá và một địa chỉ email. Không có ô, không công thức, không chữ nào của tài liệu.</p>
+
+<h2 id="story">Một lần dọn ổ có thật</h2>
+<p>Chuyện xảy ra đầu tháng 12/2026 (đã bỏ tên và chi tiết riêng). Để lấy lại dung lượng, một thư mục Google Drive được chép sang SSD rời. Sau đó thư mục bị xoá trên Drive và thùng rác Drive được dọn sạch. Trong đó có 216 file Google, gồm một bảng tính quan trọng.</p>
+<p>Bản chép trên SSD trông đầy đủ: đúng tên, đúng thư mục. Nhưng mọi file <code>.gsheet</code> đều trỏ tới file không còn tồn tại. Một phần dữ liệu lấy lại được từ bản Google Takeout cũ, và yêu cầu khôi phục đã gửi Google. Lúc viết bài, Google chưa trả lời.</p>
+
+<h2 id="why">Vì sao chép thư mục Drive không phải sao lưu</h2>
+<ul>
+<li><b>Bản chép chỉ có đường dẫn.</b> Google ghi rõ file lối tắt này trỏ tới tài liệu trên mây, nên công cụ đồng bộ bên thứ ba không sao lưu hay chép được.</li>
+<li><b>Đồng bộ hai chiều.</b> Theo Google, sửa, xoá hay dời file ở một nơi thì nơi kia đổi theo. Dời file ra khỏi thư mục Drive, hay xoá cả thư mục, là file rời khỏi Drive luôn.</li>
+<li><b>Thùng rác có hạn.</b> File xoá từ Drive for desktop vào thùng rác Drive, 30 ngày sau bị xoá vĩnh viễn. Dọn thùng rác thì mất ngay.</li>
+</ul>
+<div class="warn"><p>File PDF, ảnh, Word trong Drive là file thật, chép được bình thường. Chỉ định dạng riêng của Google (Docs, Sheets, Slides, Forms, My Maps) là đường dẫn.</p></div>
+
+<h2 id="check">Kiểm trước khi dọn</h2>
+<ol class="steps">
+<li>Mở <b>Terminal</b> (trong <b>Ứng dụng › Tiện ích</b>).</li>
+<li>Dán dòng này rồi nhấn Return. Lệnh chỉ đếm file, không thay đổi gì:<br><code>find ~/Library/CloudStorage/GoogleDrive-* \\( -name '*.gsheet' -o -name '*.gdoc' -o -name '*.gslides' \\) 2&gt;/dev/null | wc -l</code></li>
+<li>Ra số lớn hơn 0 nghĩa là Drive của bạn có file Google chỉ nằm trên mây. Xuất bản sao thật trước (mục dưới), rồi mới dời hay xoá.</li>
+</ol>
+<p>Muốn kiểm bản đã chép, đổi đường dẫn thành thư mục bản chép, ví dụ <code>/Volumes/MySSD/Drive-copy</code>. Ra số lớn hơn 0 thì các file đó chỉ là đường dẫn, không phải bản sao lưu.</p>
+
+<h2 id="export">Xuất bản sao thật của file Google</h2>
+<p><b>Vài file:</b> trên drive.google.com, chuột phải vào file, chọn <b>Download</b> (Tải xuống). Google Docs, Sheets, Slides lưu được thành <code>.docx</code>, <code>.xlsx</code>, <code>.pptx</code>, các file này chứa nội dung thật.</p>
+<p><b>Cả Drive một lần:</b> dùng Google Takeout.</p>
+<ol class="steps">
+<li>Vào <code>takeout.google.com</code>, đăng nhập đúng tài khoản Drive.</li>
+<li>Chỉ chọn <b>Drive</b>.</li>
+<li>Trong tuỳ chọn của Drive, chọn định dạng cho Docs, Sheets, Slides (ví dụ <code>.docx</code>, <code>.xlsx</code>, <code>.pptx</code>).</li>
+<li>Tạo bản xuất rồi tải về. Mở thử vài bảng tính để chắc dữ liệu có thật.</li>
+</ol>
+<p>Google ghi Takeout chỉ tải file chưa bị xoá. Vì vậy hãy xuất <b>trước</b> khi dọn, không phải sau.</p>
+
+<h2 id="recover">Đã xoá vĩnh viễn? Gửi yêu cầu khôi phục</h2>
+<p>Trước hết, xem thùng rác trên drive.google.com. File còn trong đó thì bấm <b>Restore</b> (Khôi phục) là về.</p>
+<p>Nếu thùng rác đã dọn, Google có form yêu cầu khôi phục. Đây là các bước chúng tôi đi thật ngày 07/12/2026, với tài khoản cá nhân:</p>
+<ol class="steps">
+<li>Mở trang trợ giúp <b>Recover a deleted file in Google Drive</b> (<code>support.google.com/drive/answer/1716222</code>). Đăng nhập đúng tài khoản sở hữu file: form chỉ hiện khi đã đăng nhập.</li>
+<li>Trang <b>Unlock Secure File Recovery with Identity Verification</b> hiện ra. Bấm tiếp tục.</li>
+<li>Ở câu hỏi bắt đầu bằng <b>Were you able to find</b>, chọn <b>No</b>.</li>
+<li>Đọc trang <b>Review file recovery limitations</b>, rồi bấm <b>Request file recovery</b>.</li>
+<li>Màn hình hiện mã hồ sơ, kèm email xác nhận. Email dặn không dọn thùng rác Google Drive trong lúc chờ xử lý.</li>
+</ol>
+<p>Trang giới hạn chúng tôi thấy ghi tóm tắt như sau:</p>
+<ul>
+<li>Gửi yêu cầu trong <b>25 ngày</b> kể từ khi file bị xoá vĩnh viễn.</li>
+<li>Chỉ file <b>bạn sở hữu</b>. File người khác chia sẻ thì chủ file phải gửi yêu cầu.</li>
+<li>Chỉ file đã xoá khỏi thùng rác Drive.</li>
+<li>Không áp dụng cho Gmail và Google Photos.</li>
+</ul>
+<p><b>Tài khoản công ty hoặc trường học?</b> Nhờ quản trị viên. Trợ giúp quản trị của Google ghi quản trị viên khôi phục được trong 25 ngày sau khi người dùng dọn thùng rác, theo khoảng ngày chứ không chọn từng file. Quá hạn đó, Google xoá hẳn khỏi hệ thống.</p>
+<p>Gửi yêu cầu không có nghĩa chắc chắn lấy lại. Trong lúc chờ, tìm thêm bản khác: bản Takeout cũ, file từng gửi qua email, bản đồng nghiệp còn giữ.</p>
+
+<h2 id="space">Giải phóng dung lượng mà không xoá file Drive</h2>
+<p>Google Drive chiếm nhiều chỗ trên Mac thì đổi cách đồng bộ, đừng xoá thư mục.</p>
+<ul>
+<li><b>Chuyển sang Stream thay vì Mirror.</b> Google ghi chế độ Stream gần như không tốn dung lượng máy, còn Mirror tải về bản đầy đủ. Đổi trong cài đặt của Drive for desktop.</li>
+<li><b>Đợi đồng bộ xong.</b> Ở chế độ Mirror, Google cảnh báo xoá thư mục trên máy trước khi thay đổi kịp tải lên thì mất phần thay đổi đó.</li>
+</ul>
+
+<h2 id="tidymint">Tidymint làm gì với Google Drive</h2>
+<p>Google Drive là chỗ các công cụ dọn của Tidymint không đụng tới. Bạn tự kiểm được trong mã phần dọn dẹp công khai.</p>
+<ul>
+<li>Không trang dọn nào liệt kê file trong <code>~/Library/CloudStorage</code>, nơi Google Drive, OneDrive, Dropbox đặt thư mục.</li>
+<li><b>Bản đồ ổ đĩa</b> bỏ qua thư mục này, nên nó không bao giờ hiện ra như thứ để xoá.</li>
+<li>Trang <b>Dữ liệu đám mây</b> cho xem mỗi tài khoản Drive chiếm bao nhiêu trên máy, kèm nút <b>Mở trong Finder</b>. Nút gỡ bản trên máy chỉ có cho iCloud, không bao giờ cho file Google Drive.</li>
+<li>Mọi thứ Tidymint dọn luôn vào Thùng rác trước.</li>
+</ul>
+<p>Tidymint không sao lưu hay khôi phục file Google. Việc đó dùng Takeout và form khôi phục của Google ở trên.</p>
+{CTA}
+""",
+  faq=[("File .gsheet là gì?", "Là file lối tắt nhỏ Google Drive for desktop tạo cho mỗi Google Sheet. File chứa một mã số và mở bảng tính trong trình duyệt. Dữ liệu vẫn nằm trên máy chủ Google."),
+       ("Xoá file .gsheet, .gdoc có giải phóng dung lượng không?", "Không đáng kể: mỗi file chưa tới 1 KB. Xoá file trong thư mục Drive còn xoá luôn file Google thật."),
+       ("Có bao lâu để khôi phục file Google Drive đã xoá vĩnh viễn?", "25 ngày. Trợ giúp quản trị của Google ghi 25 ngày sau khi dọn thùng rác với tài khoản công ty, trường học; form khôi phục cá nhân chúng tôi dùng ngày 07/12/2026 cũng ghi 25 ngày. Phát hiện là gửi ngay."),
+       ("Bản Google Takeout có phải sao lưu thật không?", "Có, nếu Docs, Sheets, Slides xuất ra thành file .docx, .xlsx, .pptx. Mở thử vài file để chắc. Takeout không xuất được file đã bị xoá.")],
+  sources=[("Google Workspace: Thiết lập Drive for desktop (file lối tắt Docs, Sheets, Slides)", "https://knowledge.workspace.google.com/admin/drive/set-up-drive-for-desktop-for-your-organization"),
+           ("Google: Cài Drive for desktop (đồng bộ giữa mây và máy)", "https://support.google.com/a/users/answer/13022292"),
+           ("Google: Stream và Mirror trong Drive for desktop", "https://support.google.com/drive/answer/10838124"),
+           ("Google: Khôi phục file đã xoá trong Google Drive", "https://support.google.com/drive/answer/1716222"),
+           ("Google Workspace: Quản trị viên khôi phục file Drive (25 ngày)", "https://knowledge.workspace.google.com/admin/drive/recover-deleted-files-and-folders-for-drive-users"),
+           ("Google: Xuất dữ liệu Docs, Sheets, Slides, Drive", "https://support.google.com/drive/answer/9759608"),
+           ("Google Developers: Định dạng xuất của tài liệu Google Workspace", "https://developers.google.com/workspace/drive/api/guides/ref-export-formats"),
+           ("Google: Tải file xuống", "https://support.google.com/drive/answer/2423534")],
+  related=[("Giải phóng dung lượng MacBook", "{HOME}giai-phong-dung-luong-macbook/"), ("Vì sao Mac tự đầy ổ", "{HOME}mac-tu-day-o/"), ("Tidymint có an toàn không?", "{HOME}an-toan/")],
+  alt="recover-deleted-google-drive-files",
+),
+])
