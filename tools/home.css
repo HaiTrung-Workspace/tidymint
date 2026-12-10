@@ -145,6 +145,8 @@
   .faq{padding:4px 18px}
   .band form{flex-wrap:wrap}
   .band form .btn{flex:1}
+  .band .cta{flex-direction:column}
+  .band .cta .btn{width:100%;justify-content:center}
   .mb,.stage .bars img,.fx-i.bars img{aspect-ratio:600/60;object-fit:cover;object-position:right}
   .fx-i.bars .fan img,.stage .bars img.fan{aspect-ratio:600/250}
 }
