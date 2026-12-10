@@ -121,6 +121,9 @@ T = {
   # "New in" block under the hero. Update by hand at the next feature release (patch releases keep it).
   bar_cap=("Before","After: gathered into groups"),
   bar_cap3="Click a group: its apps open right below",
+  proof=[("GB", "moved to the Trash with Tidymint"), ("", "cleans, every one through the Trash"), ("", "downloads")],
+  proof_note="Counts come from the app's daily usage report since version 1.0.0. Earlier versions sent no counts, so that part is an estimate: the average per download since 1.0.0, times the downloads before it.",
+  num_sep=",",
   bar_alt3="Clicking the Tools group opens its four apps right below the menu bar",
   bar_alt=("Mac menu bar crowded with app icons before Mintbar","The same menu bar with Mintbar on: the apps sit behind four group icons"),
   pain_tag="Sound familiar?", pain_h="Three common worries, and how we solve them",
@@ -199,6 +202,9 @@ T = {
   trust=[("languages","Tiếng Việt đầy đủ","App, web và hướng dẫn"),("free","Dọn dẹp miễn phí","Không tài khoản, không thuê bao"),("privacy","Bảo vệ quyền riêng tư","Không cần mạng, không tài khoản, file không rời máy"),("undo","Dọn nhầm vẫn lấy lại được","Mọi thứ chỉ vào Thùng rác, hoàn tác bằng một cú bấm"),("source","Lõi mã nguồn mở","Mã phần dọn dẹp công khai theo giấy phép MIT<br><a href=\"an-toan/\">Xem bằng chứng →</a>"),("listed","Có tên trong",LISTED)],
   bar_cap=("Trước","Sau: gom vào các nhóm"),
   bar_cap3="Bấm icon nhóm: app mở ra ngay bên dưới",
+  proof=[("GB", "đã chuyển vào Thùng rác nhờ Tidymint"), ("", "lượt dọn, lượt nào cũng qua Thùng rác"), ("", "lượt tải")],
+  proof_note="Số lấy từ báo cáo sử dụng hằng ngày của app, từ bản 1.0.0. Các bản trước chưa gửi số nên phần đó là ước tính: trung bình mỗi lượt tải từ bản 1.0.0, nhân với số lượt tải trước đó.",
+  num_sep=".",
   bar_alt3="Bấm nhóm Tools, bốn app mở ra ngay dưới menu bar",
   bar_alt=("Menu bar Mac chật kín icon app trước khi dùng Mintbar","Cùng menu bar khi bật Mintbar: các app nằm sau bốn icon nhóm"),
   pain_tag="Nghe quen không?", pain_h="Ba nỗi lo hay gặp và cách giải quyết",
@@ -517,6 +523,16 @@ def page(k):
                    + sbar(t["bar_cap3"], "mintbar-fan.jpg", t["bar_alt3"], 250, "mb fan") + '</div>', tool["menubar"][3])
              + "".join(fig(ic, shotimg(tool[ic][6], tool[ic][7]), tool[ic][3]) for ic in ("tiling", "shelf", "clip"))
              + '</div>')
+    try:
+        tot = json.load(open(os.path.join(ROOT, "docs", "totals.json")))
+    except Exception:
+        tot = {}
+    pv = [tot.get("gb"), tot.get("cleans"), tot.get("downloads")]
+    fmt = lambda n: "{:,}".format(int(n)).replace(",", t["num_sep"])
+    proof = ('<div class="proof">' + "".join('<div class="pstat"><div class="n" data-k="%s" data-sep="%s">%s%s</div><div class="l">%s</div></div>'
+             % (kk, t["num_sep"], fmt(v) if isinstance(v, (int, float)) else "–", ("<small>%s</small>" % u) if u else "", l)
+             for kk, v, (u, l) in zip(("gb", "cleans", "downloads"), pv, t["proof"]))
+             + '<p class="pnote">%s</p></div>' % t["proof_note"]) if all(isinstance(v, (int, float)) for v in pv) else ""
     chiprow = lambda xs: "".join('<span class="chip">%s</span>' % x for x in xs) * 2
     chips = '<div class="marq" aria-hidden="true"><div class="crow">%s</div><div class="crow rev">%s</div></div>' % (chiprow(CHIPS[k][0]), chiprow(CHIPS[k][1]))
     areas = "".join('<a class="card" href="%s"><div class="hd"><span class="ico">%s</span><b>%s</b></div><span>%s</span></a>' % (h, icon(a), b, c) for a, b, c, h in t["areas"])
@@ -589,6 +605,7 @@ gtag('js',new Date());gtag('config','{GA_ID}');
   <div class="trust n{len(t["trust"])}">{trust}</div>
   <div class="tabwrap"><div class="tabs" role="tablist">{tabs}</div></div>
   {stage}
+  {proof}
 </header>
 
 <section id="{i["f"]}" style="padding-top:24px">
@@ -692,6 +709,7 @@ if(!tmC)show(true);
 document.querySelectorAll('a[href*="releases/latest/download"]').forEach(function(a){{a.addEventListener('click',function(){{gtag('event','download_click',{{link_url:a.href,page_lang:document.documentElement.lang}});var p=a.closest('.cta')||a.parentNode;if(!p.parentNode.querySelector('.dlhint')){{var d=document.createElement('p');d.className='dlhint';d.setAttribute('role','status');d.innerHTML={dlhint};p.insertAdjacentElement('afterend',d)}}}})}});
 document.querySelectorAll('a[href*="github.com/sponsors/"]').forEach(function(a){{a.addEventListener('click',function(){{gtag('event','sponsor_click',{{link_url:a.href,page_lang:document.documentElement.lang,link_location:a.closest('footer')?'footer':'page'}})}})}});}})();
 (function(){{if(!document.querySelector(".dlc"))return;function show(n){{n=(n||"").trim();if(!/^\\d+$/.test(n))return false;document.querySelectorAll(".dlc").forEach(function(e){{e.querySelector(".dln").textContent=n.replace(/\\B(?=(\\d{{3}})+(?!\\d))/g,e.dataset.sep)}});return true}}function local(){{fetch("{img}downloads.txt",{{cache:"no-store"}}).then(function(r){{return r.ok?r.text():null}}).then(show).catch(function(){{}})}}fetch("https://update.tidymint.app/downloads").then(function(r){{return r.ok?r.text():null}}).then(function(n){{if(!show(n))local()}}).catch(local)}})();
+(function(){{var ns=document.querySelectorAll(".pstat .n");if(!ns.length)return;fetch("https://update.tidymint.app/totals").then(function(r){{return r.ok?r.json():null}}).then(function(j){{if(!j)return;ns.forEach(function(e){{var v=j[e.dataset.k];if(typeof v!=="number"||v<=0)return;var t0=performance.now(),run=function(t){{var q=Math.min(1,(t-t0)/1200),x=Math.round(v*(1-Math.pow(1-q,3)));e.firstChild.nodeValue=String(x).replace(/\\B(?=(\\d{{3}})+(?!\\d))/g,e.dataset.sep);if(q<1)requestAnimationFrame(run)}};if(matchMedia("(prefers-reduced-motion: reduce)").matches)run(t0+2000);else requestAnimationFrame(run)}})}}).catch(function(){{}})}})();
 fetch("{img}version.txt",{{cache:"no-store"}}).then(function(r){{return r.ok?r.text():null}}).then(function(v){{v=(v||"").trim();if(/^\\d+(\\.\\d+)+$/.test(v))document.querySelectorAll(".ver").forEach(function(e){{e.textContent=v}})}}).catch(function(){{}});
 const ENDPOINT = "{ENDPOINT}";
 document.getElementById('f').addEventListener('submit', async (e) => {{

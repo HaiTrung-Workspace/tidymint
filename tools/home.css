@@ -152,3 +152,12 @@
   .crow{animation:none}
   .stage figure.on{animation:none}
 }
+
+/* Numbers under the hero tabs: GB moved to the Trash, cleans, downloads (live from update.tidymint.app/totals) */
+.proof{display:grid;grid-template-columns:repeat(3,1fr);gap:16px;margin:40px auto 0;max-width:1080px}
+.pstat{background:var(--card);border:1px solid var(--line);border-radius:var(--r);padding:22px 24px;text-align:left;box-shadow:var(--shadow)}
+.pstat .n{font-size:40px;font-weight:700;letter-spacing:-.03em;color:var(--head);font-variant-numeric:tabular-nums;line-height:1.1}
+.pstat .n small{font-size:20px;color:var(--leaf);margin-left:4px}
+.pstat .l{color:var(--sub);font-size:14px;margin-top:6px}
+.pnote{grid-column:1/-1;margin:0;color:var(--sub);font-size:12.5px;text-align:center}
+@media (max-width:720px){.proof{grid-template-columns:1fr}.pstat .n{font-size:34px}}

@@ -196,8 +196,9 @@ a.card .ico{transition:transform .4s}
 footer{border-top:1px solid var(--line);padding:20px 0 40px;color:var(--sub);font-size:13px}
 footer span a{color:var(--leaf)}
 .linkbtn{border:0;background:none;color:var(--leaf);font:inherit;cursor:pointer;padding:0}
-.up{position:fixed;left:16px;bottom:16px;z-index:20;width:40px;height:40px;border-radius:50%;border:1px solid var(--line);background:var(--card);color:var(--text);box-shadow:var(--shadow);cursor:pointer;opacity:0;pointer-events:none;transition:opacity .3s,transform .2s;font:600 16px var(--font)}
+.up{position:fixed;left:50%;bottom:16px;margin-left:-20px;z-index:20;width:40px;height:40px;border-radius:50%;border:1px solid var(--line);background:var(--card);color:var(--text);box-shadow:var(--shadow);cursor:pointer;opacity:0;pointer-events:none;transition:opacity .3s,transform .2s;font:600 16px var(--font)}
 .up.show{opacity:1;pointer-events:auto}
+body:has(.ck.show) .up{bottom:110px}
 @media (hover:hover){.up.show:hover{transform:translateY(-2px);border-color:var(--leaf)}}
 .ck{position:fixed;left:50%;bottom:16px;transform:translateX(-50%);z-index:55;display:none;gap:16px;align-items:center;background:var(--card);border:1px solid var(--line);border-radius:var(--r);padding:12px 16px;box-shadow:var(--shadow-hi);font-size:14px;width:max-content;max-width:calc(100% - 32px)}
 .ck.show{display:flex}
@@ -384,6 +385,15 @@ footer span a{color:var(--leaf)}
   .crow{animation:none}
   .stage figure.on{animation:none}
 }
+
+/* Numbers under the hero tabs: GB moved to the Trash, cleans, downloads (live from update.tidymint.app/totals) */
+.proof{display:grid;grid-template-columns:repeat(3,1fr);gap:16px;margin:40px auto 0;max-width:1080px}
+.pstat{background:var(--card);border:1px solid var(--line);border-radius:var(--r);padding:22px 24px;text-align:left;box-shadow:var(--shadow)}
+.pstat .n{font-size:40px;font-weight:700;letter-spacing:-.03em;color:var(--head);font-variant-numeric:tabular-nums;line-height:1.1}
+.pstat .n small{font-size:20px;color:var(--leaf);margin-left:4px}
+.pstat .l{color:var(--sub);font-size:14px;margin-top:6px}
+.pnote{grid-column:1/-1;margin:0;color:var(--sub);font-size:12.5px;text-align:center}
+@media (max-width:720px){.proof{grid-template-columns:1fr}.pstat .n{font-size:34px}}
 
 .plus-hero{padding-bottom:8px}
 .plus-hero .kicker{display:inline-block;margin-bottom:14px;font-size:13px;font-weight:700;letter-spacing:.04em;color:var(--leaf)}
@@ -712,6 +722,7 @@ if(!tmC)show(true);
 document.querySelectorAll('a[href*="releases/latest/download"]').forEach(function(a){a.addEventListener('click',function(){gtag('event','download_click',{link_url:a.href,page_lang:document.documentElement.lang});var p=a.closest('.cta')||a.parentNode;if(!p.parentNode.querySelector('.dlhint')){var d=document.createElement('p');d.className='dlhint';d.setAttribute('role','status');d.innerHTML="Downloading Tidymint.zip. <a href=\"../install/\">See how to install \u2192</a>";p.insertAdjacentElement('afterend',d)}})});
 document.querySelectorAll('a[href*="github.com/sponsors/"]').forEach(function(a){a.addEventListener('click',function(){gtag('event','sponsor_click',{link_url:a.href,page_lang:document.documentElement.lang,link_location:a.closest('footer')?'footer':'page'})})});})();
 (function(){if(!document.querySelector(".dlc"))return;function show(n){n=(n||"").trim();if(!/^\d+$/.test(n))return false;document.querySelectorAll(".dlc").forEach(function(e){e.querySelector(".dln").textContent=n.replace(/\B(?=(\d{3})+(?!\d))/g,e.dataset.sep)});return true}function local(){fetch("../downloads.txt",{cache:"no-store"}).then(function(r){return r.ok?r.text():null}).then(show).catch(function(){})}fetch("https://update.tidymint.app/downloads").then(function(r){return r.ok?r.text():null}).then(function(n){if(!show(n))local()}).catch(local)})();
+(function(){var ns=document.querySelectorAll(".pstat .n");if(!ns.length)return;fetch("https://update.tidymint.app/totals").then(function(r){return r.ok?r.json():null}).then(function(j){if(!j)return;ns.forEach(function(e){var v=j[e.dataset.k];if(typeof v!=="number"||v<=0)return;var t0=performance.now(),run=function(t){var q=Math.min(1,(t-t0)/1200),x=Math.round(v*(1-Math.pow(1-q,3)));e.firstChild.nodeValue=String(x).replace(/\B(?=(\d{3})+(?!\d))/g,e.dataset.sep);if(q<1)requestAnimationFrame(run)};if(matchMedia("(prefers-reduced-motion: reduce)").matches)run(t0+2000);else requestAnimationFrame(run)})}).catch(function(){})})();
 fetch("../version.txt",{cache:"no-store"}).then(function(r){return r.ok?r.text():null}).then(function(v){v=(v||"").trim();if(/^\d+(\.\d+)+$/.test(v))document.querySelectorAll(".ver").forEach(function(e){e.textContent=v})}).catch(function(){});
 </script>
 <script>
