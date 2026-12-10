@@ -40,329 +40,327 @@ gtag('js',new Date());gtag('config','G-19HEJDJPN3');
 </script>
 <script async src="https://www.googletagmanager.com/gtag/js?id=G-19HEJDJPN3"></script>
 <script type="application/ld+json">[{"@context": "https://schema.org", "@type": "Article", "headline": "How to remove duplicate files on Mac, safely", "description": "Duplicate downloads, photos and exports waste gigabytes. How to find and remove them on Mac without breaking a project that still uses one copy.", "inLanguage": "en", "datePublished": "2026-10-29", "dateModified": "2026-10-29", "mainEntityOfPage": "https://tidymint.app/remove-duplicate-files-mac/", "image": "https://tidymint.app/smart.jpg", "author": {"@type": "Organization", "name": "Tidymint", "url": "https://tidymint.app/"}, "publisher": {"@type": "Organization", "name": "Tidymint", "logo": {"@type": "ImageObject", "url": "https://tidymint.app/icon-512.png"}, "sameAs": ["https://github.com/HaiTrung-Workspace/tidymint", "https://www.facebook.com/tidymintapp", "https://x.com/tidymintapp", "https://www.instagram.com/tidymint.app/", "https://www.linkedin.com/company/tidymint/"]}}, {"@context": "https://schema.org", "@type": "FAQPage", "mainEntity": [{"@type": "Question", "name": "Is it safe to delete duplicate files on Mac?", "acceptedAnswer": {"@type": "Answer", "text": "Yes, if you keep one copy, match files by content rather than name, and move them to the Trash so you can undo. Check first that no script or project points to the copy you remove."}}, {"@type": "Question", "name": "Does macOS have a duplicate file finder?", "acceptedAnswer": {"@type": "Answer", "text": "For photos and videos, yes: Photos › Utilities › Duplicates lets you merge them. For other files, macOS has no built-in duplicate finder."}}, {"@type": "Question", "name": "Can two files with the same name be different?", "acceptedAnswer": {"@type": "Answer", "text": "Yes. Name and size are only hints. Comparing the content (a checksum) is the reliable way to know two files are identical."}}, {"@type": "Question", "name": "Which copy should I keep?", "acceptedAnswer": {"@type": "Answer", "text": "Usually the one inside an organised folder rather than Downloads or Desktop. If a script or project uses one copy, keep that one."}}, {"@type": "Question", "name": "How does Tidymint protect projects?", "acceptedAnswer": {"@type": "Answer", "text": "Before removing duplicates, Tidymint can search the project folders you add in Settings for scripts and notes that mention each file, show you which ones are used, and leave them in place."}}]}, {"@context": "https://schema.org", "@type": "BreadcrumbList", "itemListElement": [{"@type": "ListItem", "position": 1, "name": "Home", "item": "https://tidymint.app/"}, {"@type": "ListItem", "position": 2, "name": "Remove duplicate files on Mac", "item": "https://tidymint.app/remove-duplicate-files-mac/"}]}]</script>
-<style>
-:root{--bg:#030c09;--bg2:#061712;--card:#0c231cb3;--line:#ffffff1f;--text:#f0fff9;--sub:#b9d6cb;--mint:#2fd39f;--mint2:#0f8f68;--leaf:#5ff0c0}
+<style>/* Shared look for every tidymint.app page, 12/2026. One accent, no gradients, no mesh.
+   Dark is the default; html[data-theme=light] switches the tokens. Home adds home.css, guides add ART_CSS. */
+:root{
+  color-scheme:dark;
+  --bg:#030C09;--bg2:#061712;--card:#0C231C;--line:#FFFFFF1F;
+  --text:#F0FFF9;--head:#F0FFF9;--sub:#B9D6CB;
+  --leaf:#5FF0C0;--mint:#2FD39F;--on:#030C09;
+  --tint:#2FD39F14;--tint2:#2FD39F24;--edge:#2FD39F33;
+  --panel:#0C231C;--navbg:#061712F2;
+  --r:14px;--r-big:24px;--maxw:1100px;
+  --shadow:0 1px 2px rgba(0,0,0,.4);
+  --shadow-hi:0 2px 4px rgba(0,0,0,.4),0 16px 32px rgba(0,0,0,.35);
+  --img-shadow:0 12px 40px rgba(0,0,0,.5);
+  --font:-apple-system,BlinkMacSystemFont,"SF Pro Text","Segoe UI",Roboto,Helvetica,Arial,sans-serif;
+}
+html[data-theme=light]{
+  color-scheme:light;
+  --bg:#FFFFFF;--bg2:#F6FAF8;--card:#FFFFFF;--line:#E5E5E5;
+  --text:#0A0A0A;--head:#0A1F17;--sub:#525252;
+  --leaf:#166534;--mint:#047857;--on:#FFFFFF;
+  --tint:#1665340D;--tint2:#1665341A;--edge:#16653433;
+  --panel:#EDF3EF;--navbg:#FFFFFFF5;
+  --shadow:0 1px 2px rgba(0,0,0,.05),0 8px 24px rgba(10,31,23,.06);
+  --shadow-hi:0 2px 4px rgba(0,0,0,.04),0 16px 32px rgba(10,31,23,.09);
+  --img-shadow:0 12px 40px rgba(10,31,23,.14);
+}
 *{box-sizing:border-box}
 html{scroll-behavior:smooth}
-body{margin:0;font:16px/1.6 -apple-system,BlinkMacSystemFont,"SF Pro Text","Segoe UI",Roboto,Helvetica,Arial,sans-serif;color:var(--text);background:radial-gradient(1200px 600px at 80% -10%,#145c4740,transparent),linear-gradient(180deg,var(--bg),var(--bg2) 60%,var(--bg))}
-a{color:var(--leaf);text-decoration:none}a:hover{text-decoration:underline}
-.wrap{max-width:1120px;margin:0 auto;padding:0 20px}
-nav{display:flex;align-items:center;justify-content:space-between;padding:14px 0;position:sticky;top:0;z-index:10;background:#06150fcc;-webkit-backdrop-filter:blur(14px);backdrop-filter:blur(14px);box-shadow:0 0 0 100vmax #06150fcc;clip-path:inset(0 -100vmax)}.navr{display:flex;align-items:center;gap:22px}.lang{display:inline-flex;border:1px solid #ffffff33;border-radius:8px;padding:2px;gap:2px;font-size:13px;font-weight:600}.lang a{padding:3px 9px;border-radius:6px;color:var(--sub)}.lang a:hover{text-decoration:none;color:var(--text)}.lang a.on{background:#ffffff26;color:var(--text)}
-.brand{display:flex;align-items:center;gap:10px;font-weight:800;font-size:20px;color:var(--text)}
-.brand img{width:36px;height:36px}.brand .mint{color:var(--leaf)}
-nav .links{display:flex;gap:22px;font-size:15px}nav .links a{color:var(--sub)}
-.hero{text-align:center;padding:56px 0 24px}
-.hero h1{font-size:clamp(34px,5.5vw,60px);line-height:1.08;margin:0 0 16px;letter-spacing:-.02em}
-.hero h1 span{background:linear-gradient(90deg,var(--leaf),var(--mint));-webkit-background-clip:text;background-clip:text;color:transparent}
-.hero p{font-size:clamp(17px,2vw,20px);color:var(--sub);max-width:680px;margin:0 auto 28px}
-.cta{display:flex;gap:12px;justify-content:center;flex-wrap:wrap}
-.btn{display:inline-flex;align-items:center;gap:8px;padding:13px 24px;border-radius:999px;font-weight:600;font-size:16px;border:0;cursor:pointer}
-.btn.primary{background:linear-gradient(90deg,var(--mint),var(--mint2));color:#fff;box-shadow:0 8px 24px #0f8f6855}
-.btn.ghost{border:1px solid #ffffff40;color:var(--text);background:transparent}
-.btn:hover{text-decoration:none;filter:brightness(1.08)}
-.badges{display:flex;gap:18px;justify-content:center;flex-wrap:wrap;margin-top:22px;color:var(--sub);font-size:14px}
-.shot{margin:40px auto 0;max-width:1040px}
-.shot img{width:100%;height:auto;border-radius:14px;border:1px solid var(--line);box-shadow:0 30px 80px #0009}
+body{margin:0;background:var(--bg);color:var(--text);font:16px/1.6 var(--font);-webkit-font-smoothing:antialiased}
+a{color:var(--leaf);text-decoration:none}
+img{display:block;max-width:100%;height:auto}
+svg{flex:none}
+.wrap{max-width:var(--maxw);margin:0 auto;padding:0 16px}
 section{padding:72px 0}
-h2{font-size:clamp(26px,3.4vw,38px);margin:0 0 12px;letter-spacing:-.01em}
-.lead{color:var(--sub);max-width:640px;margin:0 0 36px}
-.feature{display:grid;grid-template-columns:1fr 1.35fr;gap:40px;align-items:center;margin-bottom:64px}
-.feature:nth-child(even) .text{order:2}
-.feature h3{font-size:24px;margin:0 0 10px}
-.feature p{color:var(--sub);margin:0 0 10px}
-.feature ul{color:var(--sub);padding-left:20px;margin:0}
-.feature img{width:100%;height:auto;border-radius:12px;border:1px solid var(--line)}
-.shots2{display:grid;grid-template-columns:1fr 1fr;gap:16px}.shots2 img{width:100%;height:auto;border-radius:12px;border:1px solid var(--line)}
-.grid{display:grid;grid-template-columns:repeat(3,1fr);gap:16px}.grid.uses{grid-template-columns:repeat(4,1fr)}
-.card{background:var(--card);border:1px solid var(--line);border-radius:14px;padding:20px}
-.card b{display:block;margin-bottom:6px}
-.card span{color:var(--sub);font-size:15px}
-pre{background:#00000059;border:1px solid var(--line);border-radius:12px;padding:16px;overflow:auto;font:14px/1.5 ui-monospace,SFMono-Regular,Menlo,monospace;color:#d6fff0}
-.signup{background:linear-gradient(135deg,#145c4755,#0b262099);border:1px solid var(--line);border-radius:20px;padding:36px;text-align:center}
-.signup form{display:flex;gap:10px;justify-content:center;flex-wrap:wrap;margin:24px 0}
-.signup input{min-width:280px;padding:13px 16px;border-radius:999px;border:1px solid #ffffff33;background:#00000040;color:var(--text);font-size:16px}
-.small{font-size:13px;color:var(--sub)}
-.steps{padding-left:22px;color:var(--sub)}.steps li{margin-bottom:10px}.steps b{color:var(--text)}
-#msg{font-size:15px}#msg:not(:empty){margin:-12px 0 12px}.signup>p.small:last-child{margin:0}
-footer{border-top:1px solid var(--line);padding:28px 0;color:var(--sub);font-size:14px;display:flex;justify-content:space-between;flex-wrap:wrap;gap:12px}
-@media (max-width:820px){.feature{grid-template-columns:1fr;gap:18px}.feature:nth-child(even) .text{order:0}nav .links{display:none}.signup{padding:24px}.signup input{min-width:0;width:100%}}
-@media (max-width:600px){.shots2{grid-template-columns:1fr}}
-.fcols .badges{display:flex;flex-wrap:wrap;align-items:center;gap:10px;margin-top:16px}.fcols a.osa{display:inline-block;margin-top:0;padding:0;line-height:0;max-width:100%}.fcols a.osa img{max-width:100%;height:auto;border-radius:3px}
+h1,h2,h3{color:var(--head);margin:0;text-wrap:balance}
+h1{font-size:clamp(36px,5.4vw,60px);font-weight:700;letter-spacing:-.035em;line-height:1.06}
+h1 span{color:var(--leaf)}
+h2{font-size:clamp(28px,3.4vw,38px);font-weight:700;letter-spacing:-.028em;line-height:1.15}
+h3{font-size:17px;font-weight:650;letter-spacing:-.01em;line-height:1.3}
+.hl{background:var(--tint2);color:var(--leaf);border-radius:10px;padding:0 .18em;box-decoration-break:clone;-webkit-box-decoration-break:clone}
+.small{color:var(--sub);font-size:14px}
+.arr{display:inline-block;transition:transform .2s}
+a:hover .arr.r{transform:translateX(3px)}
+a:hover .arr:not(.r){transform:translateY(2px)}
 
-.fcols .tagline{margin:10px 0 0;font-size:15px;font-weight:600;color:var(--leaf)}
-.endcard h2 .mt{color:var(--leaf);white-space:nowrap}
-.mqs{padding-top:24px;padding-bottom:24px}
-.mq{border-top:1px solid var(--line);border-bottom:1px solid var(--line);padding:18px 0;overflow:hidden;-webkit-mask-image:linear-gradient(90deg,transparent,#000 8%,#000 92%,transparent);mask-image:linear-gradient(90deg,transparent,#000 8%,#000 92%,transparent)}
-.mq .row{display:flex;width:max-content;animation:mq 40s linear infinite}
-.mq .row.r2{animation-direction:reverse;animation-duration:50s;margin-top:14px}
-.mq .grp{display:flex;align-items:center;gap:28px;padding-right:28px;white-space:nowrap}
-.mq .big{font-size:28px;font-weight:800;letter-spacing:-.5px;color:var(--text)}.mq .big span{color:var(--leaf)}
-.mq .it{display:inline-flex;align-items:center;gap:10px;font-size:20px;font-weight:600;color:var(--sub)}.mq .it .ic{display:inline-flex;color:var(--leaf)}
-.mq .dot{color:var(--leaf);display:inline-flex}
-.mq .lbl{font-size:13px;font-weight:700;letter-spacing:.08em;text-transform:uppercase;color:var(--leaf)}
-.mq .r2 .grp{gap:0}.mq .r2 .lbl{margin-right:20px}
-.mq .r2 .grp{align-items:center}
-.mq .r2 a.bdg{display:inline-flex;align-items:center;line-height:0;margin-right:22px;opacity:.88;transition:opacity .15s;text-decoration:none;flex:none}.mq .r2 a.bdg:hover{opacity:1}
-.mq .r2 a.bdg img{height:36px;width:auto;margin:0;border:0;border-radius:4px;box-shadow:none;display:block;max-width:none}
-.mq .r2 a.bdg.sh img{height:22px;border-radius:3px}
-.mq .r2 a.chip{height:36px;box-sizing:border-box;padding:0 14px;gap:6px;border:1px solid #ffffff2e;border-radius:8px;background:#0e1a16;color:var(--text);font-size:15px;font-weight:700;line-height:1;white-space:nowrap}.mq .r2 a.chip span{font-size:11px;font-weight:600;letter-spacing:.04em;text-transform:uppercase;color:var(--sub)}
-.mq:hover .row{animation-play-state:paused}
-@keyframes mq{to{transform:translateX(-50%)}}
-@media (prefers-reduced-motion:reduce){.mq .row{animation:none}}
-
-.topnav{position:sticky;top:0;z-index:10;background:#030c09e6;-webkit-backdrop-filter:blur(10px);backdrop-filter:blur(10px);border-bottom:1px solid #ffffff12}
-nav{display:flex;align-items:center;justify-content:space-between;padding:12px 0}
-.navr{display:flex;align-items:center;gap:22px}
-.lang{display:inline-flex;border:1px solid #ffffff33;border-radius:8px;padding:2px;gap:2px;font-size:13px;font-weight:600}
-.lang a{padding:3px 9px;border-radius:6px;color:var(--sub)}.lang a:hover{text-decoration:none;color:var(--text)}.lang a.on{background:#ffffff26;color:var(--text)}
-.navcta{padding:7px 14px;font-size:14px}
-.vs{display:grid;grid-template-columns:1fr 1fr;gap:16px}
-.vs .col{background:var(--card);border:1px solid var(--line);border-radius:16px;padding:24px}
-.vs .col.good{border-color:#2fd39f66;background:linear-gradient(160deg,#145c4766,#10302780)}
-.vs h3{margin:0 0 12px;font-size:20px}.vs ul{list-style:none;padding:0;margin:0}.vs li{padding:8px 0 8px 30px;position:relative;color:var(--sub);border-top:1px solid var(--line)}
-.vs li:before{position:absolute;left:4px;top:8px;font-weight:700}.vs .bad li:before{content:"✕";color:#ff7a7a}.vs .good li:before{content:"✓";color:var(--leaf)}
-.tag{display:inline-block;font-size:12px;font-weight:700;letter-spacing:.06em;text-transform:uppercase;color:var(--leaf);margin-bottom:8px}
-.def{display:grid;grid-template-columns:1.2fr 1fr;gap:36px;align-items:center}
-.def p{color:var(--sub)}.def ul{color:var(--sub);padding-left:20px}
-.how{display:grid;grid-template-columns:1fr auto 1fr auto 1fr;align-items:stretch;gap:12px;counter-reset:h}.how .arr{flex:none;width:36px;height:36px;background:none;border:0;color:var(--leaf);opacity:.75;display:flex;align-items:center;justify-content:center;justify-self:center;align-self:center}.how .arr svg{width:20px;height:20px}
-.card .hd{display:flex;align-items:center;gap:12px;margin-bottom:10px}.card .hd b{margin:0;font-size:17px}
-.how .card{counter-increment:h}.how .hd{display:block;margin-bottom:4px}.how .n{display:block;font-size:34px;font-weight:800;line-height:1;color:#2fd39f44;margin-bottom:6px;letter-spacing:-1px}.how .n:before{content:"0" counter(h)}.how .hd b{font-size:18px}
-.ico{flex:none;display:flex;align-items:center;justify-content:center;width:40px;height:40px;border-radius:10px;color:var(--leaf);background:#2fd39f14;border:1px solid #2fd39f33}.ico svg{display:block}
-details{background:var(--card);border:1px solid var(--line);border-radius:12px;padding:0 18px;margin-bottom:10px}
-summary{cursor:pointer;padding:16px 0;font-weight:600;list-style:none}summary::-webkit-details-marker{display:none}summary:after{content:"+";float:right;color:var(--leaf);font-size:20px;line-height:1}details[open] summary:after{content:"−"}details:not([class])>summary{display:flex;align-items:center;gap:12px}details:not([class])>summary:after{flex:none;margin-left:auto}
-details p{color:var(--sub);margin:0 0 16px}
-.ins{display:grid;grid-template-columns:340px 1fr;gap:48px;align-items:start}.tl{list-style:none;margin:0;padding:0;position:relative}.tl:before{content:"";position:absolute;left:19px;top:20px;bottom:20px;width:2px;background:var(--line)}.tl li{position:relative;padding:0 0 28px 60px;color:var(--sub)}.tl li:last-child{padding-bottom:0}.tl .n{position:absolute;left:4px;top:0;width:32px;height:32px;border-radius:50%;background:var(--mint2);color:#fff;font-weight:700;display:flex;align-items:center;justify-content:center}.tl h3{margin:4px 0 4px;font-size:18px;color:var(--text)}.tl p{margin:0}.tl b{color:var(--text)}.opt{font-size:13px;color:var(--sub);border:1px solid var(--line);border-radius:999px;padding:1px 8px;margin-left:8px;font-weight:500;vertical-align:middle}
-.steps{counter-reset:s;list-style:none;padding:0;margin:0 0 20px}.steps li{counter-increment:s;position:relative;padding:14px 16px 14px 58px;margin-bottom:10px;background:var(--card);border:1px solid var(--line);border-radius:12px;color:var(--sub)}.steps li b{color:var(--text)}.steps li:before{content:counter(s);position:absolute;left:16px;top:14px;width:28px;height:28px;border-radius:50%;background:var(--mint2);color:#fff;font-weight:700;display:flex;align-items:center;justify-content:center}
-.note{background:#ffb02014;border:1px solid #ffb02055;border-radius:12px;padding:14px 16px;color:var(--sub);font-size:15px;margin-bottom:20px}
-.fcols{display:grid;grid-template-columns:1.4fr 1fr 1fr 1fr;gap:24px;padding:36px 0 20px;border-top:1px solid var(--line)}
-.fcols h3{margin:0 0 10px;font-size:14px;color:var(--text)}.fcols .brand{display:flex;align-items:center;gap:10px;padding:0;font-size:18px;color:var(--text)}.fcols .brand:hover{text-decoration:none}.fcols a{display:block;color:var(--sub);font-size:14px;padding:3px 0}.fcols p{color:var(--sub);font-size:14px;margin:8px 0 0}
-footer{border-top:0;padding:0 0 28px}
-.soc{display:flex;flex-wrap:wrap;gap:8px;margin-top:16px}.fcols .soc a{display:inline-flex;align-items:center;justify-content:center;width:38px;height:38px;padding:0;border-radius:50%;border:1px solid #ffffff26;color:var(--sub)}
-@media (hover:hover){.fcols .soc a:hover{color:var(--leaf);border-color:#2fd39faa;background-color:#ffffff0d;text-decoration:none}}
-@media (max-width:820px){.def,.fcols{grid-template-columns:1fr}.ins{grid-template-columns:1fr;gap:24px}.grid{grid-template-columns:repeat(3,1fr);gap:10px}.grid.uses{grid-template-columns:1fr 1fr}.grid .card{padding:14px}.grid .card span{font-size:14px}.grid .card .hd b{font-size:15px}.vs{gap:12px}.vs .col{padding:18px}.vs h3{font-size:18px}.how{gap:8px}.how .arr{width:26px;height:26px}.how .arr svg{width:14px;height:14px}.how .card{padding:16px}.how .card>span{font-size:14px}.how .n{font-size:30px}.navcta{display:none}}
-@media (max-width:600px){.vs,.how,.grid,.grid.uses{grid-template-columns:1fr}.how .arr svg{transform:rotate(90deg)}#how,#cach-dung{text-align:center}.how{justify-items:center}.how .card{text-align:center;width:100%;max-width:260px;padding:18px 20px}.how .card .hd{margin-bottom:4px}.how .card>span{text-wrap:balance;display:block}.how .arr{width:30px;height:30px}.how .arr svg{width:16px;height:16px}#features .grid,#tinh-nang .grid{gap:0;border-top:1px solid var(--line)}#features .grid .card,#tinh-nang .grid .card{display:grid;grid-template-columns:36px 1fr;column-gap:12px;row-gap:2px;background:none;border:0;border-bottom:1px solid var(--line);border-radius:0;padding:12px 0}#features .grid .card .hd,#tinh-nang .grid .card .hd{display:contents}#features .grid .card .ico,#tinh-nang .grid .card .ico{width:36px;height:36px;grid-row:1/3;align-self:center}#features .grid .card .hd b,#tinh-nang .grid .card .hd b{align-self:center;font-size:15px}#features .grid .card>span,#tinh-nang .grid .card>span{grid-column:2;font-size:13.5px;line-height:1.4}}
-
-/* Hover only on things that can be clicked. Nothing moves its box on hover (moving boxes made the
-   pointer slip off the edge and flicker); feedback is a glow ring, border and background change. */
-.btn,.topbar a,.lang a,details,nav .links a,.fcols a{transition:box-shadow .18s ease,border-color .18s ease,background-color .18s ease,color .18s ease}
-.btn:hover{filter:none}
+/* buttons */
+.btn{position:relative;display:inline-flex;align-items:center;justify-content:center;gap:8px;border-radius:999px;padding:12px 24px;font:600 16px var(--font);border:1px solid transparent;cursor:pointer;white-space:nowrap;transition:transform .2s,box-shadow .2s,border-color .2s,color .2s}
+.btn::after{content:"";position:absolute;left:0;right:0;top:100%;height:4px}
+.btn.primary{background:var(--mint);color:var(--on)}
+.btn.ghost{background:var(--card);color:var(--text);border-color:var(--line)}
+.btn.lg{padding:13px 26px}
 @media (hover:hover){
- .btn.primary:hover{box-shadow:0 0 0 3px #2fd39f40,0 10px 26px #0f8f6866}
- .btn.ghost:hover{border-color:#2fd39faa;background-color:#ffffff0d}
- .topbar a:hover{border-color:#2fd39faa;background-color:#ffffff0d;box-shadow:0 0 0 3px #2fd39f26}
- details:hover{border-color:#2fd39f66}
- nav .links a:hover{color:var(--text);text-decoration:none}.fcols a:hover{color:var(--text);text-decoration:underline;text-underline-offset:3px}
-footer span a{color:var(--leaf);text-decoration:underline;text-decoration-color:#ffffff40;text-underline-offset:3px}footer span a:hover{text-decoration-color:var(--leaf)}
- .lang a:hover{background-color:#ffffff14}
- .up:hover{border-color:#2fd39f;box-shadow:0 14px 36px #0f8f6866}
+ .btn.primary:hover{transform:translateY(-2px);box-shadow:0 8px 20px #2FD39F40}
+ html[data-theme=light] .btn.primary:hover{box-shadow:0 8px 20px #04785740}
+ .btn.ghost:hover{border-color:var(--leaf);color:var(--leaf)}
 }
-.btn:active,.topbar a:active{filter:brightness(.92)}
-.arr{display:inline-block;transition:transform .18s ease}a:hover .arr{transform:translateY(3px)}a:hover .arr.r{transform:translateX(4px)}
-.topbar{text-align:center;padding:8px 0 28px}
-.topbar a{display:inline-flex;align-items:center;gap:8px;padding:10px 20px;border-radius:999px;border:1px solid #ffffff33;color:var(--text);font-size:14px;font-weight:600}
-.topbar a:hover{text-decoration:none}
-.up{position:fixed;left:50%;bottom:22px;transform:translate(-50%,90px);opacity:0;pointer-events:none;z-index:20;display:inline-flex;align-items:center;justify-content:center;width:44px;height:44px;padding:0;border-radius:50%;border:1px solid #2fd39f66;background:#0b2620f2;color:var(--text);font-family:inherit;font-size:18px;font-weight:600;box-shadow:0 12px 30px #0008;cursor:pointer;transition:transform .25s ease,opacity .25s ease,box-shadow .18s ease,border-color .18s ease}
-.up.show{transform:translate(-50%,0);opacity:1;pointer-events:auto}
-.up.show:active{transform:translate(-50%,0) scale(.98)}
-summary{user-select:none}
-.ck{position:fixed;left:16px;bottom:16px;z-index:30;max-width:380px;background:#0b2620f7;border:1px solid #2fd39f55;border-radius:14px;padding:14px 16px;box-shadow:0 12px 30px #0009;font-size:14px;color:var(--sub);display:none}
-.ck.show{display:block}.ck p{margin:0 0 10px}.ck .row{display:flex;gap:8px;align-items:center;flex-wrap:wrap}
-.ck button{font:600 14px/1 inherit;font-family:inherit;padding:9px 16px;border-radius:999px;cursor:pointer;border:1px solid #ffffff33;background:transparent;color:var(--text)}
-.ck button.yes{background:linear-gradient(90deg,var(--mint),var(--mint2));border:0;color:#fff}
-.linkbtn{background:none;border:0;padding:0;color:var(--sub);font:inherit;cursor:pointer;text-decoration:underline}
-@media (max-width:820px){.ck{left:12px;right:12px;max-width:none}}
-.topnav nav{clip-path:none;box-shadow:none;background:transparent;position:static}
-.mbtn{display:none;background:none;border:1px solid #ffffff33;border-radius:8px;color:var(--text);font:600 18px/1 inherit;font-family:inherit;width:38px;height:34px;cursor:pointer;align-items:center;justify-content:center}
-@media (max-width:820px){.mbtn{display:inline-flex}.navr{gap:10px}
- .topnav.open nav .links{display:flex;flex-direction:column;gap:0;position:absolute;top:100%;left:0;right:0;background:#030c09;padding:6px 20px 14px;z-index:30;border-bottom:1px solid #ffffff1a;box-shadow:0 18px 30px #0008}
- .topnav.open nav .links a{padding:13px 0;border-bottom:1px solid #ffffff12;color:var(--text);font-size:16px}.topnav.open nav .links a:last-child{border-bottom:0}}
-@media (prefers-reduced-motion:reduce){*{transition:none!important;scroll-behavior:auto!important}}
+.btn:active{transform:none}
 
-.cpw{position:relative}.cpw pre{padding-right:52px}
-.cpb{position:absolute;top:8px;right:8px;display:inline-flex;align-items:center;justify-content:center;width:32px;height:32px;border-radius:8px;border:1px solid var(--line);background:#ffffff0d;color:var(--sub);cursor:pointer}
-.cpb:hover{color:var(--leaf);border-color:var(--leaf)}.cpb.ok{color:var(--leaf)}
-.cpi{display:inline-flex;align-items:center;gap:6px}.cpi .cpb{position:static;width:26px;height:26px;border-radius:6px;flex:none}
-.relv .rintro{color:var(--text);margin:4px 0 12px}.relv li .rl{display:inline-block;font-size:12px;font-weight:600;line-height:1;padding:4px 8px;border-radius:999px;margin-right:8px;vertical-align:1px;border:1px solid var(--line);color:var(--sub);white-space:nowrap}.relv li .rl.new{color:var(--leaf);border-color:#2fd39f55;background:#2fd39f14}.relv li .rl.imp{color:var(--text)}
-.relv summary{display:flex;align-items:center;gap:12px}.relv summary:after{margin-left:auto}.relv .ver{font-size:18px}.relv .small{color:var(--sub);font-weight:400}.relv ul{margin:0 0 16px}.relv .vt{color:var(--sub);font-size:14px;margin:-6px 0 18px}
+/* nav: floats over the page, a card once you scroll */
+.topnav{position:sticky;top:0;z-index:50;padding:12px 16px 0}
+.topnav>.wrap{padding:0}
+.topnav nav{position:relative;display:flex;align-items:center;gap:20px;padding:10px 12px 10px 16px;border-radius:var(--r);border:1px solid transparent;transition:background .3s,box-shadow .3s,border-color .3s}
+.topnav.stuck nav,.topnav.open nav{background:var(--navbg);border-color:var(--line);box-shadow:var(--shadow)}
+.brand{display:flex;align-items:center;gap:10px;font-weight:800;font-size:20px;color:var(--text);letter-spacing:-.02em}
+.brand img{width:34px;height:34px}
+.brand .mint{color:var(--leaf)}
+.lg-l{display:none!important}
+html[data-theme=light] .lg-l{display:block!important}
+html[data-theme=light] .lg-d{display:none!important}
+.navr{display:flex;align-items:center;gap:14px;margin-left:auto}
+.links{display:flex;gap:22px;font-size:15px;margin-right:6px}
+.links a{color:var(--text);white-space:nowrap}
+.links a:hover{color:var(--leaf)}
+@media (min-width:1101px){.topnav nav .links{position:absolute;left:50%;transform:translateX(-50%)}}
+.navcta{padding:8px 18px;font-size:15px}
+.thm,.lang{display:flex;border:1px solid var(--line);border-radius:999px;overflow:hidden;padding:2px;gap:2px}
+.thm button{border:0;background:none;color:var(--sub);width:30px;height:28px;border-radius:999px;display:grid;place-items:center;cursor:pointer;padding:0}
+.thm button svg{width:15px;height:15px}
+.thm button[aria-pressed=true]{background:var(--tint2);color:var(--leaf)}
+@media (hover:hover){.thm button:hover{color:var(--leaf)}.lang a:hover{color:var(--leaf)}}
+@media (max-width:1100px){.thm button:not([aria-pressed=true]){display:none}}
+.lang a{font-size:13px;font-weight:600;color:var(--sub);padding:4px 10px;border-radius:999px}
+.lang a.on{background:var(--tint2);color:var(--leaf)}
+.mbtn{display:none;border:1px solid var(--line);background:var(--card);color:var(--text);border-radius:999px;width:38px;height:38px;font:600 16px/1 var(--font);cursor:pointer;align-items:center;justify-content:center}
+
+.ico{width:40px;height:40px;border-radius:11px;display:grid;place-items:center;background:var(--tint);border:1px solid var(--edge);color:var(--leaf);flex:none}
+.ico svg{width:20px;height:20px}
+
+/* section heads */
+.sechead{text-align:center;max-width:720px;margin:0 auto 44px}
+.tag{display:block;font-size:12px;font-weight:600;letter-spacing:.08em;text-transform:uppercase;color:var(--leaf);margin:0 0 10px}
+.lead{color:var(--sub);font-size:18px;margin:16px auto 0;max-width:620px}
+
+/* cards */
+.grid{display:grid;gap:16px;grid-template-columns:repeat(3,1fr)}
+.grid.areas{grid-template-columns:repeat(5,1fr)}
+.grid.uses:not(.areas){grid-template-columns:repeat(4,1fr)}
+.card{position:relative;display:block;background:var(--card);border:1px solid var(--line);border-radius:var(--r);padding:22px;box-shadow:var(--shadow);color:var(--sub);font-size:15px;transition:transform .4s,box-shadow .4s,border-color .4s}
+a.card::after{content:"";position:absolute;left:0;right:0;top:100%;height:8px}
+a.card .ico{transition:transform .4s}
+@media (hover:hover){
+ a.card:hover{transform:translateY(-4px);box-shadow:var(--shadow-hi);border-color:var(--edge)}
+ a.card:hover b{color:var(--leaf)}
+ a.card:hover .ico{transform:scale(1.08) rotate(6deg)}
+}
+.card .hd{display:flex;align-items:center;gap:12px;margin-bottom:10px}
+.card .hd b{color:var(--head);font-size:16px;font-weight:650;letter-spacing:-.01em;line-height:1.3;transition:color .15s}
+.grid.areas .card .hd{flex-direction:column;align-items:flex-start}
+.card .more{display:block;margin-top:8px;font-weight:600;font-size:14px}
+
+/* slogan and badges */
+.mqs{padding:24px 0;overflow:hidden}
+.mq .row{display:flex;width:max-content;animation:slide 60s linear infinite}
+.mq .row.r2{animation-duration:80s;animation-direction:reverse;margin-top:18px}
+.mq:hover .row{animation-play-state:paused}
+.grp{display:flex;align-items:center;gap:22px;padding-right:22px}
+.big{font-size:28px;font-weight:700;letter-spacing:-.02em;color:var(--head);white-space:nowrap}
+.big span{color:var(--leaf)}
+.dot{color:var(--leaf);display:grid}.dot svg{width:22px;height:22px}
+.it{display:inline-flex;align-items:center;gap:8px;white-space:nowrap;font-weight:600;color:var(--sub);font-size:15px}
+.it .ic{display:inline-flex}.it .ic svg{width:18px;height:18px;color:var(--leaf)}
+.grp .lbl{margin:0}
+.bdg{display:flex;align-items:center;height:44px;flex:none;opacity:.92;transition:opacity .15s}
+.bdg:hover{opacity:1}
+.bdg img{height:44px;width:auto;max-width:none}
+.bdg.sh img{height:20px}
+.bdg.chip{height:auto;gap:6px;font-size:13px;color:var(--head)}
+.bdg.chip span{color:var(--sub);font-weight:500}
+
+/* FAQ in one card (home and guides) */
+.faq{max-width:820px;margin:0 auto;background:var(--card);border:1px solid var(--line);border-radius:var(--r-big);padding:8px 28px;box-shadow:var(--shadow)}
+.faq details{border-top:1px solid var(--line)}
+.faq details:first-child{border-top:0}
+.faq summary{list-style:none;cursor:pointer;display:flex;justify-content:space-between;align-items:center;gap:16px;padding:20px 0;font-weight:600;font-size:16px;color:var(--head);user-select:none}
+.faq summary::-webkit-details-marker{display:none}
+.pm{flex:none;width:28px;height:28px;border-radius:50%;display:grid;place-items:center;background:var(--tint);color:var(--leaf);font-size:18px;font-weight:500;transition:transform .25s}
+.faq details[open] .pm{transform:rotate(45deg)}
+.faq p{margin:-6px 0 20px;color:var(--sub);font-size:15px;max-width:680px}
+
+/* footer */
+.topbar{border-top:1px solid var(--line);margin-top:56px;padding:20px 0;text-align:right;font-size:14px}
+.topbar a{color:var(--leaf);font-weight:600}
+.fcols{display:grid;grid-template-columns:1.6fr 1fr 1fr 1fr;gap:28px;padding:8px 0 32px;color:var(--sub);font-size:14px}
+.fcols h3{font-size:14px;margin:0 0 10px}
+.fcols>div>a:not(.brand){display:block;color:var(--sub);padding:3px 0}
+.fcols a:hover{color:var(--leaf)}
+.fcols p{margin:8px 0 0}
+.tagline{color:var(--head);font-weight:600;margin:12px 0 4px}
+.soc{display:flex;gap:8px;margin-top:14px;flex-wrap:wrap}
+.soc a{width:34px;height:34px;border-radius:50%;border:1px solid var(--line);display:grid;place-items:center;color:var(--sub)}
+.soc a:hover{border-color:var(--edge);color:var(--leaf)}
+.soc svg{width:16px;height:16px}
+footer{border-top:1px solid var(--line);padding:20px 0 40px;color:var(--sub);font-size:13px}
+footer span a{color:var(--leaf)}
+.linkbtn{border:0;background:none;color:var(--leaf);font:inherit;cursor:pointer;padding:0}
+.up{position:fixed;left:16px;bottom:16px;z-index:20;width:40px;height:40px;border-radius:50%;border:1px solid var(--line);background:var(--card);color:var(--text);box-shadow:var(--shadow);cursor:pointer;opacity:0;pointer-events:none;transition:opacity .3s,transform .2s;font:600 16px var(--font)}
+.up.show{opacity:1;pointer-events:auto}
+@media (hover:hover){.up.show:hover{transform:translateY(-2px);border-color:var(--leaf)}}
+.ck{position:fixed;left:50%;bottom:16px;transform:translateX(-50%);z-index:55;display:none;gap:16px;align-items:center;background:var(--card);border:1px solid var(--line);border-radius:var(--r);padding:12px 16px;box-shadow:var(--shadow-hi);font-size:14px;width:max-content;max-width:calc(100% - 32px)}
+.ck.show{display:flex}
+.ck p{margin:0;color:var(--sub)}
+.ck .row{display:flex;gap:8px}
+.ck button{border-radius:999px;border:1px solid var(--line);background:var(--card);color:var(--text);padding:7px 14px;font:600 13px var(--font);cursor:pointer;white-space:nowrap}
+.ck .yes{background:var(--mint);border-color:var(--mint);color:var(--on)}
+
+@media (max-width:900px){
+  .grid,.grid.uses:not(.areas){grid-template-columns:1fr 1fr}
+  .fcols{grid-template-columns:1fr 1fr}
+  .links{display:none}
+  .mbtn{display:inline-flex}
+  .topnav.open nav .links{display:flex;flex-direction:column;gap:0;position:absolute;top:calc(100% + 8px);left:0;right:0;margin:0;background:var(--navbg);border:1px solid var(--line);border-radius:var(--r);padding:6px 18px;box-shadow:var(--shadow-hi);transform:none}
+  .topnav.open nav .links a{padding:12px 0;border-bottom:1px solid var(--line);font-size:16px}
+  .topnav.open nav .links a:last-child{border-bottom:0}
+}
+@media (max-width:600px){
+  section{padding:48px 0}
+  .grid,.grid.uses:not(.areas){grid-template-columns:1fr}
+  .lang{display:none}
+  .navcta{display:none}
+  .ck{flex-direction:column;align-items:flex-start}
+}
+@media (prefers-reduced-motion:reduce){
+  html{scroll-behavior:auto}
+  .mq .row{animation:none}
+  .card,.btn,a.card .ico,.up{transition:none}
+  a.card:hover,a.card:hover .ico,.btn.primary:hover,.up.show:hover{transform:none}
+}
+
+@keyframes slide{to{transform:translateX(-50%)}}
+/* Guide, hub, changelog and sponsor pages, on top of ui.css. 12/2026: same tokens as the home page, light and dark. */
+:root{--body:#F0FFF9;--bad:#FDA4AF;--warn-bg:#FDE68A14;--warn-edge:#FDE68A40}
+html[data-theme=light]{--body:#0A0A0A;--bad:#9F1239;--warn-bg:#FEFCE8;--warn-edge:#FDE68A}
 
 .crumb{font-size:14px;color:var(--sub);margin:28px 0 0}.crumb a{color:var(--sub)}
+@media (hover:hover){.crumb a:hover{color:var(--leaf)}}
 .art{max-width:760px;margin:0 auto;padding:12px 0 40px}
-.art h1{font-size:clamp(30px,4.4vw,46px);line-height:1.15;letter-spacing:-.02em;margin:14px 0 14px}
+.art h1{font-size:clamp(32px,4.4vw,46px);line-height:1.12;letter-spacing:-.03em;margin:14px 0}
 .art .meta{color:var(--sub);font-size:14px;margin:0 0 26px}
-.art h2{font-size:clamp(23px,2.8vw,30px);margin:46px 0 12px;scroll-margin-top:80px}
+.art h2{font-size:clamp(23px,2.8vw,30px);margin:46px 0 12px;scroll-margin-top:96px}
 .art h3{font-size:19px;margin:28px 0 8px}
-.art p,.art li{color:#cfe6dc;font-size:17px;line-height:1.7}.art li{margin-bottom:6px}
-.art strong,.art b{color:var(--text)}
-.tldr{background:linear-gradient(135deg,#145c4755,#0b262099);border:1px solid #2fd39f55;border-radius:14px;padding:18px 22px;margin:0 0 26px}
+.art p,.art li{color:var(--body);font-size:17px;line-height:1.7}.art li{margin-bottom:6px}
+.art strong,.art b{color:var(--head)}
+.art a:not(.btn){text-decoration:underline;text-decoration-color:var(--edge);text-underline-offset:3px}
+@media (hover:hover){.art a:not(.btn):hover{text-decoration-color:var(--leaf)}}
+.lead{color:var(--sub);font-size:18px;max-width:640px;margin:0 0 28px}
+
+/* short answer, contents */
+.tldr{background:var(--tint);border:1px solid var(--edge);border-radius:var(--r);padding:18px 22px;margin:0 0 26px}
 .tldr p{margin:0}.tldr .k{display:block;font-size:12px;font-weight:700;letter-spacing:.06em;text-transform:uppercase;color:var(--leaf);margin-bottom:6px}
-.toc{background:var(--card);border:1px solid var(--line);border-radius:14px;padding:16px 22px;margin:0 0 10px}
-.toc b{display:block;margin-bottom:6px}.toc ol{margin:0;padding-left:20px}.toc li{font-size:15px;margin:3px 0}.toc a{color:var(--sub)}
+.toc{background:var(--card);border:1px solid var(--line);border-radius:var(--r);padding:16px 22px;margin:0 0 10px;box-shadow:var(--shadow)}
+.toc b{display:block;margin-bottom:6px}.toc ol{margin:0;padding-left:20px}.toc li{font-size:15px;margin:3px 0}
+.art .toc a{color:var(--sub);text-decoration:none}
+@media (hover:hover){.art .toc a:hover{color:var(--leaf)}}
+
+/* code */
+.art pre{background:var(--bg2);border:1px solid var(--line);border-radius:12px;padding:16px;overflow:auto;font:14px/1.5 ui-monospace,SFMono-Regular,Menlo,monospace;color:var(--text);max-width:100%;white-space:pre-wrap;overflow-wrap:anywhere}
+.art code{font-family:ui-monospace,SFMono-Regular,Menlo,monospace;font-size:.92em;overflow-wrap:anywhere}
+.cpw{position:relative}.cpw pre{padding-right:52px}
+.cpb{position:absolute;top:8px;right:8px;display:inline-flex;align-items:center;justify-content:center;width:32px;height:32px;border-radius:8px;border:1px solid var(--line);background:var(--card);color:var(--sub);cursor:pointer}
+.cpb:hover{color:var(--leaf);border-color:var(--leaf)}.cpb.ok{color:var(--leaf)}
+.cpi{display:inline-flex;align-items:center;gap:6px}.cpi .cpb{position:static;width:26px;height:26px;border-radius:6px;flex:none}
+
+/* tables */
 .tbl{overflow-x:auto;margin:18px 0}
 .art table{border-collapse:collapse;width:100%;font-size:15px;min-width:560px}
-.art th,.art td{border:1px solid var(--line);padding:10px 12px;text-align:left;vertical-align:top;color:#cfe6dc}
-.art th{background:#ffffff0d;color:var(--text)}
-.art td.y{color:var(--leaf)}.art td.n{color:#ff9a9a}
-.box{border-radius:16px;padding:22px 24px;margin:30px 0;background:linear-gradient(135deg,#145c4766,#10302780);border:1px solid #2fd39f66}.box-cta{justify-content:flex-start;margin-top:14px}.box-cta .btn{flex:1 1 0;justify-content:center;white-space:nowrap}.box-cta{flex-wrap:nowrap}.box-cta .hm{display:none}@media (max-width:600px){.box-cta{gap:10px}.box-cta .btn{padding:12px 10px;font-size:15px}.box-cta .hs{display:none}.box-cta .hm{display:inline}}
-.box h3{margin:0 0 6px}.box p{margin:0 0 14px}
-.gsearch input{width:100%;max-width:520px;padding:10px 14px;border-radius:999px;border:1px solid rgba(255,255,255,.2);background:rgba(255,255,255,.06);color:inherit;font:inherit;font-size:15px;outline:none}.gsearch input:focus{border-color:var(--leaf)}.gsec h2{margin-top:28px}
-.pair{display:flex;align-items:center;justify-content:center;gap:14px;margin:14px 0 6px}.pair img{flex:1 1 0;min-width:0;max-width:360px}.pair-arrow{flex:none;width:44px;height:44px;border-radius:50%;background:#2fd39f14;border:1px solid #2fd39f33;color:var(--leaf);display:flex;align-items:center;justify-content:center}.pair-arrow svg{width:22px;height:22px}@media (max-width:640px){.pair{flex-direction:column}.pair img{max-width:100%}.pair-arrow svg{transform:rotate(90deg)}}
-.warn{background:#ffb02014;border:1px solid #ffb02055;border-radius:12px;padding:14px 18px;margin:18px 0}.warn p{margin:0}
-.art code{overflow-wrap:anywhere}.art pre{max-width:100%;white-space:pre-wrap;overflow-wrap:anywhere}
-.src{font-size:14px}.src li{font-size:14px;color:var(--sub)}
+.art th,.art td{border:1px solid var(--line);padding:10px 12px;text-align:left;vertical-align:top;color:var(--body)}
+.art th{background:var(--bg2);color:var(--head)}
+.art td.y{color:var(--leaf)}.art td.n{color:var(--bad)}
+.mvt{margin:28px 0 8px}.mvt h3{margin:0 0 4px}.mvt th:last-child{color:var(--leaf)}
+@media (max-width:600px){.mvt tr:first-child{display:none}.mvt table,.mvt tbody,.mvt tr,.mvt td{display:block;width:auto}.mvt tr{border:1px solid var(--line);border-radius:12px;margin:0 0 10px;padding:12px 14px}.mvt td{border:0!important;padding:3px 0!important;white-space:normal!important;min-width:0!important}.mvt table{min-width:0!important;width:100%!important}.mvt td[data-l]:before{content:attr(data-l) ": ";font-weight:600;color:var(--sub)}}
+
+/* steps, notes, warnings */
+.steps{counter-reset:s;list-style:none;padding:0;margin:0 0 20px}
+.steps li{counter-increment:s;position:relative;padding:14px 16px 14px 58px;margin-bottom:10px;background:var(--card);border:1px solid var(--line);border-radius:12px;color:var(--body);box-shadow:var(--shadow)}
+.steps li:before{content:counter(s);position:absolute;left:14px;top:12px;width:30px;height:30px;border-radius:50%;display:grid;place-items:center;background:var(--tint2);color:var(--leaf);font-weight:700;font-size:14px}
+.art .body ol.steps>li{padding-left:58px}
+.note,.warn{background:var(--warn-bg);border:1px solid var(--warn-edge);border-radius:12px;padding:14px 18px;margin:18px 0;color:var(--body)}
+.note p,.warn p{margin:0}
+.tag{display:inline-block;font-size:12px;font-weight:700;letter-spacing:.06em;text-transform:uppercase;color:var(--leaf);margin-bottom:8px}
+
+/* download box: the home page end band, one column */
+.cta{display:flex;gap:12px;justify-content:center;flex-wrap:wrap}
+.box{text-align:center;padding:38px 26px;margin:30px 0;border-radius:var(--r-big);background:var(--panel);border:1px solid var(--edge)}
+.box .bico{width:56px;height:56px;margin:0 auto 10px;border:0;border-radius:0;box-shadow:none}
+.box h3{font-size:clamp(22px,2.6vw,28px);margin:0 0 6px}.box p{max-width:520px;margin:0 auto 18px}
+.box-cta{justify-content:center;flex-wrap:nowrap;margin-top:14px}.box-cta .btn{flex:1 1 0;justify-content:center;white-space:nowrap;max-width:260px}.box-cta .hm{display:none}
+@media (max-width:600px){.box-cta{gap:10px}.box-cta .btn{padding:12px 10px;font-size:15px}.box-cta .hs{display:none}.box-cta .hm{display:inline}}
+
+/* FAQ in one card, as on the home page */
+.art .faq{margin:0;padding:4px 24px}
+.art .faq p{font-size:15px}
+
+/* other open/close lists (changelog, transparency log, a few guides) */
+.art details:not(.faq details){background:var(--card);border:1px solid var(--line);border-radius:var(--r);padding:0 18px;margin-bottom:10px;box-shadow:var(--shadow)}
+.art details:not(.faq details)>summary{cursor:pointer;padding:16px 0;font-weight:600;list-style:none;color:var(--head);user-select:none}
+.art details:not(.faq details)>summary::-webkit-details-marker{display:none}
+.art details:not(.faq details)>summary:after{content:"+";flex:none;margin-left:auto;width:26px;height:26px;border-radius:50%;display:inline-grid;place-items:center;background:var(--tint);color:var(--leaf);font-size:17px;font-weight:500;float:right}
+.art details:not(.faq details)[open]>summary:after{content:"−"}
+@media (hover:hover){.art details:not(.faq details):hover{border-color:var(--edge)}}
+.relv .rintro{color:var(--body);margin:4px 0 12px}
+.relv li .rl{display:inline-block;font-size:12px;font-weight:600;line-height:1;padding:4px 8px;border-radius:999px;margin-right:8px;vertical-align:1px;border:1px solid var(--line);color:var(--sub);white-space:nowrap}
+.relv li .rl.new{color:var(--leaf);border-color:var(--edge);background:var(--tint)}.relv li .rl.imp{color:var(--text)}
+.relv summary{display:flex;align-items:center;gap:12px}.relv summary:after{float:none}
+.relv .ver{font-size:18px}.relv .small{color:var(--sub);font-weight:400}.relv ul{margin:0 0 16px}.relv .vt{color:var(--sub);font-size:14px;margin:-6px 0 18px}
+
+/* hub pages */
+.gsearch input{width:100%;max-width:520px;padding:11px 18px;border-radius:999px;border:1px solid var(--line);background:var(--card);color:var(--text);font:inherit;font-size:15px;outline:none;box-shadow:var(--shadow)}
+.gsearch input:focus{border-color:var(--leaf)}.gsec h2{margin-top:28px}
 .rel{display:grid;grid-template-columns:repeat(auto-fit,minmax(220px,1fr));gap:12px;margin-top:14px}
-.rel a{display:block;background:var(--card);border:1px solid var(--line);border-radius:12px;padding:14px 16px;color:var(--text)}
-@media (hover:hover){.rel a:hover{border-color:#2fd39f88;text-decoration:none}}
-.rel.gcards{grid-template-columns:repeat(auto-fill,minmax(220px,1fr))}.mvt{margin:28px 0 8px}.mvt h3{margin:0 0 4px}.mvt th:last-child{color:var(--leaf)}@media (max-width:600px){.mvt tr:first-child{display:none}.mvt table,.mvt tbody,.mvt tr,.mvt td{display:block;width:auto}.mvt tr{border:1px solid var(--line);border-radius:12px;margin:0 0 10px;padding:12px 14px}.mvt td{border:0!important;padding:3px 0!important;white-space:normal!important;min-width:0!important}.mvt table{min-width:0!important;width:100%!important}.mvt td[data-l]:before{content:attr(data-l) ": ";font-weight:600;color:var(--sub)}}.gcards a{display:flex;flex-direction:column;gap:8px;padding:18px}
-.gcards .gt{font-size:17px;line-height:1.35;display:-webkit-box;-webkit-line-clamp:3;-webkit-box-orient:vertical;overflow:hidden;min-height:4.05em}
+.rel.gcards{grid-template-columns:repeat(auto-fill,minmax(220px,1fr))}
+.art .gcards a{gap:8px;padding:18px}
+.art .rel a{display:flex;flex-direction:column;gap:6px;background:var(--card);border:1px solid var(--line);border-radius:var(--r);padding:16px 18px;color:var(--head);text-decoration:none;box-shadow:var(--shadow);transition:transform .25s,box-shadow .25s,border-color .25s}
+@media (hover:hover){.art .rel a:hover{border-color:var(--edge);transform:translateY(-3px);box-shadow:var(--shadow-hi)}.art .rel a:hover .gt{color:var(--leaf)}}
+.gcards .gt{font-size:17px;font-weight:650;line-height:1.35;display:-webkit-box;-webkit-line-clamp:3;-webkit-box-orient:vertical;overflow:hidden;min-height:4.05em}
 .gcards .gd{color:var(--sub);font-size:14.5px;line-height:1.5;display:-webkit-box;-webkit-line-clamp:3;-webkit-box-orient:vertical;overflow:hidden;min-height:4.5em}
 .gcards .gm{margin-top:auto;padding-top:4px;color:var(--leaf);font-weight:600;font-size:14.5px}
-.gcards .gm .arr{display:inline-block;transition:transform .15s}@media (hover:hover){.gcards a:hover .gm .arr{transform:translateX(3px)}.toc a:hover{color:var(--text)}}
-/* Images: one standard for every guide (style guide §5). Nothing wider than the text column. */
+.gcards .gm .arr{display:inline-block;transition:transform .15s}@media (hover:hover){.gcards a:hover .gm .arr{transform:translateX(3px)}}
+
+/* pictures: nothing wider than the text column */
 .art img{display:block;max-width:100%;height:auto;margin:18px auto 6px;border-radius:12px;border:1px solid var(--line)}
 .art figure{margin:28px 0}.art figure img{margin:0 auto}
 .art figcaption{font-size:14px;line-height:1.5;color:var(--sub);text-align:center;margin-top:10px}
-.fig-app{position:relative}.fig-app img{box-shadow:0 24px 60px #000a}
-.fig-app:before{content:"";position:absolute;inset:12% 12% 20%;background:radial-gradient(closest-side,#2fd39f33,transparent);filter:blur(36px);z-index:-1}
+.fig-app img{box-shadow:var(--img-shadow)}
+.art .mq img{margin:0;border:0;border-radius:0;height:44px;width:auto;max-width:none}.art .mq .bdg.sh img{height:20px}
+.art .mqs{margin:40px 0 0}.art .mq a{text-decoration:none}
 .fig-dlg img{max-width:380px}
-/* Section labels like the homepage: a small numbered tag above each H2 of the article body. */
+.pair{display:flex;align-items:center;justify-content:center;gap:14px;margin:14px 0 6px}.pair img{flex:1 1 0;min-width:0;max-width:360px}
+.pair-arrow{flex:none;width:44px;height:44px;border-radius:50%;background:var(--tint);border:1px solid var(--edge);color:var(--leaf);display:flex;align-items:center;justify-content:center}.pair-arrow svg{width:22px;height:22px}
+@media (max-width:640px){.pair{flex-direction:column}.pair img{max-width:100%}.pair-arrow svg{transform:rotate(90deg)}}
+.src{font-size:14px}.art .src li{font-size:14px;color:var(--sub)}
+
+/* section numbers over each H2, check marks for bullets, as on the home page */
 .art .body{counter-reset:sec}
 .art .body h2{counter-increment:sec}
 .art .body h2:before{content:counter(sec,decimal-leading-zero);display:block;font-size:12px;font-weight:700;letter-spacing:.08em;color:var(--leaf);margin-bottom:6px}
-/* Bullets as check marks, like the homepage feature lists. */
-.art .body ul:not(.src){list-style:none;padding-left:0}
-.art .body ul:not(.src)>li{position:relative;padding-left:28px}
+.art .body ul:not(.src)>li{position:relative;padding-left:28px;list-style:none}
+.art .body ul:not(.src){padding-left:0}
 .art .body ul:not(.src)>li:before{content:"";position:absolute;left:2px;top:.55em;width:15px;height:15px;background:var(--leaf);
  -webkit-mask:url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 24 24' fill='none' stroke='black' stroke-width='2.4' stroke-linecap='round' stroke-linejoin='round'%3E%3Cpath d='M20 6 9 17l-5-5'/%3E%3C/svg%3E") center/contain no-repeat;
  mask:url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 24 24' fill='none' stroke='black' stroke-width='2.4' stroke-linecap='round' stroke-linejoin='round'%3E%3Cpath d='M20 6 9 17l-5-5'/%3E%3C/svg%3E") center/contain no-repeat}
-/* Download box styled as the homepage band. */
-.box{text-align:center;padding:38px 26px;border-radius:22px;background:radial-gradient(600px 240px at 50% 0%,#2fd39f33,transparent),linear-gradient(160deg,#0f3d30,#08201a);border:1px solid #2fd39f40}
-.box .bico{width:56px;height:56px;margin:0 auto 10px;border:0;border-radius:0}
-.box h3{font-size:clamp(22px,2.6vw,28px)}.box p{max-width:520px;margin:0 auto 18px}
-.box-cta{justify-content:center}
-/* Privacy: on a phone each case is a card, so "what it sends" is never off screen */
+
+/* privacy: on a phone each case is a card, so "what it sends" is never off screen */
 @media (max-width:600px){
  .art .sends table{display:block;min-width:0}
  .art .sends tbody,.art .sends tr,.art .sends td{display:block}
  .art .sends tr:first-child{display:none}
  .art .sends tr{border:1px solid var(--line);border-radius:12px;margin:0 0 10px;padding:12px 14px}
  .art .sends td{border:0;padding:3px 0}
- .art .sends td:first-child{color:var(--text);font-weight:700}
+ .art .sends td:first-child{color:var(--head);font-weight:700}
  .art .sends td+td:before{display:block;color:var(--leaf);font-size:12px;font-weight:700;margin-top:6px}
  .art .sends td:nth-child(2):before{content:"What Tidymint does"}
  .art .sends td:nth-child(3):before{content:"What it sends"}
  .art .sends td:nth-child(2):lang(vi):before{content:"Tidymint làm gì"}
  .art .sends td:nth-child(3):lang(vi):before{content:"Gửi đi thông tin gì"}
+ .art p,.art li{font-size:16px}.fig-dlg img{max-width:100%}
 }
-@media (max-width:600px){.art p,.art li{font-size:16px}.fig-dlg img{max-width:100%}}
-
-html{color-scheme:dark}
-.thm{display:inline-flex;border:1px solid #ffffff33;border-radius:8px;padding:2px;gap:2px}
-.thm button{display:inline-flex;align-items:center;justify-content:center;width:28px;height:24px;padding:0;border:0;border-radius:6px;background:none;color:var(--sub);cursor:pointer;transition:background-color .15s cubic-bezier(.4,0,.2,1),color .15s cubic-bezier(.4,0,.2,1)}
-.thm button[aria-pressed=true]{background:#ffffff26;color:var(--text)}
-@media (hover:hover){.thm button:hover{color:var(--text);background-color:#ffffff14}}
-@media (max-width:1100px){.thm button:not([aria-pressed=true]){display:none}}
-nav .links a,.navcta{white-space:nowrap}
-/* Clickable cards lift on hover, as on toolindex.net (29/11/2026, Chú). The box that takes the pointer does not leave it:
-   a strip under the card (::after) moves up with it and fills the gap, so the pointer never slips off the bottom edge
-   (why nothing moved on hover before, see EXTRA_CSS). Title turns green, the icon grows and tilts, the arrow nudges. */
-a.card,.rel a{position:relative;transition:transform .5s cubic-bezier(.4,0,.2,1),box-shadow .5s cubic-bezier(.4,0,.2,1),border-color .2s ease}
-a.card::after,.rel a::after{content:"";position:absolute;left:0;right:0;top:100%;height:10px}
-a.card .ico{transition:transform .5s cubic-bezier(.4,0,.2,1)}
-a.card b,.rel a .gt{transition:color .15s cubic-bezier(.4,0,.2,1)}
-@media (hover:hover){
- a.card:hover,.rel a:hover{transform:translateY(-8px);box-shadow:0 22px 44px -12px #000a;text-decoration:none}
- html[data-theme=light] body a.card:hover,html[data-theme=light] body .rel a:hover{box-shadow:0 25px 50px -12px #16653440}
- a.card:hover b,.rel a:hover .gt{color:var(--leaf)}
- a.card:hover .ico{transform:scale(1.1) rotate(6deg)}
-}
-@media (prefers-reduced-motion:reduce){a.card:hover,.rel a:hover,a.card:hover .ico{transform:none}}
-/* Buttons, as on toolindex.net (29/11/2026, Chú): the main button lifts 2 px with a deeper green shadow and no ring;
-   the outline button turns its text and border green. Same gap strip as the cards, so the edge never flickers. */
-.btn{position:relative;transition:transform .2s cubic-bezier(.4,0,.2,1),box-shadow .2s cubic-bezier(.4,0,.2,1),border-color .2s ease,background-color .2s ease,color .2s ease}
-.btn::after{content:"";position:absolute;left:0;right:0;top:100%;height:4px}
-@media (hover:hover){
- body .btn.primary:hover{transform:translateY(-2px);box-shadow:0 12px 24px -6px #0f8f68aa}
- html[data-theme=light] body .btn.primary:hover{box-shadow:0 20px 25px -5px #1665344d,0 8px 10px -6px #1665344d}
- body .btn.ghost:hover{color:var(--leaf);border-color:#2fd39f80;background-color:#2fd39f0d;box-shadow:none}
- html[data-theme=light] body .btn.ghost:hover{color:var(--leaf);border-color:#1665344d;background-color:#fff;box-shadow:0 1px 2px #00000008}
- body .btn:active{transform:none}
-}
-@media (prefers-reduced-motion:reduce){body .btn.primary:hover{transform:none}}
-/* Chips and small buttons on every page (Plus page tool tabs, Free / Plus switch and Replay, Back to top): hover like the
-   outline button, text and border green, no glow ring; the round Back to top button lifts like the main button. */
-.demo-tab,.demo-sw button,.again,.topbar a{transition:color .2s ease,border-color .2s ease,background-color .2s ease,box-shadow .2s ease}
-@media (hover:hover){
- body .demo-tab:not([aria-selected=true]):hover,body .demo-sw button:not([aria-pressed=true]):hover,body .again:hover,body .topbar a:hover{color:var(--leaf);border-color:#2fd39f80;background-color:#2fd39f0d;box-shadow:none}
- html[data-theme=light] body .demo-tab:not([aria-selected=true]):hover,html[data-theme=light] body .demo-sw button:not([aria-pressed=true]):hover,html[data-theme=light] body .again:hover,html[data-theme=light] body .topbar a:hover{border-color:#1665344d;background-color:#fff}
- body .up.show:hover{transform:translate(-50%,-2px)}
-}
-@media (prefers-reduced-motion:reduce){body .up.show:hover{transform:translate(-50%,0)}}
-@media (min-width:1101px){.topnav nav{position:relative}.topnav nav .links{position:absolute;left:50%;transform:translateX(-50%)}}
-html[data-theme=light]{color-scheme:light;--bg:#ffffff;--bg2:#f6faf8;--card:#ffffff;--line:#e5e5e5;--text:#0a0a0a;--sub:#525252;--mint:#047857;--mint2:#166534;--leaf:#166534;--tint:#1665340d;--tint2:#1665341a;--edge:#16653433;--shadow:0 10px 15px -3px #0000000d,0 4px 6px -4px #0000000d}
-html[data-theme=light] body{background:linear-gradient(#fff,#fff,#f0fdf433) fixed,#fff}
-.mesh{display:none}
-html[data-theme=light] .mesh{display:block;position:fixed;inset:0;z-index:-1;overflow:hidden;pointer-events:none}
-.mesh i{position:absolute;border-radius:50%;filter:blur(max(64px,5vw));transform:translate(-50%,var(--y,0px));transition:transform .1s ease-out;will-change:transform}
-.mesh i:nth-child(1){width:max(700px,54.7vw);height:max(700px,54.7vw);left:-10%;top:0;background:#16653433}
-.mesh i:nth-child(2){width:max(500px,39.1vw);height:max(500px,39.1vw);left:85%;top:5%;background:#0d948826}
-.mesh i:nth-child(3){width:max(550px,43.0vw);height:max(550px,43.0vw);left:95%;top:25%;background:#34d3991a}
-.mesh i:nth-child(4){width:max(400px,31.2vw);height:max(400px,31.2vw);left:70%;top:48%;background:#0d94881a}
-.mesh i:nth-child(5){width:max(450px,35.2vw);height:max(450px,35.2vw);left:90%;top:72%;background:#16653426}
-.mesh i:nth-child(6){width:max(400px,31.2vw);height:max(400px,31.2vw);left:-5%;top:92%;background:#34d3991a}
-@media (prefers-reduced-motion:reduce){.mesh i{transition:none}}
-html[data-theme=light] .thm,html[data-theme=light] .lang,html[data-theme=light] .mbtn,html[data-theme=light] .demo-sw{border-color:var(--line)}
-html[data-theme=light] .thm button[aria-pressed=true],html[data-theme=light] .lang a.on,html[data-theme=light] .demo-sw button[aria-pressed=true]{background:var(--tint2);color:var(--leaf)}
-@media (hover:hover){html[data-theme=light] .thm button:hover,html[data-theme=light] .lang a:hover{background-color:var(--tint)}}
-html[data-theme=light] .topnav{background:#ffffffd9;-webkit-backdrop-filter:blur(12px);backdrop-filter:blur(12px);border-bottom-color:var(--line)}
-html[data-theme=light] .btn.primary,html[data-theme=light] .ck button.yes{background:linear-gradient(90deg,var(--mint2),var(--mint));box-shadow:0 4px 6px -1px #1665344d,0 2px 4px -2px #1665344d}
-html[data-theme=light] .btn.ghost{border-color:var(--line);background:#fff;color:var(--text);box-shadow:0 1px 2px #00000008}
-html[data-theme=light] .topbar a{border-color:var(--line);background:#fff}
-@media (hover:hover){
- html[data-theme=light] .btn.primary:hover{box-shadow:0 0 0 3px #16653426,0 10px 15px -3px #16653440}
- html[data-theme=light] .btn.ghost:hover,html[data-theme=light] .topbar a:hover{border-color:var(--edge);background-color:var(--bg2);box-shadow:0 0 0 3px #1665341a}
- html[data-theme=light] details:hover,html[data-theme=light] .open a.card:hover,html[data-theme=light] .rel a:hover{border-color:var(--edge);box-shadow:0 10px 15px -3px #1665340d,0 4px 6px -4px #1665340d}
- html[data-theme=light] .fcols .soc a:hover{border-color:var(--edge);background-color:var(--tint)}
- html[data-theme=light] .up:hover{border-color:var(--leaf);box-shadow:0 10px 15px -3px #16653440}
-}
-html[data-theme=light] .card,html[data-theme=light] details,html[data-theme=light] .toc,html[data-theme=light] .rel a,html[data-theme=light] .vs .col,html[data-theme=light] .fpv .col,html[data-theme=light] .plan,html[data-theme=light] .strip,html[data-theme=light] .trust div,html[data-theme=light] .steps li{background:#fff;border-color:var(--line);box-shadow:var(--shadow)}
-html[data-theme=light] .trust>div.lstc{box-shadow:var(--shadow)}
-html[data-theme=light] .vs .col.good,html[data-theme=light] .fpv .col.pl,html[data-theme=light] .plan.full,html[data-theme=light] .stat,html[data-theme=light] .tldr,html[data-theme=light] .signup,html[data-theme=light] .box,html[data-theme=light] .band{background:radial-gradient(600px 240px at 50% 0%,#34d3991f,transparent),linear-gradient(135deg,#1665340f,#0d94880d,#0596690f),#fff;border-color:var(--edge);box-shadow:0 10px 15px -3px #1665340d,0 4px 6px -4px #1665340d}
-html[data-theme=light] .hero h1 span,html[data-theme=light] .stat .big{background-image:linear-gradient(90deg,#166534,#059669,#0d9488)}
-.card .ico{color:var(--leaf)}
-html[data-theme=light] .ico,html[data-theme=light] .pair-arrow{background:var(--tint);border-color:#16653426}
-html[data-theme=light] .hero .eyebrow,html[data-theme=light] .relv li .rl.new,html[data-theme=light] .plan .only{background:var(--tint);border-color:var(--edge)}
-html[data-theme=light] .hero .eyebrow i{box-shadow:0 0 8px #34d399}
-html[data-theme=light] .how .n{color:#16653438}
-html[data-theme=light] .vs .bad li:before{color:#dc2626}
-html[data-theme=light] .art td.n{color:#b91c1c}
-html[data-theme=light] .note,html[data-theme=light] .warn{background:#fffbeb;border-color:#fcd34d}
-html[data-theme=light] pre{background:#f6faf8;border-color:var(--line);color:#14532d}
-html[data-theme=light] .art p,html[data-theme=light] .art li,html[data-theme=light] .art th,html[data-theme=light] .art td{color:#404040}
-html[data-theme=light] .art th{background:#fafafa;color:var(--text)}
-html[data-theme=light] .signup input,html[data-theme=light] .endcard input,html[data-theme=light] .gsearch input{background:#fff;border-color:var(--line);color:var(--text)}
-html[data-theme=light] .signup input:focus,html[data-theme=light] .endcard input:focus,html[data-theme=light] .gsearch input:focus{border-color:var(--leaf);outline:none}
-html[data-theme=light] .cpb{background:#fafafa}
-html[data-theme=light] .up,html[data-theme=light] .ck{background:#fffffff2;border-color:var(--line);box-shadow:0 10px 15px -3px #0000001a,0 4px 6px -4px #0000001a;-webkit-backdrop-filter:blur(12px);backdrop-filter:blur(12px)}
-html[data-theme=light] .ck button{border-color:var(--line)}
-html[data-theme=light] .fcols .soc a{border-color:var(--line)}
-html[data-theme=light] footer span a,html[data-theme=light] .trust .lst a{text-decoration-color:#16653440}
-html[data-theme=light] .fx{border-top-color:#0000000d}
-html[data-theme=light] .endcard .sep{background:var(--edge)}
-html[data-theme=light] .shot:before,html[data-theme=light] .fx-i:before,html[data-theme=light] .fig-app:before{background:radial-gradient(closest-side,#34d39947,transparent)}
-html[data-theme=light] .shot img,html[data-theme=light] .fx-i img,html[data-theme=light] .fig-app img{box-shadow:0 24px 50px -12px #0f3d3040}
-html[data-theme=light] .bars img{box-shadow:0 14px 30px -10px #0f3d3033}
-html[data-theme=light] .mq .r2 a.chip{background:#fff;border-color:var(--line)}
-html[data-theme=light] .sums,html[data-theme=light] .plan .freenote,html[data-theme=light] .colhead .b,html[data-theme=light] .singles:before,html[data-theme=light] .demo-tab[aria-selected=true]{background:var(--tint)}
-html[data-theme=light] .sub .r:not(.h){border-top-color:var(--line)}
-html[data-theme=light] .demo-v .again{border-color:var(--line)}
-@media (max-width:820px){html[data-theme=light] .topnav.open nav .links{background:#fff;border-bottom-color:var(--line);box-shadow:0 18px 30px #0000001a}html[data-theme=light] .topnav.open nav .links a{border-bottom-color:var(--line)}}
-@media (max-width:600px){html[data-theme=light] #features .grid .card,html[data-theme=light] #tinh-nang .grid .card{background:none;box-shadow:none}}
 </style>
 </head>
 <body id="top">
-<div class="mesh" aria-hidden="true"><i></i><i></i><i></i><i></i><i></i><i></i></div>
 <div class="topnav"><div class="wrap"><nav>
-  <a class="brand" href="../"><img src="../logo.svg?v=a82b62e0" alt="" width="36" height="36"><span>Tidy<span class="mint">mint</span></span></a>
+  <a class="brand" href="../"><img class="lg-d" src="../logo.svg?v=a82b62e0" alt="" width="36" height="36"><img class="lg-l" src="../logo-light.svg?v=61f277aa" alt="" width="36" height="36"><span>Tidy<span class="mint">mint</span></span></a>
   <div class="navr"><div class="links"><a href="../#features">Features</a><a href="../guides/">Guides</a><a href="../plus/">Plus</a><a href="../#faq">FAQ</a><a href="https://github.com/HaiTrung-Workspace/tidymint">GitHub</a></div><a class="btn primary navcta" href="https://github.com/HaiTrung-Workspace/tidymint/releases/latest/download/Tidymint.zip">Download</a><div class="thm" role="group" aria-label="Theme"><button type="button" data-m="light" aria-label="Light" title="Light"><svg width="15" height="15" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="12" cy="12" r="4"/><path d="M12 2v2M12 20v2M4.9 4.9l1.4 1.4M17.7 17.7l1.4 1.4M2 12h2M20 12h2M4.9 19.1l1.4-1.4M17.7 6.3l1.4-1.4"/></svg></button><button type="button" data-m="dark" aria-label="Dark" title="Dark"><svg width="15" height="15" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M20 14.5A8 8 0 0 1 9.5 4a8 8 0 1 0 10.5 10.5z"/></svg></button><button type="button" data-m="system" aria-label="System" title="System"><svg width="15" height="15" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="3" y="4" width="18" height="12" rx="2"/><path d="M8 20h8M12 16v4"/></svg></button></div><div class="lang" role="group" aria-label="Language"><a href="../vi/xoa-file-trung-mac/" data-l="vi">VI</a><a class="on" href="./" data-l="en">EN</a></div><button class="mbtn" id="mbtn" type="button" aria-label="Menu" aria-expanded="false">☰</button></div>
 </nav></div></div>
 <div class="wrap">
@@ -420,12 +418,12 @@ html[data-theme=light] .demo-v .again{border-color:var(--line)}
 </ul>
 <div class="mvt"><h3>Doing it by hand vs. Tidymint</h3><div class="tbl"><table><tr><th></th><th>By hand</th><th>Tidymint</th></tr><tr><td><b>Speed</b></td><td data-l="By hand">Open hidden folders one by one, type Terminal commands</td><td class="y" data-l="Tidymint">One scan, results grouped by size</td></tr><tr><td><b>The big picture</b></td><td data-l="By hand">You see one folder at a time</td><td class="y" data-l="Tidymint">Space Lens shows the whole drive and the heaviest folders</td></tr><tr><td><b>Understanding your Mac</b></td><td data-l="By hand">Cryptic folder names like Caches and DerivedData</td><td class="y" data-l="Tidymint">Plain-language notes for common folders</td></tr><tr><td><b>No accidental deletes</b></td><td data-l="By hand">A wrong delete is gone for good</td><td class="y" data-l="Tidymint">Safe items pre-selected, the rest left to you, always to the Trash first, with Undo</td></tr><tr><td><b>Cost</b></td><td data-l="By hand">Free, but it takes time</td><td class="y" data-l="Tidymint">Free to clean, open-source core</td></tr></table></div></div><div class="box"><img class="bico" src="../icon.png?v=7b8e8ec1" alt="" width="56" height="56"><h3>Clean your Mac for free</h3><p>Free to clean, with an open-source core. Everything always goes to the Trash first, so you stay in control.</p><div class="cta box-cta"><a class="btn primary" href="https://github.com/HaiTrung-Workspace/tidymint/releases/latest/download/Tidymint.zip">Download <span class="hs">Tidymint</span> <span class="arr">↓</span></a><a class="btn ghost" href="../#install">How to install</a></div></div>
 </div>
-  <h2 id="faq">FAQ</h2><details><summary>Is it safe to delete duplicate files on Mac?</summary><p>Yes, if you keep one copy, match files by content rather than name, and move them to the Trash so you can undo. Check first that no script or project points to the copy you remove.</p></details><details><summary>Does macOS have a duplicate file finder?</summary><p>For photos and videos, yes: Photos › Utilities › Duplicates lets you merge them. For other files, macOS has no built-in duplicate finder.</p></details><details><summary>Can two files with the same name be different?</summary><p>Yes. Name and size are only hints. Comparing the content (a checksum) is the reliable way to know two files are identical.</p></details><details><summary>Which copy should I keep?</summary><p>Usually the one inside an organised folder rather than Downloads or Desktop. If a script or project uses one copy, keep that one.</p></details><details><summary>How does Tidymint protect projects?</summary><p>Before removing duplicates, Tidymint can search the project folders you add in Settings for scripts and notes that mention each file, show you which ones are used, and leave them in place.</p></details><div class="mqs"><div class="mq"><div class="row"><div class="grp"><span class="big">Keep your Mac in <span>mint condition.</span></span><span class="dot" aria-hidden="true"><svg viewBox="0 0 24 24" width="20" height="20" fill="none" stroke="currentColor" stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M11 20A7 7 0 0 1 9.8 6.1C15.5 5 17 4.48 19 2c1 2 2 4.18 2 8 0 5.5-4.78 10-10 10Z"/><path d="M2 21c0-3 1.85-5.36 5.08-6C9.5 14.52 12 13 13 12"/></svg></span><span class="it"><span class="ic" aria-hidden="true"><svg viewBox="0 0 24 24" width="20" height="20" fill="none" stroke="currentColor" stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="3" y="8" width="18" height="4" rx="1"/><path d="M12 8v13"/><path d="M19 12v7a2 2 0 0 1-2 2H7a2 2 0 0 1-2-2v-7"/><path d="M7.5 8a2.5 2.5 0 0 1 0-5A4.8 8 0 0 1 12 8a4.8 8 0 0 1 4.5-5 2.5 2.5 0 0 1 0 5"/></svg></span>Free to clean</span><span class="it"><span class="ic" aria-hidden="true"><svg viewBox="0 0 24 24" width="20" height="20" fill="none" stroke="currentColor" stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><polyline points="16 18 22 12 16 6"/><polyline points="8 6 2 12 8 18"/></svg></span>Open-source core</span><span class="it"><span class="ic" aria-hidden="true"><svg viewBox="0 0 24 24" width="20" height="20" fill="none" stroke="currentColor" stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M20 13c0 5-3.5 7.5-7.66 8.95a1 1 0 0 1-.67-.01C7.5 20.5 4 18 4 13V6a1 1 0 0 1 1-1c2 0 4.5-1.2 6.24-2.72a1.17 1.17 0 0 1 1.52 0C14.51 3.81 17 5 19 5a1 1 0 0 1 1 1z"/><path d="m9 12 2 2 4-4"/></svg></span>Files stay on your Mac</span><span class="it"><span class="ic" aria-hidden="true"><svg viewBox="0 0 24 24" width="20" height="20" fill="none" stroke="currentColor" stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M9 14 4 9l5-5"/><path d="M4 9h10.5a5.5 5.5 0 0 1 5.5 5.5a5.5 5.5 0 0 1-5.5 5.5H11"/></svg></span>Undo a wrong clean</span><span class="dot" aria-hidden="true"><svg viewBox="0 0 24 24" width="20" height="20" fill="none" stroke="currentColor" stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M11 20A7 7 0 0 1 9.8 6.1C15.5 5 17 4.48 19 2c1 2 2 4.18 2 8 0 5.5-4.78 10-10 10Z"/><path d="M2 21c0-3 1.85-5.36 5.08-6C9.5 14.52 12 13 13 12"/></svg></span></div><div class="grp" aria-hidden="true"><span class="big">Keep your Mac in <span>mint condition.</span></span><span class="dot" aria-hidden="true"><svg viewBox="0 0 24 24" width="20" height="20" fill="none" stroke="currentColor" stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M11 20A7 7 0 0 1 9.8 6.1C15.5 5 17 4.48 19 2c1 2 2 4.18 2 8 0 5.5-4.78 10-10 10Z"/><path d="M2 21c0-3 1.85-5.36 5.08-6C9.5 14.52 12 13 13 12"/></svg></span><span class="it"><span class="ic" aria-hidden="true"><svg viewBox="0 0 24 24" width="20" height="20" fill="none" stroke="currentColor" stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="3" y="8" width="18" height="4" rx="1"/><path d="M12 8v13"/><path d="M19 12v7a2 2 0 0 1-2 2H7a2 2 0 0 1-2-2v-7"/><path d="M7.5 8a2.5 2.5 0 0 1 0-5A4.8 8 0 0 1 12 8a4.8 8 0 0 1 4.5-5 2.5 2.5 0 0 1 0 5"/></svg></span>Free to clean</span><span class="it"><span class="ic" aria-hidden="true"><svg viewBox="0 0 24 24" width="20" height="20" fill="none" stroke="currentColor" stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><polyline points="16 18 22 12 16 6"/><polyline points="8 6 2 12 8 18"/></svg></span>Open-source core</span><span class="it"><span class="ic" aria-hidden="true"><svg viewBox="0 0 24 24" width="20" height="20" fill="none" stroke="currentColor" stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M20 13c0 5-3.5 7.5-7.66 8.95a1 1 0 0 1-.67-.01C7.5 20.5 4 18 4 13V6a1 1 0 0 1 1-1c2 0 4.5-1.2 6.24-2.72a1.17 1.17 0 0 1 1.52 0C14.51 3.81 17 5 19 5a1 1 0 0 1 1 1z"/><path d="m9 12 2 2 4-4"/></svg></span>Files stay on your Mac</span><span class="it"><span class="ic" aria-hidden="true"><svg viewBox="0 0 24 24" width="20" height="20" fill="none" stroke="currentColor" stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M9 14 4 9l5-5"/><path d="M4 9h10.5a5.5 5.5 0 0 1 5.5 5.5a5.5 5.5 0 0 1-5.5 5.5H11"/></svg></span>Undo a wrong clean</span><span class="dot" aria-hidden="true"><svg viewBox="0 0 24 24" width="20" height="20" fill="none" stroke="currentColor" stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M11 20A7 7 0 0 1 9.8 6.1C15.5 5 17 4.48 19 2c1 2 2 4.18 2 8 0 5.5-4.78 10-10 10Z"/><path d="M2 21c0-3 1.85-5.36 5.08-6C9.5 14.52 12 13 13 12"/></svg></span></div></div><div class="row r2"><div class="grp"><span class="lbl">Listed in</span><a class="bdg" href="https://macpip.com/apps/tidymint?ref=badge"><img src="../badge-macpip.svg?v=8b851e12" alt="#1 of the day on MacPip, Nov 6, 2026" width="138" height="44" decoding="async"></a><a class="bdg" href="https://alternativeto.net/software/tidymint/about/?utm_source=badge&amp;utm_medium=referral" target="_blank" rel="noopener"><img src="../badge-alternativeto.svg?v=878ecae8" alt="Tidymint | AlternativeTo" width="244" height="83" decoding="async"></a><a class="bdg sh" href="https://github.com/jaywcjlove/awesome-mac" target="_blank" rel="noopener"><img src="../badge-awesome.svg?v=c75d9f37" alt="Mentioned in awesome-mac" width="110" height="20" decoding="async"></a><a class="bdg chip" href="https://tidymint.macupdate.com/" target="_blank" rel="noopener"><span>Listed on</span>MacUpdate</a><a class="bdg sh" href="https://www.opensourcealternatives.to" target="_blank" rel="noopener"><img src="../badge-osa.svg?v=3e83bec0" alt="As seen on Open Source Alternatives" width="270" height="20" decoding="async"></a><a class="bdg" href="https://macnative.io/apps/tidymint?utm_source=macnative-badge&amp;utm_medium=referral" target="_blank" rel="noopener"><img src="https://macnative.io/badge?kind=listed&amp;theme=dark&amp;slug=tidymint&amp;small=1" alt="Listed on MacNative" width="168" height="44" loading="lazy"></a><a class="bdg" href="https://www.saashub.com/tidymint" target="_blank" rel="noopener"><img src="../badge-saashub.png?v=b7c55613" alt="Approved on SaaSHub" width="132" height="44" decoding="async"></a><a class="bdg sh" href="https://openmacapps.com/apps/tidymint/" target="_blank" rel="noopener"><img src="../badge-openmacapps.svg?v=f4c0b634" alt="Listed on OpenMacApps" width="171" height="20" decoding="async"></a><a class="bdg" href="https://justmacapps.com/apps/tidymint" data-justmacapps="ec66c372-c4f8-4d19-a44c-58a1f38c7def" target="_blank" rel="noopener"><img src="../badge-justmacapps.svg?v=19edf922" alt="Listed on JustMacApps" width="189" height="44" decoding="async"></a><a class="bdg" href="https://megalaun.ch/" target="_blank" rel="noopener"><img src="../badge-megalaunch.svg?v=903f0749" alt="Featured on MegaLaunch" width="171" height="44" decoding="async"></a><a class="bdg" href="https://toolindex.net/?ref=badge" target="_blank" rel="nofollow noopener"><img src="../badge-toolindex.svg?v=5601a36b" alt="Listed on Tool Index" width="163" height="44" decoding="async"></a><a class="bdg" href="https://postyourstartup.com/startup/tidymint?ref=badge" target="_blank" rel="noopener"><img src="../badge-postyourstartup.svg?v=0309e17c" alt="Featured on PostYourStartup" width="170" height="44" decoding="async"></a><a class="bdg" href="https://saasearch.io/product/tidymint?utm_source=badge&amp;utm_medium=referral&amp;utm_campaign=verified_badge&amp;ref=saasearch" target="_blank" rel="noopener"><img src="../badge-saasearch.png?v=0fa0fb78" alt="Verified on SaaSearch" width="224" height="44" decoding="async"></a><a class="bdg sh" href="https://github.com/jaywcjlove/awesome-swift-macos-apps" target="_blank" rel="noopener"><img src="../badge-awesome-flat.svg?v=60f346da" alt="Mentioned in awesome-swift-macos-apps" width="110" height="20" decoding="async"></a></div><div class="grp" aria-hidden="true"><span class="lbl">Listed in</span><a class="bdg" tabindex="-1" href="https://macpip.com/apps/tidymint?ref=badge"><img src="../badge-macpip.svg?v=8b851e12" alt="#1 of the day on MacPip, Nov 6, 2026" width="138" height="44" decoding="async"></a><a class="bdg" tabindex="-1" href="https://alternativeto.net/software/tidymint/about/?utm_source=badge&amp;utm_medium=referral" target="_blank" rel="noopener"><img src="../badge-alternativeto.svg?v=878ecae8" alt="Tidymint | AlternativeTo" width="244" height="83" decoding="async"></a><a class="bdg sh" tabindex="-1" href="https://github.com/jaywcjlove/awesome-mac" target="_blank" rel="noopener"><img src="../badge-awesome.svg?v=c75d9f37" alt="Mentioned in awesome-mac" width="110" height="20" decoding="async"></a><a class="bdg chip" tabindex="-1" href="https://tidymint.macupdate.com/" target="_blank" rel="noopener"><span>Listed on</span>MacUpdate</a><a class="bdg sh" tabindex="-1" href="https://www.opensourcealternatives.to" target="_blank" rel="noopener"><img src="../badge-osa.svg?v=3e83bec0" alt="As seen on Open Source Alternatives" width="270" height="20" decoding="async"></a><a class="bdg" tabindex="-1" href="https://macnative.io/apps/tidymint?utm_source=macnative-badge&amp;utm_medium=referral" target="_blank" rel="noopener"><img src="https://macnative.io/badge?kind=listed&amp;theme=dark&amp;slug=tidymint&amp;small=1" alt="Listed on MacNative" width="168" height="44" loading="lazy"></a><a class="bdg" tabindex="-1" href="https://www.saashub.com/tidymint" target="_blank" rel="noopener"><img src="../badge-saashub.png?v=b7c55613" alt="Approved on SaaSHub" width="132" height="44" decoding="async"></a><a class="bdg sh" tabindex="-1" href="https://openmacapps.com/apps/tidymint/" target="_blank" rel="noopener"><img src="../badge-openmacapps.svg?v=f4c0b634" alt="Listed on OpenMacApps" width="171" height="20" decoding="async"></a><a class="bdg" tabindex="-1" href="https://justmacapps.com/apps/tidymint" data-justmacapps="ec66c372-c4f8-4d19-a44c-58a1f38c7def" target="_blank" rel="noopener"><img src="../badge-justmacapps.svg?v=19edf922" alt="Listed on JustMacApps" width="189" height="44" decoding="async"></a><a class="bdg" tabindex="-1" href="https://megalaun.ch/" target="_blank" rel="noopener"><img src="../badge-megalaunch.svg?v=903f0749" alt="Featured on MegaLaunch" width="171" height="44" decoding="async"></a><a class="bdg" tabindex="-1" href="https://toolindex.net/?ref=badge" target="_blank" rel="nofollow noopener"><img src="../badge-toolindex.svg?v=5601a36b" alt="Listed on Tool Index" width="163" height="44" decoding="async"></a><a class="bdg" tabindex="-1" href="https://postyourstartup.com/startup/tidymint?ref=badge" target="_blank" rel="noopener"><img src="../badge-postyourstartup.svg?v=0309e17c" alt="Featured on PostYourStartup" width="170" height="44" decoding="async"></a><a class="bdg" tabindex="-1" href="https://saasearch.io/product/tidymint?utm_source=badge&amp;utm_medium=referral&amp;utm_campaign=verified_badge&amp;ref=saasearch" target="_blank" rel="noopener"><img src="../badge-saasearch.png?v=0fa0fb78" alt="Verified on SaaSearch" width="224" height="44" decoding="async"></a><a class="bdg sh" tabindex="-1" href="https://github.com/jaywcjlove/awesome-swift-macos-apps" target="_blank" rel="noopener"><img src="../badge-awesome-flat.svg?v=60f346da" alt="Mentioned in awesome-swift-macos-apps" width="110" height="20" decoding="async"></a></div><div class="grp" aria-hidden="true"><span class="lbl">Listed in</span><a class="bdg" tabindex="-1" href="https://macpip.com/apps/tidymint?ref=badge"><img src="../badge-macpip.svg?v=8b851e12" alt="#1 of the day on MacPip, Nov 6, 2026" width="138" height="44" decoding="async"></a><a class="bdg" tabindex="-1" href="https://alternativeto.net/software/tidymint/about/?utm_source=badge&amp;utm_medium=referral" target="_blank" rel="noopener"><img src="../badge-alternativeto.svg?v=878ecae8" alt="Tidymint | AlternativeTo" width="244" height="83" decoding="async"></a><a class="bdg sh" tabindex="-1" href="https://github.com/jaywcjlove/awesome-mac" target="_blank" rel="noopener"><img src="../badge-awesome.svg?v=c75d9f37" alt="Mentioned in awesome-mac" width="110" height="20" decoding="async"></a><a class="bdg chip" tabindex="-1" href="https://tidymint.macupdate.com/" target="_blank" rel="noopener"><span>Listed on</span>MacUpdate</a><a class="bdg sh" tabindex="-1" href="https://www.opensourcealternatives.to" target="_blank" rel="noopener"><img src="../badge-osa.svg?v=3e83bec0" alt="As seen on Open Source Alternatives" width="270" height="20" decoding="async"></a><a class="bdg" tabindex="-1" href="https://macnative.io/apps/tidymint?utm_source=macnative-badge&amp;utm_medium=referral" target="_blank" rel="noopener"><img src="https://macnative.io/badge?kind=listed&amp;theme=dark&amp;slug=tidymint&amp;small=1" alt="Listed on MacNative" width="168" height="44" loading="lazy"></a><a class="bdg" tabindex="-1" href="https://www.saashub.com/tidymint" target="_blank" rel="noopener"><img src="../badge-saashub.png?v=b7c55613" alt="Approved on SaaSHub" width="132" height="44" decoding="async"></a><a class="bdg sh" tabindex="-1" href="https://openmacapps.com/apps/tidymint/" target="_blank" rel="noopener"><img src="../badge-openmacapps.svg?v=f4c0b634" alt="Listed on OpenMacApps" width="171" height="20" decoding="async"></a><a class="bdg" tabindex="-1" href="https://justmacapps.com/apps/tidymint" data-justmacapps="ec66c372-c4f8-4d19-a44c-58a1f38c7def" target="_blank" rel="noopener"><img src="../badge-justmacapps.svg?v=19edf922" alt="Listed on JustMacApps" width="189" height="44" decoding="async"></a><a class="bdg" tabindex="-1" href="https://megalaun.ch/" target="_blank" rel="noopener"><img src="../badge-megalaunch.svg?v=903f0749" alt="Featured on MegaLaunch" width="171" height="44" decoding="async"></a><a class="bdg" tabindex="-1" href="https://toolindex.net/?ref=badge" target="_blank" rel="nofollow noopener"><img src="../badge-toolindex.svg?v=5601a36b" alt="Listed on Tool Index" width="163" height="44" decoding="async"></a><a class="bdg" tabindex="-1" href="https://postyourstartup.com/startup/tidymint?ref=badge" target="_blank" rel="noopener"><img src="../badge-postyourstartup.svg?v=0309e17c" alt="Featured on PostYourStartup" width="170" height="44" decoding="async"></a><a class="bdg" tabindex="-1" href="https://saasearch.io/product/tidymint?utm_source=badge&amp;utm_medium=referral&amp;utm_campaign=verified_badge&amp;ref=saasearch" target="_blank" rel="noopener"><img src="../badge-saasearch.png?v=0fa0fb78" alt="Verified on SaaSearch" width="224" height="44" decoding="async"></a><a class="bdg sh" tabindex="-1" href="https://github.com/jaywcjlove/awesome-swift-macos-apps" target="_blank" rel="noopener"><img src="../badge-awesome-flat.svg?v=60f346da" alt="Mentioned in awesome-swift-macos-apps" width="110" height="20" decoding="async"></a></div></div></div></div><h2>Sources</h2><ul class="src"><li><a href="https://support.apple.com/guide/photos/remove-duplicates-pht5a3157c1d/mac" rel="nofollow">Apple: Remove duplicate photos and videos on Mac</a></li></ul>
+  <h2 id="faq">FAQ</h2><div class="faq"><details><summary>Is it safe to delete duplicate files on Mac?<span class="pm" aria-hidden="true">+</span></summary><p>Yes, if you keep one copy, match files by content rather than name, and move them to the Trash so you can undo. Check first that no script or project points to the copy you remove.</p></details><details><summary>Does macOS have a duplicate file finder?<span class="pm" aria-hidden="true">+</span></summary><p>For photos and videos, yes: Photos › Utilities › Duplicates lets you merge them. For other files, macOS has no built-in duplicate finder.</p></details><details><summary>Can two files with the same name be different?<span class="pm" aria-hidden="true">+</span></summary><p>Yes. Name and size are only hints. Comparing the content (a checksum) is the reliable way to know two files are identical.</p></details><details><summary>Which copy should I keep?<span class="pm" aria-hidden="true">+</span></summary><p>Usually the one inside an organised folder rather than Downloads or Desktop. If a script or project uses one copy, keep that one.</p></details><details><summary>How does Tidymint protect projects?<span class="pm" aria-hidden="true">+</span></summary><p>Before removing duplicates, Tidymint can search the project folders you add in Settings for scripts and notes that mention each file, show you which ones are used, and leave them in place.</p></details></div><div class="mqs"><div class="mq"><div class="row"><div class="grp"><span class="big">Keep your Mac in <span>mint condition.</span></span><span class="dot" aria-hidden="true"><svg viewBox="0 0 24 24" width="20" height="20" fill="none" stroke="currentColor" stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M11 20A7 7 0 0 1 9.8 6.1C15.5 5 17 4.48 19 2c1 2 2 4.18 2 8 0 5.5-4.78 10-10 10Z"/><path d="M2 21c0-3 1.85-5.36 5.08-6C9.5 14.52 12 13 13 12"/></svg></span><span class="it"><span class="ic" aria-hidden="true"><svg viewBox="0 0 24 24" width="20" height="20" fill="none" stroke="currentColor" stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="3" y="8" width="18" height="4" rx="1"/><path d="M12 8v13"/><path d="M19 12v7a2 2 0 0 1-2 2H7a2 2 0 0 1-2-2v-7"/><path d="M7.5 8a2.5 2.5 0 0 1 0-5A4.8 8 0 0 1 12 8a4.8 8 0 0 1 4.5-5 2.5 2.5 0 0 1 0 5"/></svg></span>Free to clean</span><span class="it"><span class="ic" aria-hidden="true"><svg viewBox="0 0 24 24" width="20" height="20" fill="none" stroke="currentColor" stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><polyline points="16 18 22 12 16 6"/><polyline points="8 6 2 12 8 18"/></svg></span>Open-source core</span><span class="it"><span class="ic" aria-hidden="true"><svg viewBox="0 0 24 24" width="20" height="20" fill="none" stroke="currentColor" stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M20 13c0 5-3.5 7.5-7.66 8.95a1 1 0 0 1-.67-.01C7.5 20.5 4 18 4 13V6a1 1 0 0 1 1-1c2 0 4.5-1.2 6.24-2.72a1.17 1.17 0 0 1 1.52 0C14.51 3.81 17 5 19 5a1 1 0 0 1 1 1z"/><path d="m9 12 2 2 4-4"/></svg></span>Files stay on your Mac</span><span class="it"><span class="ic" aria-hidden="true"><svg viewBox="0 0 24 24" width="20" height="20" fill="none" stroke="currentColor" stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M9 14 4 9l5-5"/><path d="M4 9h10.5a5.5 5.5 0 0 1 5.5 5.5a5.5 5.5 0 0 1-5.5 5.5H11"/></svg></span>Undo a wrong clean</span><span class="dot" aria-hidden="true"><svg viewBox="0 0 24 24" width="20" height="20" fill="none" stroke="currentColor" stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M11 20A7 7 0 0 1 9.8 6.1C15.5 5 17 4.48 19 2c1 2 2 4.18 2 8 0 5.5-4.78 10-10 10Z"/><path d="M2 21c0-3 1.85-5.36 5.08-6C9.5 14.52 12 13 13 12"/></svg></span></div><div class="grp" aria-hidden="true"><span class="big">Keep your Mac in <span>mint condition.</span></span><span class="dot" aria-hidden="true"><svg viewBox="0 0 24 24" width="20" height="20" fill="none" stroke="currentColor" stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M11 20A7 7 0 0 1 9.8 6.1C15.5 5 17 4.48 19 2c1 2 2 4.18 2 8 0 5.5-4.78 10-10 10Z"/><path d="M2 21c0-3 1.85-5.36 5.08-6C9.5 14.52 12 13 13 12"/></svg></span><span class="it"><span class="ic" aria-hidden="true"><svg viewBox="0 0 24 24" width="20" height="20" fill="none" stroke="currentColor" stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="3" y="8" width="18" height="4" rx="1"/><path d="M12 8v13"/><path d="M19 12v7a2 2 0 0 1-2 2H7a2 2 0 0 1-2-2v-7"/><path d="M7.5 8a2.5 2.5 0 0 1 0-5A4.8 8 0 0 1 12 8a4.8 8 0 0 1 4.5-5 2.5 2.5 0 0 1 0 5"/></svg></span>Free to clean</span><span class="it"><span class="ic" aria-hidden="true"><svg viewBox="0 0 24 24" width="20" height="20" fill="none" stroke="currentColor" stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><polyline points="16 18 22 12 16 6"/><polyline points="8 6 2 12 8 18"/></svg></span>Open-source core</span><span class="it"><span class="ic" aria-hidden="true"><svg viewBox="0 0 24 24" width="20" height="20" fill="none" stroke="currentColor" stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M20 13c0 5-3.5 7.5-7.66 8.95a1 1 0 0 1-.67-.01C7.5 20.5 4 18 4 13V6a1 1 0 0 1 1-1c2 0 4.5-1.2 6.24-2.72a1.17 1.17 0 0 1 1.52 0C14.51 3.81 17 5 19 5a1 1 0 0 1 1 1z"/><path d="m9 12 2 2 4-4"/></svg></span>Files stay on your Mac</span><span class="it"><span class="ic" aria-hidden="true"><svg viewBox="0 0 24 24" width="20" height="20" fill="none" stroke="currentColor" stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M9 14 4 9l5-5"/><path d="M4 9h10.5a5.5 5.5 0 0 1 5.5 5.5a5.5 5.5 0 0 1-5.5 5.5H11"/></svg></span>Undo a wrong clean</span><span class="dot" aria-hidden="true"><svg viewBox="0 0 24 24" width="20" height="20" fill="none" stroke="currentColor" stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M11 20A7 7 0 0 1 9.8 6.1C15.5 5 17 4.48 19 2c1 2 2 4.18 2 8 0 5.5-4.78 10-10 10Z"/><path d="M2 21c0-3 1.85-5.36 5.08-6C9.5 14.52 12 13 13 12"/></svg></span></div></div><div class="row r2"><div class="grp"><span class="lbl">Listed in</span><a class="bdg" href="https://macpip.com/apps/tidymint?ref=badge"><picture><source data-light media="(prefers-color-scheme: light)" srcset="../badge-macpip-light.svg?v=f0199ce1"><img src="../badge-macpip.svg?v=8b851e12" alt="#1 of the day on MacPip, Nov 6, 2026" width="138" height="44" decoding="async"></picture></a><a class="bdg" href="https://alternativeto.net/software/tidymint/about/?utm_source=badge&amp;utm_medium=referral" target="_blank" rel="noopener"><picture><source data-light media="(prefers-color-scheme: light)" srcset="../badge-alternativeto-light.svg?v=62e8b645"><img src="../badge-alternativeto.svg?v=878ecae8" alt="Tidymint | AlternativeTo" width="244" height="83" decoding="async"></picture></a><a class="bdg sh" href="https://github.com/jaywcjlove/awesome-mac" target="_blank" rel="noopener"><img src="../badge-awesome.svg?v=c75d9f37" alt="Mentioned in awesome-mac" width="110" height="20" decoding="async"></a><a class="bdg chip" href="https://tidymint.macupdate.com/" target="_blank" rel="noopener"><span>Listed on</span>MacUpdate</a><a class="bdg sh" href="https://www.opensourcealternatives.to" target="_blank" rel="noopener"><img src="../badge-osa.svg?v=3e83bec0" alt="As seen on Open Source Alternatives" width="270" height="20" decoding="async"></a><a class="bdg" href="https://macnative.io/apps/tidymint?utm_source=macnative-badge&amp;utm_medium=referral" target="_blank" rel="noopener"><picture><source data-light media="(prefers-color-scheme: light)" srcset="https://macnative.io/badge?kind=listed&amp;theme=light&amp;slug=tidymint&amp;small=1"><img src="https://macnative.io/badge?kind=listed&amp;theme=dark&amp;slug=tidymint&amp;small=1" alt="Listed on MacNative" width="168" height="44" loading="lazy"></picture></a><a class="bdg" href="https://www.saashub.com/tidymint" target="_blank" rel="noopener"><picture><source data-light media="(prefers-color-scheme: light)" srcset="../badge-saashub.png?v=b7c55613"><img src="../badge-saashub-dark.png?v=e0570775" alt="Approved on SaaSHub" width="132" height="44" decoding="async"></picture></a><a class="bdg sh" href="https://openmacapps.com/apps/tidymint/" target="_blank" rel="noopener"><img src="../badge-openmacapps.svg?v=f4c0b634" alt="Listed on OpenMacApps" width="171" height="20" decoding="async"></a><a class="bdg" href="https://justmacapps.com/apps/tidymint" data-justmacapps="ec66c372-c4f8-4d19-a44c-58a1f38c7def" target="_blank" rel="noopener"><picture><source data-light media="(prefers-color-scheme: light)" srcset="../badge-justmacapps-light.svg?v=3cb6674f"><img src="../badge-justmacapps.svg?v=19edf922" alt="Listed on JustMacApps" width="189" height="44" decoding="async"></picture></a><a class="bdg" href="https://megalaun.ch/" target="_blank" rel="noopener"><picture><source data-light media="(prefers-color-scheme: light)" srcset="../badge-megalaunch-light.svg?v=7c311057"><img src="../badge-megalaunch.svg?v=903f0749" alt="Featured on MegaLaunch" width="171" height="44" decoding="async"></picture></a><a class="bdg" href="https://toolindex.net/?ref=badge" target="_blank" rel="nofollow noopener"><img src="../badge-toolindex.svg?v=5601a36b" alt="Listed on Tool Index" width="163" height="44" decoding="async"></a><a class="bdg" href="https://postyourstartup.com/startup/tidymint?ref=badge" target="_blank" rel="noopener"><img src="../badge-postyourstartup.svg?v=0309e17c" alt="Featured on PostYourStartup" width="170" height="44" decoding="async"></a><a class="bdg" href="https://saasearch.io/product/tidymint?utm_source=badge&amp;utm_medium=referral&amp;utm_campaign=verified_badge&amp;ref=saasearch" target="_blank" rel="noopener"><img src="../badge-saasearch.png?v=0fa0fb78" alt="Verified on SaaSearch" width="224" height="44" decoding="async"></a><a class="bdg sh" href="https://github.com/jaywcjlove/awesome-swift-macos-apps" target="_blank" rel="noopener"><img src="../badge-awesome-flat.svg?v=60f346da" alt="Mentioned in awesome-swift-macos-apps" width="110" height="20" decoding="async"></a></div><div class="grp" aria-hidden="true"><span class="lbl">Listed in</span><a class="bdg" tabindex="-1" href="https://macpip.com/apps/tidymint?ref=badge"><picture><source data-light media="(prefers-color-scheme: light)" srcset="../badge-macpip-light.svg?v=f0199ce1"><img src="../badge-macpip.svg?v=8b851e12" alt="#1 of the day on MacPip, Nov 6, 2026" width="138" height="44" decoding="async"></picture></a><a class="bdg" tabindex="-1" href="https://alternativeto.net/software/tidymint/about/?utm_source=badge&amp;utm_medium=referral" target="_blank" rel="noopener"><picture><source data-light media="(prefers-color-scheme: light)" srcset="../badge-alternativeto-light.svg?v=62e8b645"><img src="../badge-alternativeto.svg?v=878ecae8" alt="Tidymint | AlternativeTo" width="244" height="83" decoding="async"></picture></a><a class="bdg sh" tabindex="-1" href="https://github.com/jaywcjlove/awesome-mac" target="_blank" rel="noopener"><img src="../badge-awesome.svg?v=c75d9f37" alt="Mentioned in awesome-mac" width="110" height="20" decoding="async"></a><a class="bdg chip" tabindex="-1" href="https://tidymint.macupdate.com/" target="_blank" rel="noopener"><span>Listed on</span>MacUpdate</a><a class="bdg sh" tabindex="-1" href="https://www.opensourcealternatives.to" target="_blank" rel="noopener"><img src="../badge-osa.svg?v=3e83bec0" alt="As seen on Open Source Alternatives" width="270" height="20" decoding="async"></a><a class="bdg" tabindex="-1" href="https://macnative.io/apps/tidymint?utm_source=macnative-badge&amp;utm_medium=referral" target="_blank" rel="noopener"><picture><source data-light media="(prefers-color-scheme: light)" srcset="https://macnative.io/badge?kind=listed&amp;theme=light&amp;slug=tidymint&amp;small=1"><img src="https://macnative.io/badge?kind=listed&amp;theme=dark&amp;slug=tidymint&amp;small=1" alt="Listed on MacNative" width="168" height="44" loading="lazy"></picture></a><a class="bdg" tabindex="-1" href="https://www.saashub.com/tidymint" target="_blank" rel="noopener"><picture><source data-light media="(prefers-color-scheme: light)" srcset="../badge-saashub.png?v=b7c55613"><img src="../badge-saashub-dark.png?v=e0570775" alt="Approved on SaaSHub" width="132" height="44" decoding="async"></picture></a><a class="bdg sh" tabindex="-1" href="https://openmacapps.com/apps/tidymint/" target="_blank" rel="noopener"><img src="../badge-openmacapps.svg?v=f4c0b634" alt="Listed on OpenMacApps" width="171" height="20" decoding="async"></a><a class="bdg" tabindex="-1" href="https://justmacapps.com/apps/tidymint" data-justmacapps="ec66c372-c4f8-4d19-a44c-58a1f38c7def" target="_blank" rel="noopener"><picture><source data-light media="(prefers-color-scheme: light)" srcset="../badge-justmacapps-light.svg?v=3cb6674f"><img src="../badge-justmacapps.svg?v=19edf922" alt="Listed on JustMacApps" width="189" height="44" decoding="async"></picture></a><a class="bdg" tabindex="-1" href="https://megalaun.ch/" target="_blank" rel="noopener"><picture><source data-light media="(prefers-color-scheme: light)" srcset="../badge-megalaunch-light.svg?v=7c311057"><img src="../badge-megalaunch.svg?v=903f0749" alt="Featured on MegaLaunch" width="171" height="44" decoding="async"></picture></a><a class="bdg" tabindex="-1" href="https://toolindex.net/?ref=badge" target="_blank" rel="nofollow noopener"><img src="../badge-toolindex.svg?v=5601a36b" alt="Listed on Tool Index" width="163" height="44" decoding="async"></a><a class="bdg" tabindex="-1" href="https://postyourstartup.com/startup/tidymint?ref=badge" target="_blank" rel="noopener"><img src="../badge-postyourstartup.svg?v=0309e17c" alt="Featured on PostYourStartup" width="170" height="44" decoding="async"></a><a class="bdg" tabindex="-1" href="https://saasearch.io/product/tidymint?utm_source=badge&amp;utm_medium=referral&amp;utm_campaign=verified_badge&amp;ref=saasearch" target="_blank" rel="noopener"><img src="../badge-saasearch.png?v=0fa0fb78" alt="Verified on SaaSearch" width="224" height="44" decoding="async"></a><a class="bdg sh" tabindex="-1" href="https://github.com/jaywcjlove/awesome-swift-macos-apps" target="_blank" rel="noopener"><img src="../badge-awesome-flat.svg?v=60f346da" alt="Mentioned in awesome-swift-macos-apps" width="110" height="20" decoding="async"></a></div><div class="grp" aria-hidden="true"><span class="lbl">Listed in</span><a class="bdg" tabindex="-1" href="https://macpip.com/apps/tidymint?ref=badge"><picture><source data-light media="(prefers-color-scheme: light)" srcset="../badge-macpip-light.svg?v=f0199ce1"><img src="../badge-macpip.svg?v=8b851e12" alt="#1 of the day on MacPip, Nov 6, 2026" width="138" height="44" decoding="async"></picture></a><a class="bdg" tabindex="-1" href="https://alternativeto.net/software/tidymint/about/?utm_source=badge&amp;utm_medium=referral" target="_blank" rel="noopener"><picture><source data-light media="(prefers-color-scheme: light)" srcset="../badge-alternativeto-light.svg?v=62e8b645"><img src="../badge-alternativeto.svg?v=878ecae8" alt="Tidymint | AlternativeTo" width="244" height="83" decoding="async"></picture></a><a class="bdg sh" tabindex="-1" href="https://github.com/jaywcjlove/awesome-mac" target="_blank" rel="noopener"><img src="../badge-awesome.svg?v=c75d9f37" alt="Mentioned in awesome-mac" width="110" height="20" decoding="async"></a><a class="bdg chip" tabindex="-1" href="https://tidymint.macupdate.com/" target="_blank" rel="noopener"><span>Listed on</span>MacUpdate</a><a class="bdg sh" tabindex="-1" href="https://www.opensourcealternatives.to" target="_blank" rel="noopener"><img src="../badge-osa.svg?v=3e83bec0" alt="As seen on Open Source Alternatives" width="270" height="20" decoding="async"></a><a class="bdg" tabindex="-1" href="https://macnative.io/apps/tidymint?utm_source=macnative-badge&amp;utm_medium=referral" target="_blank" rel="noopener"><picture><source data-light media="(prefers-color-scheme: light)" srcset="https://macnative.io/badge?kind=listed&amp;theme=light&amp;slug=tidymint&amp;small=1"><img src="https://macnative.io/badge?kind=listed&amp;theme=dark&amp;slug=tidymint&amp;small=1" alt="Listed on MacNative" width="168" height="44" loading="lazy"></picture></a><a class="bdg" tabindex="-1" href="https://www.saashub.com/tidymint" target="_blank" rel="noopener"><picture><source data-light media="(prefers-color-scheme: light)" srcset="../badge-saashub.png?v=b7c55613"><img src="../badge-saashub-dark.png?v=e0570775" alt="Approved on SaaSHub" width="132" height="44" decoding="async"></picture></a><a class="bdg sh" tabindex="-1" href="https://openmacapps.com/apps/tidymint/" target="_blank" rel="noopener"><img src="../badge-openmacapps.svg?v=f4c0b634" alt="Listed on OpenMacApps" width="171" height="20" decoding="async"></a><a class="bdg" tabindex="-1" href="https://justmacapps.com/apps/tidymint" data-justmacapps="ec66c372-c4f8-4d19-a44c-58a1f38c7def" target="_blank" rel="noopener"><picture><source data-light media="(prefers-color-scheme: light)" srcset="../badge-justmacapps-light.svg?v=3cb6674f"><img src="../badge-justmacapps.svg?v=19edf922" alt="Listed on JustMacApps" width="189" height="44" decoding="async"></picture></a><a class="bdg" tabindex="-1" href="https://megalaun.ch/" target="_blank" rel="noopener"><picture><source data-light media="(prefers-color-scheme: light)" srcset="../badge-megalaunch-light.svg?v=7c311057"><img src="../badge-megalaunch.svg?v=903f0749" alt="Featured on MegaLaunch" width="171" height="44" decoding="async"></picture></a><a class="bdg" tabindex="-1" href="https://toolindex.net/?ref=badge" target="_blank" rel="nofollow noopener"><img src="../badge-toolindex.svg?v=5601a36b" alt="Listed on Tool Index" width="163" height="44" decoding="async"></a><a class="bdg" tabindex="-1" href="https://postyourstartup.com/startup/tidymint?ref=badge" target="_blank" rel="noopener"><img src="../badge-postyourstartup.svg?v=0309e17c" alt="Featured on PostYourStartup" width="170" height="44" decoding="async"></a><a class="bdg" tabindex="-1" href="https://saasearch.io/product/tidymint?utm_source=badge&amp;utm_medium=referral&amp;utm_campaign=verified_badge&amp;ref=saasearch" target="_blank" rel="noopener"><img src="../badge-saasearch.png?v=0fa0fb78" alt="Verified on SaaSearch" width="224" height="44" decoding="async"></a><a class="bdg sh" tabindex="-1" href="https://github.com/jaywcjlove/awesome-swift-macos-apps" target="_blank" rel="noopener"><img src="../badge-awesome-flat.svg?v=60f346da" alt="Mentioned in awesome-swift-macos-apps" width="110" height="20" decoding="async"></a></div></div></div></div><h2>Sources</h2><ul class="src"><li><a href="https://support.apple.com/guide/photos/remove-duplicates-pht5a3157c1d/mac" rel="nofollow">Apple: Remove duplicate photos and videos on Mac</a></li></ul>
   <h2>Read next</h2><div class="rel"><a href="../clean-developer-files-mac/">Xcode, Docker, node_modules: cleaning developer files <span class="arr r">→</span></a><a href="../free-up-space-mac/">How to free up space on Mac <span class="arr r">→</span></a><a href="../">Tidymint home <span class="arr r">→</span></a></div>
 </article>
 <div class="topbar"><a href="#top" id="toTop">↑ Back to top</a></div>
 <div class="fcols">
-  <div><a class="brand" href="../"><img src="../logo.svg?v=a82b62e0" alt="" width="36" height="36"><span>Tidy<span class="mint">mint</span></span></a><p>Keeps your Mac tidy: disk space, menu bar, windows, drag and drop, copy and paste. The only official site is tidymint.app; downloads come only from GitHub.</p><div class="soc" aria-label="Follow Tidymint"><a href="https://github.com/HaiTrung-Workspace/tidymint" target="_blank" rel="me noopener" aria-label="GitHub" title="GitHub"><svg viewBox="0 0 24 24" width="17" height="17" fill="currentColor" aria-hidden="true"><path d="M12 .297c-6.63 0-12 5.373-12 12 0 5.303 3.438 9.8 8.205 11.385.6.113.82-.258.82-.577 0-.285-.01-1.04-.015-2.04-3.338.724-4.042-1.61-4.042-1.61C4.422 18.07 3.633 17.7 3.633 17.7c-1.087-.744.084-.729.084-.729 1.205.084 1.838 1.236 1.838 1.236 1.07 1.835 2.809 1.305 3.495.998.108-.776.417-1.305.76-1.605-2.665-.3-5.466-1.332-5.466-5.93 0-1.31.465-2.38 1.235-3.22-.135-.303-.54-1.523.105-3.176 0 0 1.005-.322 3.3 1.23.96-.267 1.98-.399 3-.405 1.02.006 2.04.138 3 .405 2.28-1.552 3.285-1.23 3.285-1.23.645 1.653.24 2.873.12 3.176.765.84 1.23 1.91 1.23 3.22 0 4.61-2.805 5.625-5.475 5.92.42.36.81 1.096.81 2.22 0 1.606-.015 2.896-.015 3.286 0 .315.21.69.825.57C20.565 22.092 24 17.592 24 12.297c0-6.627-5.373-12-12-12"/></svg></a><a href="https://www.facebook.com/tidymintapp" target="_blank" rel="me noopener" aria-label="Facebook" title="Facebook"><svg viewBox="0 0 24 24" width="17" height="17" fill="currentColor" aria-hidden="true"><path d="M9.101 23.691v-7.98H6.627v-3.667h2.474v-1.58c0-4.085 1.848-5.978 5.858-5.978.401 0 .955.042 1.468.103a8.68 8.68 0 0 1 1.141.195v3.325a8.623 8.623 0 0 0-.653-.036 26.805 26.805 0 0 0-.733-.009c-.707 0-1.259.096-1.675.309a1.686 1.686 0 0 0-.679.622c-.258.42-.374.995-.374 1.752v1.297h3.919l-.386 2.103-.287 1.564h-3.246v8.245C19.396 23.238 24 18.179 24 12.044c0-6.627-5.373-12-12-12s-12 5.373-12 12c0 5.628 3.874 10.35 9.101 11.647Z"/></svg></a><a href="https://x.com/tidymintapp" target="_blank" rel="me noopener" aria-label="X" title="X"><svg viewBox="0 0 24 24" width="17" height="17" fill="currentColor" aria-hidden="true"><path d="M14.234 10.162 22.977 0h-2.072l-7.591 8.824L7.251 0H.258l9.168 13.343L.258 24H2.33l8.016-9.318L16.749 24h6.993zm-2.837 3.299-.929-1.329L3.076 1.56h3.182l5.965 8.532.929 1.329 7.754 11.09h-3.182z"/></svg></a><a href="https://www.instagram.com/tidymint.app/" target="_blank" rel="me noopener" aria-label="Instagram" title="Instagram"><svg viewBox="0 0 24 24" width="17" height="17" fill="currentColor" aria-hidden="true"><path d="M7.0301.084c-1.2768.0602-2.1487.264-2.911.5634-.7888.3075-1.4575.72-2.1228 1.3877-.6652.6677-1.075 1.3368-1.3802 2.127-.2954.7638-.4956 1.6365-.552 2.914-.0564 1.2775-.0689 1.6882-.0626 4.947.0062 3.2586.0206 3.6671.0825 4.9473.061 1.2765.264 2.1482.5635 2.9107.308.7889.72 1.4573 1.388 2.1228.6679.6655 1.3365 1.0743 2.1285 1.38.7632.295 1.6361.4961 2.9134.552 1.2773.056 1.6884.069 4.9462.0627 3.2578-.0062 3.668-.0207 4.9478-.0814 1.28-.0607 2.147-.2652 2.9098-.5633.7889-.3086 1.4578-.72 2.1228-1.3881.665-.6682 1.0745-1.3378 1.3795-2.1284.2957-.7632.4966-1.636.552-2.9124.056-1.2809.0692-1.6898.063-4.948-.0063-3.2583-.021-3.6668-.0817-4.9465-.0607-1.2797-.264-2.1487-.5633-2.9117-.3084-.7889-.72-1.4568-1.3876-2.1228C21.2982 1.33 20.628.9208 19.8378.6165 19.074.321 18.2017.1197 16.9244.0645 15.6471.0093 15.236-.005 11.977.0014 8.718.0076 8.31.0215 7.0301.0839m.1402 21.6932c-1.17-.0509-1.8053-.2453-2.2287-.408-.5606-.216-.96-.4771-1.3819-.895-.422-.4178-.6811-.8186-.9-1.378-.1644-.4234-.3624-1.058-.4171-2.228-.0595-1.2645-.072-1.6442-.079-4.848-.007-3.2037.0053-3.583.0607-4.848.05-1.169.2456-1.805.408-2.2282.216-.5613.4762-.96.895-1.3816.4188-.4217.8184-.6814 1.3783-.9003.423-.1651 1.0575-.3614 2.227-.4171 1.2655-.06 1.6447-.072 4.848-.079 3.2033-.007 3.5835.005 4.8495.0608 1.169.0508 1.8053.2445 2.228.408.5608.216.96.4754 1.3816.895.4217.4194.6816.8176.9005 1.3787.1653.4217.3617 1.056.4169 2.2263.0602 1.2655.0739 1.645.0796 4.848.0058 3.203-.0055 3.5834-.061 4.848-.051 1.17-.245 1.8055-.408 2.2294-.216.5604-.4763.96-.8954 1.3814-.419.4215-.8181.6811-1.3783.9-.4224.1649-1.0577.3617-2.2262.4174-1.2656.0595-1.6448.072-4.8493.079-3.2045.007-3.5825-.006-4.848-.0608M16.953 5.5864A1.44 1.44 0 1 0 18.39 4.144a1.44 1.44 0 0 0-1.437 1.4424M5.8385 12.012c.0067 3.4032 2.7706 6.1557 6.173 6.1493 3.4026-.0065 6.157-2.7701 6.1506-6.1733-.0065-3.4032-2.771-6.1565-6.174-6.1498-3.403.0067-6.156 2.771-6.1496 6.1738M8 12.0077a4 4 0 1 1 4.008 3.9921A3.9996 3.9996 0 0 1 8 12.0077"/></svg></a><a href="https://www.linkedin.com/company/tidymint/" target="_blank" rel="me noopener" aria-label="LinkedIn" title="LinkedIn"><svg viewBox="0 0 24 24" width="17" height="17" fill="currentColor" aria-hidden="true"><path d="M16 8a6 6 0 0 1 6 6v7h-4v-7a2 2 0 0 0-2-2 2 2 0 0 0-2 2v7h-4v-7a6 6 0 0 1 6-6z"/><rect width="4" height="12" x="2" y="9"/><circle cx="4" cy="4" r="2"/></svg></a></div></div>
+  <div><a class="brand" href="../"><img class="lg-d" src="../logo.svg?v=a82b62e0" alt="" width="36" height="36"><img class="lg-l" src="../logo-light.svg?v=61f277aa" alt="" width="36" height="36"><span>Tidy<span class="mint">mint</span></span></a><p>Keeps your Mac tidy: disk space, menu bar, windows, drag and drop, copy and paste. The only official site is tidymint.app; downloads come only from GitHub.</p><div class="soc" aria-label="Follow Tidymint"><a href="https://github.com/HaiTrung-Workspace/tidymint" target="_blank" rel="me noopener" aria-label="GitHub" title="GitHub"><svg viewBox="0 0 24 24" width="17" height="17" fill="currentColor" aria-hidden="true"><path d="M12 .297c-6.63 0-12 5.373-12 12 0 5.303 3.438 9.8 8.205 11.385.6.113.82-.258.82-.577 0-.285-.01-1.04-.015-2.04-3.338.724-4.042-1.61-4.042-1.61C4.422 18.07 3.633 17.7 3.633 17.7c-1.087-.744.084-.729.084-.729 1.205.084 1.838 1.236 1.838 1.236 1.07 1.835 2.809 1.305 3.495.998.108-.776.417-1.305.76-1.605-2.665-.3-5.466-1.332-5.466-5.93 0-1.31.465-2.38 1.235-3.22-.135-.303-.54-1.523.105-3.176 0 0 1.005-.322 3.3 1.23.96-.267 1.98-.399 3-.405 1.02.006 2.04.138 3 .405 2.28-1.552 3.285-1.23 3.285-1.23.645 1.653.24 2.873.12 3.176.765.84 1.23 1.91 1.23 3.22 0 4.61-2.805 5.625-5.475 5.92.42.36.81 1.096.81 2.22 0 1.606-.015 2.896-.015 3.286 0 .315.21.69.825.57C20.565 22.092 24 17.592 24 12.297c0-6.627-5.373-12-12-12"/></svg></a><a href="https://www.facebook.com/tidymintapp" target="_blank" rel="me noopener" aria-label="Facebook" title="Facebook"><svg viewBox="0 0 24 24" width="17" height="17" fill="currentColor" aria-hidden="true"><path d="M9.101 23.691v-7.98H6.627v-3.667h2.474v-1.58c0-4.085 1.848-5.978 5.858-5.978.401 0 .955.042 1.468.103a8.68 8.68 0 0 1 1.141.195v3.325a8.623 8.623 0 0 0-.653-.036 26.805 26.805 0 0 0-.733-.009c-.707 0-1.259.096-1.675.309a1.686 1.686 0 0 0-.679.622c-.258.42-.374.995-.374 1.752v1.297h3.919l-.386 2.103-.287 1.564h-3.246v8.245C19.396 23.238 24 18.179 24 12.044c0-6.627-5.373-12-12-12s-12 5.373-12 12c0 5.628 3.874 10.35 9.101 11.647Z"/></svg></a><a href="https://x.com/tidymintapp" target="_blank" rel="me noopener" aria-label="X" title="X"><svg viewBox="0 0 24 24" width="17" height="17" fill="currentColor" aria-hidden="true"><path d="M14.234 10.162 22.977 0h-2.072l-7.591 8.824L7.251 0H.258l9.168 13.343L.258 24H2.33l8.016-9.318L16.749 24h6.993zm-2.837 3.299-.929-1.329L3.076 1.56h3.182l5.965 8.532.929 1.329 7.754 11.09h-3.182z"/></svg></a><a href="https://www.instagram.com/tidymint.app/" target="_blank" rel="me noopener" aria-label="Instagram" title="Instagram"><svg viewBox="0 0 24 24" width="17" height="17" fill="currentColor" aria-hidden="true"><path d="M7.0301.084c-1.2768.0602-2.1487.264-2.911.5634-.7888.3075-1.4575.72-2.1228 1.3877-.6652.6677-1.075 1.3368-1.3802 2.127-.2954.7638-.4956 1.6365-.552 2.914-.0564 1.2775-.0689 1.6882-.0626 4.947.0062 3.2586.0206 3.6671.0825 4.9473.061 1.2765.264 2.1482.5635 2.9107.308.7889.72 1.4573 1.388 2.1228.6679.6655 1.3365 1.0743 2.1285 1.38.7632.295 1.6361.4961 2.9134.552 1.2773.056 1.6884.069 4.9462.0627 3.2578-.0062 3.668-.0207 4.9478-.0814 1.28-.0607 2.147-.2652 2.9098-.5633.7889-.3086 1.4578-.72 2.1228-1.3881.665-.6682 1.0745-1.3378 1.3795-2.1284.2957-.7632.4966-1.636.552-2.9124.056-1.2809.0692-1.6898.063-4.948-.0063-3.2583-.021-3.6668-.0817-4.9465-.0607-1.2797-.264-2.1487-.5633-2.9117-.3084-.7889-.72-1.4568-1.3876-2.1228C21.2982 1.33 20.628.9208 19.8378.6165 19.074.321 18.2017.1197 16.9244.0645 15.6471.0093 15.236-.005 11.977.0014 8.718.0076 8.31.0215 7.0301.0839m.1402 21.6932c-1.17-.0509-1.8053-.2453-2.2287-.408-.5606-.216-.96-.4771-1.3819-.895-.422-.4178-.6811-.8186-.9-1.378-.1644-.4234-.3624-1.058-.4171-2.228-.0595-1.2645-.072-1.6442-.079-4.848-.007-3.2037.0053-3.583.0607-4.848.05-1.169.2456-1.805.408-2.2282.216-.5613.4762-.96.895-1.3816.4188-.4217.8184-.6814 1.3783-.9003.423-.1651 1.0575-.3614 2.227-.4171 1.2655-.06 1.6447-.072 4.848-.079 3.2033-.007 3.5835.005 4.8495.0608 1.169.0508 1.8053.2445 2.228.408.5608.216.96.4754 1.3816.895.4217.4194.6816.8176.9005 1.3787.1653.4217.3617 1.056.4169 2.2263.0602 1.2655.0739 1.645.0796 4.848.0058 3.203-.0055 3.5834-.061 4.848-.051 1.17-.245 1.8055-.408 2.2294-.216.5604-.4763.96-.8954 1.3814-.419.4215-.8181.6811-1.3783.9-.4224.1649-1.0577.3617-2.2262.4174-1.2656.0595-1.6448.072-4.8493.079-3.2045.007-3.5825-.006-4.848-.0608M16.953 5.5864A1.44 1.44 0 1 0 18.39 4.144a1.44 1.44 0 0 0-1.437 1.4424M5.8385 12.012c.0067 3.4032 2.7706 6.1557 6.173 6.1493 3.4026-.0065 6.157-2.7701 6.1506-6.1733-.0065-3.4032-2.771-6.1565-6.174-6.1498-3.403.0067-6.156 2.771-6.1496 6.1738M8 12.0077a4 4 0 1 1 4.008 3.9921A3.9996 3.9996 0 0 1 8 12.0077"/></svg></a><a href="https://www.linkedin.com/company/tidymint/" target="_blank" rel="me noopener" aria-label="LinkedIn" title="LinkedIn"><svg viewBox="0 0 24 24" width="17" height="17" fill="currentColor" aria-hidden="true"><path d="M16 8a6 6 0 0 1 6 6v7h-4v-7a2 2 0 0 0-2-2 2 2 0 0 0-2 2v7h-4v-7a6 6 0 0 1 6-6z"/><rect width="4" height="12" x="2" y="9"/><circle cx="4" cy="4" r="2"/></svg></a></div></div>
   <div><h3>Product</h3><a href="../#features">Features</a><a href="../plus/">Tidymint Plus</a><a href="../#install">Install</a><a href="../changelog/">Changelog</a><a href="https://github.com/HaiTrung-Workspace/tidymint/releases">Releases</a><a href="../sponsor/">Sponsor</a></div><div><h3>Guides</h3><a href="../install/">Install step by step</a><a href="../mac-storage-keeps-filling-up/">Mac keeps filling up</a><a href="../clear-system-data-mac/">Clear System Data</a><a href="../adobe-storage-mac/">Adobe taking up space</a><a href="../free-up-space-mac/">Free up space on Mac</a><a href="../cleanmymac-alternative/">CleanMyMac alternative</a><a href="https://github.com/HaiTrung-Workspace/tidymint/issues">Report a bug</a></div><div><h3>Legal</h3><a href="../safety/">Safety and transparency</a><a href="https://github.com/HaiTrung-Workspace/tidymint/blob/main/PRIVACY.md">Privacy</a><a href="https://github.com/HaiTrung-Workspace/tidymint/blob/main/LICENSE">MIT License</a><a href="mailto:hello@tidymint.app">hello@tidymint.app</a></div>
 </div>
 <footer><span>© 2026 Tidymint · <button class="linkbtn" id="ckOpen" type="button">Cookie settings</button></span></footer>
@@ -434,6 +432,7 @@ html[data-theme=light] .demo-v .again{border-color:var(--line)}
 <div class="ck" id="ck" role="dialog" aria-live="polite" aria-label="Cookies"><p>This website uses Google Analytics cookies to count visits. <a href="https://github.com/HaiTrung-Workspace/tidymint/blob/main/PRIVACY.md">Privacy</a></p><div class="row"><button class="yes" id="ckY" type="button">Accept</button><button id="ckN" type="button">Decline</button></div></div>
 <script>
 (function(){var b=document.getElementById('mbtn'),n=document.querySelector('.topnav');function close(){n.classList.remove('open');b.setAttribute('aria-expanded',false);b.textContent='☰'}b.addEventListener('click',function(e){e.stopPropagation();var o=n.classList.toggle('open');b.setAttribute('aria-expanded',o);b.textContent=o?'✕':'☰'});n.querySelectorAll('.links a').forEach(function(a){a.addEventListener('click',close)});document.addEventListener('click',function(e){if(n.classList.contains('open')&&!n.contains(e.target))close()});document.addEventListener('keydown',function(e){if(e.key==='Escape'&&n.classList.contains('open')){close();b.focus()}})})();
+(function(){var n=document.querySelector('.topnav'),t=false;function u(){t=false;n.classList.toggle('stuck',scrollY>8)}addEventListener('scroll',function(){if(!t){t=true;requestAnimationFrame(u)}},{passive:true});u()})();
 document.querySelectorAll('.lang a').forEach(a=>a.addEventListener('click',()=>{try{localStorage.setItem('tm-lang',a.dataset.l)}catch(e){}}));
 (function(){var up=document.getElementById('up'),bar=document.getElementById('toTop'),barIn=false,tick=false;
 function top(e){if(e)e.preventDefault();scrollTo({top:0,behavior:matchMedia('(prefers-reduced-motion: reduce)').matches?'auto':'smooth'})}

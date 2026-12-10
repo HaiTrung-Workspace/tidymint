@@ -31,15 +31,15 @@ CSS = """
 .demo{max-width:1080px;margin:0 auto}
 .demo-tabs{display:flex;flex-wrap:wrap;justify-content:center;gap:8px;margin:0 0 22px}
 .demo-tab{display:inline-flex;align-items:center;gap:8px;min-height:40px;padding:8px 16px;border:1px solid var(--line);border-radius:999px;background:transparent;color:var(--sub);font:600 15px/1 inherit;font-family:inherit;cursor:pointer}
-.demo-tab[aria-selected=true]{border-color:var(--leaf);background:#2fd39f1f;color:var(--text)}
+.demo-tab[aria-selected=true]{border-color:var(--leaf);background:var(--tint2);color:var(--text)}
 .demo-tab svg{color:var(--leaf)}
 .demo-panel{display:grid;grid-template-columns:minmax(0,29fr) minmax(0,71fr);gap:28px;align-items:center;padding:26px;border:1px solid var(--line);border-radius:20px;background:var(--card)}
 .demo-panel[hidden]{display:none}
 .demo-t .tool{margin:0 0 6px;color:var(--leaf);font-size:14px;font-weight:700}
 .demo-t h3{margin:0 0 18px;font-size:25px;line-height:1.25}
-.demo-sw{display:inline-flex;gap:3px;margin:0 0 14px;padding:3px;border:1px solid #ffffff33;border-radius:999px}
+.demo-sw{display:inline-flex;gap:3px;margin:0 0 14px;padding:3px;border:1px solid var(--line);border-radius:999px}
 .demo-sw button{min-width:96px;min-height:38px;padding:8px 16px;border:0;border-radius:999px;background:transparent;color:var(--sub);font:inherit;font-size:14px;font-weight:700;cursor:pointer;white-space:nowrap}
-.demo-sw button[aria-pressed=true]{background:#ffffff26;color:var(--text)}
+.demo-sw button[aria-pressed=true]{background:var(--tint2);color:var(--text)}
 .demo-sw .to-plus[aria-pressed=true]{background:var(--leaf);color:var(--bg)}
 .demo-say{display:grid;margin:0 0 14px}
 .demo-say p{grid-area:1/1;margin:0;color:var(--sub);line-height:1.55}
@@ -47,7 +47,7 @@ CSS = """
 .demo-t .get{font-size:14px;font-weight:600}
 .demo-v{margin:0;min-width:0}
 .demo-v figcaption{display:flex;justify-content:space-between;align-items:center;gap:12px;margin-top:7px;color:var(--sub);font-size:12px}
-.demo-v .again{flex:none;min-height:30px;padding:4px 12px;border:1px solid #ffffff33;border-radius:999px;background:transparent;color:var(--text);font:inherit;cursor:pointer;visibility:hidden}
+.demo-v .again{flex:none;min-height:30px;padding:4px 12px;border:1px solid var(--line);border-radius:999px;background:transparent;color:var(--text);font:inherit;cursor:pointer;visibility:hidden}
 .demo-v .again.on{visibility:visible}
 @media (max-width:820px){
  .demo-panel{grid-template-columns:minmax(0,1fr);gap:20px;padding:20px}

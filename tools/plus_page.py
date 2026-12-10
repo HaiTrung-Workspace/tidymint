@@ -37,7 +37,7 @@ CSS = """
 .plans{display:grid;grid-template-columns:minmax(0,41fr) minmax(0,59fr);gap:20px;max-width:1080px;margin:0 auto}
 .plans:has(.more[open]){align-items:start}
 .plan{display:flex;flex-direction:column;padding:30px;border-radius:20px;border:1px solid var(--line);background:var(--card)}
-.plan.full{border-color:#2fd39f88;background:linear-gradient(160deg,#0f3d30,#08201a)}
+.plan.full{border-color:var(--edge);background:var(--panel)}
 .plan h2{font-size:22px;line-height:1.3;margin:0}
 .plan .top{display:flex;align-items:center;justify-content:space-between;gap:10px;min-height:30px}
 .plan .best{padding:4px 12px;border-radius:999px;background:var(--leaf);color:var(--bg);font-size:13px;font-weight:700;white-space:nowrap}
@@ -53,11 +53,11 @@ CSS = """
 .plan li.f{display:flex;gap:10px;align-items:flex-start;padding:5px 0}
 .plan li.f svg{flex:none;color:var(--leaf);margin-top:5px}
 .plan li.f small{display:block;color:var(--sub);font-size:13px;line-height:1.45}
-.plan .only{margin:0 0 20px;padding:14px 16px 10px;border-radius:12px;border:1px solid #2fd39f55;background:#2fd39f14}
+.plan .only{margin:0 0 20px;padding:14px 16px 10px;border-radius:12px;border:1px solid var(--edge);background:var(--tint)}
 .plan .only h3{margin:0 0 4px;color:var(--leaf);font-size:14px;line-height:1.4}
 .plan .only ul{margin:0}
 .plan .full-buy{margin-top:auto}
-.sums{max-width:1080px;margin:20px auto 0;padding:16px 20px;border-radius:16px;background:#ffffff0d;font-size:14px}
+.sums{max-width:1080px;margin:20px auto 0;padding:16px 20px;border-radius:16px;background:var(--bg2);font-size:14px}
 .sums p{margin:0 0 8px;color:var(--sub);text-align:center}
 .sums dl{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:8px;margin:0;text-align:center}
 .sums dt{color:var(--sub)}
@@ -68,7 +68,7 @@ CSS = """
 .plan .btn.wide{width:100%}
 .plan .btn[disabled]{cursor:default}
 .plan .btn[disabled]:hover{filter:none}
-.plan .freenote{margin:18px 0 10px;padding:9px 12px;border-radius:10px;background:#ffffff0d;color:var(--text);font-size:13px;line-height:1.45}
+.plan .freenote{margin:18px 0 10px;padding:9px 12px;border-radius:10px;background:var(--bg2);color:var(--text);font-size:13px;line-height:1.45}
 /* one grid for the header, each tool and its drop-down, so Free and Plus stand in two straight columns */
 .plan.one{--cols:22px minmax(0,1fr) 98px 114px 72px}
 .colhead,.singles .row,.sub .r{display:grid;grid-template-columns:var(--cols);column-gap:8px}
@@ -76,7 +76,7 @@ CSS = """
 .colhead>span{padding:8px 4px;text-align:center}
 .colhead .name{grid-column:1/3;text-align:left;padding-left:0}
 .colhead .a{grid-column:3}
-.colhead .b{grid-column:4;color:var(--leaf);background:#2fd39f14;border-radius:8px 8px 0 0}
+.colhead .b{grid-column:4;color:var(--leaf);background:var(--tint);border-radius:8px 8px 0 0}
 .plan .singles{margin-bottom:12px}
 .singles>li{border-top:1px solid var(--line)}
 .singles .row>svg{grid-column:1;align-self:center;color:var(--leaf)}
@@ -89,7 +89,7 @@ CSS = """
 .singles .row>.b,.sub .r>.b{grid-column:4;color:var(--text)}
 /* one unbroken Plus band under every row, open or closed (72 buy button + 8 gap from the right) */
 .plan .singles{position:relative}
-.singles:before{content:"";position:absolute;top:0;bottom:0;right:80px;width:114px;background:#2fd39f14;border-radius:0 0 8px 8px;pointer-events:none}
+.singles:before{content:"";position:absolute;top:0;bottom:0;right:80px;width:114px;background:var(--tint);border-radius:0 0 8px 8px;pointer-events:none}
 .singles .row>.b{color:var(--leaf);font-weight:700}
 .singles .k{display:none}
 .singles .no{opacity:.7}
@@ -100,7 +100,7 @@ CSS = """
 .singles .more[open]>summary:after{margin-top:4px;transform:rotate(225deg)}
 .singles .sub{margin:0 0 14px}
 .sub .r>.f{grid-column:1/3;padding:7px 6px 7px 30px;color:var(--sub);font-size:13px;line-height:1.35}
-.sub .r:not(.h){border-top:1px solid #ffffff12}
+.sub .r:not(.h){border-top:1px solid var(--line)}
 .sub svg{color:var(--leaf)}
 .sub .h>.f{padding-top:14px;color:var(--text);font-weight:700}
 .sub .h>.a,.sub .h>.b{padding-top:14px;font-weight:700}
@@ -119,10 +119,9 @@ CSS = """
 .safe svg{display:block;margin-bottom:14px;color:var(--leaf)}
 .safe a{display:inline-block;margin-top:10px;font-size:14px;font-weight:600}
 .sr{position:absolute;width:1px;height:1px;overflow:hidden;clip:rect(0 0 0 0);white-space:nowrap}
-.plus-faq{max-width:820px;margin:0 auto}
-.plus-faq summary{display:flex;justify-content:space-between;align-items:center;gap:12px}
-.plus-faq summary:after{flex:none}
-.plus-end .cta{justify-content:center}
+.band.plus-end{display:block;text-align:center;max-width:900px;margin:0 auto}
+.plus-end p{color:var(--sub);max-width:560px;margin:12px auto 0}
+.plus-end .cta{justify-content:center;margin-top:24px}
 @media (max-width:1060px){
  .plans{grid-template-columns:minmax(0,1fr);max-width:720px}
  .sums{max-width:720px}
@@ -148,9 +147,9 @@ CSS = """
  .singles .row>.a,.singles .row>.b{grid-row:2;margin-top:10px;padding:8px 4px}
  .singles:before{display:none}
  .singles .row>.a,.singles .row>.b{grid-column:1/-1;width:50%}
- .singles .row>.a{justify-self:start;background:#ffffff0d;border-radius:8px 0 0 8px}
- .singles .row>.b{justify-self:end;background:#2fd39f14;border-radius:0 8px 8px 0}
- .sub .r>.b{background:#2fd39f14}
+ .singles .row>.a{justify-self:start;background:var(--bg2);border-radius:8px 0 0 8px}
+ .singles .row>.b{justify-self:end;background:var(--tint);border-radius:0 8px 8px 0}
+ .sub .r>.b{background:var(--tint)}
  .singles .k{display:block;font-size:11px;font-weight:400;color:var(--sub)}
  .singles .more>summary{padding:8px 0}
  .sub .r{grid-template-columns:minmax(0,1fr) 62px 78px;column-gap:0}
@@ -278,7 +277,7 @@ T = {
     ("Công cụ ra sau này có trong trọn gói không?", "Không tự có. Trọn gói hôm nay gồm 5 công cụ, thêm tự dọn Thùng rác và đồng bộ cài đặt."),
     ("Thanh toán thế nào?", "Polar bán và xử lý thanh toán cho Tidymint. Hoá đơn gửi qua email."),
     ("Tidymint biết gì về tôi khi dùng Plus?", "Dùng thử và key chỉ cần nhận ra máy Mac của bạn, không cần tên. Khi bạn mua, Tidymint biết thông tin đơn hàng, để hỗ trợ và thống kê công cụ nào được mua. Tidymint không thấy đầy đủ số thẻ. Chi tiết ở trang Quyền riêng tư.")],
-  end_h="Giữ MacBook luôn <span class=\"mt\">như mới.</span>", end_p="Tải Tidymint rồi thử cả Plus trong 14 ngày.",
+  end_h="Giữ MacBook luôn <span class=\"hl\">như mới.</span>", end_p="Tải Tidymint rồi thử cả Plus trong 14 ngày.",
 ),
 "en": dict(
   title="Tidymint Plus: One Tool or All Five, Pay Once | Tidymint",
@@ -395,7 +394,7 @@ T = {
     ("Are future tools included in the full set?", "Not automatically. Today's full set has five tools, plus Trash rules and settings sync."),
     ("How do I pay?", "Polar sells Tidymint Plus and handles payment. Your receipt comes by email."),
     ("What does Tidymint know about me with Plus?", "The trial and a key only need to recognize your Mac, with no name. When you buy, Tidymint knows your order details, to help you and to count which tools are bought. It never sees your full card number. Details are on the Privacy page.")],
-  end_h="Keep your Mac in <span class=\"mt\">mint condition.</span>", end_p="Download Tidymint and try all of Plus for 14 days.",
+  end_h="Keep your Mac in <span class=\"hl\">mint condition.</span>", end_p="Download Tidymint and try all of Plus for 14 days.",
 )}
 
 
@@ -429,7 +428,7 @@ def body(k):
             buy_button(key, t["buy"], "ghost", "%s %s Plus" % (t["buy"], name)),
             (t["adds"] if had else t["only_plus"]) % len(new), name, table)
     singles = "".join(tool(*x) for x in TOOLS)
-    faq = "".join('<details><summary>%s</summary><p>%s</p></details>' % (html.escape(q), html.escape(a)) for q, a in t["faq"])
+    faq = "".join('<details><summary>%s<span class="pm" aria-hidden="true">+</span></summary><p>%s</p></details>' % (html.escape(q), html.escape(a)) for q, a in t["faq"])
     li = lambda items: "".join('<li class="f">%s<span>%s<small>%s</small></span></li>' % (ok, a, b) for a, b in items)
     # The struck price always says what it is: the price after launch (Chú, 22/11/2026: 19.99 for all five, 6.99 a tool).
     was = lambda w: '<p class="was"><s>%s%s</s><span>%s</span></p>' % (w[0], cur, w[1])
@@ -485,7 +484,7 @@ def body(k):
 
 <section id="{t["qid"]}">
   <div class="sechead" style="margin-bottom:24px"><h2>{t["faq_h"]}</h2></div>
-  <div class="plus-faq">{faq}</div>
+  <div class="faq">{faq}</div>
 </section>
 
 <section style="padding-top:24px">

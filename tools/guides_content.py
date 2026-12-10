@@ -2660,7 +2660,7 @@ GUIDES.append(dict(
 <li><b>Muốn xếp icon theo việc</b>: một nhóm cho công việc, một nhóm cho kết nối.</li></ul>
 <p>Mintbar không tắt app nào. App vẫn chạy như cũ, chỉ có icon của nó lui vào sau icon nhóm.</p>
 <figure class="fig-app"><img src="../../mintbar-before.jpg" alt="Menu bar Mac chật kín icon app trước khi dùng Mintbar" width="900" height="60" loading="lazy"><figcaption>Trước: menu bar chật kín icon.</figcaption></figure>
-<figure class="fig-app"><img src="../../mintbar-after.jpg" alt="Cùng menu bar khi bật Mintbar: các app nằm sau hai icon nhóm AI và Tools" width="900" height="60" loading="lazy"><figcaption>Sau: gom vào hai nhóm.</figcaption></figure>
+<figure class="fig-app"><img src="../../mintbar-after.jpg" alt="Cùng menu bar khi bật Mintbar: các app nằm sau bốn icon nhóm" width="900" height="60" loading="lazy"><figcaption>Sau: gom vào các nhóm.</figcaption></figure>
 <h2 id="bat">Bật Mintbar</h2>
 <ol class="steps"><li>Mở Tidymint, ở thanh bên chọn nhóm <b>CÔNG CỤ › Mintbar</b>, bấm <b>Bật Mintbar</b>.</li>
 <li>Trên macOS 27, macOS hỏi hai quyền. Mở <b>Cài đặt hệ thống › Quyền riêng tư &amp; Bảo mật</b>, bật Tidymint ở mục <b>Trợ năng</b> và mục <b>Bản ghi âm thanh hệ thống &amp; màn hình</b>.</li>
@@ -2677,7 +2677,7 @@ GUIDES.append(dict(
 <li><b>Bấm một app vừa mở ra</b>: menu hoặc cửa sổ nhỏ của app đó mở ra. App chưa chạy thì được mở lên.</li>
 <li><b>Giữ Option rồi bấm icon nhóm</b>: mở trang Mintbar.</li>
 <li><b>Đổi thứ tự icon</b>: giữ ⌘ rồi kéo icon tới chỗ mới.</li></ul>
-<figure class="fig-app"><img src="../../mintbar-fan.jpg" alt="Bấm nhóm Tools, bốn app mở ra ngay dưới menu bar, con trỏ đang chỉ vào Google Drive" width="900" height="250" loading="lazy"><figcaption>Bấm icon nhóm: app mở ra ngay bên dưới.</figcaption></figure>
+<figure class="fig-app"><img src="../../mintbar-fan.jpg" alt="Bấm nhóm Tools, bốn app mở ra ngay dưới menu bar" width="900" height="250" loading="lazy"><figcaption>Bấm icon nhóm: app mở ra ngay bên dưới.</figcaption></figure>
 <h2 id="luu-y">Vài điều cần biết</h2>
 <ul><li><b>Đồng hồ và Trung tâm điều khiển luôn ở lại</b> trên menu bar, Mintbar không đưa hai mục này vào nhóm.</li>
 <li><b>Tập trung, Đang phát, AirDrop và menu người dùng</b>: trên macOS 27, khi Mintbar đang giấu bất kỳ icon nào, macOS tự cất các icon này. Muốn bấm tới chúng, hãy cho vào một nhóm.</li>
@@ -2720,7 +2720,7 @@ GUIDES.append(dict(
 <li><b>You want icons sorted by job</b>: one group for work, one for connections.</li></ul>
 <p>Mintbar quits nothing. Each app keeps running as before; only its icon moves behind the group icon.</p>
 <figure class="fig-app"><img src="../mintbar-before.jpg" alt="Mac menu bar crowded with app icons before Mintbar" width="900" height="60" loading="lazy"><figcaption>Before: a crowded menu bar.</figcaption></figure>
-<figure class="fig-app"><img src="../mintbar-after.jpg" alt="The same menu bar with Mintbar on: the apps sit behind two group icons, AI and Tools" width="900" height="60" loading="lazy"><figcaption>After: gathered into two groups.</figcaption></figure>
+<figure class="fig-app"><img src="../mintbar-after.jpg" alt="The same menu bar with Mintbar on: the apps sit behind four group icons" width="900" height="60" loading="lazy"><figcaption>After: gathered into groups.</figcaption></figure>
 <h2 id="turn-on">Turn on Mintbar</h2>
 <ol class="steps"><li>Open Tidymint, choose <b>TOOLS › Mintbar</b> in the sidebar, and click <b>Turn on</b>.</li>
 <li>On macOS 27, macOS asks for two permissions. Open <b>System Settings › Privacy &amp; Security</b> and switch Tidymint on under <b>Accessibility</b> and under <b>Screen &amp; System Audio Recording</b>.</li>
@@ -2737,7 +2737,7 @@ GUIDES.append(dict(
 <li><b>Click one of those apps</b>: its menu or panel opens. An app that is not running is started.</li>
 <li><b>Option-click the group icon</b>: opens the Mintbar page.</li>
 <li><b>Reorder icons</b>: hold ⌘ and drag an icon to its new place.</li></ul>
-<figure class="fig-app"><img src="../mintbar-fan.jpg" alt="Clicking the Tools group opens its four apps right below the menu bar, with the pointer on Google Drive" width="900" height="250" loading="lazy"><figcaption>Click a group: its apps open right below.</figcaption></figure>
+<figure class="fig-app"><img src="../mintbar-fan.jpg" alt="Clicking the Tools group opens its four apps right below the menu bar" width="900" height="250" loading="lazy"><figcaption>Click a group: its apps open right below.</figcaption></figure>
 <h2 id="notes">Good to know</h2>
 <ul><li><b>The clock and Control Center always stay</b> in the menu bar. Mintbar never offers them for a group.</li>
 <li><b>Focus, Now Playing, AirDrop and the user menu</b>: on macOS 27, while Mintbar hides any icon, macOS puts these away by itself. Add them to a group to reach them.</li>

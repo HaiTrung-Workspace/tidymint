@@ -47,10 +47,10 @@ CSS = """
 .art .fp-r:first-child{border-top:0}
 .art .fp-r>span{padding:11px 14px;min-width:0}
 .art .fp-r .v{align-self:stretch;display:flex;align-items:center;justify-content:center;text-align:center;font-weight:600;color:var(--text)}
-.art .fp-r .p{background:#2fd39f12;color:var(--leaf)}
+.art .fp-r .p{background:var(--tint);color:var(--leaf)}
 .art .fp-r .no{color:var(--sub);font-weight:400}
 .art .fp-r svg{color:var(--leaf)}
-.art .fp-h{background:#ffffff0d;font-size:13px;font-weight:700}
+.art .fp-h{background:var(--bg2);font-size:13px;font-weight:700}
 .art .fp-h>span{font-weight:700!important}
 .art .fp-t details{margin:0;padding:0;border:0;border-top:1px solid var(--line);border-radius:0;background:none}
 .art .fp-t summary{margin:0;padding:12px 14px;color:var(--leaf);font-size:15px;font-weight:600;cursor:pointer}

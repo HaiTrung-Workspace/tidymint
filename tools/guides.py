@@ -13,84 +13,8 @@ C = importlib.util.module_from_spec(_spec2); _spec2.loader.exec_module(C)
 sys.path.insert(0, os.path.join(ROOT, "tools"))
 import plus_tool
 
-ART_CSS = """
-.cpw{position:relative}.cpw pre{padding-right:52px}
-.cpb{position:absolute;top:8px;right:8px;display:inline-flex;align-items:center;justify-content:center;width:32px;height:32px;border-radius:8px;border:1px solid var(--line);background:#ffffff0d;color:var(--sub);cursor:pointer}
-.cpb:hover{color:var(--leaf);border-color:var(--leaf)}.cpb.ok{color:var(--leaf)}
-.cpi{display:inline-flex;align-items:center;gap:6px}.cpi .cpb{position:static;width:26px;height:26px;border-radius:6px;flex:none}
-.relv .rintro{color:var(--text);margin:4px 0 12px}.relv li .rl{display:inline-block;font-size:12px;font-weight:600;line-height:1;padding:4px 8px;border-radius:999px;margin-right:8px;vertical-align:1px;border:1px solid var(--line);color:var(--sub);white-space:nowrap}.relv li .rl.new{color:var(--leaf);border-color:#2fd39f55;background:#2fd39f14}.relv li .rl.imp{color:var(--text)}
-.relv summary{display:flex;align-items:center;gap:12px}.relv summary:after{margin-left:auto}.relv .ver{font-size:18px}.relv .small{color:var(--sub);font-weight:400}.relv ul{margin:0 0 16px}.relv .vt{color:var(--sub);font-size:14px;margin:-6px 0 18px}
-
-.crumb{font-size:14px;color:var(--sub);margin:28px 0 0}.crumb a{color:var(--sub)}
-.art{max-width:760px;margin:0 auto;padding:12px 0 40px}
-.art h1{font-size:clamp(30px,4.4vw,46px);line-height:1.15;letter-spacing:-.02em;margin:14px 0 14px}
-.art .meta{color:var(--sub);font-size:14px;margin:0 0 26px}
-.art h2{font-size:clamp(23px,2.8vw,30px);margin:46px 0 12px;scroll-margin-top:80px}
-.art h3{font-size:19px;margin:28px 0 8px}
-.art p,.art li{color:#cfe6dc;font-size:17px;line-height:1.7}.art li{margin-bottom:6px}
-.art strong,.art b{color:var(--text)}
-.tldr{background:linear-gradient(135deg,#145c4755,#0b262099);border:1px solid #2fd39f55;border-radius:14px;padding:18px 22px;margin:0 0 26px}
-.tldr p{margin:0}.tldr .k{display:block;font-size:12px;font-weight:700;letter-spacing:.06em;text-transform:uppercase;color:var(--leaf);margin-bottom:6px}
-.toc{background:var(--card);border:1px solid var(--line);border-radius:14px;padding:16px 22px;margin:0 0 10px}
-.toc b{display:block;margin-bottom:6px}.toc ol{margin:0;padding-left:20px}.toc li{font-size:15px;margin:3px 0}.toc a{color:var(--sub)}
-.tbl{overflow-x:auto;margin:18px 0}
-.art table{border-collapse:collapse;width:100%;font-size:15px;min-width:560px}
-.art th,.art td{border:1px solid var(--line);padding:10px 12px;text-align:left;vertical-align:top;color:#cfe6dc}
-.art th{background:#ffffff0d;color:var(--text)}
-.art td.y{color:var(--leaf)}.art td.n{color:#ff9a9a}
-.box{border-radius:16px;padding:22px 24px;margin:30px 0;background:linear-gradient(135deg,#145c4766,#10302780);border:1px solid #2fd39f66}.box-cta{justify-content:flex-start;margin-top:14px}.box-cta .btn{flex:1 1 0;justify-content:center;white-space:nowrap}.box-cta{flex-wrap:nowrap}.box-cta .hm{display:none}@media (max-width:600px){.box-cta{gap:10px}.box-cta .btn{padding:12px 10px;font-size:15px}.box-cta .hs{display:none}.box-cta .hm{display:inline}}
-.box h3{margin:0 0 6px}.box p{margin:0 0 14px}
-.gsearch input{width:100%;max-width:520px;padding:10px 14px;border-radius:999px;border:1px solid rgba(255,255,255,.2);background:rgba(255,255,255,.06);color:inherit;font:inherit;font-size:15px;outline:none}.gsearch input:focus{border-color:var(--leaf)}.gsec h2{margin-top:28px}
-.pair{display:flex;align-items:center;justify-content:center;gap:14px;margin:14px 0 6px}.pair img{flex:1 1 0;min-width:0;max-width:360px}.pair-arrow{flex:none;width:44px;height:44px;border-radius:50%;background:#2fd39f14;border:1px solid #2fd39f33;color:var(--leaf);display:flex;align-items:center;justify-content:center}.pair-arrow svg{width:22px;height:22px}@media (max-width:640px){.pair{flex-direction:column}.pair img{max-width:100%}.pair-arrow svg{transform:rotate(90deg)}}
-.warn{background:#ffb02014;border:1px solid #ffb02055;border-radius:12px;padding:14px 18px;margin:18px 0}.warn p{margin:0}
-.art code{overflow-wrap:anywhere}.art pre{max-width:100%;white-space:pre-wrap;overflow-wrap:anywhere}
-.src{font-size:14px}.src li{font-size:14px;color:var(--sub)}
-.rel{display:grid;grid-template-columns:repeat(auto-fit,minmax(220px,1fr));gap:12px;margin-top:14px}
-.rel a{display:block;background:var(--card);border:1px solid var(--line);border-radius:12px;padding:14px 16px;color:var(--text)}
-@media (hover:hover){.rel a:hover{border-color:#2fd39f88;text-decoration:none}}
-.rel.gcards{grid-template-columns:repeat(auto-fill,minmax(220px,1fr))}.mvt{margin:28px 0 8px}.mvt h3{margin:0 0 4px}.mvt th:last-child{color:var(--leaf)}@media (max-width:600px){.mvt tr:first-child{display:none}.mvt table,.mvt tbody,.mvt tr,.mvt td{display:block;width:auto}.mvt tr{border:1px solid var(--line);border-radius:12px;margin:0 0 10px;padding:12px 14px}.mvt td{border:0!important;padding:3px 0!important;white-space:normal!important;min-width:0!important}.mvt table{min-width:0!important;width:100%!important}.mvt td[data-l]:before{content:attr(data-l) ": ";font-weight:600;color:var(--sub)}}.gcards a{display:flex;flex-direction:column;gap:8px;padding:18px}
-.gcards .gt{font-size:17px;line-height:1.35;display:-webkit-box;-webkit-line-clamp:3;-webkit-box-orient:vertical;overflow:hidden;min-height:4.05em}
-.gcards .gd{color:var(--sub);font-size:14.5px;line-height:1.5;display:-webkit-box;-webkit-line-clamp:3;-webkit-box-orient:vertical;overflow:hidden;min-height:4.5em}
-.gcards .gm{margin-top:auto;padding-top:4px;color:var(--leaf);font-weight:600;font-size:14.5px}
-.gcards .gm .arr{display:inline-block;transition:transform .15s}@media (hover:hover){.gcards a:hover .gm .arr{transform:translateX(3px)}.toc a:hover{color:var(--text)}}
-/* Images: one standard for every guide (style guide §5). Nothing wider than the text column. */
-.art img{display:block;max-width:100%;height:auto;margin:18px auto 6px;border-radius:12px;border:1px solid var(--line)}
-.art figure{margin:28px 0}.art figure img{margin:0 auto}
-.art figcaption{font-size:14px;line-height:1.5;color:var(--sub);text-align:center;margin-top:10px}
-.fig-app{position:relative}.fig-app img{box-shadow:0 24px 60px #000a}
-.fig-app:before{content:"";position:absolute;inset:12% 12% 20%;background:radial-gradient(closest-side,#2fd39f33,transparent);filter:blur(36px);z-index:-1}
-.fig-dlg img{max-width:380px}
-/* Section labels like the homepage: a small numbered tag above each H2 of the article body. */
-.art .body{counter-reset:sec}
-.art .body h2{counter-increment:sec}
-.art .body h2:before{content:counter(sec,decimal-leading-zero);display:block;font-size:12px;font-weight:700;letter-spacing:.08em;color:var(--leaf);margin-bottom:6px}
-/* Bullets as check marks, like the homepage feature lists. */
-.art .body ul:not(.src){list-style:none;padding-left:0}
-.art .body ul:not(.src)>li{position:relative;padding-left:28px}
-.art .body ul:not(.src)>li:before{content:"";position:absolute;left:2px;top:.55em;width:15px;height:15px;background:var(--leaf);
- -webkit-mask:url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 24 24' fill='none' stroke='black' stroke-width='2.4' stroke-linecap='round' stroke-linejoin='round'%3E%3Cpath d='M20 6 9 17l-5-5'/%3E%3C/svg%3E") center/contain no-repeat;
- mask:url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 24 24' fill='none' stroke='black' stroke-width='2.4' stroke-linecap='round' stroke-linejoin='round'%3E%3Cpath d='M20 6 9 17l-5-5'/%3E%3C/svg%3E") center/contain no-repeat}
-/* Download box styled as the homepage band. */
-.box{text-align:center;padding:38px 26px;border-radius:22px;background:radial-gradient(600px 240px at 50% 0%,#2fd39f33,transparent),linear-gradient(160deg,#0f3d30,#08201a);border:1px solid #2fd39f40}
-.box .bico{width:56px;height:56px;margin:0 auto 10px;border:0;border-radius:0}
-.box h3{font-size:clamp(22px,2.6vw,28px)}.box p{max-width:520px;margin:0 auto 18px}
-.box-cta{justify-content:center}
-/* Privacy: on a phone each case is a card, so "what it sends" is never off screen */
-@media (max-width:600px){
- .art .sends table{display:block;min-width:0}
- .art .sends tbody,.art .sends tr,.art .sends td{display:block}
- .art .sends tr:first-child{display:none}
- .art .sends tr{border:1px solid var(--line);border-radius:12px;margin:0 0 10px;padding:12px 14px}
- .art .sends td{border:0;padding:3px 0}
- .art .sends td:first-child{color:var(--text);font-weight:700}
- .art .sends td+td:before{display:block;color:var(--leaf);font-size:12px;font-weight:700;margin-top:6px}
- .art .sends td:nth-child(2):before{content:"What Tidymint does"}
- .art .sends td:nth-child(3):before{content:"What it sends"}
- .art .sends td:nth-child(2):lang(vi):before{content:"Tidymint làm gì"}
- .art .sends td:nth-child(3):lang(vi):before{content:"Gửi đi thông tin gì"}
-}
-@media (max-width:600px){.art p,.art li{font-size:16px}.fig-dlg img{max-width:100%}}
-"""
+# Article look 12/2026: tools/ui.css (shared with the home page) + tools/article.css.
+ART_CSS = open(os.path.join(os.path.dirname(os.path.abspath(__file__)), "article.css")).read()
 
 L = {
  "vi": dict(home="../", homename="Trang chủ", guides="Hướng dẫn", updated="Cập nhật", tldr="Tóm tắt nhanh",
@@ -138,7 +62,7 @@ def guide(g):
     vi_on, en_on = ('class="on" ', '') if k == "vi" else ('', 'class="on" ')
     nav = "".join('<a href="%s">%s</a>' % (h, n) for h, n in l["nav"])
     toc = "".join('<li><a href="#%s">%s</a></li>' % (i, n) for i, n in g["toc"])
-    faq = "".join('<details><summary>%s</summary><p>%s</p></details>' % (html.escape(q), a) for q, a in g["faq"])
+    faq = '<div class="faq">' + "".join('<details><summary>%s<span class="pm" aria-hidden="true">+</span></summary><p>%s</p></details>' % (html.escape(q), a) for q, a in g["faq"]) + '</div>'
     srcs = "".join('<li><a href="%s" rel="nofollow">%s</a></li>' % (u, n) for n, u in g["sources"])
     rel = "".join('<a href="%s">%s <span class="arr r">→</span></a>' % (u, n) for n, u in g.get("related", [])).replace("{HOME}", home)
     cta = ('<div class="box"><img class="bico" src="' + root + 'icon.png" alt="" width="56" height="56"><h3>%s</h3><p>%s</p><div class="cta box-cta"><a class="btn primary" href="%s">%s <span class="arr">↓</span></a>'
@@ -213,12 +137,11 @@ gtag('js',new Date());gtag('config','{S.GA_ID}');
 </script>
 <script async src="https://www.googletagmanager.com/gtag/js?id={S.GA_ID}"></script>
 <script type="application/ld+json">{json.dumps(ld, ensure_ascii=False)}</script>
-<style>{S.BASE_CSS}{S.EXTRA_CSS}{ART_CSS}{S.THEME_CSS}</style>
+<style>{S.UI_CSS}{ART_CSS}</style>
 </head>
 <body id="top">
-{S.MESH}
 <div class="topnav"><div class="wrap"><nav>
-  <a class="brand" href="{home}"><img src="{root}logo.svg" alt="" width="36" height="36"><span>Tidy<span class="mint">mint</span></span></a>
+  <a class="brand" href="{home}"><img class="lg-d" src="{root}logo.svg" alt="" width="36" height="36"><img class="lg-l" src="{root}logo-light.svg" alt="" width="36" height="36"><span>Tidy<span class="mint">mint</span></span></a>
   <div class="navr"><div class="links">{nav}</div><a class="btn primary navcta" href="{S.DL}">{t["navcta"]}</a>{S.theme_switch(k)}<div class="lang" role="group" aria-label="{t["aria_lang"]}"><a {vi_on}href="{vi_href}" data-l="vi">VI</a><a {en_on}href="{en_href}" data-l="en">EN</a></div><button class="mbtn" id="mbtn" type="button" aria-label="Menu" aria-expanded="false">☰</button></div>
 </nav></div></div>
 <div class="wrap">
@@ -232,7 +155,7 @@ gtag('js',new Date());gtag('config','{S.GA_ID}');
 </article>
 <div class="topbar"><a href="#top" id="toTop">↑ {t["top"]}</a></div>
 <div class="fcols">
-  <div><a class="brand" href="{home}"><img src="{root}logo.svg" alt="" width="36" height="36"><span>Tidy<span class="mint">mint</span></span></a><p>{t["f_blurb"]}</p>{S.social(t["follow"])}</div>
+  <div><a class="brand" href="{home}"><img class="lg-d" src="{root}logo.svg" alt="" width="36" height="36"><img class="lg-l" src="{root}logo-light.svg" alt="" width="36" height="36"><span>Tidy<span class="mint">mint</span></span></a><p>{t["f_blurb"]}</p>{S.social(t["follow"])}</div>
   {fcols}
 </div>
 <footer><span>{t["copy"]}{t["extra_footer"]} · <button class="linkbtn" id="ckOpen" type="button">{t["ck_link"]}</button></span></footer>
@@ -241,6 +164,7 @@ gtag('js',new Date());gtag('config','{S.GA_ID}');
 <div class="ck" id="ck" role="dialog" aria-live="polite" aria-label="Cookies"><p>{t["ck_text"]} <a href="{S.GH}/blob/main/PRIVACY.md">{t["ck_more"]}</a></p><div class="row"><button class="yes" id="ckY" type="button">{t["ck_yes"]}</button><button id="ckN" type="button">{t["ck_no"]}</button></div></div>
 <script>
 (function(){{var b=document.getElementById('mbtn'),n=document.querySelector('.topnav');function close(){{n.classList.remove('open');b.setAttribute('aria-expanded',false);b.textContent='☰'}}b.addEventListener('click',function(e){{e.stopPropagation();var o=n.classList.toggle('open');b.setAttribute('aria-expanded',o);b.textContent=o?'✕':'☰'}});n.querySelectorAll('.links a').forEach(function(a){{a.addEventListener('click',close)}});document.addEventListener('click',function(e){{if(n.classList.contains('open')&&!n.contains(e.target))close()}});document.addEventListener('keydown',function(e){{if(e.key==='Escape'&&n.classList.contains('open')){{close();b.focus()}}}})}})();
+(function(){{var n=document.querySelector('.topnav'),t=false;function u(){{t=false;n.classList.toggle('stuck',scrollY>8)}}addEventListener('scroll',function(){{if(!t){{t=true;requestAnimationFrame(u)}}}},{{passive:true}});u()}})();
 document.querySelectorAll('.lang a').forEach(a=>a.addEventListener('click',()=>{{try{{localStorage.setItem('tm-lang',a.dataset.l)}}catch(e){{}}}}));
 (function(){{var up=document.getElementById('up'),bar=document.getElementById('toTop'),barIn=false,tick=false;
 function top(e){{if(e)e.preventDefault();scrollTo({{top:0,behavior:matchMedia('(prefers-reduced-motion: reduce)').matches?'auto':'smooth'}})}}

@@ -41,16 +41,16 @@ def head_icons(root):
             '<link rel="apple-touch-icon" href="%sapple-touch-icon.png">\n<link rel="manifest" href="%ssite.webmanifest">\n<meta name="theme-color" content="#030c09">') % (root, root, root, root)
 # Lists that include Tidymint, shown in the 'Listed in' trust card. Add a name only once its listing is live.
 BADGES = [
-    '<a class="bdg"@T@ href="https://macpip.com/apps/tidymint?ref=badge"><img src="{img}badge-macpip.svg" alt="#1 of the day on MacPip, Nov 6, 2026" width="138" height="44" decoding="async"></a>',
-    '<a class="bdg"@T@ href="https://alternativeto.net/software/tidymint/about/?utm_source=badge&amp;utm_medium=referral" target="_blank" rel="noopener"><img src="{img}badge-alternativeto.svg" alt="Tidymint | AlternativeTo" width="244" height="83" decoding="async"></a>',
+    '<a class="bdg"@T@ href="https://macpip.com/apps/tidymint?ref=badge"><picture><source data-light media="(prefers-color-scheme: light)" srcset="{img}badge-macpip-light.svg"><img src="{img}badge-macpip.svg" alt="#1 of the day on MacPip, Nov 6, 2026" width="138" height="44" decoding="async"></picture></a>',
+    '<a class="bdg"@T@ href="https://alternativeto.net/software/tidymint/about/?utm_source=badge&amp;utm_medium=referral" target="_blank" rel="noopener"><picture><source data-light media="(prefers-color-scheme: light)" srcset="{img}badge-alternativeto-light.svg"><img src="{img}badge-alternativeto.svg" alt="Tidymint | AlternativeTo" width="244" height="83" decoding="async"></picture></a>',
     '<a class="bdg sh"@T@ href="https://github.com/jaywcjlove/awesome-mac" target="_blank" rel="noopener"><img src="{img}badge-awesome.svg" alt="Mentioned in awesome-mac" width="110" height="20" decoding="async"></a>',
     '<a class="bdg chip"@T@ href="https://tidymint.macupdate.com/" target="_blank" rel="noopener"><span>Listed on</span>MacUpdate</a>',
     '<a class="bdg sh"@T@ href="https://www.opensourcealternatives.to" target="_blank" rel="noopener"><img src="{img}badge-osa.svg" alt="As seen on Open Source Alternatives" width="270" height="20" decoding="async"></a>',
-    '<a class="bdg"@T@ href="https://macnative.io/apps/tidymint?utm_source=macnative-badge&amp;utm_medium=referral" target="_blank" rel="noopener"><img src="https://macnative.io/badge?kind=listed&amp;theme=dark&amp;slug=tidymint&amp;small=1" alt="Listed on MacNative" width="168" height="44" loading="lazy"></a>',
-    '<a class="bdg"@T@ href="https://www.saashub.com/tidymint" target="_blank" rel="noopener"><img src="{img}badge-saashub.png" alt="Approved on SaaSHub" width="132" height="44" decoding="async"></a>',
+    '<a class="bdg"@T@ href="https://macnative.io/apps/tidymint?utm_source=macnative-badge&amp;utm_medium=referral" target="_blank" rel="noopener"><picture><source data-light media="(prefers-color-scheme: light)" srcset="https://macnative.io/badge?kind=listed&amp;theme=light&amp;slug=tidymint&amp;small=1"><img src="https://macnative.io/badge?kind=listed&amp;theme=dark&amp;slug=tidymint&amp;small=1" alt="Listed on MacNative" width="168" height="44" loading="lazy"></picture></a>',
+    '<a class="bdg"@T@ href="https://www.saashub.com/tidymint" target="_blank" rel="noopener"><picture><source data-light media="(prefers-color-scheme: light)" srcset="{img}badge-saashub.png"><img src="{img}badge-saashub-dark.png" alt="Approved on SaaSHub" width="132" height="44" decoding="async"></picture></a>',
     '<a class="bdg sh"@T@ href="https://openmacapps.com/apps/tidymint/" target="_blank" rel="noopener"><img src="{img}badge-openmacapps.svg" alt="Listed on OpenMacApps" width="171" height="20" decoding="async"></a>',
-    '<a class="bdg"@T@ href="https://justmacapps.com/apps/tidymint" data-justmacapps="ec66c372-c4f8-4d19-a44c-58a1f38c7def" target="_blank" rel="noopener"><img src="{img}badge-justmacapps.svg" alt="Listed on JustMacApps" width="189" height="44" decoding="async"></a>',
-    '<a class="bdg"@T@ href="https://megalaun.ch/" target="_blank" rel="noopener"><img src="{img}badge-megalaunch.svg" alt="Featured on MegaLaunch" width="171" height="44" decoding="async"></a>',
+    '<a class="bdg"@T@ href="https://justmacapps.com/apps/tidymint" data-justmacapps="ec66c372-c4f8-4d19-a44c-58a1f38c7def" target="_blank" rel="noopener"><picture><source data-light media="(prefers-color-scheme: light)" srcset="{img}badge-justmacapps-light.svg"><img src="{img}badge-justmacapps.svg" alt="Listed on JustMacApps" width="189" height="44" decoding="async"></picture></a>',
+    '<a class="bdg"@T@ href="https://megalaun.ch/" target="_blank" rel="noopener"><picture><source data-light media="(prefers-color-scheme: light)" srcset="{img}badge-megalaunch-light.svg"><img src="{img}badge-megalaunch.svg" alt="Featured on MegaLaunch" width="171" height="44" decoding="async"></picture></a>',
     '<a class="bdg"@T@ href="https://toolindex.net/?ref=badge" target="_blank" rel="nofollow noopener"><img src="{img}badge-toolindex.svg" alt="Listed on Tool Index" width="163" height="44" decoding="async"></a>',
     '<a class="bdg"@T@ href="https://postyourstartup.com/startup/tidymint?ref=badge" target="_blank" rel="noopener"><img src="{img}badge-postyourstartup.svg" alt="Featured on PostYourStartup" width="170" height="44" decoding="async"></a>',
     '<a class="bdg"@T@ href="https://saasearch.io/product/tidymint?utm_source=badge&amp;utm_medium=referral&amp;utm_campaign=verified_badge&amp;ref=saasearch" target="_blank" rel="noopener"><img src="{img}badge-saasearch.png" alt="Verified on SaaSearch" width="224" height="44" decoding="async"></a>',
@@ -58,282 +58,32 @@ BADGES = [
 ]
 LISTED = '<span class="lst">' + '<span class="sep"> · </span>'.join('<span class="r">%s</span>' % ' · '.join('<a href="%s" target="_blank" rel="noopener">%s</a>' % (u, n) for n, u in row) for row in LISTED_LINKS) + '</span>'
 ORG = {"@context":"https://schema.org","@type":"Organization","name":"Tidymint","url":"https://tidymint.app/","logo":"https://tidymint.app/icon-512.png","sameAs":[u for _, u, _ in SOCIAL]}
-BASE_CSS = open(os.path.join(ROOT, "tools", "site.css")).read()
-EXTRA_CSS = """
-.topnav{position:sticky;top:0;z-index:10;background:#030c09e6;-webkit-backdrop-filter:blur(10px);backdrop-filter:blur(10px);border-bottom:1px solid #ffffff12}
-nav{display:flex;align-items:center;justify-content:space-between;padding:12px 0}
-.navr{display:flex;align-items:center;gap:22px}
-.lang{display:inline-flex;border:1px solid #ffffff33;border-radius:8px;padding:2px;gap:2px;font-size:13px;font-weight:600}
-.lang a{padding:3px 9px;border-radius:6px;color:var(--sub)}.lang a:hover{text-decoration:none;color:var(--text)}.lang a.on{background:#ffffff26;color:var(--text)}
-.navcta{padding:7px 14px;font-size:14px}
-.vs{display:grid;grid-template-columns:1fr 1fr;gap:16px}
-.vs .col{background:var(--card);border:1px solid var(--line);border-radius:16px;padding:24px}
-.vs .col.good{border-color:#2fd39f66;background:linear-gradient(160deg,#145c4766,#10302780)}
-.vs h3{margin:0 0 12px;font-size:20px}.vs ul{list-style:none;padding:0;margin:0}.vs li{padding:8px 0 8px 30px;position:relative;color:var(--sub);border-top:1px solid var(--line)}
-.vs li:before{position:absolute;left:4px;top:8px;font-weight:700}.vs .bad li:before{content:"✕";color:#ff7a7a}.vs .good li:before{content:"✓";color:var(--leaf)}
-.tag{display:inline-block;font-size:12px;font-weight:700;letter-spacing:.06em;text-transform:uppercase;color:var(--leaf);margin-bottom:8px}
-.def{display:grid;grid-template-columns:1.2fr 1fr;gap:36px;align-items:center}
-.def p{color:var(--sub)}.def ul{color:var(--sub);padding-left:20px}
-.how{display:grid;grid-template-columns:1fr auto 1fr auto 1fr;align-items:stretch;gap:12px;counter-reset:h}.how .arr{flex:none;width:36px;height:36px;background:none;border:0;color:var(--leaf);opacity:.75;display:flex;align-items:center;justify-content:center;justify-self:center;align-self:center}.how .arr svg{width:20px;height:20px}
-.card .hd{display:flex;align-items:center;gap:12px;margin-bottom:10px}.card .hd b{margin:0;font-size:17px}
-.how .card{counter-increment:h}.how .hd{display:block;margin-bottom:4px}.how .n{display:block;font-size:34px;font-weight:800;line-height:1;color:#2fd39f44;margin-bottom:6px;letter-spacing:-1px}.how .n:before{content:"0" counter(h)}.how .hd b{font-size:18px}
-.ico{flex:none;display:flex;align-items:center;justify-content:center;width:40px;height:40px;border-radius:10px;color:var(--leaf);background:#2fd39f14;border:1px solid #2fd39f33}.ico svg{display:block}
-details{background:var(--card);border:1px solid var(--line);border-radius:12px;padding:0 18px;margin-bottom:10px}
-summary{cursor:pointer;padding:16px 0;font-weight:600;list-style:none}summary::-webkit-details-marker{display:none}summary:after{content:"+";float:right;color:var(--leaf);font-size:20px;line-height:1}details[open] summary:after{content:"−"}details:not([class])>summary{display:flex;align-items:center;gap:12px}details:not([class])>summary:after{flex:none;margin-left:auto}
-details p{color:var(--sub);margin:0 0 16px}
-.ins{display:grid;grid-template-columns:340px 1fr;gap:48px;align-items:start}.tl{list-style:none;margin:0;padding:0;position:relative}.tl:before{content:"";position:absolute;left:19px;top:20px;bottom:20px;width:2px;background:var(--line)}.tl li{position:relative;padding:0 0 28px 60px;color:var(--sub)}.tl li:last-child{padding-bottom:0}.tl .n{position:absolute;left:4px;top:0;width:32px;height:32px;border-radius:50%;background:var(--mint2);color:#fff;font-weight:700;display:flex;align-items:center;justify-content:center}.tl h3{margin:4px 0 4px;font-size:18px;color:var(--text)}.tl p{margin:0}.tl b{color:var(--text)}.opt{font-size:13px;color:var(--sub);border:1px solid var(--line);border-radius:999px;padding:1px 8px;margin-left:8px;font-weight:500;vertical-align:middle}
-.steps{counter-reset:s;list-style:none;padding:0;margin:0 0 20px}.steps li{counter-increment:s;position:relative;padding:14px 16px 14px 58px;margin-bottom:10px;background:var(--card);border:1px solid var(--line);border-radius:12px;color:var(--sub)}.steps li b{color:var(--text)}.steps li:before{content:counter(s);position:absolute;left:16px;top:14px;width:28px;height:28px;border-radius:50%;background:var(--mint2);color:#fff;font-weight:700;display:flex;align-items:center;justify-content:center}
-.note{background:#ffb02014;border:1px solid #ffb02055;border-radius:12px;padding:14px 16px;color:var(--sub);font-size:15px;margin-bottom:20px}
-.fcols{display:grid;grid-template-columns:1.4fr 1fr 1fr 1fr;gap:24px;padding:36px 0 20px;border-top:1px solid var(--line)}
-.fcols h3{margin:0 0 10px;font-size:14px;color:var(--text)}.fcols .brand{display:flex;align-items:center;gap:10px;padding:0;font-size:18px;color:var(--text)}.fcols .brand:hover{text-decoration:none}.fcols a{display:block;color:var(--sub);font-size:14px;padding:3px 0}.fcols p{color:var(--sub);font-size:14px;margin:8px 0 0}
-footer{border-top:0;padding:0 0 28px}
-.soc{display:flex;flex-wrap:wrap;gap:8px;margin-top:16px}.fcols .soc a{display:inline-flex;align-items:center;justify-content:center;width:38px;height:38px;padding:0;border-radius:50%;border:1px solid #ffffff26;color:var(--sub)}
-@media (hover:hover){.fcols .soc a:hover{color:var(--leaf);border-color:#2fd39faa;background-color:#ffffff0d;text-decoration:none}}
-@media (max-width:820px){.def,.fcols{grid-template-columns:1fr}.ins{grid-template-columns:1fr;gap:24px}.grid{grid-template-columns:repeat(3,1fr);gap:10px}.grid.uses{grid-template-columns:1fr 1fr}.grid .card{padding:14px}.grid .card span{font-size:14px}.grid .card .hd b{font-size:15px}.vs{gap:12px}.vs .col{padding:18px}.vs h3{font-size:18px}.how{gap:8px}.how .arr{width:26px;height:26px}.how .arr svg{width:14px;height:14px}.how .card{padding:16px}.how .card>span{font-size:14px}.how .n{font-size:30px}.navcta{display:none}}
-@media (max-width:600px){.vs,.how,.grid,.grid.uses{grid-template-columns:1fr}.how .arr svg{transform:rotate(90deg)}#how,#cach-dung{text-align:center}.how{justify-items:center}.how .card{text-align:center;width:100%;max-width:260px;padding:18px 20px}.how .card .hd{margin-bottom:4px}.how .card>span{text-wrap:balance;display:block}.how .arr{width:30px;height:30px}.how .arr svg{width:16px;height:16px}#features .grid,#tinh-nang .grid{gap:0;border-top:1px solid var(--line)}#features .grid .card,#tinh-nang .grid .card{display:grid;grid-template-columns:36px 1fr;column-gap:12px;row-gap:2px;background:none;border:0;border-bottom:1px solid var(--line);border-radius:0;padding:12px 0}#features .grid .card .hd,#tinh-nang .grid .card .hd{display:contents}#features .grid .card .ico,#tinh-nang .grid .card .ico{width:36px;height:36px;grid-row:1/3;align-self:center}#features .grid .card .hd b,#tinh-nang .grid .card .hd b{align-self:center;font-size:15px}#features .grid .card>span,#tinh-nang .grid .card>span{grid-column:2;font-size:13.5px;line-height:1.4}}
-
-/* Hover only on things that can be clicked. Nothing moves its box on hover (moving boxes made the
-   pointer slip off the edge and flicker); feedback is a glow ring, border and background change. */
-.btn,.topbar a,.lang a,details,nav .links a,.fcols a{transition:box-shadow .18s ease,border-color .18s ease,background-color .18s ease,color .18s ease}
-.btn:hover{filter:none}
-@media (hover:hover){
- .btn.primary:hover{box-shadow:0 0 0 3px #2fd39f40,0 10px 26px #0f8f6866}
- .btn.ghost:hover{border-color:#2fd39faa;background-color:#ffffff0d}
- .topbar a:hover{border-color:#2fd39faa;background-color:#ffffff0d;box-shadow:0 0 0 3px #2fd39f26}
- details:hover{border-color:#2fd39f66}
- nav .links a:hover{color:var(--text);text-decoration:none}.fcols a:hover{color:var(--text);text-decoration:underline;text-underline-offset:3px}
-footer span a{color:var(--leaf);text-decoration:underline;text-decoration-color:#ffffff40;text-underline-offset:3px}footer span a:hover{text-decoration-color:var(--leaf)}
- .lang a:hover{background-color:#ffffff14}
- .up:hover{border-color:#2fd39f;box-shadow:0 14px 36px #0f8f6866}
-}
-.btn:active,.topbar a:active{filter:brightness(.92)}
-.arr{display:inline-block;transition:transform .18s ease}a:hover .arr{transform:translateY(3px)}a:hover .arr.r{transform:translateX(4px)}
-.topbar{text-align:center;padding:8px 0 28px}
-.topbar a{display:inline-flex;align-items:center;gap:8px;padding:10px 20px;border-radius:999px;border:1px solid #ffffff33;color:var(--text);font-size:14px;font-weight:600}
-.topbar a:hover{text-decoration:none}
-.up{position:fixed;left:50%;bottom:22px;transform:translate(-50%,90px);opacity:0;pointer-events:none;z-index:20;display:inline-flex;align-items:center;justify-content:center;width:44px;height:44px;padding:0;border-radius:50%;border:1px solid #2fd39f66;background:#0b2620f2;color:var(--text);font-family:inherit;font-size:18px;font-weight:600;box-shadow:0 12px 30px #0008;cursor:pointer;transition:transform .25s ease,opacity .25s ease,box-shadow .18s ease,border-color .18s ease}
-.up.show{transform:translate(-50%,0);opacity:1;pointer-events:auto}
-.up.show:active{transform:translate(-50%,0) scale(.98)}
-summary{user-select:none}
-.ck{position:fixed;left:16px;bottom:16px;z-index:30;max-width:380px;background:#0b2620f7;border:1px solid #2fd39f55;border-radius:14px;padding:14px 16px;box-shadow:0 12px 30px #0009;font-size:14px;color:var(--sub);display:none}
-.ck.show{display:block}.ck p{margin:0 0 10px}.ck .row{display:flex;gap:8px;align-items:center;flex-wrap:wrap}
-.ck button{font:600 14px/1 inherit;font-family:inherit;padding:9px 16px;border-radius:999px;cursor:pointer;border:1px solid #ffffff33;background:transparent;color:var(--text)}
-.ck button.yes{background:linear-gradient(90deg,var(--mint),var(--mint2));border:0;color:#fff}
-.linkbtn{background:none;border:0;padding:0;color:var(--sub);font:inherit;cursor:pointer;text-decoration:underline}
-@media (max-width:820px){.ck{left:12px;right:12px;max-width:none}}
-.topnav nav{clip-path:none;box-shadow:none;background:transparent;position:static}
-.mbtn{display:none;background:none;border:1px solid #ffffff33;border-radius:8px;color:var(--text);font:600 18px/1 inherit;font-family:inherit;width:38px;height:34px;cursor:pointer;align-items:center;justify-content:center}
-@media (max-width:820px){.mbtn{display:inline-flex}.navr{gap:10px}
- .topnav.open nav .links{display:flex;flex-direction:column;gap:0;position:absolute;top:100%;left:0;right:0;background:#030c09;padding:6px 20px 14px;z-index:30;border-bottom:1px solid #ffffff1a;box-shadow:0 18px 30px #0008}
- .topnav.open nav .links a{padding:13px 0;border-bottom:1px solid #ffffff12;color:var(--text);font-size:16px}.topnav.open nav .links a:last-child{border-bottom:0}}
-@media (prefers-reduced-motion:reduce){*{transition:none!important;scroll-behavior:auto!important}}
-"""
-
-HOME_CSS = """
-.fpv{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:20px;max-width:900px;margin:0 auto}
-.fpv .col{display:flex;flex-direction:column;padding:28px;border:1px solid var(--line);border-radius:20px;background:var(--card)}
-.fpv .col.pl{border-color:#2fd39f88;background:linear-gradient(160deg,#0f3d30,#08201a)}
-.fpv h3{margin:0;font-size:20px}
-.fpv .amt{margin:10px 0 0;font-size:40px;font-weight:700;line-height:1.15;letter-spacing:-.02em;white-space:nowrap}
-.fpv .amt-note{margin:4px 0 16px;color:var(--sub);font-size:14px}
-.fpv .pts{list-style:none;margin:0 0 22px;padding:0}
-.fpv .pts li{display:flex;gap:10px;align-items:flex-start;padding:5px 0}
-.fpv .pts svg{flex:none;color:var(--leaf);margin-top:5px}
-.fpv .btn{margin-top:auto;height:56px;padding-top:0;padding-bottom:0;align-items:center;justify-content:center;white-space:nowrap}
-.sechead h2 .mt{color:var(--leaf)}
-.plus-more{font-weight:600;white-space:nowrap}
-@media (max-width:820px){.fpv{grid-template-columns:minmax(0,1fr);gap:14px}.fpv .col{padding:22px 20px}}
-/* Homepage long-form layout (10/2026). Homepage only: guides use EXTRA_CSS. */
-.hero{padding:72px 0 8px}
-.hero .eyebrow{display:inline-flex;align-items:center;gap:8px;font-size:13px;font-weight:600;color:var(--leaf);background:#2fd39f14;border:1px solid #2fd39f40;border-radius:999px;padding:5px 12px;margin-bottom:22px}
-.hero .eyebrow i{width:7px;height:7px;border-radius:50%;background:var(--leaf);box-shadow:0 0 10px var(--leaf)}
-.hero h1{font-size:clamp(38px,6.4vw,72px)}
-.btn.lg{padding:16px 30px;font-size:17px}
-.micro{margin-top:14px;font-size:13px;color:var(--sub)}.dlc{color:var(--mint,#5ff0c0);font-weight:600;white-space:nowrap}.dlc svg{vertical-align:-2px;margin-right:4px}
-.trust{display:grid;grid-template-columns:repeat(5,1fr);gap:12px;margin:44px auto 0;max-width:1040px}
-.trust div{display:flex;flex-direction:column;align-items:center;gap:8px;text-align:center;padding:16px 10px;border-radius:14px;background:#ffffff06;border:1px solid var(--line);font-size:14px;color:var(--sub)}
-.trust b{color:var(--text);font-size:15px}
-.trust .ico{width:38px;height:38px}
-.trust.n6{grid-template-columns:repeat(3,1fr);max-width:860px}
-.trust .lst a{white-space:nowrap;color:var(--leaf);text-decoration:underline;text-decoration-color:#ffffff40;text-underline-offset:3px}.trust .lst a:hover{text-decoration-color:var(--leaf)}
-.trust.n5{grid-template-columns:repeat(4,1fr);max-width:1040px}.trust.n6{grid-template-columns:repeat(5,1fr);max-width:1040px}
-.trust>div.lstc{grid-column:1/-1;flex-direction:row;flex-wrap:wrap;justify-content:center;gap:10px 12px;padding:22px 20px 20px}.trust>div.lstc .ico{width:30px;height:30px}.trust>div.lstc b{margin-right:4px}.trust>div.lstc .lst{flex-basis:100%;min-width:0;white-space:normal;line-height:1.9;text-wrap:balance}.trust>div.lstc .lst .r{display:block}.trust>div.lstc .lst .sep{display:none}
-.shot{position:relative}
-.shot:before{content:"";position:absolute;inset:8% 10% -4%;background:radial-gradient(closest-side,#2fd39f55,transparent);filter:blur(40px);z-index:-1}
-.stats{display:grid;grid-template-columns:repeat(3,1fr);gap:16px}
-.stat{padding:26px 24px;border-radius:18px;background:linear-gradient(160deg,#145c4740,#0c231c99);border:1px solid var(--line)}
-.stat .big{display:block;font-size:clamp(34px,4.5vw,48px);font-weight:800;letter-spacing:-.02em;line-height:1;background:linear-gradient(90deg,var(--leaf),var(--mint));-webkit-background-clip:text;background-clip:text;color:transparent;margin-bottom:10px}
-.stat b{display:block;margin-bottom:4px}@media (min-width:821px){.pain{display:grid;grid-row:span 3;grid-template-rows:subgrid;row-gap:0;align-content:start}.stats .pain .q{display:flex;flex-direction:column;justify-content:center}}.pain .q{display:block;font-size:17px;font-style:italic;color:var(--text);line-height:1.45;padding-bottom:14px;margin-bottom:14px;border-bottom:1px solid var(--line)}.pain b{color:var(--leaf);font-size:18px}.stat span{color:var(--sub);font-size:15px}
-.sechead{text-align:center;max-width:720px;margin:0 auto 48px}.sechead .lead{margin:0 auto}
-/* Mintbar's row: the real menu bar before, after and with a group open */
-.bars figure{position:relative;margin:0 0 18px}.bars figure:last-child{margin:0}
-.bars figcaption{font-size:12px;font-weight:600;letter-spacing:.08em;text-transform:uppercase;color:var(--sub);margin:0 0 8px}
-.bars .after figcaption{color:var(--leaf)}
-.bars img{display:block;border-radius:12px;box-shadow:0 20px 50px #0008}
-/* on a phone only the right two thirds, where the icons are, so they stay readable */
-@media (max-width:600px){.bars img{aspect-ratio:600/60;object-fit:cover;object-position:right}.bars .fan img{aspect-ratio:600/250}}
-.fx{display:grid;grid-template-columns:1fr 1.25fr;gap:56px;align-items:center;padding:44px 0;border-top:1px solid #ffffff0d}
-.fx:first-of-type{border-top:0}
-.fx.flip .fx-t{order:2}
-.fx .ico{width:46px;height:46px;border-radius:12px;margin-bottom:16px}
-.fx h3{font-size:clamp(24px,2.8vw,32px);line-height:1.15;letter-spacing:-.01em;margin:0 0 12px}
-.fx p{color:var(--sub);margin:0 0 16px;font-size:17px}
-.fx ul{list-style:none;padding:0;margin:0 0 18px}.fx li{display:flex;gap:10px;align-items:flex-start;color:var(--sub);padding:5px 0}.fx li svg{flex:none;margin-top:4px;color:var(--leaf)}
-.fx .more{font-weight:600;font-size:15px}
-.fx .fine{font-size:14px;margin:0 0 12px;opacity:.85}
-.grid.disk .card .more,.grid.disk .card a{display:block;margin-top:8px;font-weight:600;font-size:14px}
-.grid.uses a.card{text-decoration:none;color:inherit}.grid.uses.areas{grid-template-columns:repeat(5,minmax(0,1fr));gap:12px}.grid.uses.areas .card{padding:18px}.grid.uses.areas .hd{flex-direction:column;align-items:flex-start;gap:10px}@media (max-width:1000px){.grid.uses.areas{grid-template-columns:repeat(3,1fr)}}@media (max-width:820px){.grid.uses.areas{grid-template-columns:1fr 1fr}}@media (max-width:600px){.grid.uses.areas{grid-template-columns:1fr}}
-.endcard .cta .btn{white-space:nowrap}
-.endcard .cta{display:grid;grid-template-columns:150px minmax(0,1fr);gap:10px}.endcard .cta .ghost{order:-1}.endcard form{display:grid;grid-template-columns:minmax(0,1fr) 150px;gap:10px}.endcard .cta .btn,.endcard form .btn{width:100%;justify-content:center;padding:0 12px}.endcard input{width:100%}
-.fx-i{position:relative}
-.fx-i img{width:100%;height:auto;border-radius:16px;border:1px solid var(--line);box-shadow:0 30px 70px #000a}
-.fx-i:before{content:"";position:absolute;inset:10%;background:radial-gradient(closest-side,#2fd39f40,transparent);filter:blur(36px);z-index:-1}
-.strip.two{grid-template-columns:repeat(2,1fr);margin-top:12px}.striph{margin:28px 0 12px;font-size:15px;color:var(--mut,inherit);opacity:.8}.strip a{white-space:nowrap}
-.strip{display:grid;grid-template-columns:repeat(3,1fr);margin-top:28px;background:var(--card);border:1px solid var(--line);border-radius:14px}
-.strip div{display:flex;gap:12px;align-items:flex-start;padding:16px 18px;border-left:1px solid var(--line)}.strip div:first-child{border-left:0}
-.strip p{margin:0}.strip .ico{width:36px;height:36px}.strip b{display:block;color:var(--text);font-size:15px;margin-bottom:2px}.strip p span{display:block;color:var(--sub);font-size:14px;line-height:1.45}
-.band{position:relative;overflow:hidden;text-align:center;padding:56px 28px;border-radius:24px;background:radial-gradient(700px 300px at 50% 0%,#2fd39f33,transparent),linear-gradient(160deg,#0f3d30,#08201a);border:1px solid #2fd39f40}
-.band img{width:72px;height:72px;margin-bottom:14px}
-.band h2{font-size:clamp(28px,3.8vw,44px)}.band p{color:var(--sub);max-width:560px;margin:0 auto 26px}
-.endcard{display:grid;grid-template-columns:minmax(0,1fr) 1px minmax(0,1fr);grid-template-rows:repeat(4,auto);column-gap:56px;text-align:left;padding:48px 56px}
-.endcard .col{display:grid;grid-row:1/5;grid-template-rows:subgrid;align-items:start}
-.endcard .sep{grid-row:1/5;background:#2fd39f33}
-.endcard .ttl{display:flex;align-items:center;align-self:center;gap:14px;margin:0 0 12px}
-.endcard .ttl img{width:48px;height:48px;margin:0}
-.endcard h2{font-size:clamp(26px,3vw,34px);line-height:1.15;margin:0}
-.endcard p{margin:0 0 24px;max-width:none}
-.dlhint{margin:10px 0 0;font-size:14px;line-height:1.5;color:var(--sub)}.dlhint a{color:inherit;text-decoration:underline}.endcard .cta,.endcard form{display:grid;gap:10px;align-items:center;margin:0}
-.endcard .btn.lg,.endcard form .btn,.endcard input{height:56px;box-sizing:border-box}
-.endcard form{flex-wrap:nowrap}
-.endcard form .btn{padding:0 26px}
-.endcard input{flex:1;min-width:0;padding:0 18px;border-radius:999px;border:1px solid #ffffff33;background:#00000040;color:var(--text);font-size:16px}
-.endcard .endnote{margin-top:14px}.endcard .endnote .small{margin:0;font-size:14px}.endcard #msg{font-size:15px}.endcard #msg:not(:empty){margin:0 0 8px}
-@media (max-width:1000px){.endcard{grid-template-columns:minmax(0,1fr);grid-template-rows:none;padding:40px 44px}.endcard .col{display:block;grid-row:auto}.endcard .sep{grid-row:auto;height:1px;margin:32px 0}.endcard .ttl{min-height:0}}
-@media (max-width:820px){.endcard{grid-template-columns:minmax(0,1fr);grid-template-rows:none;padding:36px 22px}.endcard .col{display:block;grid-row:auto}.endcard .sep{grid-row:auto;height:1px;margin:32px 0}.endcard .ttl{min-height:0}.endcard .cta{display:grid;grid-template-columns:112px minmax(0,1fr);gap:10px}.endcard form{display:grid;grid-template-columns:minmax(0,1fr) 112px;gap:10px}.endcard .cta .ghost{order:-1}.endcard .cta .btn,.endcard form .btn{width:100%;padding:0 12px;font-size:16px;white-space:nowrap;justify-content:center}.endcard .btn.lg,.endcard form .btn,.endcard input{height:52px}.endcard input{width:100%;padding:0 14px;font-size:15px}}
-@media (max-width:359px){.open.open{grid-template-columns:minmax(0,1fr)}}
-@media (max-width:400px){.endcard .cta{grid-template-columns:96px minmax(0,1fr)}.endcard form{grid-template-columns:minmax(0,1fr) 96px}.endcard .cta .btn,.endcard form .btn{font-size:15px;padding:0 8px}}
-.open{display:grid;grid-template-columns:repeat(4,1fr);gap:16px}
-.open a.card{color:var(--text);display:block}.open a.card:hover{text-decoration:none;border-color:#2fd39f88}
-.open .card>span{display:block;margin-top:4px}
-.specs{display:grid;grid-template-columns:repeat(6,1fr);border:1px solid var(--line);border-radius:16px;overflow:hidden}
-.specs div{padding:18px 16px;border-left:1px solid var(--line)}.specs div:first-child{border-left:0}
-.specs small{display:block;font-size:12px;text-transform:uppercase;letter-spacing:.06em;color:var(--sub);margin-bottom:4px}
-.specs b{font-size:15px}
-@media (max-width:980px){.trust.n5{grid-template-columns:repeat(2,1fr);max-width:640px}.trust.n6{grid-template-columns:repeat(3,1fr)}.open{grid-template-columns:1fr 1fr}.specs{grid-template-columns:repeat(3,1fr)}.specs div:nth-child(4){border-left:0}.specs div:nth-child(n+4){border-top:1px solid var(--line)}}
-@media (max-width:820px){.fx{grid-template-columns:1fr;gap:24px;padding:32px 0}.fx.flip .fx-t{order:0}.stats{grid-template-columns:1fr}.strip div{padding:14px}}
-@media (max-width:600px){.trust,.trust.n6{grid-template-columns:repeat(2,minmax(0,1fr))}.trust.n6>div:nth-child(5){grid-column:1/-1}.trust>div.lstc{flex-direction:column;flex-wrap:nowrap;gap:8px;padding:16px 10px}.trust>div.lstc .lst{white-space:normal;flex-basis:auto;line-height:1.6}.trust>div.lstc .lst .r{display:inline}.trust>div.lstc .lst .sep{display:inline}.open,.specs{grid-template-columns:repeat(2,minmax(0,1fr))}.specs div{border-left:0;border-top:1px solid var(--line)}.specs div:nth-child(-n+2){border-top:0}.specs div:nth-child(even){border-left:1px solid var(--line)}.band{padding:40px 18px}
- .strip,.strip.two{grid-template-columns:1fr}.strip div{border-left:0;border-top:1px solid var(--line);padding:12px 14px}.strip div:first-child{border-top:0}}
-"""
-
-# Light theme (29/11/2026, Chú): colours read from toolindex.net's CSS (white page, forest green 166534, gradient to 059669,
-# cards tinted 166534 at 5-10%, soft shadows), no logo, text or layout taken. Dark stays the default look's colours.
-# The switch Light / Dark / System sits in the nav; System (the default) follows prefers-color-scheme; the choice is kept
+# Look 12/2026 (one accent, no gradient, no mesh): every page loads ui.css; the home page adds home.css, guides ART_CSS.
+UI_CSS = open(os.path.join(ROOT, "tools", "ui.css")).read()
+HOME2_CSS = UI_CSS + open(os.path.join(ROOT, "tools", "home.css")).read()
+# The word in each heading that sits in a soft green pill (.hl). The phrase must appear in the heading as written.
+HL = {"en": {"area_h": "desktop", "disk_h": "back", "pain_h": "solve them", "vs_h": "Nothing lost.",
+             "A better menu bar": "better", "No more dragging to resize": "dragging",
+             "Gather in one place. Drop where it goes.": "one place.", "Copied once, found again.": "found again."},
+      "vi": {"area_h": "màn hình", "disk_h": "dung lượng", "pain_h": "cách giải quyết", "vs_h": "Không mất gì.",
+             "Tối ưu menu bar": "Tối ưu", "Hết kéo tay chỉnh cỡ": "kéo tay",
+             "Gom một nơi. Thả đúng chỗ.": "một nơi.", "Copy rồi, tìm lại được.": "tìm lại được."}}
+def hl(text, word):
+    assert word in text, (word, text)
+    return text.replace(word, '<span class="hl">%s</span>' % word, 1)
+# Tabs under the hero buttons: one picture per area. Captions of the four Mint tools come from their own rows.
+TABS = {"en": (("lens", "Disk"), ("menubar", "Menu bar"), ("tiling", "Windows"), ("shelf", "Drag and drop"), ("clip", "Copy and paste")),
+        "vi": (("lens", "Ổ đĩa"), ("menubar", "Menu"), ("tiling", "Cửa sổ"), ("shelf", "Kéo thả"), ("clip", "Copy"))}
+DISK_CAP = {"en": "One scan finds what is safe to clean. Everything goes to the Trash first.",
+            "vi": "Quét một lần, thấy phần an toàn để dọn. Mọi thứ vào Thùng rác trước."}
+# What Tidymint cleans, as chips (text only, no app logos). Only names the app has a rule for (Sources/Clean/AppRules.swift,
+# Sources/Core/Scanner.swift, Sources/Clean/SystemData.swift, DevDeps, Duplicates); check again when a rule is added or removed.
+CHIPS = {"en": (("Zalo", "Google Chrome", "Microsoft Edge", "Cốc Cốc", "CapCut", "Telegram", "WhatsApp", "Slack", "Visual Studio Code", "Microsoft Outlook", "Ollama", "LM Studio", "Hugging Face"),
+                ("App caches", "Log files", "Xcode build data", "Xcode archives", "Simulator caches", "Docker disk", "Old project dependencies", "Leftover Git worktrees", "Duplicate files", "Large files", "App leftovers")),
+         "vi": (("Zalo", "Google Chrome", "Microsoft Edge", "Cốc Cốc", "CapCut", "Telegram", "WhatsApp", "Slack", "Visual Studio Code", "Microsoft Outlook", "Ollama", "LM Studio", "Hugging Face"),
+                ("Bộ nhớ đệm app", "File log", "Dữ liệu build Xcode", "Bản lưu trữ Xcode", "Bộ nhớ đệm Simulator", "Ổ Docker", "Thư viện dự án cũ", "Git worktree bỏ quên", "File trùng", "File lớn", "File sót sau khi gỡ app"))}
+# Theme switch Light / Dark / System in the nav; System (the default) follows prefers-color-scheme; the choice is kept
 # in localStorage "tm-theme". The head script sets html[data-theme] before the page paints, so there is no flash.
-THEME_CSS = """
-html{color-scheme:dark}
-.thm{display:inline-flex;border:1px solid #ffffff33;border-radius:8px;padding:2px;gap:2px}
-.thm button{display:inline-flex;align-items:center;justify-content:center;width:28px;height:24px;padding:0;border:0;border-radius:6px;background:none;color:var(--sub);cursor:pointer;transition:background-color .15s cubic-bezier(.4,0,.2,1),color .15s cubic-bezier(.4,0,.2,1)}
-.thm button[aria-pressed=true]{background:#ffffff26;color:var(--text)}
-@media (hover:hover){.thm button:hover{color:var(--text);background-color:#ffffff14}}
-@media (max-width:1100px){.thm button:not([aria-pressed=true]){display:none}}
-nav .links a,.navcta{white-space:nowrap}
-/* Clickable cards lift on hover, as on toolindex.net (29/11/2026, Chú). The box that takes the pointer does not leave it:
-   a strip under the card (::after) moves up with it and fills the gap, so the pointer never slips off the bottom edge
-   (why nothing moved on hover before, see EXTRA_CSS). Title turns green, the icon grows and tilts, the arrow nudges. */
-a.card,.rel a{position:relative;transition:transform .5s cubic-bezier(.4,0,.2,1),box-shadow .5s cubic-bezier(.4,0,.2,1),border-color .2s ease}
-a.card::after,.rel a::after{content:"";position:absolute;left:0;right:0;top:100%;height:10px}
-a.card .ico{transition:transform .5s cubic-bezier(.4,0,.2,1)}
-a.card b,.rel a .gt{transition:color .15s cubic-bezier(.4,0,.2,1)}
-@media (hover:hover){
- a.card:hover,.rel a:hover{transform:translateY(-8px);box-shadow:0 22px 44px -12px #000a;text-decoration:none}
- html[data-theme=light] body a.card:hover,html[data-theme=light] body .rel a:hover{box-shadow:0 25px 50px -12px #16653440}
- a.card:hover b,.rel a:hover .gt{color:var(--leaf)}
- a.card:hover .ico{transform:scale(1.1) rotate(6deg)}
-}
-@media (prefers-reduced-motion:reduce){a.card:hover,.rel a:hover,a.card:hover .ico{transform:none}}
-/* Buttons, as on toolindex.net (29/11/2026, Chú): the main button lifts 2 px with a deeper green shadow and no ring;
-   the outline button turns its text and border green. Same gap strip as the cards, so the edge never flickers. */
-.btn{position:relative;transition:transform .2s cubic-bezier(.4,0,.2,1),box-shadow .2s cubic-bezier(.4,0,.2,1),border-color .2s ease,background-color .2s ease,color .2s ease}
-.btn::after{content:"";position:absolute;left:0;right:0;top:100%;height:4px}
-@media (hover:hover){
- body .btn.primary:hover{transform:translateY(-2px);box-shadow:0 12px 24px -6px #0f8f68aa}
- html[data-theme=light] body .btn.primary:hover{box-shadow:0 20px 25px -5px #1665344d,0 8px 10px -6px #1665344d}
- body .btn.ghost:hover{color:var(--leaf);border-color:#2fd39f80;background-color:#2fd39f0d;box-shadow:none}
- html[data-theme=light] body .btn.ghost:hover{color:var(--leaf);border-color:#1665344d;background-color:#fff;box-shadow:0 1px 2px #00000008}
- body .btn:active{transform:none}
-}
-@media (prefers-reduced-motion:reduce){body .btn.primary:hover{transform:none}}
-/* Chips and small buttons on every page (Plus page tool tabs, Free / Plus switch and Replay, Back to top): hover like the
-   outline button, text and border green, no glow ring; the round Back to top button lifts like the main button. */
-.demo-tab,.demo-sw button,.again,.topbar a{transition:color .2s ease,border-color .2s ease,background-color .2s ease,box-shadow .2s ease}
-@media (hover:hover){
- body .demo-tab:not([aria-selected=true]):hover,body .demo-sw button:not([aria-pressed=true]):hover,body .again:hover,body .topbar a:hover{color:var(--leaf);border-color:#2fd39f80;background-color:#2fd39f0d;box-shadow:none}
- html[data-theme=light] body .demo-tab:not([aria-selected=true]):hover,html[data-theme=light] body .demo-sw button:not([aria-pressed=true]):hover,html[data-theme=light] body .again:hover,html[data-theme=light] body .topbar a:hover{border-color:#1665344d;background-color:#fff}
- body .up.show:hover{transform:translate(-50%,-2px)}
-}
-@media (prefers-reduced-motion:reduce){body .up.show:hover{transform:translate(-50%,0)}}
-@media (min-width:1101px){.topnav nav{position:relative}.topnav nav .links{position:absolute;left:50%;transform:translateX(-50%)}}
-@L{color-scheme:light;--bg:#ffffff;--bg2:#f6faf8;--card:#ffffff;--line:#e5e5e5;--text:#0a0a0a;--sub:#525252;--mint:#047857;--mint2:#166534;--leaf:#166534;--tint:#1665340d;--tint2:#1665341a;--edge:#16653433;--shadow:0 10px 15px -3px #0000000d,0 4px 6px -4px #0000000d}
-@L body{background:linear-gradient(#fff,#fff,#f0fdf433) fixed,#fff}
-.mesh{display:none}
-@L .mesh{display:block;position:fixed;inset:0;z-index:-1;overflow:hidden;pointer-events:none}
-.mesh i{position:absolute;border-radius:50%;filter:blur(max(64px,5vw));transform:translate(-50%,var(--y,0px));transition:transform .1s ease-out;will-change:transform}
-.mesh i:nth-child(1){width:max(700px,54.7vw);height:max(700px,54.7vw);left:-10%;top:0;background:#16653433}
-.mesh i:nth-child(2){width:max(500px,39.1vw);height:max(500px,39.1vw);left:85%;top:5%;background:#0d948826}
-.mesh i:nth-child(3){width:max(550px,43.0vw);height:max(550px,43.0vw);left:95%;top:25%;background:#34d3991a}
-.mesh i:nth-child(4){width:max(400px,31.2vw);height:max(400px,31.2vw);left:70%;top:48%;background:#0d94881a}
-.mesh i:nth-child(5){width:max(450px,35.2vw);height:max(450px,35.2vw);left:90%;top:72%;background:#16653426}
-.mesh i:nth-child(6){width:max(400px,31.2vw);height:max(400px,31.2vw);left:-5%;top:92%;background:#34d3991a}
-@media (prefers-reduced-motion:reduce){.mesh i{transition:none}}
-@L .thm,@L .lang,@L .mbtn,@L .demo-sw{border-color:var(--line)}
-@L .thm button[aria-pressed=true],@L .lang a.on,@L .demo-sw button[aria-pressed=true]{background:var(--tint2);color:var(--leaf)}
-@media (hover:hover){@L .thm button:hover,@L .lang a:hover{background-color:var(--tint)}}
-@L .topnav{background:#ffffffd9;-webkit-backdrop-filter:blur(12px);backdrop-filter:blur(12px);border-bottom-color:var(--line)}
-@L .btn.primary,@L .ck button.yes{background:linear-gradient(90deg,var(--mint2),var(--mint));box-shadow:0 4px 6px -1px #1665344d,0 2px 4px -2px #1665344d}
-@L .btn.ghost{border-color:var(--line);background:#fff;color:var(--text);box-shadow:0 1px 2px #00000008}
-@L .topbar a{border-color:var(--line);background:#fff}
-@media (hover:hover){
- @L .btn.primary:hover{box-shadow:0 0 0 3px #16653426,0 10px 15px -3px #16653440}
- @L .btn.ghost:hover,@L .topbar a:hover{border-color:var(--edge);background-color:var(--bg2);box-shadow:0 0 0 3px #1665341a}
- @L details:hover,@L .open a.card:hover,@L .rel a:hover{border-color:var(--edge);box-shadow:0 10px 15px -3px #1665340d,0 4px 6px -4px #1665340d}
- @L .fcols .soc a:hover{border-color:var(--edge);background-color:var(--tint)}
- @L .up:hover{border-color:var(--leaf);box-shadow:0 10px 15px -3px #16653440}
-}
-@L .card,@L details,@L .toc,@L .rel a,@L .vs .col,@L .fpv .col,@L .plan,@L .strip,@L .trust div,@L .steps li{background:#fff;border-color:var(--line);box-shadow:var(--shadow)}
-@L .trust>div.lstc{box-shadow:var(--shadow)}
-@L .vs .col.good,@L .fpv .col.pl,@L .plan.full,@L .stat,@L .tldr,@L .signup,@L .box,@L .band{background:radial-gradient(600px 240px at 50% 0%,#34d3991f,transparent),linear-gradient(135deg,#1665340f,#0d94880d,#0596690f),#fff;border-color:var(--edge);box-shadow:0 10px 15px -3px #1665340d,0 4px 6px -4px #1665340d}
-@L .hero h1 span,@L .stat .big{background-image:linear-gradient(90deg,#166534,#059669,#0d9488)}
-.card .ico{color:var(--leaf)}
-@L .ico,@L .pair-arrow{background:var(--tint);border-color:#16653426}
-@L .hero .eyebrow,@L .relv li .rl.new,@L .plan .only{background:var(--tint);border-color:var(--edge)}
-@L .hero .eyebrow i{box-shadow:0 0 8px #34d399}
-@L .how .n{color:#16653438}
-@L .vs .bad li:before{color:#dc2626}
-@L .art td.n{color:#b91c1c}
-@L .note,@L .warn{background:#fffbeb;border-color:#fcd34d}
-@L pre{background:#f6faf8;border-color:var(--line);color:#14532d}
-@L .art p,@L .art li,@L .art th,@L .art td{color:#404040}
-@L .art th{background:#fafafa;color:var(--text)}
-@L .signup input,@L .endcard input,@L .gsearch input{background:#fff;border-color:var(--line);color:var(--text)}
-@L .signup input:focus,@L .endcard input:focus,@L .gsearch input:focus{border-color:var(--leaf);outline:none}
-@L .cpb{background:#fafafa}
-@L .up,@L .ck{background:#fffffff2;border-color:var(--line);box-shadow:0 10px 15px -3px #0000001a,0 4px 6px -4px #0000001a;-webkit-backdrop-filter:blur(12px);backdrop-filter:blur(12px)}
-@L .ck button{border-color:var(--line)}
-@L .fcols .soc a{border-color:var(--line)}
-@L footer span a,@L .trust .lst a{text-decoration-color:#16653440}
-@L .fx{border-top-color:#0000000d}
-@L .endcard .sep{background:var(--edge)}
-@L .shot:before,@L .fx-i:before,@L .fig-app:before{background:radial-gradient(closest-side,#34d39947,transparent)}
-@L .shot img,@L .fx-i img,@L .fig-app img{box-shadow:0 24px 50px -12px #0f3d3040}
-@L .bars img{box-shadow:0 14px 30px -10px #0f3d3033}
-@L .mq .r2 a.chip{background:#fff;border-color:var(--line)}
-@L .sums,@L .plan .freenote,@L .colhead .b,@L .singles:before,@L .demo-tab[aria-selected=true]{background:var(--tint)}
-@L .sub .r:not(.h){border-top-color:var(--line)}
-@L .demo-v .again{border-color:var(--line)}
-@media (max-width:820px){@L .topnav.open nav .links{background:#fff;border-bottom-color:var(--line);box-shadow:0 18px 30px #0000001a}@L .topnav.open nav .links a{border-bottom-color:var(--line)}}
-@media (max-width:600px){@L #features .grid .card,@L #tinh-nang .grid .card{background:none;box-shadow:none}}
-""".replace("@L", "html[data-theme=light]")
-MESH = '<div class="mesh" aria-hidden="true"><i></i><i></i><i></i><i></i><i></i><i></i></div>'
 THEME_HEAD = """<script>(function(){var d=document.documentElement,q=matchMedia('(prefers-color-scheme: light)');
 function get(){try{return localStorage.getItem('tm-theme')||'system'}catch(e){return 'system'}}
 function apply(m){d.setAttribute('data-theme',m==='system'?(q.matches?'light':'dark'):m);var b=document.querySelectorAll('.thm button');for(var i=0;i<b.length;i++)b[i].setAttribute('aria-pressed',b[i].getAttribute('data-m')===m);
@@ -369,10 +119,10 @@ T = {
   dl_word='downloads', dl_sep=',',
   trust=[("privacy","Privacy protected","Works offline, no account, files stay on your Mac"),("free","Free cleaner","No account, no subscription"),("undo","Undo a wrong clean","Everything goes to the Trash, undo in one click"),("source","Open-source core","The cleaning code is public under the MIT licence<br><a href=\"safety/\">See the evidence →</a>"),("listed","Listed in",LISTED)],
   # "New in" block under the hero. Update by hand at the next feature release (patch releases keep it).
-  bar_cap=("Before","After: gathered into two groups"),
+  bar_cap=("Before","After: gathered into groups"),
   bar_cap3="Click a group: its apps open right below",
-  bar_alt3="Clicking the Tools group opens its four apps right below the menu bar, with the pointer on Google Drive",
-  bar_alt=("Mac menu bar crowded with app icons before Mintbar","The same menu bar with Mintbar on: the apps sit behind two group icons, AI and Tools"),
+  bar_alt3="Clicking the Tools group opens its four apps right below the menu bar",
+  bar_alt=("Mac menu bar crowded with app icons before Mintbar","The same menu bar with Mintbar on: the apps sit behind four group icons"),
   pain_tag="Sound familiar?", pain_h="Three common worries, and how we solve them",
   pains=[("“Cleaners want a subscription, and cracked copies carry malware.”","Free to clean","No account, no trial. Download it from GitHub, no crack needed."),("“What if it deletes something I need?”","You get it back, nothing lost","Everything goes to the Trash, nothing is erased. One click puts the whole last clean back where it was."),("“I need four apps just to see what fills my disk.”","One app, twelve tools","Disk map, uninstaller, large files and duplicates in one place, plus window tiling, a drop shelf and a tidy menu bar.")],
   fx=[("smart","Clean Now","Free up space in one click","One scan finds caches, logs, old installers and the libraries of projects you left behind, sorted by size. Nothing moves until you press Clean.",["Grouped and explained in plain words","Safe items pre-selected, the rest left to you","Apple system caches are never touched"],None,"cleanup.jpg","Clean Now scan results grouped by type and size"),
@@ -447,10 +197,10 @@ T = {
   micro='macOS 14 trở lên · Chip Apple silicon và Intel · Bản <span class="ver">{v}</span>{dl}',
   dl_word='lượt tải', dl_sep='.',
   trust=[("languages","Tiếng Việt đầy đủ","App, web và hướng dẫn"),("free","Dọn dẹp miễn phí","Không tài khoản, không thuê bao"),("privacy","Bảo vệ quyền riêng tư","Không cần mạng, không tài khoản, file không rời máy"),("undo","Dọn nhầm vẫn lấy lại được","Mọi thứ chỉ vào Thùng rác, hoàn tác bằng một cú bấm"),("source","Lõi mã nguồn mở","Mã phần dọn dẹp công khai theo giấy phép MIT<br><a href=\"an-toan/\">Xem bằng chứng →</a>"),("listed","Có tên trong",LISTED)],
-  bar_cap=("Trước","Sau: gom vào hai nhóm"),
+  bar_cap=("Trước","Sau: gom vào các nhóm"),
   bar_cap3="Bấm icon nhóm: app mở ra ngay bên dưới",
-  bar_alt3="Bấm nhóm Tools, bốn app mở ra ngay dưới menu bar, con trỏ đang chỉ vào Google Drive",
-  bar_alt=("Menu bar Mac chật kín icon app trước khi dùng Mintbar","Cùng menu bar khi bật Mintbar: các app nằm sau hai icon nhóm AI và Tools"),
+  bar_alt3="Bấm nhóm Tools, bốn app mở ra ngay dưới menu bar",
+  bar_alt=("Menu bar Mac chật kín icon app trước khi dùng Mintbar","Cùng menu bar khi bật Mintbar: các app nằm sau bốn icon nhóm"),
   pain_tag="Nghe quen không?", pain_h="Ba nỗi lo hay gặp và cách giải quyết",
   pains=[("“Zalo ăn hết ổ, mà xoá thì sợ mất tin nhắn, mất ảnh chứng từ.”","Dọn mà không mất tin nhắn","Chỉ bộ nhớ đệm được chọn sẵn. Tin nhắn, đăng nhập khoá lại; ảnh, file xếp theo tháng để bạn tự chọn."),("“App dọn máy toàn thu phí năm, mà tải bản crack thì sợ dính mã độc.”","Dọn dẹp miễn phí, khỏi crack","Không tài khoản, không dùng thử. Tải thẳng từ GitHub, mã phần dọn dẹp ai cũng xem được."),("“Lỡ xoá nhầm file quan trọng thì sao?”","Lấy lại được, không mất gì","Mọi thứ chỉ vào Thùng rác, không xoá vĩnh viễn. Một cú bấm trả cả lần dọn vừa rồi về chỗ cũ.")],
   fx=[("byapp","Dọn theo ứng dụng","Dọn Zalo, Cốc Cốc, CapCut mà không mất tin nhắn","App chat, trình duyệt, app dựng video tích tụ hàng GB. Tidymint biết từng app cất gì ở đâu, dọn riêng từng app một.",["Zalo, Cốc Cốc, CapCut, Chrome, Telegram, Slack… và mô hình AI chạy trên máy (Ollama, LM Studio)","Bộ nhớ đệm chọn sẵn, tin nhắn và đăng nhập app tuyệt đối không đọc hay đụng tới","Ảnh, file tin nhắn xếp theo tháng, bạn tự chọn bỏ hoặc giữ tháng nào"],("zalo-chiem-dung-luong-macbook/","Zalo chiếm dung lượng MacBook"),"byapp.jpg","Dọn theo ứng dụng: bộ nhớ đệm Zalo chọn sẵn, ảnh tin nhắn xếp theo tháng"),
@@ -528,7 +278,7 @@ T["vi"].update(dict(
   cta1="Tải Tidymint", cta_how="Xem cách dùng",
   reassure="Dọn dẹp miễn phí · Không tài khoản · Có tiếng Việt",
   trust=[("free","Dọn dẹp miễn phí","Không tài khoản, không thuê bao."),("privacy","Bảo vệ quyền riêng tư","Không cần mạng, file không rời máy."),("undo","Dọn nhầm vẫn lấy lại được","Mọi thứ chỉ vào Thùng rác, hoàn tác bằng một cú bấm."),("source","Lõi mã nguồn mở","Mã phần dọn dẹp công khai theo giấy phép MIT.<br><a href=\"an-toan/\">Xem bằng chứng →</a>"),("listed","Có tên trong",LISTED)],
-  bar_alt=("Menu bar trên Mac chật kín icon app trước khi dùng Mintbar","Cùng menu bar khi bật Mintbar: các app nằm sau hai icon nhóm AI và Tools"),
+  bar_alt=("Menu bar trên Mac chật kín icon app trước khi dùng Mintbar","Cùng menu bar khi bật Mintbar: các app nằm sau bốn icon nhóm"),
   area_tag="Tính năng", area_h="Gọn từ ổ đĩa tới màn hình", area_lead="Bừa bộn chỗ nào? Gọn gàng chỗ đó.",
   areas=[("lens","Gọn ổ đĩa","Sáu công cụ dọn, có Hoàn tác.","#don-o-dia"),("menubar","Gọn menu","Mintbar gom icon vào nhóm.","#mintbar"),("tiling","Gọn cửa sổ","Mintangle xếp cửa sổ bằng một phím.","#mintangle"),("shelf","Gọn kéo thả","Mintdrop giữ file tạm trên một chiếc kệ.","#mintdrop"),("clip","Gọn copy","Mintclip giữ những gì bạn copy.","#mintclip")],
   disk_id="don-o-dia", disk_tag="Gọn ổ đĩa", disk_h="Lấy lại dung lượng", disk_lead="Không gì bị dọn cho tới khi bạn bấm Dọn.",
@@ -735,11 +485,15 @@ def page(k):
     ok = icon("check", 16)
     trust = "".join('<div%s><span class="ico">%s</span><b>%s</b>%s</div>' % (' class="lstc"' if a == "listed" else "", icon(a), b, c) for a, b, c in t["trust"])
     pains = "".join('<div class="stat pain"><span class="q">%s</span><b>%s</b><span>%s</span></div>' % x for x in t["pains"])
+    H = HL[k]
+    for key in ("area_h", "disk_h", "pain_h", "vs_h"):
+        t = dict(t, **{key: hl(t[key], H[key])})
+    t = dict(t, tools=[(r[0], r[1], hl(r[2], H[r[2]])) + tuple(r[3:]) for r in t["tools"]])
     fxrow = lambda rows, off=0: "".join('<div class="fx%s"><div class="fx-t"><span class="ico">%s</span><span class="tag">%s</span><h3>%s</h3><p>%s</p><ul>%s</ul>%s</div><div class="fx-i"><img src="%s%s" alt="%s" loading="lazy" width="1600" height="%d"></div></div>'
                  % (" flip" if n % 2 else "", icon(ic), tg, h3, p_, "".join("<li>%s<span>%s</span></li>" % (ok, b) for b in bl),
                     ('<a class="more" href="%s">%s <span class="arr r">→</span></a>' % more) if more else "", shot, im, alt, SHOT_H.get(im, 1079))
                  for n, (ic, tg, h3, p_, bl, more, im, alt) in enumerate(rows, off))
-    bar = lambda cls, cap, f, alt, h: ('<figure%s><figcaption>%s</figcaption><img src="%s%s" alt="%s" width="900" height="%d" loading="lazy"></figure>'
+    bar = lambda cls, cap, f, alt, h: ('<figure%s><figcaption>%s</figcaption><img src="%s%s" class="mb" alt="%s" width="900" height="%d" loading="lazy"></figure>'
                  % (cls, cap, img, f, alt, h))
     bars = ('<div class="fx-i bars">'
             + bar("", t["bar_cap"][0], "mintbar-before.jpg", t["bar_alt"][0], 60)
@@ -752,6 +506,19 @@ def page(k):
                     ('<a class="more" href="%s">%s <span class="arr r">→</span></a>' % more) if more else "", pic(im, alt))
                  for n, (ic, tg, h3, p_, bl, more, im, alt, fine, aid) in enumerate(rows))
     tools = toolrow(t["tools"])
+    tabs = "".join('<button class="tab" type="button" role="tab" aria-selected="%s" data-t="%s">%s<span>%s</span></button>' % ("true" if n == 0 else "false", ic, icon(ic, 16), lab) for n, (ic, lab) in enumerate(TABS[k]))
+    fig = lambda ic, inner, cap: '<figure role="tabpanel" data-p="%s"%s>%s<figcaption>%s</figcaption></figure>' % (ic, ' class="on"' if ic == "lens" else "", inner, cap)
+    shotimg = lambda im, alt, lazy=True: '<img src="%s%s" alt="%s" width="1600" height="%d"%s>' % (shot, im, alt, SHOT_H.get(im, 1079), ' loading="lazy"' if lazy else "")
+    sbar = lambda lab, f, alt, h, cls="mb": '<p class="lbl">%s</p><img src="%s%s" class="%s" alt="%s" width="900" height="%d" loading="lazy">' % (lab, img, f, cls, alt, h)
+    tool = {r[0]: r for r in t["tools"]}
+    stage = ('<div class="stage">'
+             + fig("lens", shotimg("smart.jpg", t["shot_alt"], False), DISK_CAP[k])
+             + fig("menubar", '<div class="bars">' + sbar(t["bar_cap"][0], "mintbar-before.jpg", t["bar_alt"][0], 60) + sbar(t["bar_cap"][1], "mintbar-after.jpg", t["bar_alt"][1], 60)
+                   + sbar(t["bar_cap3"], "mintbar-fan.jpg", t["bar_alt3"], 250, "mb fan") + '</div>', tool["menubar"][3])
+             + "".join(fig(ic, shotimg(tool[ic][6], tool[ic][7]), tool[ic][3]) for ic in ("tiling", "shelf", "clip"))
+             + '</div>')
+    chiprow = lambda xs: "".join('<span class="chip">%s</span>' % x for x in xs) * 2
+    chips = '<div class="marq" aria-hidden="true"><div class="crow">%s</div><div class="crow rev">%s</div></div>' % (chiprow(CHIPS[k][0]), chiprow(CHIPS[k][1]))
     areas = "".join('<a class="card" href="%s"><div class="hd"><span class="ico">%s</span><b>%s</b></div><span>%s</span></a>' % (h, icon(a), b, c) for a, b, c, h in t["areas"])
     disk = "".join('<div class="card"><div class="hd"><span class="ico">%s</span><b>%s</b></div><span>%s</span>%s</div>' % (icon(a), b, c, ('<a class="more" href="%s">%s →</a>' % l) if l else "") for a, b, c, l in t["disk"])
     more = "".join('<div><span class="ico">%s</span><p><b>%s</b><span>%s <a href="%s">%s →</a></span></p></div>' % (icon(a), b, c, d, e) for a, b, c, d, e in t["more"])
@@ -763,7 +530,7 @@ def page(k):
     arr = '<span class="arr" aria-hidden="true">%s</span>' % icon("arrow", 20)
     how = arr.join('<div class="card"><div class="hd"><span class="n"></span><b>%s</b></div><span>%s</span></div>' % h for h in t["how"])
     mq = marquee(t)
-    faq = "".join('<details><summary>%s</summary><p>%s</p></details>' % (html.escape(q), html.escape(a)) for q, a in t["faq"])
+    faq = "".join('<details><summary>%s<span class="pm" aria-hidden="true">+</span></summary><p>%s</p></details>' % (html.escape(q), html.escape(a)) for q, a in t["faq"])
     inst = "".join('<li><span class="n">%d</span><h3>%s</h3><p>%s</p></li>' % (k+1, a, b.replace("{img}", img)) for k, (a, b) in enumerate(t["inst"]))
     fcols = "".join('<div><h3>%s</h3>%s</div>' % (h, "".join('<a href="%s">%s</a>' % l for l in links)) for h, links in t["f_cols"])
     m = t["msg"]
@@ -803,12 +570,11 @@ gtag('js',new Date());gtag('config','{GA_ID}');
 </script>
 <script async src="https://www.googletagmanager.com/gtag/js?id={GA_ID}"></script>
 <script type="application/ld+json">{json.dumps(ld, ensure_ascii=False)}</script>
-<style>{BASE_CSS}{EXTRA_CSS}{HOME_CSS}{THEME_CSS}</style>
+<style>{HOME2_CSS}</style>
 </head>
 <body id="top">
-{MESH}
 <div class="topnav"><div class="wrap"><nav>
-  <a class="brand" href="./"><img src="{img}logo.svg" alt="" width="36" height="36"><span>Tidy<span class="mint">mint</span></span></a>
+  <a class="brand" href="./"><img class="lg-d" src="{img}logo.svg" alt="" width="36" height="36"><img class="lg-l" src="{img}logo-light.svg" alt="" width="36" height="36"><span>Tidy<span class="mint">mint</span></span></a>
   <div class="navr"><div class="links">{nav}</div><a class="btn primary navcta" href="#{i["i"]}">{t["navcta"]}</a>{theme_switch(k)}<div class="lang" role="group" aria-label="{t["aria_lang"]}"><a {vi_on}href="{vi_href}" data-l="vi">VI</a><a {en_on}href="{en_href}" data-l="en">EN</a></div><button class="mbtn" id="mbtn" type="button" aria-label="Menu" aria-expanded="false">☰</button></div>
 </nav></div></div>
 <div class="wrap">
@@ -821,7 +587,8 @@ gtag('js',new Date());gtag('config','{GA_ID}');
   <div class="micro">{t["reassure"]}</div>
   <div class="micro">{V(t["micro"])}</div>
   <div class="trust n{len(t["trust"])}">{trust}</div>
-  <div class="shot"><img src="{shot}smart.jpg" alt="{t["shot_alt"]}" width="1600" height="1079"></div>
+  <div class="tabwrap"><div class="tabs" role="tablist">{tabs}</div></div>
+  {stage}
 </header>
 
 <section id="{i["f"]}" style="padding-top:24px">
@@ -832,6 +599,7 @@ gtag('js',new Date());gtag('config','{GA_ID}');
 <section id="{t["disk_id"]}">
   <div class="sechead"><span class="tag">{t["disk_tag"]}</span><h2>{t["disk_h"]}</h2><p class="lead">{t["disk_lead"]}</p></div>
   <div class="grid disk">{disk}{minis}</div>
+  {chips}
 </section>
 
 <section style="padding-top:24px">
@@ -855,7 +623,7 @@ gtag('js',new Date());gtag('config','{GA_ID}');
 </section>
 
 <section id="{fp["id"]}">
-  <div class="sechead" style="margin-bottom:26px"><h2>{fp["h"]}</h2><p class="lead">{fp["lead"]}</p></div>
+  <div class="sechead" style="margin-bottom:26px"><h2>{fp["h"].replace('class="mt"', 'class="hl"')}</h2><p class="lead">{fp["lead"]}</p></div>
   <div class="fpv">{fpv}</div>
 </section>
 
@@ -871,7 +639,7 @@ gtag('js',new Date());gtag('config','{GA_ID}');
 
 <section id="{i["q"]}">
   <div class="sechead" style="margin-bottom:24px"><span class="tag">{t["faq_tag"]}</span><h2>{t["faq_h"]}</h2></div>
-  <div style="margin-top:20px">{faq}</div>
+  <div class="faq">{faq}</div>
 </section>
 
 <section id="{i["i"]}">
@@ -882,24 +650,22 @@ gtag('js',new Date());gtag('config','{GA_ID}');
 <section style="padding-top:24px">
   <div class="band endcard">
     <div class="col">
-      <div class="ttl"><h2>{t["end_h"]}</h2></div>
-      <p>{t["end_p"]}</p>
-      <div class="cta"><a class="btn primary lg" href="{DL}">{t["cta1"]} <span class="arr">↓</span></a><a class="btn ghost lg" href="{t["end_btn2_href"]}">{t["end_btn2"]}</a></div>
-      <div></div>
+      <div class="ttl"><h2>{t["end_h"].replace('class="mt"', 'class="hl"')}</h2></div>
+      <div class="txt"><p>{t["end_p"]}</p></div>
+      <div class="act"><div class="cta"><a class="btn primary lg" href="{DL}">{t["cta1"]} <span class="arr">↓</span></a><a class="btn ghost lg" href="{t["end_btn2_href"]}">{t["end_btn2"]}</a></div></div>
     </div>
     <div class="sep"></div>
     <div class="col" id="{i["s"]}">
       <div class="ttl"><h2>{t["sign_h"]}</h2></div>
-      <p>{t["sign_p"]}</p>
-      <form id="f"><input type="email" id="email" required placeholder="{t["sign_ph"]}" autocomplete="email"><button class="btn primary" type="submit">{t["sign_btn"]}</button></form>
-      <div class="endnote"><div id="msg"></div><p class="small">{t["consent"]}</p></div>
+      <div class="txt"><p>{t["sign_p"]}</p><p class="note">{t["consent"]}</p></div>
+      <div class="act"><form id="f"><input type="email" id="email" required placeholder="{t["sign_ph"]}" autocomplete="email" aria-label="Email"><button class="btn primary" type="submit">{t["sign_btn"]}</button></form><div id="msg" role="status"></div></div>
     </div>
   </div>
 </section>
 
 <div class="topbar"><a href="#top" id="toTop">↑ {t["top"]}</a></div>
 <div class="fcols">
-  <div><a class="brand" href="./"><img src="{img}logo.svg" alt="" width="36" height="36"><span>Tidy<span class="mint">mint</span></span></a><p class="tagline">{t["tagline"]}</p><p>{t["f_blurb"]}</p>{social(t["follow"])}</div>
+  <div><a class="brand" href="./"><img class="lg-d" src="{img}logo.svg" alt="" width="36" height="36"><img class="lg-l" src="{img}logo-light.svg" alt="" width="36" height="36"><span>Tidy<span class="mint">mint</span></span></a><p class="tagline">{t["tagline"]}</p><p>{t["f_blurb"]}</p>{social(t["follow"])}</div>
   {fcols}
 </div>
 <footer><span>{t["copy"]}{t["extra_footer"]} · <button class="linkbtn" id="ckOpen" type="button">{t["ck_link"]}</button></span></footer>
@@ -908,6 +674,8 @@ gtag('js',new Date());gtag('config','{GA_ID}');
 <div class="ck" id="ck" role="dialog" aria-live="polite" aria-label="Cookies"><p>{t["ck_text"]} <a href="{GH}/blob/main/PRIVACY.md">{t["ck_more"]}</a></p><div class="row"><button class="yes" id="ckY" type="button">{t["ck_yes"]}</button><button id="ckN" type="button">{t["ck_no"]}</button></div></div>
 <script>
 (function(){{var b=document.getElementById('mbtn'),n=document.querySelector('.topnav');function close(){{n.classList.remove('open');b.setAttribute('aria-expanded',false);b.textContent='☰'}}b.addEventListener('click',function(e){{e.stopPropagation();var o=n.classList.toggle('open');b.setAttribute('aria-expanded',o);b.textContent=o?'✕':'☰'}});n.querySelectorAll('.links a').forEach(function(a){{a.addEventListener('click',close)}});document.addEventListener('click',function(e){{if(n.classList.contains('open')&&!n.contains(e.target))close()}});document.addEventListener('keydown',function(e){{if(e.key==='Escape'&&n.classList.contains('open')){{close();b.focus()}}}})}})();
+(function(){{var n=document.querySelector('.topnav'),t=false;function u(){{t=false;n.classList.toggle('stuck',scrollY>8)}}addEventListener('scroll',function(){{if(!t){{t=true;requestAnimationFrame(u)}}}},{{passive:true}});u()}})();
+document.querySelectorAll('.tab').forEach(function(b){{b.addEventListener('click',function(){{document.querySelectorAll('.tab').forEach(function(x){{x.setAttribute('aria-selected',x===b)}});document.querySelectorAll('.stage figure').forEach(function(f){{f.classList.toggle('on',f.dataset.p===b.dataset.t)}})}})}});
 document.querySelectorAll('.lang a').forEach(a=>a.addEventListener('click',()=>{{try{{localStorage.setItem('tm-lang',a.dataset.l)}}catch(e){{}}}}));
 {redirect}(function(){{var up=document.getElementById('up'),bar=document.getElementById('toTop'),barIn=false,tick=false;
 function top(e){{if(e)e.preventDefault();scrollTo({{top:0,behavior:matchMedia('(prefers-reduced-motion: reduce)').matches?'auto':'smooth'}})}}
