@@ -7,6 +7,7 @@ RELEASES = [
     dict(ver="1.0.2", date="2026-12-11", status="released",
          intro=dict(en="1.0.2 tells you when macOS keeps a folder from Tidymint, and stops offering items it can't move.",
                     vi="1.0.2 nói rõ khi macOS không cho Tidymint đọc một thư mục, và không còn gợi ý những mục không dọn được."),
+         vt=dict(score="0/65", date="2026-12-11", sha="8a9c75f458cf99d2b266c6312ea2d8bf3a5e4040507fccb6183f38eaa51f6073"),
          en=["Fix: without Full Disk Access, the Trash page says \"Not read\" instead of showing an empty Trash",
              "Fix: Clean Now no longer lists folders macOS won't let Tidymint move, so a clean no longer ends with items refused"],
          vi=["Sửa lỗi: chưa cấp quyền Truy cập toàn bộ ổ đĩa thì trang Thùng rác ghi \"Chưa đọc được\", không còn báo Thùng rác trống",
