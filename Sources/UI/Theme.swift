@@ -74,7 +74,12 @@ var appTheme: String = UserDefaults.standard.string(forKey: "theme").flatMap { i
 
 enum Theme {
     static var p: Palette { palettes.first { $0.id == appTheme } ?? palettes[0] }
-    static var bg: LinearGradient { LinearGradient(colors: p.bg.map { Color(hex: $0) }, startPoint: .topLeading, endPoint: .bottomTrailing) }
+    /// Mint and Star White follow tidymint.app's buttons (12/2026): one flat colour, no gradient.
+    /// The window keeps its gradient (dark) or blurred spots (light); the other colour themes keep gradient buttons.
+    static var flat: Bool { p.id == "mint" || p.id == "starwhite" }
+    static var bg: LinearGradient {
+        LinearGradient(colors: p.bg.map { Color(hex: $0) }, startPoint: .topLeading, endPoint: .bottomTrailing)
+    }
     /// Text and overlay colour: white on dark themes, near-black on light ones.
     static var ink: Color { p.light ? Color(hex: 0x0a0a0a) : .white }
     static var text: Color { ink }
@@ -85,7 +90,13 @@ enum Theme {
     static var cardHi: Color { p.light ? link.opacity(0.10) : ink.opacity(0.14) }
     /// Dark core of the Scan button: the brand "tile" green on dark themes, a soft white on light ones.
     static var tile: Color { p.light ? .white : Color(hex: 0x0d2b24) }
-    static var accent: LinearGradient { LinearGradient(colors: p.accent.map { Color(hex: $0) }, startPoint: .leading, endPoint: .trailing) }
+    static var accent: LinearGradient {
+        LinearGradient(colors: flat ? [accentFill] : p.accent.map { Color(hex: $0) }, startPoint: .leading, endPoint: .trailing)
+    }
+    /// Fill of the main buttons: the website's button colours on Mint (#2FD39F) and Star White (#047857).
+    static var accentFill: Color { flat ? Color(hex: p.accent[0]) : accentSolid }
+    /// Text on accentFill: dark on Mint's bright mint, white elsewhere (as on tidymint.app).
+    static var onAccent: Color { p.id == "mint" ? Color(hex: 0x030c09) : .white }
     static var accentSolid: Color { Color(hex: p.accent[p.accent.count - 1]) }
     static var link: Color { Color(hex: p.link) }
     /// Status colours: pastel on dark themes, deeper on light ones so they keep contrast on a pale background.

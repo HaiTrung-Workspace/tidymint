@@ -126,7 +126,35 @@ enum SelfTest {
         case "uninstall": CleanTest.uninstall(URL(fileURLWithPath: a[1]))   // uninstall <test folder> <out>: Uninstall a test app and its related files
         case "emptytrash-cancel": CleanTest.emptyTrashCancel(URL(fileURLWithPath: a[1]))   // emptytrash-cancel <test folder> <out>: Empty Trash alert and Cancel only (never empties)
         case "usage-days": UsageTest.run(URL(string: a[1])!)   // usage-days <dev server base URL> <out>: per-day usage counts against backend/update-dev-server.mjs
+        case "usage-quit": UsageQuitTest.run(URL(string: a[1])!, a[2])   // usage-quit <dev server base URL> <how> <out>: the owed usage report, sent by a real quit
         case "emptytrash-after": CleanTest.emptyTrashAfter(URL(fileURLWithPath: a[1]))   // emptytrash-after <test folder> <out>: what the page shows after each answer Finder can give (never empties)
+        case "diskaccess": CleanTest.diskAccess(URL(fileURLWithPath: a[1]))   // diskaccess <test folder> <out>: full, partial or no access to protected folders (macOS 27.3), refused folders remembered
+        case "unread-real":   // unread-real <out>: the real scans of each page on this Mac, read only; which folders macOS refused (nothing is moved, no page state changes)
+            let r = DiskAccess.check()
+            say("access level \(r.level), refused probes \(r.refused.map { DiskAccess.probes[$0].path })")
+            Task.detached {
+                let home = NSHomeDirectory()
+                func step(_ name: String, _ work: () -> String) async {
+                    let m = Unread.mark(), t0 = Date()
+                    let what = work()
+                    let l = Unread.since(m), took = Int(Date().timeIntervalSince(t0) * 1000)
+                    let lines = ["\(name): \(what), \(took) ms, refused \(l.count)"] + l.prefix(40).map { "   " + $0.replacingOccurrences(of: home, with: "~") }
+                    await MainActor.run { lines.forEach { SelfTest.say($0) } }
+                }
+                await step("smart scan junk") { "\(Scanner.scanJunk().flatMap(\.items).count) items" }
+                await step("large files") { "\(Scanner.scanLarge(extras: true).count) files" }
+                await step("duplicates") { "\(Dupes.scan { _ in }.count) groups" }
+                await step("clean by app") { "\(AppRules.scan().count) apps" }
+                var apps: [AppEntry] = []
+                await step("uninstaller lists") { apps = Apps.list(); return "\(apps.count) apps, \(Apps.leftovers().count) leftovers, \(Apps.installers().count) installers" }
+                let all = apps
+                await step("uninstaller related, every app") { "\(all.reduce(0) { $0 + Apps.related($1).count }) related items" }
+                await step("space lens ~ and ~/Library") {
+                    let kids = Scanner.children(Scanner.home, hidden: true) + Scanner.children(Scanner.lib, hidden: true)
+                    return "\(kids.count) entries, \(fmt(kids.reduce(Int64(0)) { $0 + VM.du($1.path) }))"
+                }
+                await MainActor.run { SelfTest.say("done"); exit(0) }
+            }
         case "junk":      // junk <path prefix> <out>: scan, tick only test items under the prefix, clean, then Undo
             let prefix = a[1]
             vm.scanJunk(thenReview: true)

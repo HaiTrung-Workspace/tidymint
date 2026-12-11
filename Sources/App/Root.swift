@@ -106,10 +106,10 @@ struct NavItem: View {
             .foregroundColor(selected ? .white : Theme.ink.opacity(0.8))
             .padding(.horizontal, 12).padding(.vertical, 8)
             // Selected item uses the theme colour; Smart Scan always keeps a light theme tint as the main entry point.
-            .background(RoundedRectangle(cornerRadius: 8).fill(selected ? AnyShapeStyle(Theme.accentSolid.opacity(0.8))
+            .background(Capsule().fill(selected ? AnyShapeStyle(Theme.accentSolid.opacity(0.8))
                 : (p == .smart ? AnyShapeStyle(Theme.accentSolid.opacity(Theme.p.light ? 0.12 : 0.22)) : AnyShapeStyle(Color.clear))))
-            .hoverBG(8, Theme.ink.opacity(0.07))
-            .contentShape(Rectangle())
+            .hoverBG(99, Theme.ink.opacity(0.07))
+            .contentShape(Capsule())
         }.buttonStyle(.plain).id(p)
     }
 }
@@ -153,13 +153,13 @@ struct LangSwitch: View {
                         .font(.system(size: fs(10), weight: .semibold))
                         .foregroundColor(Theme.ink.opacity(vm.lang == l ? 1 : 0.55))
                         .frame(width: 22, height: 16)
-                        .background(RoundedRectangle(cornerRadius: 4).fill(vm.lang == l ? Theme.ink.opacity(0.22) : .clear))
+                        .background(Capsule().fill(vm.lang == l ? Theme.ink.opacity(0.22) : .clear))
                         .hoverTile(vm.lang != l)
                 }.buttonStyle(.plain)
             }
         }
         .padding(2)
-        .background(RoundedRectangle(cornerRadius: 6).stroke(Theme.ink.opacity(0.2), lineWidth: 1))
+        .background(Capsule().stroke(Theme.ink.opacity(0.2), lineWidth: 1))
         .tip(vm.lang == "vi" ? "Ngôn ngữ" : "Language")
     }
 }

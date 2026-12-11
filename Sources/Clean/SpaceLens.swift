@@ -191,6 +191,7 @@ struct LensView: View {
                     }
                 }.padding(.horizontal, 24).padding(.top, 34).padding(.bottom, 10)
                 DoneBanner(vm: vm, page: .lens)
+                if !vm.lensBusy, let s = vm.unreadLine(.lens) { UnreadLine(text: s).padding(.horizontal, 24).padding(.bottom, 8) }
 
                 if vm.lensBusy {
                     HStack(spacing: 10) {

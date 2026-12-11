@@ -108,12 +108,16 @@ extension VM {
                 return (kids.count, kids.reduce(Int64(0)) { $0 + Scanner.size($1) })
             }
             let s = each.reduce(Int64(0)) { $0 + $1.1 }, c = each.reduce(0) { $0 + $1.0 }
+            // A Trash macOS refuses to list reads as no items: say "not read", never "empty" (asked the same way as
+            // the access check, so the self-test can stand in for macOS).
+            let blind = DiskAccess.read(".Trash") == false
             let drives: [(String, Int, Int64)] = zip(trashes, each).dropFirst(local.count).compactMap { u, e in
                 e.0 == 0 ? nil : (u.deletingLastPathComponent().deletingLastPathComponent().lastPathComponent, e.0, e.1)
             }
             await MainActor.run {
                 guard gen == self.trashGen else { return }   // a newer refresh started: drop this older result
                 self.trashSize = s; self.trashCount = c; self.trashOnDrives = drives
+                if self.trashUnreadable != blind { self.trashUnreadable = blind }
                 if c == 0 { self.trashLeftNote = nil }
                 done?()
             }
@@ -126,7 +130,8 @@ extension VM {
     func trash(_ urls: [URL], label: String = "", strict: Bool = true, alsoUndo: [Journal.Entry] = [], sizes: [URL: Int64] = [:]) -> (Int, Int) {
         var ok = 0, fail = 0
         var errDetail = ""
-        lastOK = []; lastErr = ""
+        var why: [String: Int] = [:]   // the refused items by reason, sent with the per-day counts (from 1.0.2)
+        lastOK = []; lastErr = ""; lastRefusedBy = [:]
         TrashHint.quiet()
         if Demo.active { lastErr = t("demo mode, nothing is moved", "chế độ demo, không chuyển gì"); return (0, urls.count) }
         var moved: [Journal.Entry] = alsoUndo
@@ -141,13 +146,18 @@ extension VM {
         Scanner.warmProtectedFolders(for: urls)
         for u in urls {
             if IgnoreList.contains(u.path) {
-                fail += 1
+                fail += 1; why["refused_other", default: 0] += 1
                 if lastErr.isEmpty { lastErr = t("in the Ignore list", "nằm trong danh sách Bỏ qua") }
                 continue
             }
             if strict && !Scanner.safeToTrash(u) {
-                fail += 1
-                if lastErr.isEmpty { lastErr = t("refused, path is outside the safe area", "từ chối, đường dẫn nằm ngoài vùng an toàn") }
+                fail += 1; why["refused_safe", default: 0] += 1
+                if lastErr.isEmpty {
+                    lastErr = t("refused, path is outside the safe area", "từ chối, đường dẫn nằm ngoài vùng an toàn")
+                    // Up to 1.0.1 this line had no path, so a refusal here could not be traced (09/12/2026).
+                    let real = u.resolvingSymlinksInPath().path
+                    errDetail = "at \(u.path)" + (real == u.path ? "" : " -> \(real)")
+                }
                 continue
             }
             let size = sizes[u] ?? Scanner.size(u)   // known sizes skip a full re-walk of the folder on the main thread
@@ -167,14 +177,16 @@ extension VM {
                     continue
                 }
                 fail += 1
+                let reason = VM.refusalReason(error, u)
+                why[reason, default: 0] += 1
                 if lastErr.isEmpty {
                     let ns = error as NSError
-                    let why: String
-                    if !FileManager.default.fileExists(atPath: u.path) { why = t("file no longer exists (already moved?)", "file không còn ở đó (có thể đã xoá trước)") }
-                    else if ns.code == NSFileWriteNoPermissionError || ns.code == 513 || ns.code == 257 {
-                        why = t("no permission. Open System Settings > Privacy & Security > Full Disk Access, turn Tidymint off and on again", "không có quyền. Vào Cài đặt hệ thống > Quyền riêng tư & Bảo mật > Truy cập toàn bộ ổ đĩa, tắt rồi bật lại Tidymint")
-                    } else { why = ns.localizedDescription }
-                    lastErr = why
+                    let text: String
+                    if reason == "refused_gone" { text = t("file no longer exists (already moved?)", "file không còn ở đó (có thể đã xoá trước)") }
+                    else if reason == "refused_perm" {
+                        text = t("no permission. Open System Settings > Privacy & Security > Full Disk Access, turn Tidymint off and on again", "không có quyền. Vào Cài đặt hệ thống > Quyền riêng tư & Bảo mật > Truy cập toàn bộ ổ đĩa, tắt rồi bật lại Tidymint")
+                    } else { text = ns.localizedDescription }
+                    lastErr = text
                     let under = (ns.userInfo[NSUnderlyingErrorKey] as? NSError).map { " < \($0.domain) \($0.code)" } ?? ""
                     errDetail = "\(ns.domain) \(ns.code)\(under) at \(u.path)"
                 }
@@ -182,8 +194,22 @@ extension VM {
         }
         if !lastErr.isEmpty { log("ERROR trash: \(lastErr)" + (errDetail.isEmpty ? "" : " [\(errDetail)]")) }
         Usage.count("refused", fail)
+        for (k, n) in why { Usage.count(k, n) }
+        lastRefusedBy = why; lastErrDetail = errDetail
         if !moved.isEmpty { undoable = Journal.save(Journal.Session(date: Date(), label: label, entries: moved)) }
         return (ok, fail)
+    }
+
+    /// Why an item did not reach the Trash, as one of the per-day keys: gone before the move, macOS gave no permission
+    /// (Cocoa 513 or 257, or EPERM or EACCES under it), or anything else.
+    static func refusalReason(_ error: Error, _ u: URL) -> String {
+        var st = stat()
+        if lstat(u.path, &st) != 0 && errno == ENOENT { return "refused_gone" }
+        let ns = error as NSError
+        if ns.code == NSFileWriteNoPermissionError || ns.code == NSFileReadNoPermissionError { return "refused_perm" }
+        if let under = ns.userInfo[NSUnderlyingErrorKey] as? NSError, under.domain == NSPOSIXErrorDomain,
+           under.code == Int(EPERM) || under.code == Int(EACCES) { return "refused_perm" }
+        return "refused_other"
     }
 
     /// One item to the Trash for a feature that keeps its own record of where things went and puts them back itself.

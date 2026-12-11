@@ -60,17 +60,8 @@ extension VM {
     }
     func lensUp(to i: Int) { lensPath = Array(lensPath.prefix(i + 1)); lensFwd = []; lensSel = []; loadLens() }
 
-    nonisolated static func du(_ path: String) -> Int64 {
-        let p = Process()
-        p.executableURL = URL(fileURLWithPath: "/usr/bin/du")
-        p.arguments = ["-skx", "-I", "CloudStorage", "-I", "Mobile Documents", path]
-        let pipe = Pipe(); p.standardOutput = pipe; p.standardError = FileHandle.nullDevice
-        do { try p.run() } catch { return 0 }
-        let d = pipe.fileHandleForReading.readDataToEndOfFile()
-        p.waitUntilExit()
-        let str = String(data: d, encoding: .utf8) ?? ""
-        return (Int64(str.split(whereSeparator: { $0 == "\t" || $0 == " " }).first ?? "0") ?? 0) * 1024
-    }
+    /// Size of one Space Lens entry, cloud folders left out. A folder inside it that macOS refuses is remembered (`Unread`).
+    nonisolated static func du(_ path: String) -> Int64 { Scanner.du(path, ["-I", "CloudStorage", "-I", "Mobile Documents"]) }
 
     func loadLens() {
         guard let u = lensPath.last else { return }
@@ -90,7 +81,7 @@ extension VM {
             } else { todo.append(k) }
         }
         lensNodes.sort { $0.size > $1.size }
-        if todo.isEmpty { lensBusy = false; return }
+        if todo.isEmpty { lensBusy = false; lensCountUnread(u); return }
         DispatchQueue.global(qos: .userInitiated).async {
             DispatchQueue.concurrentPerform(iterations: todo.count) { i in
                 let k = todo[i]
@@ -104,12 +95,16 @@ extension VM {
                     self.sizeCache[k.path] = sz
                     if sz > 0 { self.lensNodes.append(node); self.lensNodes.sort { $0.size > $1.size } }
                     self.lensDone += 1
-                    if self.lensDone >= self.lensTotal { self.lensBusy = false; self.lensCurrent = ""; self.markDone(.lens) }
+                    if self.lensDone >= self.lensTotal { self.lensBusy = false; self.lensCurrent = ""; self.lensCountUnread(u); self.markDone(.lens) }
                 }
             }
         }
     }
-    func stopLens() { lensToken = UUID(); lensBusy = false; lensCurrent = "" }
+    /// Folders macOS refused at or under the folder on screen (its own listing, or du of an entry), kept across visits
+    /// so a size read from the cache still carries its note.
+    func lensCountUnread(_ u: URL) { unreadBy[.lens] = Unread.under(u).count }
+    /// Stopped while a folder loads: the line under the title counts that folder, not the one shown before.
+    func stopLens() { lensToken = UUID(); lensBusy = false; lensCurrent = ""; if let u = lensPath.last { lensCountUnread(u) } }
     func rescanLens() { if let u = lensPath.last { sizeCache = sizeCache.filter { !$0.key.hasPrefix(u.path) } }; loadLens() }
     func trashNode(_ n: Node) {
         guard confirm(t("Move to Trash?", "Chuyển vào Thùng rác?"), "\(n.name), \(fmt(n.size))", t("Move to Trash", "Chuyển vào Thùng rác")) else { return }

@@ -19,6 +19,7 @@
 //   From 1.0.1 it also carries counts split by the Mac's own day ("days": [{d: "2026-12-12", p: {...}, a: {...}, m: {...}}]): which pages were opened
 //   (PAGE_KEYS) and what was done (ACT_KEYS), one "pages", one "acts" and one "more" point per day, with the install number and
 //   no IP address.
+// /totals: public totals for tidymint.app: space moved to the Trash (GB), cleans, downloads. See TOTALS below.
 // /checks: public totals of the update checks for the last 24 hours and 7 days, by app version and macOS version.
 // /stats/<name>: the daily report's tables (see STATS). Needs ?key= when the secret STATS_KEY is set.
 // scheduled(): once an hour, notes the download count GitHub shows for each file of the newest releases.
@@ -125,7 +126,8 @@ const PAGE_KEYS = ["smart", "cleanup", "byapp", "large", "lens", "trash", "ignor
 const ACT_KEYS = ["opens", "clean_smart", "clean_junk", "clean_large", "clean_lens", "clean_dupes", "clean_byapp", "clean_apps", "clean_cloud", "cleaned_mb", "uninstalls", "undo", "empty_trash", "angle", "drop", "bar", "clip", "sort", "plus_view", "buy_click"];
 // MORE_KEYS: a scan finished on each page; how much the junk scan found (under 1 GB, 1 to 10 GB, over 10 GB); minutes the
 // main window was open with Tidymint in front; items a clean could not move; Finder scripts that failed.
-const MORE_KEYS = ["scan_smart", "scan_cleanup", "scan_large", "scan_lens", "scan_dupes", "scan_byapp", "scan_apps", "scan_cloud", "scan_startup", "found_lt1", "found_1_10", "found_gt10", "win_min", "refused", "finder_err"];
+const MORE_KEYS = ["scan_smart", "scan_cleanup", "scan_large", "scan_lens", "scan_dupes", "scan_byapp", "scan_apps", "scan_cloud", "scan_startup", "found_lt1", "found_1_10", "found_gt10", "win_min", "refused", "finder_err",
+  "refused_perm", "refused_safe", "refused_gone", "refused_other"];   // from 1.0.2 (09/12/2026): "refused" by reason, double16-19
 const sumKeys = (keys) => keys.map((k, i) => `SUM(_sample_interval * double${i + 1}) AS ${k}`).join(", ");
 const D7 = "timestamp > NOW() - INTERVAL '7' DAY";
 const D35 = "timestamp > NOW() - INTERVAL '35' DAY";   // a Mac's day can reach the server up to 14 days late
@@ -215,7 +217,12 @@ async function usage(request, env) {
   const id = /^[0-9a-f]{32}$/.test(String(j.i || "")) ? String(j.i) : "";
   const num = (o, k) => { const n = Number(o && o[k]); return Number.isFinite(n) ? Math.min(Math.max(0, Math.floor(n)), 1e7) : 0; };
   const nums = USAGE_KEYS.map(k => num(j.d, k));
-  env.CHECKS.writeDataPoint({ blobs: ["usage", p[1], p[2], country(request), "", "", "", "", "", id, "", ipOf(request)], doubles: nums, indexes: [id || p[1]] });
+  // Every point of a report has its own index (08/12/2026). Analytics Engine samples at write time when points come
+  // fast into one index. With the install number as the index of them all, a report of four points or more, a second
+  // after its check, was sampled: one point kept with _sample_interval 2 or 3, so every table doubled or tripled it,
+  // and the others dropped (9 of the 20 reports of 1.0.1 from 02/12 to 07/12; raw rows read on 08/12/2026). The check
+  // keeps the install number as its index; no query reads the index, they all filter on blob10.
+  env.CHECKS.writeDataPoint({ blobs: ["usage", p[1], p[2], country(request), "", "", "", "", "", id, "", ipOf(request)], doubles: nums, indexes: [(id || p[1]) + "/usage"] });
   // Per-day counts (from 1.0.1): only with an install number, only days from the last 30, at most 14 of them.
   if (!id || !Array.isArray(j.days)) return;
   const now = Date.now();
@@ -226,7 +233,7 @@ async function usage(request, env) {
     if (!(t > now - 31 * 86400e3 && t < now + 2 * 86400e3)) continue;
     for (const [kind, keys, part] of [["pages", PAGE_KEYS, day.p], ["acts", ACT_KEYS, day.a], ["more", MORE_KEYS, day.m]]) {
       const v = keys.map(k => num(part, k));
-      if (v.some(n => n > 0)) env.CHECKS.writeDataPoint({ blobs: [kind, p[1], p[2], country(request), d, "", "", "", "", id], doubles: v, indexes: [id] });
+      if (v.some(n => n > 0)) env.CHECKS.writeDataPoint({ blobs: [kind, p[1], p[2], country(request), d, "", "", "", "", id], doubles: v, indexes: [id + "/" + kind + "/" + d] });   // 49 bytes, the limit is 96
     }
   }
 }
@@ -258,6 +265,55 @@ async function snapshot(env) {
     }
   });
   env.CHECKS.writeDataPoint({ blobs: ["gh", "all", "all"], doubles: [total], indexes: ["gh/all"] });
+}
+
+// TOTALS (Chú, 10/12/2026). Copies before 1.0.0 sent no counts, so the time before 22/11/2026 is an estimate, fixed
+// once: the space and cleans that the "usage" reports of 22/11–10/12/2026 add up to (514.3 GB, 192 cleans; test
+// version 9.9.9 left out) per download of the same span (GitHub 764 on 22/11 00:00 UTC, 1053 on 10/12 14:00 UTC:
+// 289), times the 764 downloads before it. Plus the developer's own Mac, which does not report (about 16 GB, 25 cleans,
+// read from its activity log). From 22/11/2026 the real counts add up. The space is what was moved to the Trash: a clean
+// that was undone still counts. Analytics Engine keeps three months, so once an hour (scheduled) a "tot" point carries
+// the running total up to two hours ago (double1 MB, double2 cleans, double3 that moment in Unix seconds); /totals adds
+// the reports after it. With no "tot" point in the last 80 days it starts again from 22/11/2026.
+const TOTALS = { estMB: 1359666, estCleans: 508, ownMB: 16000, ownCleans: 25, start: Date.UTC(2026, 10, 22) / 1000 };
+const notTest = "blob1 = 'usage' AND blob2 != '9.9.9'";
+
+async function usageBetween(env, from, to) {
+  const d = await sql(env, `SELECT SUM(_sample_interval * double3) AS mb, SUM(_sample_interval * double2) AS cl FROM tidymint_checks ` +
+    `WHERE ${notTest} AND toUnixTimestamp(timestamp) > ${Math.floor(from)}` + (to ? ` AND toUnixTimestamp(timestamp) <= ${Math.floor(to)}` : ""));
+  return { mb: Number(d[0] && d[0].mb) || 0, cl: Number(d[0] && d[0].cl) || 0 };
+}
+
+async function lastTotal(env) {
+  const d = await sql(env, "SELECT argMax(double1, timestamp) AS mb, argMax(double2, timestamp) AS cl, argMax(double3, timestamp) AS q, " +
+    "count() AS n FROM tidymint_checks WHERE blob1 = 'tot' AND timestamp > NOW() - INTERVAL '80' DAY");
+  const r = d[0] || {};
+  return Number(r.n) > 0 && Number(r.q) > 0 ? { mb: Number(r.mb) || 0, cl: Number(r.cl) || 0, q: Number(r.q) } : { mb: 0, cl: 0, q: TOTALS.start };
+}
+
+// Hourly: moves the running total forward to two hours ago (reports can take a moment to show in queries).
+async function rollTotals(env) {
+  if (!env.CHECKS || !env.ANALYTICS_TOKEN) return;
+  const last = await lastTotal(env);
+  const to = Date.now() / 1000 - 7200;
+  if (to <= last.q) return;
+  const add = await usageBetween(env, last.q, to);
+  env.CHECKS.writeDataPoint({ blobs: ["tot"], doubles: [last.mb + add.mb, last.cl + add.cl, Math.floor(to)], indexes: ["tot"] });
+}
+
+async function totals(env, ctx) {
+  const cache = caches.default;
+  const key = new Request("https://update.tidymint.app/totals");
+  const hit = await cache.match(key);
+  if (hit) return await hit.text();
+  if (!env.ANALYTICS_TOKEN) throw new Error("no token");
+  const last = await lastTotal(env);
+  const add = await usageBetween(env, last.q, 0);
+  const mb = TOTALS.estMB + TOTALS.ownMB + last.mb + add.mb, cl = TOTALS.estCleans + TOTALS.ownCleans + last.cl + add.cl;
+  const body = JSON.stringify({ gb: Math.round(mb / 1000), cleans: Math.round(cl), downloads: (await countDownloads(env)) + extraDownloads(env),
+    estimated_before: "2026-11-22", generated: new Date().toISOString() });
+  ctx.waitUntil(cache.put(key, new Response(body, { headers: { "Cache-Control": "public, max-age=" + TTL } })));
+  return body;
 }
 
 async function latestVersion(ctx) {
@@ -327,6 +383,11 @@ export default {
       try { return new Response(await checks(env, ctx), { headers: jh }); }
       catch (e) { return new Response(JSON.stringify({ error: String(e && e.message || "error") }), { status: 503, headers: jh }); }
     }
+    if (url.pathname === "/totals") {
+      const jh = { ...headers(origin), "Content-Type": "application/json; charset=utf-8" };
+      try { return new Response(await totals(env, ctx), { headers: jh }); }
+      catch (e) { return new Response(JSON.stringify({ error: String(e && e.message || "error") }), { status: 503, headers: jh }); }
+    }
     if (url.pathname !== "/downloads") return new Response("Not found", { status: 404 });
     const cache = caches.default;
     const key = new Request("https://update.tidymint.app/downloads");
@@ -342,5 +403,6 @@ export default {
   },
   async scheduled(event, env, ctx) {
     ctx.waitUntil(snapshot(env).catch(() => {}));
+    ctx.waitUntil(rollTotals(env).catch(() => {}));
   },
 };

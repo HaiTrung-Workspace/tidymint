@@ -92,7 +92,7 @@ enum GrowthLog {
         let keys: [URLResourceKey] = [.totalFileAllocatedSizeKey, .fileAllocatedSizeKey, .isDirectoryKey]
         let keySet = Set(keys)
         var names = ["", "", ""]
-        if let en = fm.enumerator(at: Scanner.home, includingPropertiesForKeys: keys, options: [], errorHandler: { _, _ in true }) {
+        if let en = fm.enumerator(at: Scanner.home, includingPropertiesForKeys: keys, options: [], errorHandler: { u, e in Unread.note(u, e); return true }) {
             for case let f as URL in en {
                 let level = en.level
                 if level >= 1 && level <= 3 { names[level - 1] = f.lastPathComponent }

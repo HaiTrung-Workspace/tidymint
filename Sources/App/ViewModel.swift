@@ -145,7 +145,8 @@ enum Phase { case idle, scanning, summary, review, done }
     @Published var advancedOpen: Bool = false
     func setAdvanced(_ on: Bool) { advancedOpen = on }
 
-    func setLang(_ l: String) { appLang = l; UserDefaults.standard.set(l, forKey: "lang"); lang = l }
+    /// The refused folders are named in the language of the last access check: look again so they follow at once.
+    func setLang(_ l: String) { appLang = l; UserDefaults.standard.set(l, forKey: "lang"); lang = l; checkFullDiskAccess() }
     @Published var textSize: String = appTextSize
     func setTextSize(_ v: String) {
         let old = uiScale
@@ -446,6 +447,10 @@ enum Phase { case idle, scanning, summary, review, done }
 
     var lastOK = Set<URL>()
     var lastErr = ""
+    /// The items the last `trash` run could not move, by reason (`VM.refusalReason`, plus refused_safe), for the self-test.
+    var lastRefusedBy: [String: Int] = [:]
+    /// Where the first refusal of the last `trash` run happened (the bracket of its log line), for the self-test.
+    var lastErrDetail = ""
     @Published var undoable: Journal.Session? = Journal.load()
     var failNote: String { lastErr.isEmpty ? "" : t(" Reason: ", " Lý do: ") + lastErr }
 
@@ -476,20 +481,82 @@ enum Phase { case idle, scanning, summary, review, done }
     // Full Disk Access. Without it macOS hides Mail, Safari, Messages and similar folders from the scan,
     // silently, so the numbers look smaller than they are. Checked at launch and whenever the app comes back
     // to the front (the user usually returns straight from System Settings).
+    // True only when every protected folder asked for opens (`DiskAccess`). With part of them (macOS 27.3 and later)
+    // it stays false: the reminder stays, the Photos and Music libraries stay out, and the usage report says "off".
     @Published var fullDiskAccess = true
+    @Published var diskAccess = DiskAccess.Level.full
+    /// The protected folders macOS refused at the last look, by the name shown to the person.
+    @Published var refusedFolders: [String] = []
+    /// Folders macOS refused to open during the last Smart Scan (`Unread`).
+    @Published var scanUnread = 0
+    /// macOS refused to list ~/.Trash at the last look: its size is unknown, not zero.
+    @Published var trashUnreadable = false
     func checkFullDiskAccess() {
-        let home = FileManager.default.homeDirectoryForCurrentUser.path
-        let probes = ["/Library/Safari", "/Library/Mail", "/Library/Messages", "/Library/Cookies"].map { home + $0 }
-        var denied = false
-        defer { Scanner.limited = !fullDiskAccess }
-        for p in probes where FileManager.default.fileExists(atPath: p) {
-            do { _ = try FileManager.default.contentsOfDirectory(atPath: p); fullDiskAccess = true; Usage.fullDisk = true; return }
-            catch { denied = true }
-        }
-        // No protected folder exists at all (fresh account): nothing to prove either way, do not nag.
-        fullDiskAccess = !denied
-        Usage.fullDisk = !denied
+        let r = DiskAccess.check()
+        let names = r.refused.map { t(DiskAccess.probes[$0].en, DiskAccess.probes[$0].vi) }
+        // Runs every time the app comes to the front: publish only a real change, so nothing is redrawn for nothing.
+        if diskAccess != r.level { diskAccess = r.level }
+        if refusedFolders != names { refusedFolders = names }
+        if fullDiskAccess != (r.level == .full) { fullDiskAccess = r.level == .full }
+        Usage.fullDisk = fullDiskAccess
+        Scanner.limited = !fullDiskAccess
     }
+    /// The reminder on the Smart Scan page; nil when every protected folder opens.
+    var accessWarning: String? {
+        switch diskAccess {
+        case .full: return nil
+        case .none:
+            return t("Full Disk Access is off, so Mail, Safari, Messages and the Photos and Music libraries stay hidden from the scan. Turn on Tidymint in System Settings, then come back.",
+                     "Chưa có quyền Truy cập toàn bộ ổ đĩa, nên Mail, Safari, Tin nhắn và thư viện Ảnh, Nhạc bị ẩn khỏi lượt quét. Bật Tidymint trong Cài đặt hệ thống rồi quay lại.")
+        case .partial:
+            let list = refusedFolders.joined(separator: ", ")
+            return t("macOS lets Tidymint read only some protected folders. Left out of the scan: \(list), and the Photos and Music libraries. Allow them in System Settings, then come back.",
+                     "macOS mới cho Tidymint đọc một phần thư mục được bảo vệ. Lượt quét đang bỏ qua: \(list), và thư viện Ảnh, Nhạc. Cho phép thêm trong Cài đặt hệ thống rồi quay lại.")
+        }
+    }
+    /// The same state in a few words, under the Full Disk Access row in Settings; empty when all is readable.
+    var accessShort: String {
+        switch diskAccess {
+        case .full: return ""
+        case .none: return t("Off: Mail, Safari and Messages are left out of scans.", "Đang tắt: Mail, Safari, Tin nhắn bị bỏ qua khi quét.")
+        case .partial:
+            let list = refusedFolders.joined(separator: ", ")
+            return t("Partly on. Left out of scans: \(list).", "Mới bật một phần. Bị bỏ qua khi quét: \(list).")
+        }
+    }
+    /// Said in place of "nothing safe to clean" when the scan could not open every folder, so a Mac that was not
+    /// read is never called tidy. nil when nothing was refused.
+    var unreadNote: String? {
+        // With every protected folder readable the count is not shown: whether macOS keeps some folders shut for
+        // every app was not measured (research/official-sources/macos-full-disk-access.md, section 5).
+        unreadLine(scanUnread)
+    }
+    var tidyTitle: String { unreadNote == nil ? t("Already tidy", "Máy đang gọn rồi") : t("Nothing found so far", "Chưa thấy gì để dọn") }
+    /// The line under the Trash size on the Trash page.
+    var trashLine: String {
+        if trashUnreadable && trashCount == 0 {
+            return t("macOS has not let Tidymint read the Trash. Allow it in System Settings > Privacy & Security > Full Disk Access.",
+                     "macOS chưa cho Tidymint đọc Thùng rác. Cho phép trong Cài đặt hệ thống > Quyền riêng tư & Bảo mật > Truy cập toàn bộ ổ đĩa.")
+        }
+        return trashCount == 0 ? t("The Trash is empty.", "Thùng rác trống.") : t("\(plural(trashCount, "item")) in the Trash", "\(trashCount) mục trong Thùng rác")
+    }
+    /// The Trash size wherever it is shown (Home card, Trash page, menu bar, Stats): a Trash macOS refuses to list
+    /// is "Not read", never "0 KB".
+    var trashShown: String { trashUnreadable && trashCount == 0 ? t("Not read", "Chưa đọc được") : fmt(trashSize) }
+    /// Folders macOS refused during the last scan of each page (Clean by App, Large Files, Duplicates, Uninstaller, Cloud,
+    /// Space Lens: the folder on screen). Smart Scan keeps its own `scanUnread`.
+    @Published var unreadBy: [Page: Int] = [:]
+    /// Folders refused while the related files of one app were looked for (Uninstaller detail).
+    @Published var relatedUnread: [UUID: Int] = [:]
+    /// The line a page shows under its title for `n` refused folders; nil while access is full or nothing was refused.
+    /// Same rule and words as Smart Scan (`unreadNote`): only while access is not full.
+    func unreadLine(_ n: Int?) -> String? {
+        guard !fullDiskAccess, let n, n > 0 else { return nil }
+        // Wording through context/27 (08/12/2026): what happened, then what it means for the list; the button says how.
+        return t("macOS did not let Tidymint read \(plural(n, "folder")), so some results may be missing.",
+                 "macOS chưa cho Tidymint đọc \(n) thư mục, nên kết quả có thể còn thiếu.")
+    }
+    func unreadLine(_ p: Page) -> String? { unreadLine(unreadBy[p]) }
 
     // Updates
     @Published var newVersion: String? = nil

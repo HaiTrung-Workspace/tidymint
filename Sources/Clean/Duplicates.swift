@@ -105,14 +105,15 @@ enum Dupes {
         return v == 0 ? nil : v
     }
 
-    static func scan(minBytes: Int64 = 1_000_000, progress: @escaping (Int) -> Void) -> [DupGroup] {
+    /// `base`: folders to look in instead of the usual ones and the extra ones from Settings (self-test only).
+    static func scan(minBytes: Int64 = 1_000_000, in base: [URL]? = nil, progress: @escaping (Int) -> Void) -> [DupGroup] {
         var bySize: [Int64: [URL]] = [:]
         var count = 0
         let keys: Set<URLResourceKey> = [.fileSizeKey, .isRegularFileKey, .isDirectoryKey, .fileResourceIdentifierKey]
         var seenFiles = Set<NSObject>()   // hard links share one file: count it once, trashing a link frees nothing
-        for r in Scanner.scanRoots(roots) {
+        for r in base ?? Scanner.scanRoots(roots) {
             guard let en = FileManager.default.enumerator(at: r, includingPropertiesForKeys: Array(keys),
-                                                          options: [.skipsHiddenFiles, .skipsPackageDescendants], errorHandler: { _, _ in true }) else { continue }
+                                                          options: [.skipsHiddenFiles, .skipsPackageDescendants], errorHandler: { u, e in Unread.note(u, e); return true }) else { continue }
             for case let f as URL in en {
                 if skipDirs.contains(f.lastPathComponent) || Scanner.skip(f.path) { en.skipDescendants(); continue }
                 guard let v = try? f.resourceValues(forKeys: keys), v.isRegularFile == true, let sz = v.fileSize, Int64(sz) >= minBytes else { continue }
@@ -166,6 +167,7 @@ struct DupesView: View {
                 Button { vm.scanDupes() } label: { Image(systemName: "arrow.clockwise") }.buttonStyle(.icon).tip(t("Scan again", "Quét lại"), trailing: true).foregroundColor(Theme.text).padding(.leading, 6)
             }.padding(.horizontal, 24).padding(.top, 34).padding(.bottom, 10)
             DoneBanner(vm: vm, page: .dupes)
+            if let s = vm.unreadLine(.dupes) { UnreadLine(text: s).padding(.horizontal, 24).padding(.bottom, 8) }
             if !vm.dupMsg.isEmpty {
                 Text(vm.dupMsg).font(.system(size: fs(12))).foregroundColor(Theme.green).frame(maxWidth: .infinity, alignment: .leading).padding(.horizontal, 24).padding(.bottom, 6)
             }

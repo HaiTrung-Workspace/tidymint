@@ -15,6 +15,7 @@ import AVFoundation
 extension VM {
     func scanCloud() {
         cloudBusy = true; cloudMsg = ""
+        let m = Unread.mark()   // folders macOS refuses, as on the other scan pages
         let ps = Cloud.providers()
         clouds = ps
         Task.detached {
@@ -33,7 +34,8 @@ extension VM {
                 let snap = res
                 await MainActor.run { self.clouds = snap + ps.dropFirst(snap.count) }
             }
-            await MainActor.run { self.clouds = res.sorted { $0.local > $1.local }; self.cloudBusy = false; self.markDone(.cloud) }
+            let unread = Unread.since(m).count
+            await MainActor.run { self.clouds = res.sorted { $0.local > $1.local }; self.unreadBy[.cloud] = unread; self.cloudBusy = false; self.markDone(.cloud) }
         }
     }
     func evictICloud(_ u: URL) {
@@ -65,8 +67,10 @@ extension VM {
         if doneInfo?.page == .large { doneInfo = nil }
         largePhase = .scanning
         Task.detached {
+            let m = Unread.mark()
             let r = Scanner.scanLarge(extras: true)
-            await MainActor.run { self.large = r; self.largePhase = .review; self.markDone(.large) }
+            let unread = Unread.since(m).count
+            await MainActor.run { self.large = r; self.unreadBy[.large] = unread; self.largePhase = .review; self.markDone(.large) }
         }
     }
 
@@ -76,12 +80,20 @@ extension VM {
         phase = .scanning; if !withExtras { largePhase = .scanning }; scanStep = 0; scanDetail = ""
         refreshTrash(); refreshDisk()
         let cb = stepCallback()
+        scanUnread = 0
         Task.detached {
+            // Marks, not a reset: another page scanning at the same time keeps its own list.
+            let m = Unread.mark()
             let j = Scanner.scanJunk(step: cb)
             cb(6, "~/Documents, Downloads, Desktop, Movies, Music, Pictures")
+            let mLarge = Unread.mark()
             // With extra drives set, the Large page scans them itself; a quick scan without them would show a partial list.
             let l = withExtras ? [] : Scanner.scanLarge()
+            let unread = Unread.since(m).count   // folders macOS refused during this scan: the page must not call them clean
+            let unreadLarge = Unread.since(mLarge).count
             await MainActor.run {
+                self.scanUnread = unread
+                if !withExtras { self.unreadBy[.large] = unreadLarge }
                 self.cats = j; self.phase = .summary
                 Usage.found(j.flatMap(\.items).reduce(0) { $0 + $1.size })
                 if !withExtras { self.large = l; self.largePhase = .review }

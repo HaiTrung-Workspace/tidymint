@@ -108,7 +108,7 @@ enum DevDeps {
         let store = pnpmStoreIDs()
         var total: Int64 = 0
         let keys: [URLResourceKey] = [.totalFileAllocatedSizeKey, .isRegularFileKey, .linkCountKey]
-        guard let en = fm.enumerator(at: folder, includingPropertiesForKeys: keys, options: [], errorHandler: { _, _ in true }) else { return 0 }
+        guard let en = fm.enumerator(at: folder, includingPropertiesForKeys: keys, options: [], errorHandler: { u, e in Unread.note(u, e); return true }) else { return 0 }
         for case let f as URL in en {
             guard let v = try? f.resourceValues(forKeys: Set(keys)), v.isRegularFile == true, (v.linkCount ?? 1) == 1 else { continue }
             if let c = Dupes.cloneID(f.path), store.contains(c) { continue }
@@ -124,7 +124,7 @@ enum DevDeps {
         if let s = storeIDs { return s }
         var ids = Set<UInt64>(), n = 0
         let root = Scanner.home.appendingPathComponent("Library/pnpm/store")
-        if let en = fm.enumerator(at: root, includingPropertiesForKeys: [.isRegularFileKey], options: [], errorHandler: { _, _ in true }) {
+        if let en = fm.enumerator(at: root, includingPropertiesForKeys: [.isRegularFileKey], options: [], errorHandler: { u, e in Unread.note(u, e); return true }) {
             for case let f as URL in en {
                 n += 1; if n > 600_000 { break }
                 if (try? f.resourceValues(forKeys: [.isRegularFileKey]).isRegularFile) == true, let c = Dupes.cloneID(f.path) { ids.insert(c) }

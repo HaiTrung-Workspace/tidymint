@@ -40,7 +40,7 @@ enum ClaudeApp {
         var size: Int64 = 0, files = 0
         func changed(_ v: URLResourceValues) -> Date { max(v.contentModificationDate ?? .distantPast, v.attributeModificationDate ?? .distantPast) }
         var newest = (try? dir.resourceValues(forKeys: [.contentModificationDateKey, .attributeModificationDateKey])).map(changed) ?? .distantPast
-        if let en = fm.enumerator(at: dir, includingPropertiesForKeys: keys, options: [], errorHandler: { _, _ in true }) {
+        if let en = fm.enumerator(at: dir, includingPropertiesForKeys: keys, options: [], errorHandler: { u, e in Unread.note(u, e); return true }) {
             for case let f as URL in en {
                 guard let v = try? f.resourceValues(forKeys: Set(keys)) else { continue }
                 size += Int64(v.totalFileAllocatedSize ?? v.fileAllocatedSize ?? 0)

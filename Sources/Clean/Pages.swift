@@ -36,11 +36,11 @@ struct SmartView: View {
     @ObservedObject var vm: VM
     var body: some View {
         VStack(spacing: 22) {
-            if !vm.fullDiskAccess && vm.phase != .scanning {
+            // Off, or (macOS 27.3 and later) on for some folders only: the text names what the scan leaves out.
+            if let warning = vm.accessWarning, vm.phase != .scanning {
                 HStack(spacing: 10) {
                     Image(systemName: "exclamationmark.triangle.fill").foregroundColor(Theme.warn)
-                    Text(t("Full Disk Access is off, so Mail, Safari, Messages and the Photos and Music libraries stay hidden from the scan. Turn on Tidymint in System Settings, then come back.",
-                           "Chưa có quyền Truy cập toàn bộ ổ đĩa, nên Mail, Safari, Tin nhắn và thư viện Ảnh, Nhạc bị ẩn khỏi lượt quét. Bật Tidymint trong Cài đặt hệ thống rồi quay lại."))
+                    Text(warning)
                         .font(.system(size: fs(12))).foregroundColor(Theme.text).fixedSize(horizontal: false, vertical: true)
                     Spacer(minLength: 8)
                     GhostButton(title: t("Open System Settings", "Mở Cài đặt")) { NSWorkspace.shared.open(VM.fdaSettings) }
@@ -60,17 +60,17 @@ struct SmartView: View {
                 HStack(spacing: 14) {
                     HomeCard(title: t("Chrome, Slack, Telegram...", "Zalo, Chrome, Telegram..."), value: t("Clean by App", "Dọn theo ứng dụng"), sub: "") { vm.page = .byapp }
                     HomeCard(title: t("Photos, videos, old files", "Ảnh, video, file cũ"), value: t("Large Files", "File lớn"), sub: "") { vm.page = .large }
-                    HomeCard(title: t("Trash", "Thùng rác"), value: fmt(vm.trashSize), sub: "") { vm.page = .trash }
+                    HomeCard(title: t("Trash", "Thùng rác"), value: vm.trashShown, sub: "") { vm.page = .trash }
                 }.padding(.top, 6)
             case .done:
                 Image(systemName: "checkmark.circle.fill").font(.system(size: fs(54))).foregroundColor(Theme.green)
-                Text(vm.lastFreed > 0 ? t("\(fmt(vm.lastFreed)) tidier", "Gọn thêm \(fmt(vm.lastFreed))") : t("Already tidy", "Máy đang gọn rồi"))
+                Text(vm.lastFreed > 0 ? t("\(fmt(vm.lastFreed)) tidier", "Gọn thêm \(fmt(vm.lastFreed))") : vm.tidyTitle)
                     .font(.system(size: fs(40), weight: .bold)).foregroundColor(Theme.text)
                 Text(vm.lastFreed > 0
                      ? t("\(plural(vm.lastCount, "item")) moved to the Trash. Nothing is lost yet: empty the Trash to free the space for real, or undo if you change your mind.",
                          "Đã chuyển \(vm.lastCount) mục vào Thùng rác. Chưa mất gì cả: đổ Thùng rác thì ổ mới trống thật, hoặc bấm Hoàn tác nếu đổi ý.")
-                     : t("Nothing safe to clean right now. Try Clean by App or Large Files for things only you can decide on.",
-                         "Không có gì an toàn để dọn lúc này. Thử Dọn theo ứng dụng hoặc File lớn, là phần chỉ bạn quyết được."))
+                     : vm.unreadNote ?? t("Nothing safe to clean right now. Try Clean by App or Large Files for things only you can decide on.",
+                                          "Không có gì an toàn để dọn lúc này. Thử Dọn theo ứng dụng hoặc File lớn, là phần chỉ bạn quyết được."))
                     .foregroundColor(Theme.sub).multilineTextAlignment(.center).frame(maxWidth: 520)
                 HStack(spacing: 12) {
                     if vm.undoable != nil { GhostButton(title: t("Undo", "Hoàn tác")) { vm.undoLast(); if vm.undoable == nil { vm.phase = .idle } } }
@@ -86,11 +86,11 @@ struct SmartView: View {
                 if Invite.shouldShow() { InviteCard(source: "after-clean").frame(maxWidth: 520).padding(.top, 8) }
                 if ConCao.shouldShow() { ConCaoHint().frame(maxWidth: 520) }
             default:
-                Text(vm.junkSelected > 0 ? t("\(fmt(vm.junkSelected)) safe to clean", "\(fmt(vm.junkSelected)) an toàn để dọn") : t("Already tidy", "Máy đang gọn rồi"))
+                Text(vm.junkSelected > 0 ? t("\(fmt(vm.junkSelected)) safe to clean", "\(fmt(vm.junkSelected)) an toàn để dọn") : vm.tidyTitle)
                     .font(.system(size: fs(40), weight: .bold)).foregroundColor(Theme.text)
                 Text(vm.junkSelected > 0
                      ? t("Everything goes to the Trash first.", "Mọi thứ vào Thùng rác trước.")
-                     : t("Nothing safe to clean right now.", "Không có gì an toàn để dọn lúc này."))
+                     : vm.unreadNote ?? t("Nothing safe to clean right now.", "Không có gì an toàn để dọn lúc này."))
                     .foregroundColor(Theme.sub).multilineTextAlignment(.center).frame(maxWidth: 520)
                 // What will be cleaned, one card per group: the decision is informed without opening the full list.
                 // Cleaning itself stays on the single button below (preview first, then Clean).
@@ -120,6 +120,20 @@ struct SmartView: View {
 }
 
 /// Small navigation card on the home page: what it is, where it goes, who decides.
+/// One line under a page title when macOS refused folders during that page's scan, with the way to allow them.
+/// The same look as the Full Disk Access reminder on the Smart Scan page.
+struct UnreadLine: View {
+    let text: String
+    var body: some View {
+        HStack(spacing: 10) {
+            Image(systemName: "exclamationmark.triangle.fill").foregroundColor(Theme.warn)
+            Text(text).font(.system(size: fs(12))).foregroundColor(Theme.text).fixedSize(horizontal: false, vertical: true)
+            Spacer(minLength: 8)
+            GhostButton(title: t("Open System Settings", "Mở Cài đặt"), action: { NSWorkspace.shared.open(VM.fdaSettings) }, compact: true)
+        }.padding(.horizontal, 12).padding(.vertical, 9).background(RoundedRectangle(cornerRadius: 12).fill(Theme.warn.opacity(0.12)))
+    }
+}
+
 struct HomeCard: View {
     let title: String, value: String, sub: String
     let action: () -> Void
@@ -318,6 +332,7 @@ struct AppList: View {
                 GhostButton(title: t("Scan Again", "Quét lại"), action: { vm.scanByApp() }, compact: true)
             }.padding(.horizontal, 24).padding(.top, 30).padding(.bottom, 14)
             DoneBanner(vm: vm, page: .byapp)
+            if let s = vm.unreadLine(.byapp) { UnreadLine(text: s).padding(.horizontal, 24).padding(.bottom, 8) }
             if !vm.appMsg.isEmpty { Text(vm.appMsg).font(.system(size: fs(12))).foregroundColor(Theme.green).padding(.horizontal, 24).padding(.bottom, 8) }
             if vm.appReports.isEmpty {
                 VStack(spacing: 10) {
@@ -503,6 +518,7 @@ struct LargeView: View {
                     Button { vm.scanLarge() } label: { Image(systemName: "arrow.clockwise") }.buttonStyle(.icon).tip(t("Scan again", "Quét lại"), trailing: true).foregroundColor(Theme.text).padding(.leading, 8)
                 }.padding(.horizontal, 24).padding(.top, 34).padding(.bottom, 14)
                 DoneBanner(vm: vm, page: .large)
+                if let s = vm.unreadLine(.large) { UnreadLine(text: s).padding(.horizontal, 24).padding(.bottom, 8) }
                 if vm.large.isEmpty {
                     Text(t("No files over 100 MB.", "Không có file nào trên 100 MB.")).foregroundColor(Theme.sub).frame(maxHeight: .infinity)
                 } else {

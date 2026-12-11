@@ -42,16 +42,7 @@ enum Cloud {
         return out
     }
     /// Size actually stored on this Mac (cloud-only files count as 0 and are not downloaded).
-    static func localSize(_ path: String) -> Int64 {
-        let p = Process()
-        p.executableURL = URL(fileURLWithPath: "/usr/bin/du")
-        p.arguments = ["-skx", path]
-        let pipe = Pipe(); p.standardOutput = pipe; p.standardError = FileHandle.nullDevice
-        do { try p.run() } catch { return 0 }
-        let d = pipe.fileHandleForReading.readDataToEndOfFile(); p.waitUntilExit()
-        let str = String(data: d, encoding: .utf8) ?? ""
-        return (Int64(str.split(whereSeparator: { $0 == "\t" || $0 == " " }).first ?? "0") ?? 0) * 1024
-    }
+    static func localSize(_ path: String) -> Int64 { Scanner.du(path) }
     /// First-level folders (for Google Drive, also open "My Drive").
     static func topItems(_ root: URL) -> [URL] {
         var out: [URL] = []
@@ -112,6 +103,7 @@ struct CloudView: View {
             if !vm.cloudMsg.isEmpty {
                 Text(vm.cloudMsg).font(.system(size: fs(12))).foregroundColor(Theme.green).padding(.horizontal, 24).padding(.bottom, 8)
             }
+            if !vm.cloudBusy, let s = vm.unreadLine(.cloud) { UnreadLine(text: s).padding(.horizontal, 24).padding(.bottom, 8) }
             ScrollView {
                 LazyVStack(spacing: 10) {
                     ForEach($vm.clouds) { $p in

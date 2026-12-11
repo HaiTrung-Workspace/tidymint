@@ -102,8 +102,8 @@ enum Updates {
 
 // MARK: - Usage statistics
 
-/// A few counts a day, sent with the daily update check (always on since 20/11/2026: the switch was taken out of
-/// Settings). Never from an uncounted copy, a demo or a self-test run. Fields and their shapes: backend/update-worker.js.
+/// A few counts a day, sent once for each daily update check (always on since 20/11/2026: the switch was taken out of
+/// Settings; from 1.0.2 the report of a run's first check goes as the app quits, see `checked`). Never from an uncounted copy, a demo or a self-test run. Fields and their shapes: backend/update-worker.js.
 /// From 1.0.1 the counts are also kept by the Mac's own day: which pages were opened (`pageKeys`) and what was done
 /// (`actKeys`), so a copy that was not opened for three days still reports three days, not one (04/12/2026).
 enum Usage {
@@ -119,9 +119,12 @@ enum Usage {
                           "plus_view", "buy_click"]
     /// More per-day counts (from 1.0.1, 04/12/2026), in the order of MORE_KEYS in backend/update-worker.js: a scan
     /// finished on each page; how much the junk scan found (under 1 GB, 1 to 10 GB, over 10 GB); minutes the main window
-    /// was open while Tidymint was the app in front; items a clean could not move; Finder scripts that failed.
+    /// was open while Tidymint was the app in front; items a clean could not move; Finder scripts that failed. From 1.0.2
+    /// (09/12/2026) the items a clean could not move also by reason: macOS gave no permission, outside the safe area, gone
+    /// before the move, anything else (`VM.trash`). Nineteen doubles; Analytics Engine takes twenty.
     static let moreKeys = ["scan_smart", "scan_cleanup", "scan_large", "scan_lens", "scan_dupes", "scan_byapp", "scan_apps",
-                           "scan_cloud", "scan_startup", "found_lt1", "found_1_10", "found_gt10", "win_min", "refused", "finder_err"]
+                           "scan_cloud", "scan_startup", "found_lt1", "found_1_10", "found_gt10", "win_min", "refused", "finder_err",
+                           "refused_perm", "refused_safe", "refused_gone", "refused_other"]
     static var moreTools: () -> [Bool] = { [] }
     /// One character a build may add to the check ("p"), empty when it has nothing to say.
     static var plan: () -> String = { "" }
@@ -249,23 +252,52 @@ enum Usage {
         let list: [[String: Any]] = all.keys.sorted().suffix(keepDays).map { k in ["d": k, "p": all[k]?["p"] ?? [:], "a": all[k]?["a"] ?? [:], "m": all[k]?["m"] ?? [:]] }
         return (["i": id, "d": c, "days": list], totals, all)
     }
-    /// After a check that reached update.tidymint.app: send the counts gathered since the last one, then start again
-    /// from zero. When the report does not get through, its counts are kept for the next one.
+    /// What `quitting` did with the report.
+    enum Quit { case nothing, sent, kept, gaveUp }
+    /// From 1.0.2 the report no longer goes with the first check of a run of the app: that check comes as the window
+    /// first opens, so the report held the opening and nothing of what was then done, and a copy that was used once
+    /// and never checked again never sent it. The first check of a run now leaves the report owed, and it goes as the
+    /// app quits (`quitting`). A later check in the same run (the app stayed open past a day) sends at once, as before.
+    /// So there is still one report at most for each check that reached update.tidymint.app. Both read and written on `q`.
+    private static var checkedThisRun = false, reportOwed = false
+    static var owed: Bool { q.sync { reportOwed } }
+    /// Self-test only: as if the app had just been started.
+    static func newRun() { q.sync { checkedThisRun = false; reportOwed = false } }
+    /// After a check that reached update.tidymint.app. `done` says whether a report went out now.
     static func checked(_ done: ((Bool) -> Void)? = nil) {
         guard on else { done?(false); return }
         d.set(true, forKey: "usage.first")
         q.async {
-            let r = report()
-            guard let body = try? JSONSerialization.data(withJSONObject: r.body) else { done?(false); return }
-            var req = URLRequest(url: test.map { $0.base.appendingPathComponent("usage") } ?? endpoint)
-            req.httpMethod = "POST"; req.timeoutInterval = 10; req.httpBody = body
-            req.setValue("application/json", forHTTPHeaderField: "Content-Type")
-            d.removeObject(forKey: "usage.counts"); d.removeObject(forKey: "usage.days")
-            URLSession.shared.dataTask(with: req) { _, resp, err in
-                let ok = err == nil && (200..<300).contains((resp as? HTTPURLResponse)?.statusCode ?? 0)
-                q.async { if !ok { add(r.totals, r.perDay) }; done?(ok) }
-            }.resume()
+            if !checkedThisRun { checkedThisRun = true; reportOwed = true; done?(false); return }
+            reportOwed = false
+            send(keep: { true }, done)
         }
+    }
+    /// Sends the counts gathered since the last report, then starts again from zero. Called on `q`. When the report
+    /// does not get through, its counts are kept for the next one, unless `keep` says no by then.
+    private static func send(keep: @escaping () -> Bool, _ done: ((Bool) -> Void)?) {
+        let r = report()
+        guard let body = try? JSONSerialization.data(withJSONObject: r.body) else { done?(false); return }
+        var req = URLRequest(url: test.map { $0.base.appendingPathComponent("usage") } ?? endpoint)
+        req.httpMethod = "POST"; req.timeoutInterval = 10; req.httpBody = body
+        req.setValue("application/json", forHTTPHeaderField: "Content-Type")
+        d.removeObject(forKey: "usage.counts"); d.removeObject(forKey: "usage.days")
+        URLSession.shared.dataTask(with: req) { _, resp, err in
+            let ok = err == nil && (200..<300).contains((resp as? HTTPURLResponse)?.statusCode ?? 0)
+            q.async { if !ok && keep() { add(r.totals, r.perDay) }; done?(ok) }
+        }.resume()
+    }
+    private final class QuitState { var answer: Quit?; var gaveUp = false }   // read and written on `q`
+    /// As the app quits (applicationWillTerminate), before a new version is installed: sends the report this run owes
+    /// and waits for the answer, `wait` seconds at most. A request that is fired and not waited for does not leave the
+    /// Mac. No answer in time: the request has usually arrived, and the Worker adds reports up, so it is not kept for
+    /// a second send. A plain failure (no network) keeps the counts, as ever. (Measured 07/12/2026.)
+    @discardableResult static func quitting(wait: TimeInterval = 1.5) -> Quit {
+        guard on, q.sync(execute: { let o = reportOwed; reportOwed = false; return o }) else { return .nothing }
+        let state = QuitState(), sem = DispatchSemaphore(value: 0)
+        q.async { send(keep: { !state.gaveUp }) { ok in state.answer = ok ? .sent : .kept; sem.signal() } }
+        _ = sem.wait(timeout: .now() + wait)
+        return q.sync { if state.answer == nil { state.gaveUp = true }; return state.answer ?? .gaveUp }
     }
 }
 

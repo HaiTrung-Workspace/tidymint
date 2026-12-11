@@ -93,7 +93,7 @@ struct MenuView: View {
                     .font(.system(size: fs(12)))
                 DiskBar(free: max(0, vm.ramTotal - vm.ramUsed), total: vm.ramTotal, low: vm.ramTotal > 0 && vm.ramUsed / vm.ramTotal > 0.9)
             }
-            HStack { Text(t("Trash", "Thùng rác")).foregroundColor(.secondary); Spacer(); Text(fmt(vm.trashSize)).fontWeight(.semibold) }.font(.system(size: fs(12)))
+            HStack { Text(t("Trash", "Thùng rác")).foregroundColor(.secondary); Spacer(); Text(vm.trashShown).fontWeight(.semibold) }.font(.system(size: fs(12)))
             Divider()
             let rows = menuRows
             VStack(spacing: 1) {
@@ -256,9 +256,21 @@ final class AppDelegate: NSObject, NSApplicationDelegate {
         else if a.contains("--selftest") { NSApp.setActivationPolicy(.accessory) }
     }
 
+    /// The usage report this run owes goes first (`Usage.quitting`, Core/Network.swift): the windows leave the screen
+    /// before the wait for its answer, 1.5 seconds at most, so that the wait is not a window that stands still.
     /// A checked update replaces the app as it quits, when "Install updates when Tidymint quits" is on (Core/Updater.swift).
     func applicationWillTerminate(_ n: Notification) {
-        MainActor.assumeIsolated { Updater.shared.installOnQuit() }
+        MainActor.assumeIsolated {
+            // The owed usage report is sent now, waiting for the answer for at most 1.5 seconds with this thread stopped.
+            // The windows go first, and the flush is what takes them off the screen before the wait: without it
+            // they stay, frozen, until the process ends (seen in `--selftest usage-quit window`).
+            if Usage.owed {
+                NSApp.windows.forEach { $0.orderOut(nil) }; CATransaction.flush()
+                let t0 = Date(), r = Usage.quitting()
+                UsageQuitTest.note(r, Date().timeIntervalSince(t0))   // Dev self-test only: what the quit sent
+            }
+            Updater.shared.installOnQuit()
+        }
     }
 
     func applicationDidFinishLaunching(_ n: Notification) {

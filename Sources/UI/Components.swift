@@ -53,10 +53,11 @@ struct PrimaryButton: View {
     var compact = false
     var body: some View {
         Button(action: action) {
-            Text(title).font(compact ? .system(size: fs(13), weight: .medium) : Pill.font).foregroundColor(.white).lineLimit(1)
+            Text(title).font(compact ? .system(size: fs(13), weight: .medium) : Pill.font).foregroundColor(Theme.onAccent).lineLimit(1)
                 .frame(width: compact ? nil : width.map { $0 - 2 * Pill.padH })
                 .padding(.horizontal, compact ? 11 : Pill.padH).padding(.vertical, compact ? 4 : Pill.padV)
-                .background(compact ? AnyView(RoundedRectangle(cornerRadius: 6).fill(Theme.accentSolid)) : AnyView(Capsule().fill(Theme.accent))).opacity(disabled ? 0.4 : 1)
+                .background(compact ? AnyView(RoundedRectangle(cornerRadius: 6).fill(Theme.accentFill)) : AnyView(Capsule().fill(Theme.accent)))
+                .compositingGroup().opacity(disabled ? 0.4 : 1)   // faded as one piece: dark text over a faded fill read poorly on Mint
                 .shadow(color: Theme.accentSolid.opacity(compact || disabled ? 0 : (h.v ? 0.55 : 0.4)), radius: h.v ? 16 : 12, y: h.v ? 8 : 4)
                 .offset(y: h.v && !compact && !disabled && !NSWorkspace.shared.accessibilityDisplayShouldReduceMotion ? -2 : 0)
                 .contentShape(Rectangle())   // clicked where the pill sits, not where the lift draws it

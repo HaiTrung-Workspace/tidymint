@@ -200,7 +200,7 @@ struct SettingsView: View {
                           summary: t("Full Disk Access, project folders, external drives, Trash hint", "Truy cập toàn bộ ổ đĩa, thư mục dự án, ổ cứng rời, gợi ý Thùng rác"),
                           badge: vm.fullDiskAccess ? nil : t("Needs Full Disk Access", "Cần bật quyền"), groups: groups) {
                 settingRow(t("Full Disk Access", "Truy cập toàn bộ ổ đĩa"),
-                           vm.fullDiskAccess ? "" : t("Off: Mail, Safari and Messages are left out of scans.", "Đang tắt: Mail, Safari, Tin nhắn bị bỏ qua khi quét."),
+                           vm.accessShort,
                            attention: !vm.fullDiskAccess, boxed: true) {
                     // The app cannot grant or revoke this itself: the switch shows the real state and opens the
                     // Privacy pane in System Settings; it flips when the user comes back (checked on activation).

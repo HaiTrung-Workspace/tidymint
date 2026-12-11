@@ -83,8 +83,10 @@ extension VM {
         CheckIn.shared.used()
         appBusy = true; appMsg = ""
         Task.detached(priority: .userInitiated) {
+            let m = Unread.mark()
             let r = AppRules.scan()
-            await MainActor.run { self.appReports = r; self.appBusy = false; self.appScanned = true; self.appAge = 0; self.markDone(.byapp) }
+            let unread = Unread.since(m).count   // an app whose folders macOS refused must not read "Nothing to clean" unexplained
+            await MainActor.run { self.appReports = r; self.unreadBy[.byapp] = unread; self.appBusy = false; self.appScanned = true; self.appAge = 0; self.markDone(.byapp) }
         }
     }
     func refreshAppRunning() { for i in appReports.indices { appReports[i].running = AppRules.isRunning(appReports[i].rule) } }

@@ -75,11 +75,16 @@ import AVFoundation
     }
     func close() { d.set("done", forKey: "checkinState"); step = .hidden }
 
-    private func send(_ extra: [String: String]) {
+    /// What one answer sends; the fields PRIVACY.md lists for this card (self-test `diskaccess` 12d).
+    func fields(_ extra: [String: String]) -> [String: String] {
         var f = ["source": "checkin", "type": "checkin", "email": "", "newsletter": "no", "message": "",
                  "app": Backend.systemInfo["app"] ?? "?", "lang": appLang]
+        // No tools or days here (removed 11/12/2026): PRIVACY.md lists only the answer, reasons, line, version, language.
         f.merge(extra) { _, b in b }
-        if Usage.on { f["usage"] = "tools \(Usage.tools), day \(Usage.days)" }   // only while usage statistics are on
+        return f
+    }
+    private func send(_ extra: [String: String]) {
+        let f = fields(extra)
         Backend.send(f) { ok in if !ok { self.queue(f) } }
     }
     /// No network: kept and sent at the next launch.
@@ -411,7 +416,7 @@ struct InviteCard: View {
                             .background(RoundedRectangle(cornerRadius: 8).fill(Theme.shade.opacity(0.25)))
                         if f.sending { ProgressView().controlSize(.small).tint(Theme.text) }
                         Button { join() } label: {
-                            Text(t("Subscribe", "Nhận bản tin")).font(.system(size: fs(13), weight: .semibold)).foregroundColor(.white)
+                            Text(t("Subscribe", "Nhận bản tin")).font(.system(size: fs(13), weight: .semibold)).foregroundColor(Theme.onAccent)
                                 .padding(.horizontal, 16).padding(.vertical, 7).background(Capsule().fill(Theme.accent))
                         }.buttonStyle(.plain).hoverLift()
                     }

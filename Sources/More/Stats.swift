@@ -129,7 +129,7 @@ struct StatsView: View {
                 statCard(t("Freed in total", "Tổng đã giải phóng"), fmt(freed))
                 statCard(t("Cleanups", "Số lần dọn"), "\(runs)")
                 statCard(t("Free now", "Đang trống"), String(format: "%.0f GB", vm.freeGB))
-                statCard(t("Trash now", "Thùng rác"), fmt(vm.trashSize))
+                statCard(t("Trash now", "Thùng rác"), vm.trashShown)
             }
             FreeSpaceChart(vm: vm, log: log)
             GrowthCard()

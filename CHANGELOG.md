@@ -2,6 +2,11 @@
 
 All notable changes to Tidymint. Dates are release dates.
 
+## 1.0.2 (2026-12-11)
+
+- Fix: without Full Disk Access, the Trash page says "Not read" instead of showing an empty Trash
+- Fix: Clean Now no longer lists folders macOS won't let Tidymint move, so a clean no longer ends with items refused
+
 ## 1.0.1 (2026-12-05)
 
 - New: from this version, Tidymint updates in one click. It checks the download's signature and Apple notarization before replacing the app. By default the update installs when you quit; you can turn this off in Settings

@@ -26,6 +26,7 @@ How the app code is organised. Read this before adding a file or a feature.
 | `ViewModel.swift` | `Page` list and the shared view model: state for every page, window, settings, disk and memory checks, Undo banner, updates, Ignore list |
 | `Demo.swift` | Sample data for screenshots (`--demo`), never touches real files |
 | `SelfTest.swift` | Dev build only: `--selftest` runs clean and Undo on test files without clicking (results to a text file) |
+| `SelfTestUsage.swift` | Dev build only: `--selftest usage-days` (per-day usage counts and when they are sent, against `backend/update-dev-server.mjs`) and `--selftest usage-quit` (the owed report sent by a real quit; run every scenario with `tools/usage-quit-test.py`) |
 
 ### `Core/` Data model, settings, scanning, the Trash and Undo, network
 
@@ -33,7 +34,7 @@ How the app code is organised. Read this before adding a file or a feature.
 |---|---|
 | `Model.swift` | `CleanItem`, `Category`, `Safety`, Space Lens nodes |
 | `Prefs.swift` | Settings stored in `UserDefaults`, Ignore list |
-| `Scanner.swift` | Folder scanning, sizes, what is ticked by default and why |
+| `Scanner.swift` | Folder scanning, sizes, what is ticked by default and why; what macOS lets the app read (`DiskAccess`: full, part, none) and the folders it refused during a scan (`Unread`) |
 | `Trash.swift` | Move to Trash, Undo journal, safe-area check, iCloud handling, Trash size and Empty Trash |
 | `Network.swift` | Update check (`Updates`), usage statistics (`Usage`) and feedback sending (`Backend`) |
 

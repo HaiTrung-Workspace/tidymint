@@ -11,6 +11,101 @@ import Charts
 import ImageIO
 import AVFoundation
 
+// MARK: - What macOS lets the app read
+
+/// How much of the protected part of the home folder this app may read. Up to macOS 27.2 Full Disk Access is all or
+/// nothing. From macOS 27.3 a person can allow single folders instead (Apple Developer News, 16/11/2026), so one
+/// protected folder that opens no longer proves the others do: each one is asked on its own.
+enum DiskAccess {
+    enum Level: Equatable { case full, partial, none }
+    /// Protected folders the scans rely on, with the name shown to the person. The app already lists each of them
+    /// elsewhere (the first four here since 0.3, the Trash for its size), so asking adds no new read.
+    static let probes: [(path: String, en: String, vi: String)] = [
+        ("Library/Safari", "Safari", "Safari"), ("Library/Mail", "Mail", "Mail"), ("Library/Messages", "Messages", "Tin nhắn"),
+        ("Library/Cookies", "Cookies", "Cookie"), (".Trash", "Trash", "Thùng rác")]
+    /// One folder, by its path under the home folder. nil: not there (nothing to prove either way), true: listed,
+    /// false: macOS refused. A variable so the self-test can stand in for macOS (`--selftest diskaccess`).
+    nonisolated(unsafe) static var read: (String) -> Bool? = { rel in readAt(NSHomeDirectory() + "/" + rel) }
+    /// Opening the folder is enough to know, and costs the same for a Trash of ten items or a hundred thousand (it
+    /// runs on every return to the app). Only macOS keeping it shut counts as a refusal: a folder this account cannot
+    /// open (mode 000, a root-owned ~/.Trash after sudo, EACCES) or a file where a folder is expected proves nothing,
+    /// otherwise a Mac with Full Disk Access on stays "partly on" for good (1.0.2 code review, 11/12/2026). Any other
+    /// error still counts as refused, so access is never called full on a doubt.
+    static func readAt(_ p: String) -> Bool? {
+        guard FileManager.default.fileExists(atPath: p) else { return nil }
+        guard let dir = opendir(p) else { let e = errno; return e == EACCES || e == ENOTDIR ? nil : false }
+        closedir(dir); return true
+    }
+    /// The level, and the index in `probes` of each folder macOS refused.
+    static func check() -> (level: Level, refused: [Int]) {
+        let answers = probes.map { read($0.path) }
+        let refused = answers.indices.filter { answers[$0] == false }
+        // No protected folder exists at all (fresh account): nothing to prove either way, do not nag.
+        if refused.isEmpty { return (.full, []) }
+        return (answers.contains(true) ? .partial : .none, refused)
+    }
+}
+
+/// Folders a scan asked for and macOS refused to open. A refused folder reads as empty, so without this list an
+/// unread folder and a clean one look the same on the page. Filled by `Scanner.children`, the size walks, `du` and
+/// `exists`, from any thread. Each page takes a `mark()` before its scan and reads `since(mark)` when it ends, so pages
+/// scanning at the same time never clear each other's list; Space Lens reads what is `under` the folder it shows.
+enum Unread {
+    private static let lock = NSLock()
+    /// Path, and the number of the note that last named it (a refusal seen again counts for the newer scan too).
+    private nonisolated(unsafe) static var paths = [String: UInt64]()
+    private nonisolated(unsafe) static var serial: UInt64 = 0
+    /// True for "not allowed to read" only (Cocoa 257, POSIX EPERM or EACCES, also when wrapped). A folder that is
+    /// not there is not a refusal.
+    static func refused(_ e: Error) -> Bool {
+        let ns = e as NSError
+        if ns.domain == NSCocoaErrorDomain && ns.code == NSFileReadNoPermissionError { return true }
+        if ns.domain == NSPOSIXErrorDomain && (ns.code == Int(EPERM) || ns.code == Int(EACCES)) { return true }
+        if let under = ns.userInfo[NSUnderlyingErrorKey] as? NSError { return refused(under) }
+        return false
+    }
+    static func note(_ url: URL, _ e: Error) {
+        guard refused(e) else { return }
+        note(url.path)
+    }
+    static func note(_ path: String) { lock.lock(); serial += 1; paths[path] = serial; lock.unlock() }
+    static func reset() { lock.lock(); paths.removeAll(); lock.unlock() }
+    static var count: Int { lock.lock(); defer { lock.unlock() }; return paths.count }
+    static var all: [String] { lock.lock(); defer { lock.unlock() }; return paths.keys.sorted() }
+    /// Where a scan starts: `since` this mark gives what it was refused.
+    static func mark() -> UInt64 { lock.lock(); defer { lock.unlock() }; return serial }
+    static func since(_ m: UInt64) -> [String] { lock.lock(); defer { lock.unlock() }; return outermost(paths.filter { $0.value > m }.map(\.key)) }
+    /// Every refused folder noted at or under `root` since launch (by its written and its resolved path).
+    static func under(_ root: URL) -> [String] {
+        let roots = Set([root.standardizedFileURL.path, root.resolvingSymlinksInPath().path])
+        lock.lock(); defer { lock.unlock() }
+        return outermost(paths.keys.filter { p in roots.contains { p == $0 || p.hasPrefix($0 == "/" ? "/" : $0 + "/") } })
+    }
+    /// One entry per folder the person would have to allow: a folder inside one already listed is not counted again,
+    /// and /private/var is /var (a walk names the resolved path, du the written one).
+    static func outermost(_ l: [String]) -> [String] {
+        let norm = Set(l.map { p in ["/private/var/", "/private/tmp/"].contains { p.hasPrefix($0) } ? String(p.dropFirst(8)) : p }).sorted()
+        var out: [String] = []
+        for p in norm where !out.contains(where: { p.hasPrefix($0 == "/" ? "/" : $0 + "/") }) { out.append(p) }
+        return out
+    }
+    /// `fileExists` that tells a refusal from a miss: a path inside a folder macOS keeps shut cannot even be looked up
+    /// (EPERM), and is remembered here instead of passing for "not there".
+    static func exists(_ url: URL) -> Bool {
+        var st = stat()
+        if stat(url.path, &st) == 0 { return true }
+        let e = errno
+        if e == EPERM || e == EACCES {
+            // The refusal is on a folder above: remember the deepest one that can still be looked at (the one
+            // macOS keeps shut), not a name that may not even exist inside it.
+            var p = url.deletingLastPathComponent()
+            while p.path != "/" { var s = stat(); if stat(p.path, &s) == 0 { break }; p = p.deletingLastPathComponent() }
+            note(p.path)
+        }
+        return false
+    }
+}
+
 // MARK: - Scanner
 
 enum Scanner {
@@ -32,7 +127,7 @@ enum Scanner {
             return Int64(v?.totalFileAllocatedSize ?? v?.fileAllocatedSize ?? 0)
         }
         var total: Int64 = 0
-        if let en = fm.enumerator(at: url, includingPropertiesForKeys: keys, options: [], errorHandler: { _, _ in true }) {
+        if let en = fm.enumerator(at: url, includingPropertiesForKeys: keys, options: [], errorHandler: { u, e in Unread.note(u, e); return true }) {
             for case let f as URL in en {
                 if isLibrary(f.path) { en.skipDescendants(); continue }
                 if let v = try? f.resourceValues(forKeys: Set(keys)) {
@@ -43,8 +138,34 @@ enum Scanner {
         return total
     }
 
+    /// What is in a folder. A folder macOS refuses to open gives an empty list, and is remembered in `Unread`.
     static func children(_ url: URL, hidden: Bool = false) -> [URL] {
-        (try? fm.contentsOfDirectory(at: url, includingPropertiesForKeys: nil, options: hidden ? [] : [.skipsHiddenFiles])) ?? []
+        do { return try fm.contentsOfDirectory(at: url, includingPropertiesForKeys: nil, options: hidden ? [] : [.skipsHiddenFiles]) }
+        catch { Unread.note(url, error); return [] }
+    }
+
+    /// Size on disk by `/usr/bin/du -skx` (Space Lens, Uninstaller, Cloud). du goes on past a folder it may not open
+    /// and only says so on stderr, as "du: <path>: Operation not permitted": each such folder is remembered in
+    /// `Unread`. stdout and stderr share one pipe, so a long list of refusals cannot fill a pipe nobody reads.
+    nonisolated static func du(_ path: String, _ options: [String] = []) -> Int64 {
+        let p = Process()
+        p.executableURL = URL(fileURLWithPath: "/usr/bin/du")
+        p.arguments = ["-skx"] + options + [path]
+        let pipe = Pipe(); p.standardOutput = pipe; p.standardError = pipe
+        do { try p.run() } catch { return 0 }
+        let d = pipe.fileHandleForReading.readDataToEndOfFile(); p.waitUntilExit()
+        var kb: Int64 = 0
+        for line in (String(data: d, encoding: .utf8) ?? "").split(separator: "\n") {
+            if line.hasPrefix("du: ") {
+                // macOS's du prints strerror in English whatever the language of the Mac.
+                for end in [": Operation not permitted", ": Permission denied"] where line.hasSuffix(end) {
+                    Unread.note(String(line.dropFirst(4).dropLast(end.count)))
+                }
+            } else if let n = Int64(line.split(whereSeparator: { $0 == "\t" || $0 == " " }).first ?? "") {
+                kb = n   // -s: one total line, the path after a tab
+            }
+        }
+        return kb * 1024
     }
 
     static func runningKeys() -> [String] {
@@ -96,18 +217,25 @@ enum Scanner {
         let n = u.lastPathComponent.lowercased()
         return n.range(of: #"(sqlite3?|realm|\.db)(-wal|-shm|-journal|-guard)?$"#, options: .regularExpression) != nil
     }
-    /// True when the item is a database file or a folder with a database among its direct children.
+    /// True when the item is a database file or a folder with a database among its direct children. A folder macOS
+    /// will not list may hide one: the answer is then yes, so it is never offered or ticked as a whole (08/12/2026; up to
+    /// then an unreadable folder read as "no database").
     static func holdsDatabase(_ u: URL) -> Bool {
         if isDatabase(u) { return true }
-        return children(u, hidden: true).contains { isDatabase($0) }
+        do { return try fm.contentsOfDirectory(at: u, includingPropertiesForKeys: nil, options: []).contains { isDatabase($0) } }
+        catch { Unread.note(u, error); return Unread.refused(error) }
     }
     /// Same question for the whole folder, every level down (sandboxed apps keep their database under Data/Library/...).
     /// Stops at the first database found; no depth or count limit, so the answer is never a guess. Runs off the main thread.
     static func holdsDatabaseDeep(_ u: URL) -> Bool {
         if isDatabase(u) { return true }
-        guard let en = fm.enumerator(at: u, includingPropertiesForKeys: nil, options: [], errorHandler: { _, _ in true }) else { return false }
+        // A level macOS refused may hide one: then the answer is yes, as in `holdsDatabase`.
+        var shut = false
+        guard let en = fm.enumerator(at: u, includingPropertiesForKeys: nil, options: [], errorHandler: { f, e in
+            Unread.note(f, e); if Unread.refused(e) { shut = true }; return true
+        }) else { return false }
         for case let f as URL in en where isDatabase(f) { return true }
-        return false
+        return shut
     }
 
     /// Running state by bundle id (exact), the reliable way to tell "Zalo" from "Zalo Helper".
@@ -125,9 +253,23 @@ enum Scanner {
     /// Folders in ~/Library/Caches that hold downloaded AI models (many GB, not rebuilt on their own), so they are
     /// never part of "User Cache Files": Hugging Face models of Mac apps, GGUF files llama.cpp fetched, Whisper models of Buzz.
     static let modelCaches: Set<String> = ["huggingface", "llama.cpp", "Buzz"]
+    /// Whether macOS lets this app move the item to the Trash: the folder it sits in takes changes, and the item is not
+    /// shut to writing with EPERM, which is what macOS answers for a folder it protects (~/Library/Caches/CloudKit,
+    /// com.apple.HomeKit, com.apple.Safari without Full Disk Access) and for an item locked with the immutable flag. A
+    /// refusal from the item's own mode bits (EACCES) does not stop a move. Checked 09/12/2026 on macOS 27.2.1: access(2)
+    /// answers EPERM for those caches and a locked folder, and rename(2) of the locked folder fails with EPERM.
+    static func movable(_ u: URL) -> Bool {
+        if access(u.deletingLastPathComponent().path, W_OK) != 0 { return false }
+        if access(u.path, W_OK) != 0 && errno == EPERM { return false }
+        return true
+    }
+
+    /// Up to 1.0.1 a junk item macOS keeps shut was listed and ticked, and a clean could only report it as refused (the
+    /// likely source of the refusals counted 05–08/12/2026, about one per clean of the scan page; not proven, the counts
+    /// had no reason then). Now it is left out.
     static func make(_ urls: [URL], running: [String], defaultOn: Bool = true, minSize: Int64 = 1) -> [CleanItem] {
         var out: [CleanItem] = []
-        for u in urls where !skip(u.path) {
+        for u in urls where !skip(u.path) && movable(u) {
             let s = size(u)
             guard s >= minSize else { continue }
             let isRunning = running.contains { u.path.contains($0) }
@@ -145,7 +287,10 @@ enum Scanner {
             var it = it
             guard !(it.url.path + "/").hasPrefix(logRoot) else { return it }
             var onlyLogs = true
-            if let en = fm.enumerator(at: it.url, includingPropertiesForKeys: [.isRegularFileKey], options: [], errorHandler: { _, _ in true }) {
+            // A level macOS refused was not seen: it may hold more than logs, so the folder is not ticked (08/12/2026).
+            if let en = fm.enumerator(at: it.url, includingPropertiesForKeys: [.isRegularFileKey], options: [], errorHandler: { u, e in
+                Unread.note(u, e); if Unread.refused(e) { onlyLogs = false }; return true
+            }) {
                 var n = 0
                 for case let f as URL in en {
                     n += 1; if n > 5000 { onlyLogs = false; break }
@@ -320,7 +465,7 @@ enum Scanner {
             // Hidden files are included and tagged; packages (app bundles, Final Cut or iMovie libraries...) are listed
             // as one item, never opened, since their insides must be managed by the app that owns them.
             guard let en = fm.enumerator(at: r, includingPropertiesForKeys: Array(keys) + [.isHiddenKey, .isPackageKey], options: [.skipsPackageDescendants],
-                                         errorHandler: { _, _ in true }) else { continue }
+                                         errorHandler: { u, e in Unread.note(u, e); return true }) else { continue }
             for case let f as URL in en {
                 if skip(f.path) || systemHiddenDirs.contains(f.lastPathComponent) { en.skipDescendants(); continue }
                 guard let v = try? f.resourceValues(forKeys: keys.union([.isHiddenKey, .isPackageKey])) else { continue }

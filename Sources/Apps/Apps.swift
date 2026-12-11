@@ -219,7 +219,7 @@ enum Apps {
         let groupRoot = L.appendingPathComponent("Group Containers").path + "/"
         let dataRoots = ["Containers", "Application Support"].map { L.appendingPathComponent($0).path + "/" } + [groupRoot]
         for (list, weak) in [(byID, false), (byName, true)] {
-            for u in list where FileManager.default.fileExists(atPath: u.path) && !seen.contains(u.path) && !Scanner.blocked(u.path) {
+            for u in list where Unread.exists(u) && !seen.contains(u.path) && !Scanner.blocked(u.path) {   // a refused one is remembered, not "not there"
                 seen.insert(u.path)
                 // App data folders hide their database a few levels down, so look deeper there.
                 let deep = dataRoots.contains { u.path.hasPrefix($0) }
@@ -273,7 +273,7 @@ enum Apps {
         let exts = ["dmg", "pkg", "mpkg", "xip"]
         for r in ["Downloads", "Desktop", "Documents"].map({ Scanner.home.appendingPathComponent($0) }) {
             guard let en = FileManager.default.enumerator(at: r, includingPropertiesForKeys: [.totalFileAllocatedSizeKey],
-                                                          options: [.skipsHiddenFiles, .skipsPackageDescendants], errorHandler: { _, _ in true }) else { continue }
+                                                          options: [.skipsHiddenFiles, .skipsPackageDescendants], errorHandler: { u, e in Unread.note(u, e); return true }) else { continue }
             for case let f as URL in en {
                 if en.level > 3 { en.skipDescendants(); continue }
                 guard exts.contains(f.pathExtension.lowercased()), !Scanner.skip(f.path) else { continue }
@@ -314,6 +314,7 @@ struct AppsView: View {
                 Button { vm.scanApps() } label: { Image(systemName: "arrow.clockwise") }.buttonStyle(.icon).tip(t("Scan again", "Quét lại"), trailing: true).foregroundColor(Theme.text).padding(.leading, 6)
             }.padding(.horizontal, 24).padding(.top, 34).padding(.bottom, 10)
             DoneBanner(vm: vm, page: .apps)
+            if let s = vm.unreadLine(.apps) { UnreadLine(text: s).padding(.horizontal, 24).padding(.bottom, 8) }
             TrashHintCard(vm: vm)
             if !vm.appsMsg.isEmpty {
                 Text(vm.appsMsg).font(.system(size: fs(12))).foregroundColor(vm.appsMsgErr ? Theme.warn : Theme.green).fixedSize(horizontal: false, vertical: true).frame(maxWidth: .infinity, alignment: .leading).padding(.horizontal, 24).padding(.bottom, 6)
@@ -421,6 +422,8 @@ struct AppsView: View {
                                 Text(t("No related files found in Library.", "Không thấy file liên quan trong Library."))
                                     .font(.system(size: fs(12))).foregroundColor(Theme.sub).padding(12)
                             }
+                            // Containers or another Library folder refused: the list above may miss some of this app's files.
+                            if vm.relatedLoading != vm.apps[i].id, let s = vm.unreadLine(vm.relatedUnread[vm.apps[i].id]) { UnreadLine(text: s).padding(.horizontal, 12).padding(.top, 6) }
                         }.padding(.horizontal, 12)
                     }
                     HStack {

@@ -4,6 +4,13 @@
 # A line that starts with a known label ("New:", "Fix:", "Mới:", "Sửa lỗi:"...) gets that label as a tag on the website.
 # `python3 tools/changelog.py` writes CHANGELOG.md; tools/guides.py renders /changelog/ and /vi/lich-su-cap-nhat/.
 RELEASES = [
+    dict(ver="1.0.2", date="2026-12-11", status="released",
+         intro=dict(en="1.0.2 tells you when macOS keeps a folder from Tidymint, and stops offering items it can't move.",
+                    vi="1.0.2 nói rõ khi macOS không cho Tidymint đọc một thư mục, và không còn gợi ý những mục không dọn được."),
+         en=["Fix: without Full Disk Access, the Trash page says \"Not read\" instead of showing an empty Trash",
+             "Fix: Clean Now no longer lists folders macOS won't let Tidymint move, so a clean no longer ends with items refused"],
+         vi=["Sửa lỗi: chưa cấp quyền Truy cập toàn bộ ổ đĩa thì trang Thùng rác ghi \"Chưa đọc được\", không còn báo Thùng rác trống",
+             "Sửa lỗi: Dọn ngay không còn liệt kê thư mục macOS không cho chuyển, nên dọn xong không còn mục bị từ chối"]),
     dict(ver="1.0.1", date="2026-12-05", status="released",
          intro=dict(en="From 1.0.1, Tidymint updates itself in one click, and shows what has been filling your disk.",
                     vi="Từ 1.0.1, Tidymint tự cập nhật bằng một cú bấm và cho bạn thấy thứ gì đang làm đầy ổ."),

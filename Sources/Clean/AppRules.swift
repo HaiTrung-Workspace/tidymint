@@ -59,7 +59,7 @@ enum AppRules {
             var next: [URL] = []
             for u in urls {
                 if p == "*" { next += Scanner.children(u, hidden: true).filter { (try? $0.resourceValues(forKeys: [.isDirectoryKey]))?.isDirectory == true } }
-                else { let c = u.appendingPathComponent(p); if Scanner.fm.fileExists(atPath: c.path) { next.append(c) } }
+                else { let c = u.appendingPathComponent(p); if Unread.exists(c) { next.append(c) } }   // a refused folder is remembered, not "not there"
             }
             urls = next
             if urls.isEmpty { return [] }
@@ -394,7 +394,7 @@ extension AppRules {
         for tpl in s.paths {
             for folder in expand(tpl) where !Scanner.skip(folder.path) {
                 if s.dbGuard && Scanner.holdsDatabase(folder) { continue }
-                guard let en = Scanner.fm.enumerator(at: folder, includingPropertiesForKeys: Array(keys), options: [], errorHandler: { _, _ in true }) else { continue }
+                guard let en = Scanner.fm.enumerator(at: folder, includingPropertiesForKeys: Array(keys), options: [], errorHandler: { u, e in Unread.note(u, e); return true }) else { continue }
                 for case let f as URL in en {
                     guard let v = try? f.resourceValues(forKeys: keys), v.isRegularFile == true, !Scanner.isDatabase(f) else { continue }
                     let m = monthStart(v.contentModificationDate ?? Date())

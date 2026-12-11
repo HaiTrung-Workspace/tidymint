@@ -33,9 +33,11 @@ struct TrashView: View {
                     HStack(spacing: 14) {
                         Image(systemName: vm.trashCount == 0 ? "trash" : "trash.fill").font(.system(size: fs(26))).foregroundStyle(Theme.accent).frame(width: 40)
                         VStack(alignment: .leading, spacing: 2) {
-                            Text(fmt(vm.trashSize)).font(.system(size: fs(20), weight: .bold).monospacedDigit()).foregroundColor(Theme.text)
-                            Text(vm.trashCount == 0 ? t("The Trash is empty.", "Thùng rác trống.") : t("\(plural(vm.trashCount, "item")) in the Trash", "\(vm.trashCount) mục trong Thùng rác"))
-                                .font(.system(size: fs(11))).foregroundColor(Theme.sub)
+                            // A Trash macOS refuses to list has an unknown size: "0 KB" and "empty" would both be wrong.
+                            let blind = vm.trashUnreadable && vm.trashCount == 0
+                            Text(vm.trashShown).font(.system(size: fs(20), weight: .bold).monospacedDigit()).foregroundColor(Theme.text)
+                            Text(vm.trashLine)
+                                .font(.system(size: fs(11))).foregroundColor(blind ? Theme.warn : Theme.sub).fixedSize(horizontal: false, vertical: true)
                             ForEach(vm.trashOnDrives, id: \.0) { d in
                                 Label(t("\(plural(d.1, "item")), \(fmt(d.2)) on \(d.0)", "\(d.1) mục, \(fmt(d.2)) trên ổ \(d.0)"), systemImage: "externaldrive")
                                     .font(.system(size: fs(11))).foregroundColor(Theme.sub)

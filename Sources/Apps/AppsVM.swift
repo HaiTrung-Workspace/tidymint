@@ -17,8 +17,10 @@ extension VM {
         CheckIn.shared.used()
         appsBusy = true; appsMsg = ""; appsMsgErr = false
         Task.detached {
+            let m = Unread.mark()
             let a = Apps.list(); let l = Apps.leftovers(); let i = Apps.installers()
-            await MainActor.run { self.apps = a; self.leftovers = l; self.installers = i; self.appsBusy = false; self.markDone(.apps) }
+            let unread = Unread.since(m).count
+            await MainActor.run { self.apps = a; self.leftovers = l; self.installers = i; self.unreadBy[.apps] = unread; self.appsBusy = false; self.markDone(.apps) }
         }
     }
     func loadRelated(_ id: UUID) {
@@ -27,9 +29,12 @@ extension VM {
         let a = apps[i]
         relatedLoading = id
         Task.detached {
+            let m = Unread.mark()
             let r = Apps.related(a)
+            let unread = Unread.since(m).count   // e.g. Containers refused: the list may miss some of the app's files
             await MainActor.run {
                 if let j = self.apps.firstIndex(where: { $0.id == id }) { self.apps[j].related = r }
+                self.relatedUnread[id] = unread
                 if self.relatedLoading == id { self.relatedLoading = nil }
             }
         }

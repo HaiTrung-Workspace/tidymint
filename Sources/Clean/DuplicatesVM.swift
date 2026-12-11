@@ -18,8 +18,10 @@ extension VM {
         dupBusy = true; dupMsg = ""; dupCount = 0; dupes = []; dupUndo = nil
         if doneInfo?.page == .dupes { doneInfo = nil }
         Task.detached {
+            let m = Unread.mark()
             let g = Dupes.scan { n in DispatchQueue.main.async { self.dupCount = n } }
-            await MainActor.run { self.dupes = g; self.dupBusy = false; self.markDone(.dupes) }
+            let unread = Unread.since(m).count
+            await MainActor.run { self.dupes = g; self.unreadBy[.dupes] = unread; self.dupBusy = false; self.markDone(.dupes) }
         }
     }
     /// Whether every extra copy (all except "Keep") is selected

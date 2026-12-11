@@ -287,7 +287,7 @@ CL = {
             next="In progress for", dl="Download the latest", alt="lich-su-cap-nhat"),
 }
 RL = {"new": ("New", "Mới", "New, off by default", "Mới, tắt sẵn"),
-      "imp": ("New look", "Diện mạo mới", "Safer", "An toàn hơn", "Show instead of hide", "Hiện thay vì ẩn"),
+      "imp": ("Improved", "Cải thiện", "New look", "Diện mạo mới", "Safer", "An toàn hơn", "Show instead of hide", "Hiện thay vì ẩn"),
       "fix": ("Fix", "Fixed", "Sửa lỗi", "Sửa")}
 def rlabel(x):
     # "New: text" -> tag + text; lines without a known label stay as they are.
