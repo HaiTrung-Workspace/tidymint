@@ -576,11 +576,11 @@ dict(
 dict(
   lang="vi", slug="adobe-chiem-dung-luong-mac", topic="apps", date="2026-10-27", read="6 phút đọc",
   title="Adobe chiếm bao nhiêu GB trên Mac, dọn chỗ nào | Tidymint",
-  desc="Photoshop, Premiere, Lightroom ngốn hàng chục GB trên Mac. Phần nào là app, phần nào là Media Cache, Camera Raw, file tạm xoá được, và cách đặt giới hạn.",
+  desc="Photoshop, Premiere, Lightroom ngốn hàng chục GB trên Mac. Phần nào là app, bộ nhớ đệm nào xoá được (Media Cache, Camera Raw, Experimentation), cách giới hạn.",
   crumb="Adobe chiếm dung lượng",
   h1="Adobe chiếm bao nhiêu GB trên Mac và chỗ nào dọn được",
   tldr="Bộ Adobe trên Mac gồm hai phần rất khác nhau: <b>phần cài đặt</b> (app, thư viện dùng chung, Camera Raw, plug-in) chiếm 10–15 GB và không dọn được, và <b>phần bộ nhớ đệm</b> (Media Cache của Premiere và After Effects, bộ nhớ đệm Camera Raw của Lightroom và Photoshop, file tạm Photoshop) có thể phình tới hàng trăm GB nhưng xoá được và app tự tạo lại. Bài này chỉ đúng chỗ của từng phần, kèm số đo thật trên một máy chỉ cài Photoshop.",
-  toc=[("hai-phan","Hai phần của Adobe trên ổ"),("do","Số đo thật trên một máy chỉ có Photoshop"),("media-cache","Media Cache của Premiere và After Effects"),("camera-raw","Bộ nhớ đệm Camera Raw"),("temp","File tạm Photoshop"),("cu","Bản cũ và bộ cài"),("gioi-han","Đặt giới hạn để không phải dọn lại"),("tidymint","Tìm nhanh với Tidymint")],
+  toc=[("hai-phan","Hai phần của Adobe trên ổ"),("do","Số đo thật trên một máy chỉ có Photoshop"),("media-cache","Media Cache của Premiere và After Effects"),("camera-raw","Bộ nhớ đệm Camera Raw"),("experimentation","Thư mục Experimentation và CCX Welcome"),("temp","File tạm Photoshop"),("cu","Bản cũ và bộ cài"),("gioi-han","Đặt giới hạn để không phải dọn lại"),("tidymint","Tìm nhanh với Tidymint")],
   body="""
 <h2 id="hai-phan">Hai phần của Adobe trên ổ</h2>
 <p>Nhiều người mở mục Dung lượng thấy Adobe chiếm vài chục GB rồi đi xoá cache mà số vẫn không giảm. Lý do: phần lớn dung lượng Adobe là <b>phần cài đặt</b>, không phải rác.</p>
@@ -618,6 +618,14 @@ dict(
 <li><b>Sửa:</b> cùng chỗ đó bấm <b>Purge Cache</b> rồi hạ Maximum Size; trong Photoshop, mục tương ứng nằm ở Camera Raw Preferences › Performance. Xoá không ảnh hưởng ảnh gốc hay chỉnh sửa đã lưu (chỉnh sửa nằm trong catalog và file XMP), chỉ mở lại ảnh sẽ chậm hơn một nhịp.</li>
 </ul>
 
+<h2 id="experimentation">Thư mục Experimentation và CCX Welcome của Adobe</h2>
+<p>Hai thư mục trong bộ nhớ đệm Adobe hay bị hỏi: <code>Experimentation</code> và <code>CCX Welcome</code>. Adobe chưa có trang chính thức nói bên trong là gì. Phần dưới là điều người dùng tự báo trên Adobe Community, cộng số đo trên máy thật.</p>
+<ul>
+<li><b>Là gì:</b> người dùng thấy <code>Experimentation</code> trong <code>Library/Caches/Adobe</code>, bên trong là các thư mục kiểu <code>ILST_24.0_LEARN</code>; một người cho rằng đó là bài hướng dẫn trong tab Learn của Illustrator. Dung lượng người dùng báo từ 500 MB tới 10 GB. <code>CCX Welcome</code> nằm ngay cạnh. Trên máy đo ở mục trước (chỉ có Photoshop), thư mục này chiếm 476 MB, phần lớn là ảnh và video cho màn hình chính của Creative Cloud (các thư mục learn, discover_panel, stock).</li>
+<li><b>Nhận ra:</b> trong Finder bấm <b>Đi › Đi tới thư mục</b> (Shift+Cmd+G), gõ <code>~/Library/Caches/Adobe</code>, rồi xem thêm <code>/Library/Caches/Adobe</code>.</li>
+<li><b>Sửa:</b> người dùng đã xoá báo không thấy lỗi gì, và thư mục được tạo lại sau đó. Cách ít rủi ro nhất, theo một Community Expert trên diễn đàn Adobe: thoát mọi app Adobe, đổi tên thư mục (thêm dấu $ ở đầu), dùng app bình thường một hai tuần, có ít nhất một lần khởi động lại máy. Không có lỗi thì chuyển thư mục đã đổi tên vào Thùng rác.</li>
+</ul>
+
 <h2 id="temp">File tạm Photoshop</h2>
 <ul>
 <li><b>Là gì:</b> khi thiếu RAM, Photoshop ghi tạm ra ổ (scratch disk), có thể hàng chục GB với file lớn và nhiều bước History. Thoát app bình thường thì phần này được trả lại; Adobe khuyên để trống ít nhất 100 GB trên ổ scratch.</li>
@@ -642,7 +650,7 @@ dict(
 </ol>
 
 <h2 id="tidymint">Tìm nhanh với Tidymint</h2>
-<p>Tidymint có trang <b>Bản đồ ổ đĩa</b> vẽ từng thư mục thành quả bóng to nhỏ theo dung lượng thật, nên hai thư mục Media Cache và Camera Raw lộ ra ngay nếu chúng đang phình, và trang <b>Gỡ app</b> liệt kê bản Adobe cũ cùng phần sót lại. Mọi thứ chỉ chuyển vào Thùng rác và có Hoàn tác.</p>
+<p>Tidymint có trang <b>Bản đồ ổ đĩa</b> vẽ từng thư mục thành quả bóng to nhỏ theo dung lượng thật, nên hai thư mục Media Cache và Camera Raw lộ ra ngay nếu chúng đang phình, và trang <b>Gỡ app</b> liệt kê bản Adobe cũ cùng phần sót lại. <b>Dọn ngay</b> hiện <code>~/Library/Caches/Adobe</code> thành một dòng trong nhóm Bộ nhớ đệm người dùng, kèm dung lượng, để bạn tự quyết bỏ hay giữ. Mọi thứ chỉ chuyển vào Thùng rác và có Hoàn tác.</p>
 {CTA}
 """,
   faq=[
@@ -651,6 +659,7 @@ dict(
     ("Thư mục CameraRaw 2 GB trong /Library/Application Support có xoá được không?", "Không nên. Đó là hồ sơ ống kính và model AI của Camera Raw, không phải bộ nhớ đệm. Xoá thì Photoshop tải lại hoặc lỗi khi mở ảnh RAW."),
     ("Xoá Media Cache bằng Finder hay trong Premiere?", "Trong Premiere an toàn hơn vì app biết file nào dự án đang mở còn dùng. Xoá bằng Finder chỉ nên làm khi đã thoát mọi app Adobe."),
     ("Dời Photoshop hay file tạm sang ổ ngoài có giảm RAM không?", "Không. Photoshop dùng bao nhiêu RAM do ô Let Photoshop Use trong Settings › Performance quyết định, cài ở ổ nào cũng vậy. Ổ ngoài chỉ nhận phần Photoshop ghi tạm (scratch disk) khi thiếu RAM, giúp ổ trong đỡ đầy."),
+    ("Thư mục Experimentation của Adobe có xoá được không?", "Adobe chưa có câu trả lời chính thức. Người dùng đã xoá báo không thấy lỗi, và thư mục tự tạo lại. Cách cẩn thận: thoát app Adobe, đổi tên thư mục, chờ một hai tuần rồi mới chuyển vào Thùng rác."),
     ("Tidymint có dọn Adobe tự động không?", "Chưa có luật riêng cho Adobe. Bản đồ ổ đĩa và Gỡ app giúp tìm và gỡ bản cũ; phần bộ nhớ đệm bạn dọn theo bài này."),
   ],
   sources=[
@@ -663,6 +672,8 @@ dict(
     ("Adobe: Lỗi Unable to allocate memory trong After Effects (Empty Disk Cache)", "https://helpx.adobe.com/after-effects/desktop/troubleshooting/fixed-and-known-issues/allocate-memory-error.html"),
     ("Adobe: Nâng cấp mượt lên bản Creative Cloud mới (Remove Old Versions)", "https://helpx.adobe.com/x-productkb/global/ensure_smooth_update_creative_cloud.html"),
     ("Adobe Community: Adobe cache chiếm quá nhiều Dữ liệu hệ thống (350 GB)", "https://community.adobe.com/questions-712/adobe-cache-takes-up-too-much-space-in-my-macbook-s-system-data-1177582"),
+    ("Adobe Community: Thư mục cache Experimentation là gì?", "https://community.adobe.com/questions-652/what-s-this-experimentation-cache-folder-771935"),
+    ("Adobe Community: Thư mục CCX Welcome và Experimentation có xoá được không?", "https://community.adobe.com/questions-602/ccx-welcome-and-experimentation-folders-ok-to-delete-1218118"),
   ],
   related=[("Vì sao Mac tự đầy ổ dù không tải gì", "{HOME}mac-tu-day-o/"), ("Xoá ứng dụng trên MacBook sạch hoàn toàn", "{HOME}xoa-ung-dung-macbook/"), ("Trang chủ Tidymint", "{HOME}")],
   alt="adobe-storage-mac",
@@ -670,11 +681,11 @@ dict(
 dict(
   lang="en", slug="adobe-storage-mac", topic="apps", date="2026-10-27", read="6 min read",
   title="Adobe Taking Up Space on Mac? What You Can Delete | Tidymint",
-  desc="Photoshop, Premiere and Lightroom eat tens of GB on a Mac. Which part is the apps, which is cache you can clear (Media Cache, Camera Raw), and how to cap it.",
+  desc="Photoshop, Premiere, Lightroom eat tens of GB on a Mac. What is the app, what cache you can clear (Media Cache, Camera Raw, Experimentation), how to cap it.",
   crumb="Adobe storage",
   h1="How much space Adobe takes on a Mac, and what you can actually delete",
   tldr="Adobe on a Mac is two very different things: the <b>installation</b> (apps, shared libraries, Camera Raw, plug-ins) at 10–15 GB that you cannot trim, and the <b>caches</b> (Premiere and After Effects Media Cache, the Camera Raw cache used by Lightroom and Photoshop, Photoshop scratch files) that can grow to hundreds of GB but are safe to clear because the apps rebuild them. This guide points at each one, with real numbers from a Mac that only has Photoshop installed.",
-  toc=[("two-parts","The two parts of Adobe on your disk"),("measured","Real numbers from a Photoshop-only Mac"),("media-cache","Premiere and After Effects Media Cache"),("camera-raw","Camera Raw cache"),("scratch","Photoshop scratch files"),("old","Old versions and installers"),("caps","Set limits so you never clean again"),("tidymint","Find it fast with Tidymint")],
+  toc=[("two-parts","The two parts of Adobe on your disk"),("measured","Real numbers from a Photoshop-only Mac"),("media-cache","Premiere and After Effects Media Cache"),("camera-raw","Camera Raw cache"),("experimentation","Experimentation and CCX Welcome folders"),("scratch","Photoshop scratch files"),("old","Old versions and installers"),("caps","Set limits so you never clean again"),("tidymint","Find it fast with Tidymint")],
   body="""
 <h2 id="two-parts">The two parts of Adobe on your disk</h2>
 <p>People open Storage settings, see Adobe at tens of GB, clear a cache, and the number barely moves. The reason: most of Adobe's footprint is the <b>installation</b>, not junk.</p>
@@ -712,6 +723,14 @@ dict(
 <li><b>Fix:</b> in the same place click <b>Purge Cache</b>, then lower Maximum Size; in Photoshop the equivalent sits under Camera Raw Preferences › Performance. Purging does not touch your originals or your edits (those live in the catalog and XMP files); reopening an image is just a beat slower.</li>
 </ul>
 
+<h2 id="experimentation">Adobe Experimentation and CCX Welcome folders</h2>
+<p>Two folders in Adobe's cache get asked about a lot: <code>Experimentation</code> and <code>CCX Welcome</code>. Adobe has no official page saying what either one holds. What follows is what users report on Adobe Community, plus what we measured.</p>
+<ul>
+<li><b>What it is:</b> users find <code>Experimentation</code> in <code>Library/Caches/Adobe</code>, with folders named like <code>ILST_24.0_LEARN</code> inside; one user believes they are the tutorials from Illustrator's Learn tab. Reported sizes run from 500 MB to 10 GB. <code>CCX Welcome</code> sits next to it. On our Photoshop-only Mac it took 476 MB, mostly images and videos for the Creative Cloud home screen (folders named learn, discover_panel and stock).</li>
+<li><b>How to spot it:</b> in Finder choose <b>Go › Go to Folder</b> (Shift‑Cmd‑G) and paste <code>~/Library/Caches/Adobe</code>, then check <code>/Library/Caches/Adobe</code> too.</li>
+<li><b>Fix:</b> users who deleted these folders report that nothing broke and that the folders came back later. The lowest-risk route, suggested by a Community Expert on Adobe's forum: quit every Adobe app, rename the folder (add a $ in front), use your apps as usual for a week or two with at least one restart, and if nothing broke, move the renamed folder to the Trash.</li>
+</ul>
+
 <h2 id="scratch">Photoshop scratch files</h2>
 <ul>
 <li><b>What it is:</b> when RAM runs out, Photoshop writes to disk (the scratch disk), potentially tens of GB with large files and many History steps. A normal quit gives the space back; Adobe recommends keeping at least 100 GB free on the scratch drive.</li>
@@ -736,7 +755,7 @@ dict(
 </ol>
 
 <h2 id="tidymint">Find it fast with Tidymint</h2>
-<p>Tidymint's <b>Space Lens</b> draws every folder as a bubble sized by its real footprint, so a swollen Media Cache or Camera Raw folder stands out at once, and <b>Uninstaller</b> lists old Adobe versions with their leftovers. Everything goes to the Trash and can be undone.</p>
+<p>Tidymint's <b>Space Lens</b> draws every folder as a bubble sized by its real footprint, so a swollen Media Cache or Camera Raw folder stands out at once, and <b>Uninstaller</b> lists old Adobe versions with their leftovers. <b>Clean Now</b> shows <code>~/Library/Caches/Adobe</code> as one line under User Cache Files, with its size, so you decide whether it goes. Everything goes to the Trash and can be undone.</p>
 {CTA}
 """,
   faq=[
@@ -745,6 +764,7 @@ dict(
     ("Can I delete the 2 GB CameraRaw folder in /Library/Application Support?", "Better not. Those are lens profiles and Camera Raw AI models, not a cache. Remove them and Photoshop re-downloads them or fails on RAW files."),
     ("Delete Media Cache in Finder or inside Premiere?", "Inside Premiere is safer because the app knows which files open projects still use. Finder only once every Adobe app is closed."),
     ("Does moving Photoshop or its scratch files to an external drive reduce RAM use?", "No. How much RAM Photoshop uses is set by Let Photoshop Use in Settings › Performance, whatever drive it is installed on. An external drive only takes the scratch data Photoshop writes when RAM runs short, which keeps the internal drive from filling."),
+    ("Can I delete the Adobe Experimentation folder?", "Adobe has no official answer. Users who deleted it report nothing broke and the folder came back. The careful way: quit Adobe apps, rename it, wait a week or two, then move it to the Trash."),
     ("Does Tidymint clean Adobe automatically?", "There is no dedicated Adobe rule yet. Space Lens and Uninstaller help you find and remove old versions; clear the caches as described here."),
   ],
   sources=[
@@ -757,6 +777,8 @@ dict(
     ("Adobe: Unable to allocate memory error in After Effects (Empty Disk Cache)", "https://helpx.adobe.com/after-effects/desktop/troubleshooting/fixed-and-known-issues/allocate-memory-error.html"),
     ("Adobe: Ensure a smooth upgrade to the next Creative Cloud version (Remove Old Versions)", "https://helpx.adobe.com/x-productkb/global/ensure_smooth_update_creative_cloud.html"),
     ("Adobe Community: Adobe cache takes up too much space in System Data (350 GB)", "https://community.adobe.com/questions-712/adobe-cache-takes-up-too-much-space-in-my-macbook-s-system-data-1177582"),
+    ("Adobe Community: What's this Experimentation cache folder?", "https://community.adobe.com/questions-652/what-s-this-experimentation-cache-folder-771935"),
+    ("Adobe Community: CCX Welcome and Experimentation folders, OK to delete?", "https://community.adobe.com/questions-602/ccx-welcome-and-experimentation-folders-ok-to-delete-1218118"),
   ],
   related=[("Why a Mac keeps filling up by itself", "{HOME}mac-storage-keeps-filling-up/"), ("How to clear System Data on a Mac", "{HOME}clear-system-data-mac/"), ("Tidymint home", "{HOME}")],
   alt="adobe-chiem-dung-luong-mac",
@@ -777,7 +799,7 @@ dict(
 <h2 id="what">What is System Data?</h2>
 <p>Apple describes System Data (called "Other" on older macOS) as a general category that measures storage used by Apple and third-party files that don't fit a more specific category. In practice, it usually includes:</p>
 <ul>
-<li>App and browser <b>caches</b>, logs and temporary files</li>
+<li>App and browser <b>caches</b>, logs and temporary files (Adobe's caches alone can reach hundreds of GB, see <a href="{HOME}adobe-storage-mac/">what Adobe keeps on a Mac</a>)</li>
 <li><b>Local Time Machine snapshots</b> stored on your internal drive</li>
 <li>Old <b>iPhone and iPad backups</b></li>
 <li><b>Developer files</b>: Xcode build data, simulators, Docker disk images</li>
@@ -1000,7 +1022,7 @@ dict(
 <h2 id="la-gi">Dữ liệu hệ thống là gì?</h2>
 <p>Theo Apple, đây là nhóm chung, đo dung lượng của mọi file của Apple và của app khác <b>không xếp được vào nhóm cụ thể nào</b>. Trên máy thật, trong đó thường có:</p>
 <ul>
-<li><b>Bộ nhớ đệm</b> của app và trình duyệt, nhật ký, file tạm</li>
+<li><b>Bộ nhớ đệm</b> của app và trình duyệt, nhật ký, file tạm (riêng bộ nhớ đệm Adobe có máy lên tới hàng trăm GB, xem <a href="{HOME}adobe-chiem-dung-luong-mac/">Adobe chiếm dung lượng ở đâu</a>)</li>
 <li><b>Bản sao lưu iPhone, iPad</b> cũ</li>
 <li><b>Dữ liệu lập trình</b>: dữ liệu build của Xcode, máy ảo giả lập, ổ đĩa Docker</li>
 <li>File macOS cần để chạy, như bộ nhớ ảo (để yên những file này)</li>
@@ -1169,6 +1191,7 @@ dict(
 <li>Kéo đúng thư mục đó vào Thùng rác. Mở lại app kiểm tra chạy bình thường rồi mới đổ Thùng rác.</li>
 </ol>
 <p>Một số app lưu bộ nhớ đệm trong <code>~/Library/Application Support</code> (thư mục con tên <code>Cache</code>, <code>Code Cache</code>, <code>GPUCache</code>), nhất là Chrome, Slack, Notion, VS Code. Chỉ xoá đúng các thư mục con đó, không xoá cả thư mục của app.</p>
+<p>Adobe để bộ nhớ đệm ở nhiều chỗ (Media Cache, Camera Raw, Experimentation). Bài <a href="{HOME}adobe-chiem-dung-luong-mac/">Adobe chiếm bao nhiêu GB trên Mac</a> chỉ rõ thư mục nào xoá được.</p>
 
 <h2 id="de-yen">Những thứ nên để yên</h2>
 <div class="tbl"><table>
@@ -1238,6 +1261,7 @@ dict(
 <li>Drag that one folder to the Trash. Open the app to check it works, then empty the Trash.</li>
 </ol>
 <p>Some apps keep cache in <code>~/Library/Application Support</code> instead, in subfolders named <code>Cache</code>, <code>Code Cache</code> or <code>GPUCache</code> (Chrome, Slack, Notion, VS Code). Remove only those subfolders, never the app's whole folder.</p>
+<p>Adobe spreads its caches over several folders (Media Cache, Camera Raw, Experimentation). The guide <a href="{HOME}adobe-storage-mac/">how much space Adobe takes on a Mac</a> shows which ones can go.</p>
 
 <h2 id="leave">What to leave alone</h2>
 <div class="tbl"><table>
