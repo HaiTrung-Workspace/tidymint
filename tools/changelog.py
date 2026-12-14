@@ -5,6 +5,7 @@
 # `python3 tools/changelog.py` writes CHANGELOG.md; tools/guides.py renders /changelog/ and /vi/lich-su-cap-nhat/.
 RELEASES = [
     dict(ver="1.0.4", date="2026-12-14", status="released",
+         vt=dict(score="0/66", date="2026-12-14", sha="4f5f3a1c2db359c6f4b71bfb9de05e3d82a8d68b0f750213275243367004e86e"),
          intro=dict(en="1.0.4 asks about usage data in fewer, plainer words.",
                     vi="1.0.4 hỏi về số liệu sử dụng gọn và dễ hiểu hơn."),
          en=["The usage data question is shorter and says what it's for. The switch in Settings is now called Share usage data. Your earlier answer stays as it was"],
