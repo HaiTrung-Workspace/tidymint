@@ -5,6 +5,7 @@
 # `python3 tools/changelog.py` writes CHANGELOG.md; tools/guides.py renders /changelog/ and /vi/lich-su-cap-nhat/.
 RELEASES = [
     dict(ver="1.0.3", date="2026-12-14", status="released",
+         vt=dict(score="0/65", date="2026-12-14", sha="46d8f65f3bba04ad82ad9582a7063aa7b9af66eae5b9ba58ae7ec2bcee97dca6"),
          intro=dict(en="1.0.3 asks before sending usage numbers, and Mintclip uses much less memory.",
                     vi="1.0.3 hỏi bạn trước khi gửi số liệu sử dụng, và Mintclip tốn ít bộ nhớ hơn hẳn."),
          en=["Usage numbers are sent only if you say yes. Tidymint asks once, and you can change it in Settings. Details in Privacy",
