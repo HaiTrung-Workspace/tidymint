@@ -1,4 +1,5 @@
 import AppKit
+import SwiftUI
 
 /// `--selftest usage-days <base URL> <out>` (04/12/2026): the usage counts kept by day, what the update check adds,
 /// what one report carries, that a report the server refuses is kept for the next one, and what the update Worker
@@ -20,6 +21,7 @@ enum UsageTest {
         guard let d = UserDefaults(suiteName: suite) else { check("settings suite", false); finish(); return }
         var clock = Date().addingTimeInterval(-2 * 86400)
         Usage.test = (d, base, { clock })
+        Usage.setConsent(true, from: "selftest")   // counting, as on a copy whose owner said yes (UsageConsentTest: before that)
         d.set(Date().addingTimeInterval(-10 * 86400), forKey: "firstOpenDate")
         let vm = sharedVM
         let keepPage = vm.page
@@ -216,6 +218,7 @@ enum UsageQuitTest {
         if how == "cleanup" { SelfTest.say("suite forgotten"); exit(0) }
         guard let d = UserDefaults(suiteName: suite) else { SelfTest.say("FAIL settings suite"); exit(1) }
         Usage.test = (d, how == "offline" ? URL(string: "http://127.0.0.1:1")! : base, { Date() })
+        Usage.setConsent(true, from: "selftest")
         d.set(Date().addingTimeInterval(-10 * 86400), forKey: "firstOpenDate")
         func post(_ path: String, _ then: @escaping () -> Void) {
             var r = URLRequest(url: base.appendingPathComponent(path)); r.httpMethod = "POST"
@@ -257,5 +260,99 @@ enum UsageQuitTest {
                 }
             } }
         }
+    }
+}
+
+/// Consent to the usage counts (13/12/2026): not asked or a no, nothing is counted, the check carries nothing and skips
+/// update.tidymint.app, and Download goes straight to GitHub; a yes counts as before; the first answer drops counts an
+/// earlier version kept unasked; a no clears what was kept and the random number. Own settings, no server reached.
+@MainActor enum UsageConsentTest {
+    static func run(_ png: String) {
+        var ok = 0, bad = 0
+        func check(_ name: String, _ c: Bool) { if c { ok += 1 } else { bad += 1 }; SelfTest.say("\(c ? "ok  " : "FAIL") \(name)") }
+        let suite = "tidymint.selftest.usageconsent"
+        UserDefaults().removePersistentDomain(forName: suite)
+        guard let d = UserDefaults(suiteName: suite) else { SelfTest.say("FAIL settings suite"); exit(1) }
+        Usage.test = (d, URL(string: "http://127.0.0.1:9")!, { Date() })
+        d.set(Date().addingTimeInterval(-10 * 86400), forKey: "firstOpenDate")
+        let model = UsageConsent.shared
+        model.reload()
+        func kept() -> Int { Usage.settle(); return (d.dictionary(forKey: "usage.counts")?.count ?? 0) + (d.dictionary(forKey: "usage.days")?.count ?? 0) }
+        func carries() -> Bool { Usage.stamped(Updates.counter, source: "w").query != nil }
+        func asksCounter() -> Bool { Updates.firstURLs(source: "w").contains { $0.host == Updates.counter.host } }
+        func cardHeight() -> CGFloat { NSHostingView(rootView: UsageConsentCard().frame(width: 620)).fittingSize.height }
+
+        check("1 not asked: the card shows (height \(Int(cardHeight())))", model.asks && cardHeight() > 40)
+        if !png.isEmpty {
+            let host = NSHostingView(rootView: UsageConsentCard().frame(width: 620).padding(24).background(Theme.bg))
+            host.frame = NSRect(origin: .zero, size: host.fittingSize)
+            let w = NSWindow(contentRect: host.frame.offsetBy(dx: -20_000, dy: -20_000), styleMask: [.borderless], backing: .buffered, defer: false)
+            w.contentView = host; w.orderFrontRegardless(); host.layoutSubtreeIfNeeded(); host.display()
+            if let rep = host.bitmapImageRepForCachingDisplay(in: host.bounds) {
+                host.cacheDisplay(in: host.bounds, to: rep)
+                try? rep.representation(using: .png, properties: [:])?.write(to: URL(fileURLWithPath: png))
+            }
+            w.orderOut(nil)
+        }
+        Usage.count("opens"); Usage.opened("smart"); Usage.cleaned("junk")
+        check("1 not asked: nothing counted (kept \(kept()))", kept() == 0)
+        check("1 not asked: the check carries no counts", !carries())
+        check("1 not asked: the check skips update.tidymint.app", !asksCounter())
+        check("1 not asked: Download goes straight to GitHub", Updates.download == Updates.page)
+
+        d.set(["opens": 5], forKey: "usage.counts")   // as an earlier version kept them, unasked
+        let oldID = String(repeating: "a", count: 32)
+        d.set(oldID, forKey: "usage.id"); d.set(true, forKey: "usage.first")   // and sent them, with this random number
+        let before = Date()
+        model.set(true, from: "card")
+        check("2 yes: the first answer starts a new random number", Usage.id != oldID && Usage.id.count == 32)
+        check("2 yes: the copy is not counted as a new install", d.bool(forKey: "usage.first"))
+        let r = Usage.consentRecord
+        check("4 the yes is kept with its proof: when, which words, where (\(r.map { "\($0.version) \($0.from)" } ?? "none"))",
+              r != nil && r!.at >= before.addingTimeInterval(-1) && r!.at <= Date() && r!.version == Usage.consentVersion && r!.from == "card")
+        check("2 yes: the card goes (height \(Int(cardHeight())))", !model.asks && cardHeight() < 1)
+        if !png.isEmpty {   // the Settings switch, on, in its group (drawn off screen)
+            let keep = OpenGroups.shared.ids
+            OpenGroups.shared.ids = ["about"]
+            let host = NSHostingView(rootView: SettingsView(vm: sharedVM).frame(width: 820, height: 1100).background(Theme.bg))
+            let w = NSWindow(contentRect: NSRect(x: -20_000, y: -20_000, width: 820, height: 1100), styleMask: [.borderless], backing: .buffered, defer: false)
+            w.contentView = host; w.orderFrontRegardless(); host.layoutSubtreeIfNeeded()
+            RunLoop.main.run(until: Date().addingTimeInterval(0.5)); host.display()
+            if let rep = host.bitmapImageRepForCachingDisplay(in: host.bounds) {
+                host.cacheDisplay(in: host.bounds, to: rep)
+                try? rep.representation(using: .png, properties: [:])?.write(to: URL(fileURLWithPath: png.replacingOccurrences(of: ".png", with: "-settings.png")))
+            }
+            w.orderOut(nil); OpenGroups.shared.ids = keep
+        }
+        check("2 yes: counts kept unasked are dropped (kept \(kept()))", kept() == 0)
+        Usage.count("opens")
+        check("2 yes: a use is counted (kept \(kept()))", kept() > 0)
+        check("2 yes: the check carries the counts to update.tidymint.app", carries() && asksCounter())
+        check("2 yes: Download is counted", Updates.download != Updates.page)
+        _ = Usage.id
+
+        model.set(false, from: "settings")
+        let r2 = Usage.consentRecord
+        check("4 the no from Settings replaces the proof (\(r2.map { "\($0.version) \($0.from)" } ?? "none"))", r2?.from == "settings" && r2!.at >= r!.at)
+        check("3 no: what was kept is cleared (kept \(kept()))", kept() == 0)
+        check("3 no: the random number is forgotten", d.string(forKey: "usage.id") == nil)
+        Usage.count("opens"); Usage.opened("smart")
+        check("3 no: nothing counted (kept \(kept()))", kept() == 0)
+        check("3 no: the check carries nothing and skips update.tidymint.app", !carries() && !asksCounter())
+        check("3 no: the card does not come back", !model.asks)
+        check("3 no: quitting sends nothing", Usage.quitting(wait: 0.2) == .nothing)
+
+        // 5. A yes given to the card's earlier words counts for nothing: the card asks again, nothing is counted.
+        model.set(true, from: "card")
+        d.set("2026-01-01", forKey: "usage.consent.version")
+        model.reload()
+        Usage.count("opens")
+        check("5 a yes to other words: the card asks again", model.asks && Usage.consent == nil)
+        check("5 a yes to other words: nothing counted (kept \(kept()))", kept() == 0 && !carries())
+
+        Usage.test = nil
+        UserDefaults().removePersistentDomain(forName: suite)
+        model.reload()
+        SelfTest.say("result \(ok)/\(ok + bad)"); exit(bad == 0 ? 0 : 1)
     }
 }

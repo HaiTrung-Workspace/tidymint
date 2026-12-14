@@ -188,7 +188,7 @@ T = {
              mintclip=("100 mục", "500 mục"), mintsort=("Không có", "Đủ tính năng")),
   cols=("Công cụ", "Miễn phí", "Plus"), adds="Xem %d điểm Plus thêm", only_plus="Xem %d tính năng", feature="Tính năng",
   buy="Mua", nocredit="Mua lẻ không được trừ vào giá trọn gói.",
-  fine="Mỗi key dùng cho 2 máy Mac. Thanh toán qua Polar. Ở Mỹ, Canada, Ấn Độ, thuế có thể tính thêm khi thanh toán.",
+  fine="Mỗi key dùng cho 2 máy Mac. Thanh toán qua Polar. Ở Mỹ, Canada, Ấn Độ, thuế có thể tính thêm khi thanh toán. Hoàn đủ tiền trong 14 ngày kể từ lúc mua, không cần lý do: gửi số biên nhận tới hello@tidymint.app. Quá 14 ngày thì không hoàn. <a href=\"../dieu-khoan/\">Điều khoản</a> · <a href=\"../giay-phep/\">Giấy phép</a>",
   yes="Có", no="Không",
   groups=[
     ("mintangle", "Mintangle", [
@@ -305,7 +305,7 @@ T = {
              mintclip=("100 items", "500 items"), mintsort=("None", "All features")),
   cols=("Tool", "Free", "Plus"), adds="See %d Plus additions", only_plus="See all %d features", feature="Feature",
   buy="Buy", nocredit="Single tools don't count toward the price of all five.",
-  fine="Each key works on 2 Macs. Payment through Polar. In the US, Canada and India, tax may be added at checkout.",
+  fine="Each key works on 2 Macs. Payment through Polar. In the US, Canada and India, tax may be added at checkout. Full refund within 14 days of purchase, no reason needed: write to hello@tidymint.app with your receipt number. After 14 days, purchases are final. <a href=\"../terms/\">Terms</a> · <a href=\"../licenses/\">Licences</a>",
   yes="Yes", no="No",
   groups=[
     ("mintangle", "Mintangle", [

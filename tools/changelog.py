@@ -4,6 +4,15 @@
 # A line that starts with a known label ("New:", "Fix:", "Mới:", "Sửa lỗi:"...) gets that label as a tag on the website.
 # `python3 tools/changelog.py` writes CHANGELOG.md; tools/guides.py renders /changelog/ and /vi/lich-su-cap-nhat/.
 RELEASES = [
+    dict(ver="1.0.3", date="2026-12-14", status="released",
+         intro=dict(en="1.0.3 asks before sending usage numbers, and Mintclip uses much less memory.",
+                    vi="1.0.3 hỏi bạn trước khi gửi số liệu sử dụng, và Mintclip tốn ít bộ nhớ hơn hẳn."),
+         en=["Usage numbers are sent only if you say yes. Tidymint asks once, and you can change it in Settings. Details in Privacy",
+             "Fix: Mintclip uses much less memory with many copied pictures, and the arrow keys keep the selected item in view",
+             "Fix: Clean Now also leaves out folders locked by their own permissions, and the message for an item that can't be moved no longer points only to Full Disk Access"],
+         vi=["Số liệu sử dụng chỉ gửi khi bạn đồng ý. Tidymint hỏi một lần, đổi được trong Cài đặt. Chi tiết ở trang Quyền riêng tư",
+             "Sửa lỗi: Mintclip tốn ít bộ nhớ hơn hẳn khi có nhiều ảnh đã copy, và phím mũi tên luôn giữ mục đang chọn trong khung",
+             "Sửa lỗi: Dọn ngay bỏ thêm các thư mục bị khoá bằng quyền riêng của chúng, và câu báo khi một mục không chuyển được không còn chỉ bảo cấp quyền Truy cập toàn bộ ổ đĩa"]),
     dict(ver="1.0.2", date="2026-12-11", status="released",
          intro=dict(en="1.0.2 tells you when macOS keeps a folder from Tidymint, and stops offering items it can't move.",
                     vi="1.0.2 nói rõ khi macOS không cho Tidymint đọc một thư mục, và không còn gợi ý những mục không dọn được."),

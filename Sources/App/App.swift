@@ -105,15 +105,6 @@ func makeLeafIcon(_ p: Palette) -> NSImage {
     }
 }
 
-extension NSBezierPath {
-    /// Quadratic curve expressed as a cubic (NSBezierPath has no quadratic segment).
-    func quad(to p: NSPoint, control q: NSPoint) {
-        let p0 = currentPoint
-        let c1 = NSPoint(x: p0.x + 2 / 3 * (q.x - p0.x), y: p0.y + 2 / 3 * (q.y - p0.y))
-        let c2 = NSPoint(x: p.x + 2 / 3 * (q.x - p.x), y: p.y + 2 / 3 * (q.y - p.y))
-        curve(to: p, controlPoint1: c1, controlPoint2: c2)
-    }
-}
 
 extension NSColor {
     convenience init(hex: UInt32) {

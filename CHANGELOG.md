@@ -2,6 +2,12 @@
 
 All notable changes to Tidymint. Dates are release dates.
 
+## 1.0.3 (2026-12-14)
+
+- Usage numbers are sent only if you say yes. Tidymint asks once, and you can change it in Settings. Details in Privacy
+- Fix: Mintclip uses much less memory with many copied pictures, and the arrow keys keep the selected item in view
+- Fix: Clean Now also leaves out folders locked by their own permissions, and the message for an item that can't be moved no longer points only to Full Disk Access
+
 ## 1.0.2 (2026-12-11)
 
 - Fix: without Full Disk Access, the Trash page says "Not read" instead of showing an empty Trash

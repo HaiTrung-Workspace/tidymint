@@ -383,7 +383,62 @@ def sponsorpage(k):
              lead='<p class="lead">%s</p>' % h["desc"])
     return h
 
+# Terms of Tidymint Plus and the open-source licences (14/12/2026). The words live in tools/legal/ (terms-en.md,
+# terms-vi.md, approved by the owner); the licence texts are copied as they are (LICENSE, libwebp COPYING and PATENTS).
+LEGAL_DIR = os.path.join(os.path.dirname(os.path.abspath(__file__)), "legal")
+LG = {
+ "vi": dict(terms=dict(slug="dieu-khoan", alt="terms", title="Điều khoản sử dụng Tidymint Plus", crumb="Điều khoản", date="2026-12-14",
+                       desc="Điều khoản khi mua và dùng Tidymint Plus: quyền dùng key, dùng thử, cập nhật, hoàn tiền trong 14 ngày."),
+            lic=dict(slug="giay-phep", alt="licenses", title="Giấy phép mã nguồn mở của Tidymint", crumb="Giấy phép", date="2026-12-14",
+                     h1="Giấy phép mã nguồn mở",
+                     desc="Giấy phép MIT của lõi dọn dẹp và giấy phép của libwebp mà Mintdrop dùng.",
+                     intro="Lõi dọn dẹp của Tidymint là mã nguồn mở theo giấy phép MIT. Mintdrop dùng libwebp 1.6.0 để chuyển ảnh sang WebP. libwebp là của dự án WebM, bản quyền 2010 Google Inc., chia sẻ theo giấy phép BSD 3 điều khoản kèm quyền sáng chế. Nguyên văn giấy phép (tiếng Anh) ở dưới.")),
+ "en": dict(terms=dict(slug="terms", alt="dieu-khoan", title="Tidymint Plus Terms", crumb="Terms", date="2026-12-14",
+                       desc="The terms for buying and using Tidymint Plus: your key, the trial, updates, and the 14-day refund."),
+            lic=dict(slug="licenses", alt="giay-phep", title="Tidymint Open-Source Licences", crumb="Licences", date="2026-12-14",
+                     h1="Open-source licences",
+                     desc="The MIT License of the cleaning core, and the licence of libwebp, which Mintdrop uses.",
+                     intro="Tidymint's cleaning core is open source under the MIT License. To convert images to WebP, Mintdrop uses libwebp 1.6.0 from the WebM Project, copyright 2010 Google Inc., shared under the BSD 3-clause licence with an additional patent grant. The full texts follow.")),
+}
+def legal_links(s):
+    """Bare addresses in the approved words become links; the words themselves stay as written."""
+    s = html.escape(s, quote=False)
+    s = re.sub(r"\b([\w.+-]+@[\w-]+\.[\w.]+\w)", r'<a href="mailto:\1">\1</a>', s)
+    site = lambda m: '<a href="https://%s%s">%s</a>' % (m.group(1), "/" if m.group(1).startswith("tidymint.app/") else "", m.group(1))
+    return re.sub(r"(?<![\w/@.])((?:tidymint\.app|polar\.sh)(?:/[\w/-]*[\w-])?)", site, s)
+def termspage(k):
+    h = dict(LG[k]["terms"]); lines = [x.rstrip() for x in open(os.path.join(LEGAL_DIR, "terms-%s.md" % k), encoding="utf-8")]
+    lines = [x for x in lines if x.strip()]
+    title = lines[0].strip("*"); updated = lines[1]
+    out, ul = [], []
+    def flush():
+        if ul: out.append("<ul>%s</ul>" % "".join("<li>%s</li>" % x for x in ul)); ul.clear()
+    for x in lines[2:]:
+        m = re.fullmatch(r"\*\*(\d+)\. (.+)\*\*", x)
+        if m: flush(); out.append('<h2 id="s%s" style="scroll-margin-top:90px">%s</h2>' % (m.group(1), html.escape(m.group(2))))   # the page numbers each h2 itself
+        elif x.startswith("- "): ul.append(legal_links(x[2:]))
+        else: flush(); out.append("<p>%s</p>" % legal_links(x))
+    flush()
+    h.update(lang=k, h1=title, hub=True, read="", tldr="", toc=[], faq=[], sources=[], body='<div class="body">%s</div>' % "".join(out),
+             lead='<p class="lead">%s</p>' % html.escape(updated))
+    return h
+def licensespage(k):
+    h = dict(LG[k]["lic"]); root = os.path.dirname(os.path.dirname(os.path.abspath(__file__)))
+    texts = [("Tidymint (MIT License)", os.path.join(root, "LICENSE")),
+             ("libwebp 1.6.0: COPYING", os.path.join(LEGAL_DIR, "libwebp-COPYING")),
+             ("libwebp 1.6.0: PATENTS", os.path.join(LEGAL_DIR, "libwebp-PATENTS"))]
+    body = "".join('<h2>%s</h2><pre style="white-space:pre-wrap;font-size:13px;line-height:1.5">%s</pre>' % (html.escape(n), html.escape(open(p, encoding="utf-8").read().strip()))
+                   for n, p in texts)
+    h.update(lang=k, hub=True, read="", tldr="", toc=[], faq=[], sources=[], body='<div class="body">%s</div>' % body,
+             lead='<p class="lead">%s</p>' % html.escape(h["intro"]))
+    return h
+
 if __name__ == "__main__":
+    for k in ("vi", "en"):
+        for h in (termspage(k), licensespage(k)):
+            out = os.path.join(ROOT, "docs", "vi" if k == "vi" else "", h["slug"], "index.html")
+            os.makedirs(os.path.dirname(out), exist_ok=True)
+            open(out, "w").write(stamp(guide(h), out, ROOT)); print("wrote", os.path.relpath(out, ROOT))
     for k in ("vi", "en"):
         h = sponsorpage(k)
         out = os.path.join(ROOT, "docs", "vi" if k == "vi" else "", h["slug"], "index.html")

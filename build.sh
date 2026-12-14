@@ -71,6 +71,12 @@ if [ "$1" = "--dev" ]; then
 fi
 rm -rf "$T"
 
+# Licences shipped inside the app (14/12/2026): the MIT License of the cleaning core, and those of any library
+# a private build links in (build-flags.sh may add them with private_licenses). Before signing, so the seal covers them.
+mkdir -p "$APP/Contents/Resources/Licenses"
+cp "$ROOT/LICENSE" "$APP/Contents/Resources/Licenses/Tidymint-LICENSE.txt"
+if type private_licenses >/dev/null 2>&1; then private_licenses "$APP/Contents/Resources/Licenses"; fi
+
 # Release only: strip the symbol table so the paid logic cannot be read by name (22/11/2026). Before signing, so the
 # signature covers the stripped binary. A Dev build keeps its symbols for the debugger. Swift reflection metadata
 # (type and field names) is NOT removed by strip; a signed build with an Apple certificate is the real tamper guard.

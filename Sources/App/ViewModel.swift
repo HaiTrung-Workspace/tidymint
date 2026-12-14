@@ -148,14 +148,6 @@ enum Phase { case idle, scanning, summary, review, done }
     /// The refused folders are named in the language of the last access check: look again so they follow at once.
     func setLang(_ l: String) { appLang = l; UserDefaults.standard.set(l, forKey: "lang"); lang = l; checkFullDiskAccess() }
     @Published var textSize: String = appTextSize
-    func setTextSize(_ v: String) {
-        let old = uiScale
-        appTextSize = v; UserDefaults.standard.set(v, forKey: "textSize"); textSize = v
-        theme = appTheme   // the root view is keyed on this; re-assigning rebuilds every view with the new sizes
-        fitWindow(from: old)
-    }
-    /// After a text-size change, grow or shrink the main window by the same ratio, so the layout keeps its proportions
-    /// instead of leaving empty space (Small) or squeezing (Large). Top-left corner stays put; never larger than the screen.
     /// Like System Settings: the window widens only up to a set width (sidebar + a ~950 pt content area, scaled with the
     /// text size), so content never floats in wide empty margins. Set on the NSWindow directly: a SwiftUI max frame with
     /// content-size resizability made the scene update loop and crash (04/11/2026).
@@ -180,20 +172,6 @@ enum Phase { case idle, scanning, summary, review, done }
     }
     /// The main window, handed over by WindowGrabber (SwiftUI's window has no stable title or identifier to search by).
     weak var mainWindow: NSWindow?
-    func fitWindow(from old: CGFloat) {
-        applyWindowLimits()
-        guard let w = mainWindow, old > 0 else { return }
-        let r = uiScale / old
-        guard abs(r - 1) > 0.01 else { return }
-        let vf = (w.screen ?? NSScreen.main)?.visibleFrame ?? w.frame
-        var f = w.frame
-        let top = f.maxY
-        f.size.width = min(vf.width, VM.maxWindowWidth, max(980 * uiScale, f.width * r))
-        f.size.height = min(vf.height, max(600, f.height * r))
-        f.origin.y = max(vf.minY, top - f.height)
-        f.origin.x = min(max(vf.minX, f.origin.x), vf.maxX - f.width)
-        w.setFrame(f, display: true, animate: true)
-    }
     @Published var theme: String = appTheme
     func setTheme(_ id: String) {
         appTheme = id; UserDefaults.standard.set(id, forKey: "theme"); theme = id

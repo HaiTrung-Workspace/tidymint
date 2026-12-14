@@ -126,6 +126,7 @@ enum SelfTest {
         case "uninstall": CleanTest.uninstall(URL(fileURLWithPath: a[1]))   // uninstall <test folder> <out>: Uninstall a test app and its related files
         case "emptytrash-cancel": CleanTest.emptyTrashCancel(URL(fileURLWithPath: a[1]))   // emptytrash-cancel <test folder> <out>: Empty Trash alert and Cancel only (never empties)
         case "usage-days": UsageTest.run(URL(string: a[1])!)   // usage-days <dev server base URL> <out>: per-day usage counts against backend/update-dev-server.mjs
+        case "usage-consent": UsageConsentTest.run(a.count > 2 ? a[1] : "")   // usage-consent [card png] <out>: nothing counted or sent before a yes
         case "usage-quit": UsageQuitTest.run(URL(string: a[1])!, a[2])   // usage-quit <dev server base URL> <how> <out>: the owed usage report, sent by a real quit
         case "emptytrash-after": CleanTest.emptyTrashAfter(URL(fileURLWithPath: a[1]))   // emptytrash-after <test folder> <out>: what the page shows after each answer Finder can give (never empties)
         case "diskaccess": CleanTest.diskAccess(URL(fileURLWithPath: a[1]))   // diskaccess <test folder> <out>: full, partial or no access to protected folders (macOS 27.3), refused folders remembered

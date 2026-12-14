@@ -40,7 +40,7 @@ struct CheckBox: View {
 
 // Pill buttons share one size (14 pt text, 22/10 padding) so primary and ghost line up side by side.
 // `width` fixes the pill width for places where several buttons sit in a column (Settings rows).
-enum Pill { static var font: Font { Font.system(size: fs(14), weight: .semibold) }; static let padH: CGFloat = 22; static let padV: CGFloat = 10; static var rowWidth: CGFloat { 150 * max(uiScale, 1) + (uiScale > 1 ? 12 : 0) } }   // never narrower than at default size, so labels fit at Small
+enum Pill { static var font: Font { Font.system(size: fs(14), weight: .semibold) }; static let padH: CGFloat = 22; static let padV: CGFloat = 10 }
 
 /// Hover as on the website (trial 01/12/2026): the pill lifts 2 pt with a deeper green shadow (Reduce Motion: shadow
 /// only); the small row button only brightens.

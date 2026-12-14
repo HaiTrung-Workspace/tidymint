@@ -144,6 +144,7 @@ struct SettingsView: View {
     // Shared, not per view: changing text size or theme rebuilds every view, and the open group must stay open.
     @ObservedObject private var groups = OpenGroups.shared
     @ObservedObject private var updater = Updater.shared   // the update rows (Core/Updater.swift)
+    @ObservedObject private var consent = UsageConsent.shared   // the usage counts switch (App/UpdateUI.swift)
     /// The disk/RAM icon in the menu bar (same key as the MenuBarExtra in the App). Off: no icon; the app stays reachable
     /// from the Dock and Applications, and the low disk / RAM alerts still arrive as notifications.
     @AppStorage("showMenuBar") private var showMenuBar = true
@@ -339,6 +340,13 @@ struct SettingsView: View {
                                boxed: true) {
                         Toggle("", isOn: Binding(get: { updater.auto }, set: { updater.auto = $0 })).toggleStyle(.switch).labelsHidden().controlSize(.mini)
                     }
+                }
+                settingRow(t("Share usage counts", "Gửi số liệu sử dụng"),
+                           t("A few counts go with the daily update check: pages and tools used, how often you clean. Never a file name or anything from inside a file. Off: nothing is counted, and what this Mac kept is cleared.",
+                             "Vài con số đi cùng lần kiểm bản mới mỗi ngày: trang và công cụ đã dùng, số lần dọn. Không bao giờ có tên file hay nội dung file. Tắt: không đếm gì nữa, số máy đang giữ bị xoá.")
+                           + (Uncounted.on ? t(" This copy never sends them.", " Bản này không bao giờ gửi.") : ""),
+                           boxed: true) {
+                    Toggle("", isOn: Binding(get: { consent.answer == true }, set: { consent.set($0, from: "settings") })).toggleStyle(.switch).labelsHidden().controlSize(.mini)
                 }
                 settingRow(t("Privacy", "Quyền riêng tư"), "", boxed: true) {
                     TextLink(t("View", "Xem"), url: URL(string: Backend.privacyURL)!)

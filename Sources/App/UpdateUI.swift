@@ -137,6 +137,41 @@ struct JustUpdatedCard: View {
     }
 }
 
+/// What the consent card and the Settings switch show; changed only through `set` (`Usage.setConsent`).
+@MainActor final class UsageConsent: ObservableObject {
+    static let shared = UsageConsent()
+    @Published private(set) var answer: Bool? = Usage.consent
+    var asks: Bool { answer == nil && Usage.asks }
+    func set(_ yes: Bool, from: String) { Usage.setConsent(yes, from: from); answer = yes }
+    /// Self-test only: read the answer again after the settings were switched.
+    func reload() { answer = Usage.consent }
+}
+
+/// At the top of Clean Now until answered (13/12/2026): may Tidymint send its usage counts? Nothing goes before a yes.
+/// Changing the words below: change `Usage.consentVersion` too, so everyone is asked again about the new words.
+struct UsageConsentCard: View {
+    @ObservedObject private var c = UsageConsent.shared
+    var body: some View {
+        if c.asks {
+            VStack(alignment: .leading, spacing: 8) {
+                Label(t("Share usage counts?", "Gửi số liệu sử dụng?"), systemImage: "chart.bar")
+                    .font(.system(size: fs(13), weight: .semibold)).foregroundColor(Theme.text)
+                Text(t("Tidymint can send a few counts with its daily update check: which pages and tools you use, and how often you clean. No file names, nothing from inside your files, nothing that says who you are. Nothing goes until you choose.",
+                       "Tidymint có thể gửi vài con số cùng lần kiểm bản mới mỗi ngày: bạn dùng trang và công cụ nào, dọn mấy lần. Không tên file, không nội dung file, không gì cho biết bạn là ai. Chưa chọn thì không gửi gì."))
+                    .font(.system(size: fs(12))).foregroundColor(Theme.sub).fixedSize(horizontal: false, vertical: true)
+                HStack(spacing: 10) {
+                    TextLink(t("What is sent", "Gửi những gì"), url: URL(string: Backend.privacyURL)!)
+                    Spacer()
+                    GhostButton(title: t("Don't send", "Không gửi"), action: { c.set(false, from: "card") }, compact: true)
+                    PrimaryButton(title: t("Send", "Gửi"), action: { c.set(true, from: "card") }, compact: true)
+                }.padding(.top, 2)
+            }
+            .padding(14).frame(maxWidth: 620, alignment: .leading)
+            .background(RoundedRectangle(cornerRadius: 12, style: .continuous).fill(Theme.card))
+        }
+    }
+}
+
 /// The words on the "new version" lines (home, menu bar, Settings).
 enum UpdateText {
     @MainActor static func line(_ v: String) -> String {

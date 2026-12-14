@@ -184,7 +184,7 @@ extension VM {
                     let text: String
                     if reason == "refused_gone" { text = t("file no longer exists (already moved?)", "file không còn ở đó (có thể đã xoá trước)") }
                     else if reason == "refused_perm" {
-                        text = t("no permission. Open System Settings > Privacy & Security > Full Disk Access, turn Tidymint off and on again", "không có quyền. Vào Cài đặt hệ thống > Quyền riêng tư & Bảo mật > Truy cập toàn bộ ổ đĩa, tắt rồi bật lại Tidymint")
+                        text = t("macOS did not allow this item to be moved. Check Full Disk Access, or the folder's permissions in Finder.", "macOS không cho chuyển mục này. Kiểm tra Truy cập toàn bộ ổ đĩa, hoặc xem quyền của thư mục trong Finder.")
                     } else { text = ns.localizedDescription }
                     lastErr = text
                     let under = (ns.userInfo[NSUnderlyingErrorKey] as? NSError).map { " < \($0.domain) \($0.code)" } ?? ""
@@ -440,4 +440,10 @@ enum Journal {
         }
         return (ok, skipped, failed, back)
     }
+}
+
+extension String {
+    /// A reason (`lastErr`) put inside a sentence that ends with its own full stop: some reasons, and most of macOS's
+    /// own messages, end with one, which showed "..".
+    var noStop: String { hasSuffix(".") ? String(dropLast()) : self }
 }

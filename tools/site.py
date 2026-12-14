@@ -165,7 +165,7 @@ T = {
        ("Is it safe?","Tidymint only moves items to the Trash and Undo puts the last clean back. Photos, Mail, keychains, cloud folders and Apple system caches are never touched."),
        ("Where do I download it safely?","Only from tidymint.app or the GitHub releases page. Tidymint has no other website and no app store listing. Anything else is not us."),
        ("How do I open Tidymint the first time?","Double-click it, then click Open when macOS asks. Tidymint is signed with Developer ID and notarized by Apple."),
-       ("Does it send my data anywhere?","Never your files, file names or what you type and copy. The app checks for updates by itself and adds a few usage numbers once a day. Details are on the Privacy page."),
+       ("Does it send my data anywhere?","Never your files, file names or what you type and copy. The app checks for updates by itself. It adds a few usage numbers once a day only if you say yes. Details are on the Privacy page."),
        ("How does the duplicate check protect my projects?","Add your project folders once in Settings. Before deleting duplicates, Tidymint searches those folders: any file still named in a script or skill is flagged in red and unticked. Without project folders the app reminds you first."),
        ("How is it different from CleanMyMac?","Cleaning is free and the core is open source. Beyond disk space, Tidymint also groups menu bar icons, snaps windows and keeps the files you’re working on close. It has no scanner of its own and relies on the protection built into macOS (XProtect, Gatekeeper); CleanMyMac bundles its own and charges a subscription."),
        ("Does it have a “free up RAM” button?","No. macOS manages memory on its own, and forcing it empty tends to make a Mac slower, not faster. If you turn it on, the menu bar icon simply tells you when more than 90% of memory is in use."),
@@ -247,7 +247,7 @@ T = {
        ("Dọn Zalo có mất tin nhắn không?","Không. Tidymint chỉ chọn sẵn bộ nhớ đệm, thứ Zalo tự tạo lại. Tin nhắn và dữ liệu đăng nhập thì Tidymint tuyệt đối không đọc hay đụng tới. Ảnh, video, file trong tin nhắn xếp theo tháng, chỉ vào Thùng rác khi bạn tự chọn. App nhắc tắt Zalo trước khi dọn."),
        ("Tải ở đâu cho an toàn?","Chỉ tải từ tidymint.app hoặc trang phát hành trên GitHub. Tidymint không có trang web nào khác. Thấy ở chỗ khác thì không phải của chúng tôi. Đừng tải bản crack của app dọn máy: đó là đường lây mã độc đánh cắp mật khẩu hay gặp trên Mac."),
        ("Lần đầu mở Tidymint thế nào?","Bấm đúp, rồi bấm Mở khi macOS hỏi. Tidymint có chữ ký Developer ID và được Apple công chứng."),
-       ("App có gửi dữ liệu của tôi đi không?","Không gửi file, tên file hay những gì bạn gõ và copy. App tự kiểm bản mới, mỗi ngày kèm vài số liệu sử dụng. Chi tiết ở trang Quyền riêng tư."),
+       ("App có gửi dữ liệu của tôi đi không?","Không gửi file, tên file hay những gì bạn gõ và copy. App tự kiểm bản mới. Vài số liệu sử dụng chỉ đi kèm, mỗi ngày một lần, khi bạn đồng ý. Chi tiết ở trang Quyền riêng tư."),
        ("Kiểm tra file trùng bảo vệ dự án thế nào?","Khai thư mục dự án một lần ở Cài đặt. Trước khi xoá file trùng, Tidymint tìm trong các thư mục đó: file nào còn được script hay skill gọi tên sẽ gắn nhãn đỏ và bỏ tick. Chưa khai thư mục thì app nhắc trước."),
        ("Khác gì CleanMyMac?","Dọn dẹp miễn phí, lõi mã nguồn mở. Ngoài dọn ổ đĩa, Tidymint còn gom icon menu bar, xếp cửa sổ và giữ file đang làm trong tầm tay. App không có bộ quét riêng mà dựa vào lớp bảo vệ sẵn của macOS (XProtect, Gatekeeper); CleanMyMac có bộ quét riêng và thu phí thuê bao."),
        ("Có nút “giải phóng RAM” không?","Không. macOS tự quản lý bộ nhớ, ép xả RAM thường làm máy chậm hơn chứ không nhanh hơn. Nếu bật, icon trên menu bar chỉ báo khi RAM dùng trên 90%."),
@@ -379,7 +379,7 @@ T["en"].update(dict(
 ))
 
 # The release that opens sales (22/11/2026): Plus on the homepage, and the lines that stopped being true with it
-# (trial and key need the network, the daily check carries usage counts and has no switch, the app is not all open source).
+# (trial and key need the network, the daily check has no switch and carries usage counts only with a yes, the app is not all open source).
 def _q(k, change=(), after=None, add=None):
     """The FAQ with answers replaced by question, and one question added after another. Stops on a question that is gone."""
     out, left = [], dict(change)
@@ -425,7 +425,7 @@ T["vi"].update(dict(
       "Có an toàn không?": "Dọn là chuyển vào Thùng rác, bấm Hoàn tác được. Chỉ xoá hẳn khi bạn đổ Thùng rác, hoặc khi bạn bật Tự dọn Thùng rác của gói Plus (tắt sẵn).",
       "Tidymint có miễn phí không?": "Có. Dọn dẹp miễn phí trọn vẹn. Mintangle, Mintclip, Mintbar và Mintdrop có phần miễn phí, không hết hạn. Phần trả tiền là Tidymint Plus.",
       "Ngoài dọn dẹp, Tidymint làm được gì?": "Gom icon menu bar (Mintbar), xếp cửa sổ bằng phím tắt hay một cú kéo (Mintangle), giữ file trên kệ khi kéo thả (Mintdrop), giữ những gì bạn copy để dán lại (Mintclip). Plus có thêm Mintsort để sắp gọn Tải về và Desktop.",
-      "App có gửi dữ liệu của tôi đi không?": "Không gửi file, tên file hay những gì bạn gõ và copy. App tự kiểm bản mới, mỗi ngày kèm vài số liệu sử dụng. Dùng thử và key chỉ cần nhận ra máy Mac của bạn. Đồng bộ iCloud của Plus tắt sẵn. Chi tiết ở trang Quyền riêng tư."},
+      "App có gửi dữ liệu của tôi đi không?": "Không gửi file, tên file hay những gì bạn gõ và copy. App tự kiểm bản mới. Vài số liệu sử dụng chỉ đi kèm, mỗi ngày một lần, khi bạn đồng ý. Dùng thử và key chỉ cần nhận ra máy Mac của bạn. Đồng bộ iCloud của Plus tắt sẵn. Chi tiết ở trang Quyền riêng tư."},
     after="Tidymint có miễn phí không?",
     add=("Tidymint Plus có gì?", "Plus mở thêm tính năng cho các công cụ Mint và có thêm Mintsort. Mua một lần: 3,99 USD mỗi công cụ, hoặc 10,99 USD trọn gói, kèm tự dọn Thùng rác và đồng bộ cài đặt. Dùng thử 14 ngày, không cần thẻ.")),
 ))
@@ -449,7 +449,7 @@ T["en"].update(dict(
       "Is it safe?": "Cleaning moves things to the Trash, and you can Undo. Nothing is deleted for good unless you empty the Trash or turn on Trash rules in the full Plus set (off by default).",
       "Is Tidymint free?": "Yes. Cleaning is completely free. Mintangle, Mintclip, Mintbar and Mintdrop each have a free part with no time limit. The paid part is Tidymint Plus.",
       "What does it do besides cleaning?": "It groups menu bar icons (Mintbar), snaps windows with a shortcut or a drag (Mintangle), holds files on a shelf while you drag (Mintdrop) and keeps what you copy so you can paste it again (Mintclip). Plus adds Mintsort to tidy Downloads and Desktop.",
-      "Does it send my data anywhere?": "Never your files, file names or what you type and copy. The app checks for updates by itself and adds a few usage numbers once a day. The trial and a key only need to recognize your Mac. iCloud sync in Plus is off until you turn it on. Details are on the Privacy page."},
+      "Does it send my data anywhere?": "Never your files, file names or what you type and copy. The app checks for updates by itself. It adds a few usage numbers once a day only if you say yes. The trial and a key only need to recognize your Mac. iCloud sync in Plus is off until you turn it on. Details are on the Privacy page."},
     after="Is Tidymint free?",
     add=("What is Tidymint Plus?", "Plus adds features to the Mint tools, and Mintsort. Pay once: $3.99 per tool, or $10.99 for all five, which also brings Trash rules and settings sync. Try it for 14 days, no card needed.")),
 ))

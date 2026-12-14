@@ -297,10 +297,11 @@ struct UpdateManifest: Decodable, Equatable {
         }
         stagingDir = dir; d.set(dir.path, forKey: "upd-staging")
         let zip = dir.appendingPathComponent("Tidymint.zip")
-        // Through update.tidymint.app, which counts it as a download and sends on to the zip; straight to GitHub when uncounted.
+        // Through update.tidymint.app, which counts it as a download and sends on to the zip; straight to GitHub when
+        // uncounted or the owner has not said yes to the counts (`Usage.on`).
         let direct = URL(string: m.zip)!
         var src = direct
-        if !Uncounted.on, direct.host == "github.com",
+        if Usage.on, direct.host == "github.com",
            let u = URL(string: "https://update.tidymint.app/get?from=\(Updates.current)&v=\(m.version)") { src = u }
         do {
             // Off the main thread: reading the stream byte by byte there took over a minute for 10 MB (test, 26/11/2026).

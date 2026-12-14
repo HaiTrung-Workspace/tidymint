@@ -768,6 +768,8 @@ enum CleanTest {
             Unread.note("/tm-test/a"); Unread.note("/tm-test/a/b"); Unread.note("/tm-test/ab")
             ok(Unread.since(m1) == ["/tm-test/a", "/tm-test/ab"], "10a a folder refused again counts for the newer scan too, one inside it is not counted twice (\(Unread.since(m1)))")
             ok(Unread.under(URL(fileURLWithPath: "/tm-test/a")) == ["/tm-test/a"], "10a under a folder: itself, not a name that only starts the same (\(Unread.under(URL(fileURLWithPath: "/tm-test/a"))))")
+            Unread.note("/private/tmp/tm-test-under/s")
+            ok(Unread.under(URL(fileURLWithPath: "/tmp/tm-test-under")) == ["/tmp/tm-test-under/s"], "10a under a folder in /tmp: a refusal recorded as /private/tmp counts (\(Unread.under(URL(fileURLWithPath: "/tmp/tm-test-under"))))")
             ok(Unread.outermost(["/private/var/x/s", "/var/x/s", "/var/x/s/in"]) == ["/var/x/s"], "10a /private/var and /var are one folder (\(Unread.outermost(["/private/var/x/s", "/var/x/s", "/var/x/s/in"])))")
             Unread.reset()
 
@@ -897,7 +899,9 @@ enum CleanTest {
             // 12d. The "Is Tidymint helping you?" card sends only what PRIVACY.md lists for it: no tools, no days.
             // Counting is off in a self-test; turned on here (own settings, no server reached) as on a real copy.
             let wasUsageTest = Usage.test
-            Usage.test = (UserDefaults(suiteName: "tm-selftest-checkin") ?? .standard, URL(string: "http://127.0.0.1:9")!, { Date() })
+            let checkinSuite = UserDefaults(suiteName: "tm-selftest-checkin") ?? .standard
+            Usage.test = (checkinSuite, URL(string: "http://127.0.0.1:9")!, { Date() })
+            Usage.setConsent(true, from: "selftest")   // the owner said yes (usage-consent tests before that)
             let usageOn = Usage.on
             let f12 = CheckIn.shared.fields(["answer": "helpful"])
             Usage.test = wasUsageTest
@@ -944,6 +948,31 @@ enum CleanTest {
             ok(Usage.moreKeys.suffix(4) == ["refused_perm", "refused_safe", "refused_gone", "refused_other"] && Usage.moreKeys.count <= 20,
                "11d the four reasons are sent with the per-day counts, \(Usage.moreKeys.count) of at most 20")
             try? fm.setAttributes([.immutable: false], ofItemAtPath: locked.path)
+
+            // 13. A folder macOS refuses with EACCES, not EPERM (13/12/2026): no write permission on the folder itself (as
+            // for a cache `sudo` left owned by root), or an ACL that denies deleting it. 1.0.2 listed both, and every clean
+            // ended with them refused. A file without write permission still moves, so it stays listed.
+            let shutDir = d.appendingPathComponent("unwritable")
+            let readOnly = shutDir.appendingPathComponent("readonly-cache"), denied = shutDir.appendingPathComponent("denied-cache")
+            for f in [readOnly, denied] {
+                try? fm.createDirectory(at: f, withIntermediateDirectories: true)
+                try? Data(repeating: 1, count: 8192).write(to: f.appendingPathComponent("blob"))
+            }
+            let roFile = shutDir.appendingPathComponent("readonly.log")
+            try? Data(repeating: 1, count: 8192).write(to: roFile)
+            try? fm.setAttributes([.posixPermissions: 0o444], ofItemAtPath: roFile.path)
+            try? fm.setAttributes([.posixPermissions: 0o555], ofItemAtPath: readOnly.path)
+            func chmod(_ a: [String]) { let p = Process(); p.executableURL = URL(fileURLWithPath: "/bin/chmod"); p.arguments = a; try? p.run(); p.waitUntilExit() }
+            chmod(["+a", "everyone deny delete", denied.path])
+            let made12 = Scanner.make([readOnly, denied, roFile], running: []).map(\.url.lastPathComponent)
+            ok(made12 == ["readonly.log"], "13a folders without write or delete permission are left out, a read-only file stays (\(made12))")
+            let r12 = vm.trash([readOnly, denied], label: "self-test unwritable")
+            ok(r12.0 == 0 && vm.lastRefusedBy == ["refused_perm": 2], "13b macOS does refuse both, as refused_perm (\(r12), \(vm.lastRefusedBy))")
+            // The note must not send the person to Full Disk Access alone: it does not open a folder shut by its own permissions.
+            ok(vm.lastErr.contains("Finder"), "13c the reason shown also points at the folder's permissions (\(vm.lastErr))")
+            try? fm.setAttributes([.posixPermissions: 0o755], ofItemAtPath: readOnly.path)
+            chmod(["-N", denied.path])
+            try? fm.setAttributes([.posixPermissions: 0o644], ofItemAtPath: roFile.path)
 
             // 9. This copy, for real: what macOS answers now, and what the Trash page then says.
             DiskAccess.read = real; vm.checkFullDiskAccess()

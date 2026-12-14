@@ -77,14 +77,18 @@ enum Unread {
     static func since(_ m: UInt64) -> [String] { lock.lock(); defer { lock.unlock() }; return outermost(paths.filter { $0.value > m }.map(\.key)) }
     /// Every refused folder noted at or under `root` since launch (by its written and its resolved path).
     static func under(_ root: URL) -> [String] {
-        let roots = Set([root.standardizedFileURL.path, root.resolvingSymlinksInPath().path])
+        // Both sides as /var and /tmp: standardizing and resolving a /private/tmp or /private/var URL drop "/private",
+        // while a walk or du records the path as written, so a folder there never matched (diskaccess 10e, 14/12/2026).
+        let roots = Set([root.path, root.standardizedFileURL.path, root.resolvingSymlinksInPath().path].map(plain))
         lock.lock(); defer { lock.unlock() }
-        return outermost(paths.keys.filter { p in roots.contains { p == $0 || p.hasPrefix($0 == "/" ? "/" : $0 + "/") } })
+        return outermost(paths.keys.filter { k in let p = plain(k); return roots.contains { p == $0 || p.hasPrefix($0 == "/" ? "/" : $0 + "/") } })
     }
+    /// /private/var/x is /var/x and /private/tmp/x is /tmp/x.
+    static func plain(_ p: String) -> String { ["/private/var/", "/private/tmp/"].contains { p.hasPrefix($0) } ? String(p.dropFirst(8)) : p }
     /// One entry per folder the person would have to allow: a folder inside one already listed is not counted again,
     /// and /private/var is /var (a walk names the resolved path, du the written one).
     static func outermost(_ l: [String]) -> [String] {
-        let norm = Set(l.map { p in ["/private/var/", "/private/tmp/"].contains { p.hasPrefix($0) } ? String(p.dropFirst(8)) : p }).sorted()
+        let norm = Set(l.map(plain)).sorted()
         var out: [String] = []
         for p in norm where !out.contains(where: { p.hasPrefix($0 == "/" ? "/" : $0 + "/") }) { out.append(p) }
         return out
@@ -253,14 +257,19 @@ enum Scanner {
     /// Folders in ~/Library/Caches that hold downloaded AI models (many GB, not rebuilt on their own), so they are
     /// never part of "User Cache Files": Hugging Face models of Mac apps, GGUF files llama.cpp fetched, Whisper models of Buzz.
     static let modelCaches: Set<String> = ["huggingface", "llama.cpp", "Buzz"]
-    /// Whether macOS lets this app move the item to the Trash: the folder it sits in takes changes, and the item is not
-    /// shut to writing with EPERM, which is what macOS answers for a folder it protects (~/Library/Caches/CloudKit,
-    /// com.apple.HomeKit, com.apple.Safari without Full Disk Access) and for an item locked with the immutable flag. A
-    /// refusal from the item's own mode bits (EACCES) does not stop a move. Checked 09/12/2026 on macOS 27.2.1: access(2)
-    /// answers EPERM for those caches and a locked folder, and rename(2) of the locked folder fails with EPERM.
+    /// Whether macOS lets this app move the item to the Trash: the folder it sits in takes changes, the item is not shut
+    /// with EPERM (what macOS answers for a folder it protects, such as ~/Library/Caches/CloudKit, and for an item locked
+    /// with the immutable flag), a folder itself takes changes (moving it rewrites its ".." entry, so mode 0555 or a
+    /// folder `sudo` left owned by root is refused with EACCES), and no ACL denies deleting it. A file without write
+    /// permission still moves. Checked on macOS 27.2.1: 09/12/2026 (EPERM), 13/12/2026 (folders, ACL).
     static func movable(_ u: URL) -> Bool {
         if access(u.deletingLastPathComponent().path, W_OK) != 0 { return false }
-        if access(u.path, W_OK) != 0 && errno == EPERM { return false }
+        var st = stat()
+        guard lstat(u.path, &st) == 0 else { return true }   // gone or unreadable: the move itself says why
+        let kind = st.st_mode & S_IFMT
+        if kind == S_IFLNK { return true }                   // the link moves, not what it points to
+        if access(u.path, W_OK) != 0 && (errno == EPERM || kind == S_IFDIR) { return false }
+        if access(u.path, _DELETE_OK) != 0 && errno != ENOENT { return false }
         return true
     }
 

@@ -1,16 +1,18 @@
 {
-  "version": "1.0.2",
-  "zip": "https://github.com/HaiTrung-Workspace/tidymint/releases/download/v1.0.2/Tidymint.zip",
-  "sha256": "8a9c75f458cf99d2b266c6312ea2d8bf3a5e4040507fccb6183f38eaa51f6073",
-  "size": 10446061,
+  "version": "1.0.3",
+  "zip": "https://github.com/HaiTrung-Workspace/tidymint/releases/download/v1.0.3/Tidymint.zip",
+  "sha256": "46d8f65f3bba04ad82ad9582a7063aa7b9af66eae5b9ba58ae7ec2bcee97dca6",
+  "size": 10497882,
   "min_macos": "14.0",
   "inapp": true,
   "notes_en": [
-    "Fix: without Full Disk Access, the Trash page says \"Not read\" instead of showing an empty Trash",
-    "Fix: Clean Now no longer lists folders macOS won't let Tidymint move, so a clean no longer ends with items refused"
+    "Usage numbers are sent only if you say yes. Tidymint asks once, and you can change it in Settings. Details in Privacy",
+    "Fix: Mintclip uses much less memory with many copied pictures, and the arrow keys keep the selected item in view",
+    "Fix: Clean Now also leaves out folders locked by their own permissions, and the message for an item that can't be moved no longer points only to Full Disk Access"
   ],
   "notes_vi": [
-    "Sửa lỗi: chưa cấp quyền Truy cập toàn bộ ổ đĩa thì trang Thùng rác ghi \"Chưa đọc được\", không còn báo Thùng rác trống",
-    "Sửa lỗi: Dọn ngay không còn liệt kê thư mục macOS không cho chuyển, nên dọn xong không còn mục bị từ chối"
+    "Số liệu sử dụng chỉ gửi khi bạn đồng ý. Tidymint hỏi một lần, đổi được trong Cài đặt. Chi tiết ở trang Quyền riêng tư",
+    "Sửa lỗi: Mintclip tốn ít bộ nhớ hơn hẳn khi có nhiều ảnh đã copy, và phím mũi tên luôn giữ mục đang chọn trong khung",
+    "Sửa lỗi: Dọn ngay bỏ thêm các thư mục bị khoá bằng quyền riêng của chúng, và câu báo khi một mục không chuyển được không còn chỉ bảo cấp quyền Truy cập toàn bộ ổ đĩa"
   ]
 }

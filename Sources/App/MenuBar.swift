@@ -30,20 +30,6 @@ struct DiskBar: View {
     }
 }
 
-struct Meter: View {
-    let label: String, value: String, frac: Double
-    var body: some View {
-        VStack(alignment: .leading, spacing: 4) {
-            HStack { Text(label).foregroundColor(.secondary); Spacer(); Text(value).fontWeight(.semibold) }.font(.system(size: fs(12)))
-            GeometryReader { g in
-                ZStack(alignment: .leading) {
-                    Capsule().fill(Color.primary.opacity(0.12))
-                    Capsule().fill(frac > 0.9 ? AnyShapeStyle(Color.red) : AnyShapeStyle(Theme.accent)).frame(width: g.size.width * CGFloat(max(0, min(1, frac))))
-                }
-            }.frame(height: 6)
-        }
-    }
-}
 
 /// The app's own `openWindow`, kept from the main window: a panel shown outside a SwiftUI scene has none that works.
 var sharedOpenWindow: OpenWindowAction?

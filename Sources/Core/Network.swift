@@ -12,7 +12,8 @@ import ImageIO
 import AVFoundation
 
 /// Update check, always on (the switch in Settings went on 20/11/2026): at most once a day while the app runs, asks
-/// update.tidymint.app (backup: tidymint.app, then GitHub) for the latest version number, with the usage counts; in
+/// update.tidymint.app (backup: tidymint.app, then GitHub) for the latest version number, with the usage counts when
+/// the owner said yes to them (`Usage.consent`, 13/12/2026; otherwise tidymint.app, then GitHub, is asked); in
 /// between, every 6 hours, only the version file on tidymint.app. Shows a line if it is newer; Core/Updater.swift installs
 /// it (one click, or when the app quits).
 /// A copy that must stay out of every count: the Dev build, and any Mac of the team
@@ -27,7 +28,7 @@ enum Updates {
     static let page = URL(string: "https://github.com/HaiTrung-Workspace/tidymint/releases/latest")!
     /// Where the Download button goes: update.tidymint.app counts the click by version and passes the browser on to `page`.
     static var download: URL {
-        if Uncounted.on { return page }
+        if !Usage.on { return page }   // uncounted copy, or the owner has not said yes
         return URL(string: "https://update.tidymint.app/update?from=\(current)") ?? page
     }
     static var current: String { Bundle.main.object(forInfoDictionaryKey: "CFBundleShortVersionString") as? String ?? "0" }
@@ -81,7 +82,7 @@ enum Updates {
                 plain(Array(urls.dropFirst()), fallback)
             }.resume()
         }
-        plain(Uncounted.on ? [site] : [Usage.stamped(counter, source: source), site]) {
+        plain(firstURLs(source: source)) {
             var r2 = URLRequest(url: api); r2.timeoutInterval = 8
             r2.setValue("application/vnd.github+json", forHTTPHeaderField: "Accept")
             URLSession.shared.dataTask(with: r2) { data, _, _ in
@@ -90,6 +91,11 @@ enum Updates {
                 DispatchQueue.main.async { if let tg = tag { record(tg, done) } else { done(nil) } }
             }.resume()
         }
+    }
+    /// The plain-text places a daily check asks, in order: update.tidymint.app (counted, with the usage counts) only
+    /// when counting is on (`Usage.on`); otherwise the version file on the website alone.
+    static func firstURLs(source: String) -> [URL] {
+        Usage.on ? [Usage.stamped(counter, source: source), site] : [site]
     }
     static let counter = URL(string: "https://update.tidymint.app/version")!
     static let site = URL(string: "https://tidymint.app/version.txt")!
@@ -102,8 +108,9 @@ enum Updates {
 
 // MARK: - Usage statistics
 
-/// A few counts a day, sent once for each daily update check (always on since 20/11/2026: the switch was taken out of
-/// Settings; from 1.0.2 the report of a run's first check goes as the app quits, see `checked`). Never from an uncounted copy, a demo or a self-test run. Fields and their shapes: backend/update-worker.js.
+/// A few counts a day, sent once for each daily update check, only after the owner said yes (`consent`: a card in Clean
+/// Now, then a switch in Settings, 13/12/2026; from 20/11 to then they were sent unasked). From 1.0.2 the report of a
+/// run's first check goes as the app quits, see `checked`. Never from an uncounted copy, a demo or a self-test run. Fields and their shapes: backend/update-worker.js.
 /// From 1.0.1 the counts are also kept by the Mac's own day: which pages were opened (`pageKeys`) and what was done
 /// (`actKeys`), so a copy that was not opened for three days still reports three days, not one (04/12/2026).
 enum Usage {
@@ -143,7 +150,43 @@ enum Usage {
     /// Days kept on the Mac until a report goes out.
     static let keepDays = 14
 
-    static var on: Bool { !quiet }
+    static var on: Bool { !quiet && consent == true }
+
+    // Consent (13/12/2026). Asked once, on a card in Clean Now (`UsageConsentCard`), and kept as a switch in Settings.
+    // Until the person says yes nothing is counted or sent, the update check asks the website's version file (GitHub if
+    // the website does not answer) and
+    // the Download button goes straight to GitHub: silence is not consent.
+    /// The answer; nil: not asked yet.
+    static var consent: Bool? {
+        guard d.string(forKey: "usage.consent.version") == consentVersion else { return nil }
+        return d.object(forKey: "usage.consent") as? Bool
+    }
+    /// The date of the card's words. Change it with the words: a yes or no given to other words is asked again.
+    static let consentVersion = "2026-12-13"
+    /// The proof of the answer, kept on this Mac only: when it was given, to which words, and where ("card", "settings").
+    static var consentRecord: (at: Date, version: String, from: String)? {
+        guard let at = d.object(forKey: "usage.consent.at") as? Date, let v = d.string(forKey: "usage.consent.version"),
+              let f = d.string(forKey: "usage.consent.from") else { return nil }
+        return (at, v, f)
+    }
+    /// The card shows: a copy that would count, not asked yet.
+    static var asks: Bool { !quiet && consent == nil }
+    /// The answer, from the card or the switch. With the first answer, counts an earlier version kept without asking
+    /// are dropped; with a no, also what was kept since and this copy's random number.
+    static func setConsent(_ yes: Bool, from: String) {
+        let first = consent == nil
+        d.set(yes, forKey: "usage.consent")
+        d.set(Date(), forKey: "usage.consent.at"); d.set(consentVersion, forKey: "usage.consent.version"); d.set(from, forKey: "usage.consent.from")
+        if first || !yes {
+            q.sync { d.removeObject(forKey: "usage.counts"); d.removeObject(forKey: "usage.days"); reportOwed = false }
+        }
+        // A no ends this copy's random number; so does the first answer, so the reports sent before anyone asked
+        // (up to 1.0.2) cannot be tied to those sent with a yes. "usage.first" stays with a first yes: the copy
+        // reported before, so it is not counted as a new install.
+        if first || !yes { d.removeObject(forKey: "usage.id") }
+        if !yes { d.removeObject(forKey: "usage.first"); clock?.invalidate(); clock = nil }
+        if yes && windowOpen { startClock() }
+    }
     /// Self-test only: waits until every count queued so far is kept.
     static func settle() { q.sync {} }
     /// A random number for this copy of the app.
@@ -173,6 +216,8 @@ enum Usage {
     typealias Days = [String: [String: [String: Int]]]   // day -> "p" pages / "a" acts -> key -> count
     /// Adds counts to what is kept, today's or given ones (a report that did not go out comes back here).
     private static func add(_ totals: [String: Int], _ perDay: Days) {
+        // Also a report that did not get through: after a no given while it was on its way, it is not kept.
+        guard on else { return }
         var c = d.dictionary(forKey: "usage.counts") as? [String: Int] ?? [:]
         for (k, n) in totals where n > 0 { c[k] = min((c[k] ?? 0) + n, 10_000_000) }
         if !c.isEmpty { d.set(c, forKey: "usage.counts") }
@@ -184,7 +229,7 @@ enum Usage {
         for old in all.keys.sorted().dropLast(keepDays) { all.removeValue(forKey: old) }
         d.set(all, forKey: "usage.days")
     }
-    /// One more use of a tool today. Nothing is kept while the automatic check is off.
+    /// One more use of a tool today. Nothing is kept until the owner says yes (`consent`).
     static func count(_ key: String, _ n: Int = 1) {
         let total = keys.contains(key), part = actKeys.contains(key) ? "a" : moreKeys.contains(key) ? "m" : nil
         guard n > 0, total || part != nil, on else { return }

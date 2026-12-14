@@ -68,7 +68,7 @@ extension VM {
         appsMsgErr = fail > 0
         appsMsg = (ok == 0 ? t("Uninstalled \(a.name) (\(fmt(moved))).", "Đã gỡ \(a.name) (\(fmt(moved))).")
             : t("Uninstalled \(a.name) and \(plural(ok, "related item")) (\(fmt(moved))).", "Đã gỡ \(a.name) và \(ok) mục liên quan (\(fmt(moved)))."))
-            + (fail > 0 ? t(" \(fail) could not be moved: \(lastErr).", " \(fail) mục không chuyển được: \(lastErr).") : "")
+            + (fail > 0 ? t(" \(fail) could not be moved: \(lastErr.noStop).", " \(fail) mục không chuyển được: \(lastErr.noStop).") : "")
     }
 
     func uninstall(_ id: UUID) {

@@ -13,24 +13,6 @@ import AVFoundation
 
 // MARK: - Pages
 
-struct Tile: View {
-    let icon: String, title: String, value: String, sub: String
-    let action: () -> Void
-    @StateObject private var hover = Flag()
-    var body: some View {
-        Button(action: action) {
-            VStack(alignment: .leading, spacing: 10) {
-                Image(systemName: icon).font(.system(size: fs(26))).foregroundStyle(Theme.accent)
-                Text(title).foregroundColor(Theme.sub).font(.system(size: fs(13)))
-                Text(value).foregroundColor(Theme.text).font(.system(size: fs(24), weight: .bold))
-                Text(sub).foregroundColor(Theme.sub).font(.system(size: fs(12)))
-                Text(t("Review", "Xem")).font(.system(size: fs(12), weight: .semibold)).foregroundColor(Theme.text).padding(.top, 4)
-            }
-            .padding(20).frame(width: 200 * uiScale, alignment: .leading)
-            .background(RoundedRectangle(cornerRadius: 18).fill(hover.v ? Theme.cardHi : Theme.card))
-        }.buttonStyle(.plain).onHover { hover.v = $0 }
-    }
-}
 
 struct SmartView: View {
     @ObservedObject var vm: VM
@@ -51,6 +33,7 @@ struct SmartView: View {
                 ScanSteps(title: t("Scanning your Mac...", "Đang quét máy..."), steps: VM.junkSteps + [t("Large files", "File lớn")], current: vm.scanStep, detail: vm.scanDetail)
             case .idle:
                 JustUpdatedCard()   // once, after an update (App/UpdateUI.swift)
+                UsageConsentCard()  // until answered: may the usage counts be sent (App/UpdateUI.swift)
                 CheckInCard()
                 Header(title: t("Tidy up a little?", "Dọn máy chút nhé?"),
                        sub: t("Everything goes to the Trash first.", "Mọi thứ vào Thùng rác trước."))
