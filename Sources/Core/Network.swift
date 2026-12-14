@@ -161,7 +161,8 @@ enum Usage {
         guard d.string(forKey: "usage.consent.version") == consentVersion else { return nil }
         return d.object(forKey: "usage.consent") as? Bool
     }
-    /// The date of the card's words. Change it with the words: a yes or no given to other words is asked again.
+    /// The date of what the card asks to send. Change it when what is sent changes: a yes or no given to other counts is
+    /// asked again. New words for the same counts keep it (14/12/2026, 1.0.4: shorter card, earlier answers stand).
     static let consentVersion = "2026-12-13"
     /// The proof of the answer, kept on this Mac only: when it was given, to which words, and where ("card", "settings").
     static var consentRecord: (at: Date, version: String, from: String)? {

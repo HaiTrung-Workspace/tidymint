@@ -2,6 +2,10 @@
 
 All notable changes to Tidymint. Dates are release dates.
 
+## 1.0.4 (2026-12-14)
+
+- The usage data question is shorter and says what it's for. The switch in Settings is now called Share usage data. Your earlier answer stays as it was
+
 ## 1.0.3 (2026-12-14)
 
 - Usage numbers are sent only if you say yes. Tidymint asks once, and you can change it in Settings. Details in Privacy

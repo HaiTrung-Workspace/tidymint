@@ -154,16 +154,17 @@ struct UsageConsentCard: View {
     var body: some View {
         if c.asks {
             VStack(alignment: .leading, spacing: 8) {
-                Label(t("Share usage counts?", "Gửi số liệu sử dụng?"), systemImage: "chart.bar")
+                Label(t("Share usage data", "Chia sẻ số liệu sử dụng"), systemImage: "chart.bar")
                     .font(.system(size: fs(13), weight: .semibold)).foregroundColor(Theme.text)
-                Text(t("Tidymint can send a few counts with its daily update check: which pages and tools you use, and how often you clean. No file names, nothing from inside your files, nothing that says who you are. Nothing goes until you choose.",
-                       "Tidymint có thể gửi vài con số cùng lần kiểm bản mới mỗi ngày: bạn dùng trang và công cụ nào, dọn mấy lần. Không tên file, không nội dung file, không gì cho biết bạn là ai. Chưa chọn thì không gửi gì."))
+                // Wording approved 14/12/2026 (modelled on other apps: what for, then what is never sent). The counts did not change, so consentVersion stays: earlier answers stand.
+                Text(t("Help us see which features are useful, so we can make Tidymint better. Just a few numbers about how you use the app, never your files, file names, or things like your name or email.",
+                       "Giúp Tidymint biết tính năng nào hữu ích để làm tốt hơn. Chỉ là vài con số về cách dùng app, không bao giờ có file, tên file, hay tên, email của bạn."))
                     .font(.system(size: fs(12))).foregroundColor(Theme.sub).fixedSize(horizontal: false, vertical: true)
                 HStack(spacing: 10) {
-                    TextLink(t("What is sent", "Gửi những gì"), url: URL(string: Backend.privacyURL)!)
+                    TextLink(t("Details", "Chi tiết"), url: URL(string: Backend.privacyURL)!)
                     Spacer()
-                    GhostButton(title: t("Don't send", "Không gửi"), action: { c.set(false, from: "card") }, compact: true)
-                    PrimaryButton(title: t("Send", "Gửi"), action: { c.set(true, from: "card") }, compact: true)
+                    GhostButton(title: t("No thanks", "Không"), action: { c.set(false, from: "card") }, compact: true)
+                    PrimaryButton(title: t("Share", "Chia sẻ"), action: { c.set(true, from: "card") }, compact: true)
                 }.padding(.top, 2)
             }
             .padding(14).frame(maxWidth: 620, alignment: .leading)

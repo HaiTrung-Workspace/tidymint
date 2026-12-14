@@ -4,6 +4,11 @@
 # A line that starts with a known label ("New:", "Fix:", "Mới:", "Sửa lỗi:"...) gets that label as a tag on the website.
 # `python3 tools/changelog.py` writes CHANGELOG.md; tools/guides.py renders /changelog/ and /vi/lich-su-cap-nhat/.
 RELEASES = [
+    dict(ver="1.0.4", date="2026-12-14", status="released",
+         intro=dict(en="1.0.4 asks about usage data in fewer, plainer words.",
+                    vi="1.0.4 hỏi về số liệu sử dụng gọn và dễ hiểu hơn."),
+         en=["The usage data question is shorter and says what it's for. The switch in Settings is now called Share usage data. Your earlier answer stays as it was"],
+         vi=["Câu hỏi về số liệu sử dụng ngắn hơn, nói rõ để làm gì. Công tắc trong Cài đặt đổi tên thành Chia sẻ số liệu sử dụng. Lựa chọn trước đó của bạn giữ nguyên"]),
     dict(ver="1.0.3", date="2026-12-14", status="released",
          vt=dict(score="0/65", date="2026-12-14", sha="46d8f65f3bba04ad82ad9582a7063aa7b9af66eae5b9ba58ae7ec2bcee97dca6"),
          intro=dict(en="1.0.3 asks before sending usage numbers, and Mintclip uses much less memory.",

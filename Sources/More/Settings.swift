@@ -341,7 +341,7 @@ struct SettingsView: View {
                         Toggle("", isOn: Binding(get: { updater.auto }, set: { updater.auto = $0 })).toggleStyle(.switch).labelsHidden().controlSize(.mini)
                     }
                 }
-                settingRow(t("Share usage counts", "Gửi số liệu sử dụng"),
+                settingRow(t("Share usage data", "Chia sẻ số liệu sử dụng"),
                            t("A few counts go with the daily update check: pages and tools used, how often you clean. Never a file name or anything from inside a file. Off: nothing is counted, and what this Mac kept is cleared.",
                              "Vài con số đi cùng lần kiểm bản mới mỗi ngày: trang và công cụ đã dùng, số lần dọn. Không bao giờ có tên file hay nội dung file. Tắt: không đếm gì nữa, số máy đang giữ bị xoá.")
                            + (Uncounted.on ? t(" This copy never sends them.", " Bản này không bao giờ gửi.") : ""),
