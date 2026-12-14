@@ -338,7 +338,7 @@ T["en"].update(dict(
   area_tag="Features", area_h="Tidy from disk to desktop", area_lead="Messy somewhere? Tidy it up.",
   areas=[("lens","A tidy disk","Six cleaning tools, with Undo.","#disk"),("menubar","A tidy menu bar","Mintbar groups your icons.","#mintbar"),("tiling","Tidy windows","Mintangle snaps windows with one key.","#mintangle"),("shelf","Tidy drag and drop","Mintdrop holds files on a shelf.","#mintdrop"),("clip","Tidy copy and paste","Mintclip keeps what you copy.","#mintclip")],
   disk_id="disk", disk_tag="A tidy disk", disk_h="Get your space back", disk_lead="Nothing goes until you click Clean.",
-  disk=[("byapp","Clean apps, keep your chats","Caches go. Chats and logins stay locked.",None),
+  disk=[("byapp","Clean apps, keep your chats","Caches go. Chats and logins stay locked.",("adobe-storage-mac/","How much space Adobe takes")),
         ("smart","One scan, all of it","Safe items pre-selected, you decide the rest.",None),
         ("lens","Your whole disk, one view","Bigger bubble, heavier folder.",("mac-storage-keeps-filling-up/","Why your Mac fills up")),
         ("apps","Remove apps, leftovers too","Caches and support files go with it.",None),
