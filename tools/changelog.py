@@ -5,6 +5,7 @@
 # `python3 tools/changelog.py` writes CHANGELOG.md; tools/guides.py renders /changelog/ and /vi/lich-su-cap-nhat/.
 RELEASES = [
     dict(ver="1.0.5", date="2026-12-17", status="released",
+         vt=dict(score="0/64", date="2026-12-17", sha="9513bbaf290815fc5970c8cd3ac75bed988201617db6815dc9993f60b19ab70d"),
          intro=dict(en="1.0.5 lets you try every Plus feature from the first time you open Tidymint, and fixes Siri in Mintbar on macOS 27.3.",
                     vi="1.0.5 cho bạn dùng thử đủ tính năng Plus ngay từ lần đầu mở Tidymint, và sửa Siri trong Mintbar trên macOS 27.3."),
          en=["New: try every Plus feature for 14 days from the first time you open Tidymint. No card, nothing renews",
