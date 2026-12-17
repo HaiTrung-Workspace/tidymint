@@ -61,6 +61,25 @@ ORG = {"@context":"https://schema.org","@type":"Organization","name":"Tidymint",
 # Look 12/2026 (one accent, no gradient, no mesh): every page loads ui.css; the home page adds home.css, guides ART_CSS.
 UI_CSS = open(os.path.join(ROOT, "tools", "ui.css")).read()
 HOME2_CSS = UI_CSS + open(os.path.join(ROOT, "tools", "home.css")).read()
+# Christmas prices (Chú, 17/12/2026, no end date): Polar codes XMAS199 (each tool, 3.99 - 2 = 1.99 USD) and XMAS499
+# (all five, 10.99 - 6 = 4.99 USD), neither expires. SALE names the sale: the bar above the nav, the Plus page prices and
+# the codes on the buy links all follow it. To end it: set SALE = "" and rebuild (and end or delete the codes on Polar).
+SALE = "xmas-2026"
+SALE_CODES = {"plus": "XMAS499", "single": "XMAS199"}
+# The bar's close button is remembered per sale, so a later sale shows its bar again.
+SALE_HEAD = ("<script>try{if(localStorage.getItem('tm-sale-x')==='%s')document.documentElement.classList.add('sale-x')}catch(e){}</script>\n"
+             % SALE) if SALE else ""
+SALE_BAR_T = {"vi": ("Giáng sinh", "Plus trọn gói <b>4,99 USD</b>, mỗi công cụ <b>1,99 USD</b>.", "Xem giá", "Đóng", "gia"),
+              "en": ("Christmas", "All five Plus tools <b>$4.99</b>, one tool <b>$1.99</b>.", "See prices", "Close", "pricing")}
+def sale_bar(k, home):
+    """The thin bar above the nav while the sale runs. home: relative path to this language's home page."""
+    if not SALE:
+        return ""
+    tag, text, see, close, pid = SALE_BAR_T[k]
+    return ('<div class="salebar" role="region" aria-label="%s"><span class="tag">%s</span><span>%s</span>'
+            '<a href="%splus/#%s">%s <span class="arr r">→</span></a><button type="button" aria-label="%s" '
+            'onclick="document.documentElement.classList.add(\'sale-x\');try{localStorage.setItem(\'tm-sale-x\',\'%s\')}catch(e){}">×</button></div>\n'
+            % (tag, tag, text, home, pid, see, close, SALE))
 # The word in each heading that sits in a soft green pill (.hl). The phrase must appear in the heading as written.
 HL = {"en": {"area_h": "desktop", "disk_h": "back", "pain_h": "solve them", "vs_h": "Nothing lost.",
              "A better menu bar": "better", "No more dragging to resize": "dragging",
@@ -572,10 +591,10 @@ gtag('js',new Date());gtag('config','{GA_ID}');
 </script>
 <script async src="https://www.googletagmanager.com/gtag/js?id={GA_ID}"></script>
 <script type="application/ld+json">{json.dumps(ld, ensure_ascii=False)}</script>
-<style>{HOME2_CSS}</style>
+{SALE_HEAD}<style>{HOME2_CSS}</style>
 </head>
 <body id="top">
-<div class="topnav"><div class="wrap"><nav>
+{sale_bar(k, "./")}<div class="topnav"><div class="wrap"><nav>
   <a class="brand" href="./"><img class="lg-d" src="{img}logo.svg" alt="" width="36" height="36"><img class="lg-l" src="{img}logo-light.svg" alt="" width="36" height="36"><span>Tidy<span class="mint">mint</span></span></a>
   <div class="navr"><div class="links">{nav}</div><a class="btn primary navcta" href="#{i["i"]}">{t["navcta"]}</a>{theme_switch(k)}<div class="lang" role="group" aria-label="{t["aria_lang"]}"><a {vi_on}href="{vi_href}" data-l="vi">VI</a><a {en_on}href="{en_href}" data-l="en">EN</a></div><button class="mbtn" id="mbtn" type="button" aria-label="Menu" aria-expanded="false">☰</button></div>
 </nav></div></div>

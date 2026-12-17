@@ -137,10 +137,10 @@ gtag('js',new Date());gtag('config','{S.GA_ID}');
 </script>
 <script async src="https://www.googletagmanager.com/gtag/js?id={S.GA_ID}"></script>
 <script type="application/ld+json">{json.dumps(ld, ensure_ascii=False)}</script>
-<style>{S.UI_CSS}{ART_CSS}</style>
+{S.SALE_HEAD}<style>{S.UI_CSS}{ART_CSS}</style>
 </head>
 <body id="top">
-<div class="topnav"><div class="wrap"><nav>
+{S.sale_bar(k, home)}<div class="topnav"><div class="wrap"><nav>
   <a class="brand" href="{home}"><img class="lg-d" src="{root}logo.svg" alt="" width="36" height="36"><img class="lg-l" src="{root}logo-light.svg" alt="" width="36" height="36"><span>Tidy<span class="mint">mint</span></span></a>
   <div class="navr"><div class="links">{nav}</div><a class="btn primary navcta" href="{S.DL}">{t["navcta"]}</a>{S.theme_switch(k)}<div class="lang" role="group" aria-label="{t["aria_lang"]}"><a {vi_on}href="{vi_href}" data-l="vi">VI</a><a {en_on}href="{en_href}" data-l="en">EN</a></div><button class="mbtn" id="mbtn" type="button" aria-label="Menu" aria-expanded="false">☰</button></div>
 </nav></div></div>

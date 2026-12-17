@@ -182,6 +182,10 @@ T = {
   sums=[("Mua lẻ 2", "7,98 USD", N), ("Mua lẻ 3", "11,97 USD", N), ("Mua lẻ 5", "19,95 USD", N), ("Trọn gói cả 5", "10,99 USD", Y)],
   buy_full="Mua trọn gói", single_h="Plus từng công cụ", each="mỗi công cụ, mua một lần",
   single_when="Giá mở bán",
+  # Christmas prices (site.SALE): the struck price is the regular price
+  sale=dict(full_was=("10,99", "giá thường"), full_price="4,99", full_when="Giá Giáng sinh. <b>Chưa tới 1 USD mỗi công cụ.</b>",
+            single_was=("3,99", "giá thường"), single_price="1,99", single_when="Giá Giáng sinh",
+            sums=[("Mua lẻ 2", "3,98 USD", N), ("Mua lẻ 3", "5,97 USD", N), ("Mua lẻ 5", "9,95 USD", N), ("Trọn gói cả 5", "4,99 USD", Y)]),
   about=dict(mintbar="Gọn menu bar", mintangle="Gọn cửa sổ", mintdrop="Gọn kéo thả", mintclip="Gọn copy", mintsort="Gọn Tải về, Desktop"),
   free_note="Chỉ mua khi cần thêm. Phần miễn phí vẫn dùng được, không hết hạn.",
   tiers=dict(mintbar=("2 nhóm", "Không giới hạn"), mintangle=("11 thao tác", "24 thao tác"), mintdrop=("5 món", "Không giới hạn"),
@@ -299,6 +303,9 @@ T = {
   sums=[("2 single tools", "$7.98", N), ("3 single tools", "$11.97", N), ("5 single tools", "$19.95", N), ("All five together", "$10.99", Y)],
   buy_full="Buy all five", single_h="Plus for one tool", each="per tool, one-time",
   single_when="Launch price",
+  sale=dict(full_was=("$10.99", "regular price"), full_price="$4.99", full_when="Christmas price. <b>Under $1 a tool.</b>",
+            single_was=("$3.99", "regular price"), single_price="$1.99", single_when="Christmas price",
+            sums=[("2 single tools", "$3.98", N), ("3 single tools", "$5.97", N), ("5 single tools", "$9.95", N), ("All five together", "$4.99", Y)]),
   about=dict(mintbar="Tidy menu bar", mintangle="Tidy windows", mintdrop="Tidy drag and drop", mintclip="Tidy clipboard", mintsort="Tidy Downloads, Desktop"),
   free_note="Buy only when you need more. The free part keeps working, with no time limit.",
   tiers=dict(mintbar=("2 groups", "No limit"), mintangle=("11 actions", "24 actions"), mintdrop=("5 items", "No limit"),
@@ -401,7 +408,10 @@ T = {
 def buy_button(product, label, cls, aria=None):
     a = ' aria-label="%s"' % aria if aria else ""
     if READY:
-        return '<a class="btn %s" data-buy="%s" href="%s"%s>%s</a>' % (cls, product, html.escape(BUY[product]), a, label)
+        href = BUY[product]
+        if S.SALE:   # checkout opens at the sale price (site.SALE_CODES)
+            href += "?discount_code=" + S.SALE_CODES["plus" if product == "plus" else "single"]
+        return '<a class="btn %s" data-buy="%s" href="%s"%s>%s</a>' % (cls, product, html.escape(href), a, label)
     return '<button class="btn %s" data-buy="%s" type="button" disabled%s>%s</button>' % (cls, product, a, label)
 
 
@@ -432,7 +442,13 @@ def body(k):
     li = lambda items: "".join('<li class="f">%s<span>%s<small>%s</small></span></li>' % (ok, a, b) for a, b in items)
     # The struck price always says what it is: the price after launch (Chú, 22/11/2026: 19.99 for all five, 6.99 a tool).
     was = lambda w: '<p class="was"><s>%s%s</s><span>%s</span></p>' % (w[0], cur, w[1])
-    sums = "".join('<div%s><dt>%s</dt><dd>%s</dd></div>' % (c, a, b) for a, b, best in t["sums"] for c in [' class="w"' if best else ""])
+    sumdl = lambda rows: "".join('<div%s><dt>%s</dt><dd>%s</dd></div>' % (c, a, b) for a, b, best in rows for c in [' class="w"' if best else ""])
+    t = dict(t, **t["sale"]) if S.SALE else t   # the sale's struck price, price, note and sums replace the regular ones
+    def priced(was_, price, unit, when):
+        return '%s<div class="price"><b>%s%s</b><span>%s</span></div><p class="when">%s</p>' % (was(was_), price, cur, unit, when)
+    full_p = priced(t["full_was"], t["full_price"], t["once"], t["full_when"])
+    single_p = priced(t["single_was"], t["single_price"], t["each"], t["single_when"])
+    sums = '<dl>%s</dl>' % sumdl(t["sums"])
     dl = '<a class="btn %%s lg" href="%s">%s <span class="arr">↓</span></a>' % (S.DL, t["dl"])
     return f'''<header class="hero plus-hero">
   <span class="kicker">{t["kicker"]}</span>
@@ -446,9 +462,7 @@ def body(k):
   <div class="plans">
     <div class="plan full">
       <div class="top"><h2>{t["full_h"]}</h2><span class="best">{t["best"]}</span></div>
-      {was(t["full_was"])}
-      <div class="price"><b>{t["full_price"]}{cur}</b><span>{t["once"]}</span></div>
-      <p class="when">{t["full_when"]}</p>
+      {full_p}
       <p class="pitch">{t["pitch"]}</p>
       <ul>{li(t["full_li"])}</ul>
       <div class="only"><h3>{t["only_h"]}</h3><ul>{li(t["only"])}</ul></div>
@@ -456,16 +470,14 @@ def body(k):
     </div>
     <div class="plan one">
       <div class="top"><h2>{t["single_h"]}</h2></div>
-      {was(t["single_was"])}
-      <div class="price"><b>{t["single_price"]}{cur}</b><span>{t["each"]}</span></div>
-      <p class="when">{t["single_when"]}</p>
+      {single_p}
       <p class="freenote">{t["free_note"]}</p>
       <div class="colhead" aria-hidden="true"><span class="name">{t["cols"][0]}</span><span class="a">{t["cols"][1]}</span><span class="b">{t["cols"][2]}</span></div>
       <ul class="singles" id="singles">{singles}</ul>
       <p class="nocredit">{t["nocredit"]}</p>
     </div>
   </div>
-  <div class="sums"><p>{t["sums_h"]}</p><dl>{sums}</dl></div>
+  <div class="sums"><p>{t["sums_h"]}</p>{sums}</div>
   <p class="planfine">{t["fine"]}</p>
 </section>
 
@@ -503,6 +515,7 @@ var d=document.querySelector('#plus-'+f+' details');if(d)d.open=true;
 document.querySelectorAll('a[data-buy]').forEach(function(b){var l=new URL(b.href);l.searchParams.set('utm_content',f);b.href=l.toString()})})();
 </script>
 """
+
 
 
 def once(s, old, new):
