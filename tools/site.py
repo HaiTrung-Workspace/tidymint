@@ -71,6 +71,38 @@ SALE_HEAD = ("<script>try{if(localStorage.getItem('tm-sale-x')==='%s')document.d
              % SALE) if SALE else ""
 SALE_BAR_T = {"vi": ("Giáng sinh", "Plus trọn gói <b>4,99 USD</b>, mỗi công cụ <b>1,99 USD</b>.", "Xem giá", "Đóng", "gia"),
               "en": ("Christmas", "All five Plus tools <b>$4.99</b>, one tool <b>$1.99</b>.", "See prices", "Close", "pricing")}
+# Falling snow behind the home and Plus pages while the sale runs (Chú, 17/12/2026). Drawn in a canvas under the
+# content (z-index -1: cards and text sit on top), soft dots with a few six-arm flakes, white on dark, mint on light.
+# Off with prefers-reduced-motion; it stops by itself in a hidden tab (requestAnimationFrame). Guides have none.
+SNOW_CSS = "#snow{position:fixed;inset:0;width:100%;height:100%;z-index:-1;pointer-events:none}"
+SNOW = """<canvas id="snow" aria-hidden="true"></canvas>
+<script>
+(function(){var c=document.getElementById('snow');if(!c||!c.getContext)return;
+var g=c.getContext('2d'),R=document.documentElement,mq=matchMedia('(prefers-reduced-motion: reduce)'),W=0,H=0,F=[],col='',light=false,last=0,on=false;
+function tint(){light=R.getAttribute('data-theme')==='light';col=light?'22,101,52':'240,255,249'}
+function flake(top){var star=Math.random()<.3,r=star?6+Math.random()*6:1.3+Math.random()*2.9;
+return{x:Math.random()*W,y:top?-10-Math.random()*40:Math.random()*H,r:r,star:star,a:(star?.35:.2)+Math.random()*.4,
+vy:10+r*5+Math.random()*12,amp:6+Math.random()*18,f:.25+Math.random()*.5,ph:Math.random()*6.3,rot:Math.random()*6.3,vr:(Math.random()-.5)*.6}}
+function size(){var d=Math.min(devicePixelRatio||1,2);W=innerWidth;H=innerHeight;c.width=W*d;c.height=H*d;g.setTransform(d,0,0,d,0,0);
+var n=Math.max(26,Math.min(90,Math.round(W*H/12000)));while(F.length<n)F.push(flake(false));F.length=n}
+function arm(x,y,a,L){var cx=Math.cos(a),sy=Math.sin(a);g.moveTo(x,y);g.lineTo(x+cx*L,y+sy*L);
+for(var s=-1;s<2;s+=2){var b=a+s*.8,px=x+cx*L*.55,py=y+sy*L*.55;g.moveTo(px,py);g.lineTo(px+Math.cos(b)*L*.32,py+Math.sin(b)*L*.32)}}
+function draw(t){if(!on)return;var dt=last?Math.min((t-last)/1000,.05):0;last=t;g.clearRect(0,0,W,H);
+for(var i=0;i<F.length;i++){var p=F[i];p.y+=p.vy*dt;p.ph+=p.f*dt;p.rot+=p.vr*dt;if(p.y>H+12){F[i]=p=flake(true)}
+var x=p.x+Math.sin(p.ph)*p.amp,al=p.a*(light?.7:1);
+if(p.star){g.strokeStyle='rgba('+col+','+al+')';g.lineWidth=p.r>9?1.5:1.2;g.lineCap='round';g.beginPath();for(var k=0;k<6;k++)arm(x,p.y,p.rot+k*Math.PI/3,p.r);g.stroke()}
+else{g.fillStyle='rgba('+col+','+al+')';g.beginPath();g.arc(x,p.y,p.r,0,6.283);g.fill()}}
+requestAnimationFrame(draw)}
+function start(){if(on||mq.matches)return;on=true;c.style.display='';last=0;size();requestAnimationFrame(draw)}
+function stop(){on=false;c.style.display='none'}
+tint();new MutationObserver(tint).observe(R,{attributes:true,attributeFilter:['data-theme']});
+addEventListener('resize',function(){if(on)size()});
+document.addEventListener('visibilitychange',function(){last=0});
+(mq.addEventListener?mq.addEventListener('change',function(){mq.matches?stop():start()}):0);
+mq.matches?stop():start()})();
+</script>
+""" if SALE else ""
+
 def sale_bar(k, home):
     """The thin bar above the nav while the sale runs. home: relative path to this language's home page."""
     if not SALE:
@@ -591,10 +623,10 @@ gtag('js',new Date());gtag('config','{GA_ID}');
 </script>
 <script async src="https://www.googletagmanager.com/gtag/js?id={GA_ID}"></script>
 <script type="application/ld+json">{json.dumps(ld, ensure_ascii=False)}</script>
-{SALE_HEAD}<style>{HOME2_CSS}</style>
+{SALE_HEAD}<style>{HOME2_CSS}{SNOW_CSS if SALE else ""}</style>
 </head>
 <body id="top">
-{sale_bar(k, "./")}<div class="topnav"><div class="wrap"><nav>
+{sale_bar(k, "./")}{SNOW}<div class="topnav"><div class="wrap"><nav>
   <a class="brand" href="./"><img class="lg-d" src="{img}logo.svg" alt="" width="36" height="36"><img class="lg-l" src="{img}logo-light.svg" alt="" width="36" height="36"><span>Tidy<span class="mint">mint</span></span></a>
   <div class="navr"><div class="links">{nav}</div><a class="btn primary navcta" href="#{i["i"]}">{t["navcta"]}</a>{theme_switch(k)}<div class="lang" role="group" aria-label="{t["aria_lang"]}"><a {vi_on}href="{vi_href}" data-l="vi">VI</a><a {en_on}href="{en_href}" data-l="en">EN</a></div><button class="mbtn" id="mbtn" type="button" aria-label="Menu" aria-expanded="false">☰</button></div>
 </nav></div></div>
