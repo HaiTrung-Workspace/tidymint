@@ -56,10 +56,11 @@ a:hover .arr:not(.r){transform:translateY(2px)}
 }
 .btn:active{transform:none}
 
-/* Sale bar above the nav (site.SALE, 17/12/2026); × hides it (html.sale-x, remembered per sale) */
+/* Sale bar above the nav (site.SALE, 17/12/2026); × hides it (html.sale-x, remembered per sale). .tag is also the
+   section kicker (below, margin 10px under it): the bar resets margin and display so the pill sits on the text line. */
 .salebar{display:flex;position:relative;justify-content:center;align-items:center;flex-wrap:wrap;gap:6px 12px;padding:9px 48px;background:var(--tint);border-bottom:1px solid var(--edge);color:var(--text);font-size:14px;line-height:1.45;text-align:center}
 html.sale-x .salebar{display:none}
-.salebar .tag{padding:2px 10px;border-radius:999px;background:var(--leaf);color:var(--bg);font-size:12px;font-weight:700;white-space:nowrap}
+.salebar .tag{display:inline-block;margin:0;padding:3px calc(12px - .06em) 3px 12px;border-radius:999px;background:var(--leaf);color:var(--bg);font-size:12px;font-weight:700;line-height:1.4;letter-spacing:.06em;white-space:nowrap}
 .salebar b{color:var(--leaf)}
 .salebar a{color:var(--leaf);font-weight:700;white-space:nowrap}
 .salebar a:hover{text-decoration:underline}
