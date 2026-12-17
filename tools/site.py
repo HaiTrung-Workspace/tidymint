@@ -465,7 +465,8 @@ T["vi"].update(dict(
     lead="Dọn dẹp miễn phí trọn vẹn. Plus dành cho lúc bạn cần công cụ Mint làm nhiều hơn.",
     free_h="Miễn phí", free_price="0 USD", free_note="Không hết hạn",
     free=["Dọn dẹp đầy đủ, có Hoàn tác", "Phần cơ bản của Mintangle, Mintclip, Mintbar, Mintdrop", "Không tài khoản, không thẻ"],
-    plus_h="Tidymint Plus", plus_price="Từ 3,99 USD", plus_note="Mỗi công cụ. Trọn gói 10,99 USD.",
+    plus_h="Tidymint Plus", plus_price='Từ <s class="amt-was">3,99</s> 1,99 USD' if SALE else "Từ 3,99 USD",
+    plus_note="Mỗi công cụ, giá Giáng sinh. Trọn gói <s>10,99</s> 4,99 USD." if SALE else "Mỗi công cụ. Trọn gói 10,99 USD.",
     plus=["Thêm tính năng cho Mintangle, Mintclip, Mintbar, Mintdrop", "Thêm Mintsort, sắp gọn Tải về và Desktop", "Mua một lần, dùng thử 14 ngày"],
     free_btn="Tải Tidymint", plus_btn="Xem Tidymint Plus"),
   faq=_q("vi", change={
@@ -474,7 +475,7 @@ T["vi"].update(dict(
       "Ngoài dọn dẹp, Tidymint làm được gì?": "Gom icon menu bar (Mintbar), xếp cửa sổ bằng phím tắt hay một cú kéo (Mintangle), giữ file trên kệ khi kéo thả (Mintdrop), giữ những gì bạn copy để dán lại (Mintclip). Plus có thêm Mintsort để sắp gọn Tải về và Desktop.",
       "App có gửi dữ liệu của tôi đi không?": "Không gửi file, tên file hay những gì bạn gõ và copy. App tự kiểm bản mới. Vài số liệu sử dụng chỉ đi kèm, mỗi ngày một lần, khi bạn đồng ý. Dùng thử và key chỉ cần nhận ra máy Mac của bạn. Đồng bộ iCloud của Plus tắt sẵn. Chi tiết ở trang Quyền riêng tư."},
     after="Tidymint có miễn phí không?",
-    add=("Tidymint Plus có gì?", "Plus mở thêm tính năng cho các công cụ Mint và có thêm Mintsort. Mua một lần: 3,99 USD mỗi công cụ, hoặc 10,99 USD trọn gói, kèm tự dọn Thùng rác và đồng bộ cài đặt. Dùng thử 14 ngày, không cần thẻ.")),
+    add=("Tidymint Plus có gì?", "Plus mở thêm tính năng cho các công cụ Mint và có thêm Mintsort. " + ("Mua một lần, giá Giáng sinh: 1,99 USD mỗi công cụ (giá thường 3,99 USD), hoặc 4,99 USD trọn gói (giá thường 10,99 USD), kèm" if SALE else "Mua một lần: 3,99 USD mỗi công cụ, hoặc 10,99 USD trọn gói, kèm") + " tự dọn Thùng rác và đồng bộ cài đặt. Dùng thử 14 ngày, không cần thẻ.")),
 ))
 T["en"].update(dict(
   **_with_plus("en", "Tidymint Plus"),
@@ -489,7 +490,8 @@ T["en"].update(dict(
     lead="Cleaning is completely free. Plus is for when you need the Mint tools to do more.",
     free_h="Free", free_price="$0", free_note="No time limit",
     free=["Full cleaning, with Undo", "The basics of Mintangle, Mintclip, Mintbar and Mintdrop", "No account, no card"],
-    plus_h="Tidymint Plus", plus_price="From $3.99", plus_note="Per tool. All five for $10.99.",
+    plus_h="Tidymint Plus", plus_price='From <s class="amt-was">$3.99</s> $1.99' if SALE else "From $3.99",
+    plus_note="Per tool, Christmas price. All five for <s>$10.99</s> $4.99." if SALE else "Per tool. All five for $10.99.",
     plus=["More features in Mintangle, Mintclip, Mintbar and Mintdrop", "Adds Mintsort to tidy Downloads and Desktop", "Pay once, try it for 14 days"],
     free_btn="Download Tidymint", plus_btn="See Tidymint Plus"),
   faq=_q("en", change={
@@ -498,7 +500,7 @@ T["en"].update(dict(
       "What does it do besides cleaning?": "It groups menu bar icons (Mintbar), snaps windows with a shortcut or a drag (Mintangle), holds files on a shelf while you drag (Mintdrop) and keeps what you copy so you can paste it again (Mintclip). Plus adds Mintsort to tidy Downloads and Desktop.",
       "Does it send my data anywhere?": "Never your files, file names or what you type and copy. The app checks for updates by itself. It adds a few usage numbers once a day only if you say yes. The trial and a key only need to recognize your Mac. iCloud sync in Plus is off until you turn it on. Details are on the Privacy page."},
     after="Is Tidymint free?",
-    add=("What is Tidymint Plus?", "Plus adds features to the Mint tools, and Mintsort. Pay once: $3.99 per tool, or $10.99 for all five, which also brings Trash rules and settings sync. Try it for 14 days, no card needed.")),
+    add=("What is Tidymint Plus?", "Plus adds features to the Mint tools, and Mintsort. " + ("Pay once, Christmas price: $1.99 per tool (regular $3.99), or $4.99 for all five (regular $10.99), which" if SALE else "Pay once: $3.99 per tool, or $10.99 for all five, which") + " also brings Trash rules and settings sync. Try it for 14 days, no card needed.")),
 ))
 
 IDS = {"en": dict(f="features", h="how", q="faq", i="install", s="signup"),
@@ -521,8 +523,8 @@ def page(k):
     ld = [
       {"@context":"https://schema.org","@type":"SoftwareApplication","name":"Tidymint","operatingSystem":"macOS 14 or later",
        "applicationCategory":"UtilitiesApplication","offers":[{"@type":"Offer","name":"Tidymint","price":"0","priceCurrency":"USD"},
-                 {"@type":"Offer","name":"Tidymint Plus, 1 tool","price":"3.99","priceCurrency":"USD","url":url + "plus/"},
-                 {"@type":"Offer","name":"Tidymint Plus, 5 tools","price":"10.99","priceCurrency":"USD","url":url + "plus/"}],
+                 {"@type":"Offer","name":"Tidymint Plus, 1 tool","price":"1.99" if SALE else "3.99","priceCurrency":"USD","url":url + "plus/"},
+                 {"@type":"Offer","name":"Tidymint Plus, 5 tools","price":"4.99" if SALE else "10.99","priceCurrency":"USD","url":url + "plus/"}],
        "downloadUrl":DL,"url":url,"inLanguage":["en","vi"],"image":"https://tidymint.app/icon.png","publisher":{"@type":"Organization","name":"Tidymint","url":"https://tidymint.app/"}},
       ORG,
       {"@context":"https://schema.org","@type":"FAQPage","mainEntity":[{"@type":"Question","name":q,"acceptedAnswer":{"@type":"Answer","text":a}} for q,a in t["faq"]]},

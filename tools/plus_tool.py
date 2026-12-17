@@ -22,7 +22,7 @@ T = {
             mintclip="Lưu, tìm và dán lại là miễn phí. Plus dành cho lúc bạn cần dán sạch định dạng hoặc giữ nhiều hơn.",
             mintbar="Gom vào 2 nhóm là miễn phí. Plus dành cho lúc menu bar của bạn cần nhiều hơn thế.",
             mintdrop="Gom 5 món và kéo từng món là miễn phí. Plus dành cho lúc bạn cần kéo hay xử lý cả nhóm."),
-  price="%s Plus: <b>%s</b>, mua một lần", sub="Dùng thử 14 ngày, không cần thẻ. Trọn gói 5 công cụ: %s.", btn="Xem giá %s Plus",
+  price="%s Plus: %s, mua một lần", sub="Dùng thử 14 ngày, không cần thẻ. Trọn gói 5 công cụ: %s.", sale="Giá Giáng sinh. ", btn="Xem giá %s Plus",
   q="%s có miễn phí không?",
   a=dict(mintangle="Có. 11 thao tác cơ bản và kéo vào mép là miễn phí, không hết hạn. Mintangle Plus có 24 thao tác, thêm chia ba và lưu bố cục.",
          mintclip="Có. Mintclip miễn phí giữ 100 mục, không hết hạn. Mintclip Plus giữ 500 mục, thêm ghim và dán không kèm định dạng.",
@@ -33,7 +33,7 @@ T = {
             mintclip="Keeping, finding and pasting back are free. Plus is for clean pasting and a longer history.",
             mintbar="Two groups are free. Plus is for when your menu bar needs more than that.",
             mintdrop="Gathering 5 items and dragging each out is free. Plus is for handling the whole group at once."),
-  price="%s Plus: <b>%s</b>, one-time", sub="Try it for 14 days, no card needed. All five tools: %s.", btn="See %s Plus price",
+  price="%s Plus: %s, one-time", sub="Try it for 14 days, no card needed. All five tools: %s.", sale="Christmas price. ", btn="See %s Plus price",
   q="Is %s free?",
   a=dict(mintangle="Yes. The 11 basic actions and drag to an edge are free, with no time limit. Mintangle Plus has 24 actions, adding thirds and saved layouts.",
          mintclip="Yes. Free Mintclip keeps 100 items, with no time limit. Mintclip Plus keeps 500, adding pins and paste without formatting.",
@@ -99,12 +99,19 @@ def section(lang, key, ids, home):
     head = ('<div class="fp-r fp-h" role="row"><span role="columnheader">%s</span><span class="v" role="columnheader">%s</span>'
             '<span class="v p" role="columnheader">%s</span></div>') % (p["feature"], p["cols"][1], p["cols"][2])
     rest = adds[SHOWN:]
+    # While the sale runs (site.SALE) the regular price is struck and the sale price follows, as on the Plus page.
+    sale = p["sale"] if P.S.SALE else None
+    if sale:
+        one = "<s>%s</s> <b>%s</b>" % (_money(p, p["single_price"]), _money(p, sale["single_price"]))
+        sub = t["sale"] + t["sub"] % ("<s>%s</s> %s" % (_money(p, p["full_price"]), _money(p, sale["full_price"])))
+    else:
+        one, sub = "<b>%s</b>" % _money(p, p["single_price"]), t["sub"] % _money(p, p["full_price"])
     return ('<style>%s</style><h2 id="%s">%s</h2><p>%s</p>'
             '<div class="fp-t" role="table" aria-label="%s">%s%s<details><summary>%s</summary>%s</details></div>'
             '<div class="fp-buy"><p>%s<small>%s</small></p><a class="btn ghost" href="%splus/?tu=%s">%s <span class="arr r">→</span></a></div>') % (
         CSS, t["id"], t["h"], t["lead"][key],
         html.escape("%s: %s" % (name, t["h"])), head, "".join(map(row, had + limits + adds[:SHOWN])), t["more"] % len(rest), "".join(map(row, rest)),
-        t["price"] % (name, _money(p, p["single_price"])), t["sub"] % _money(p, p["full_price"]), home, key, t["btn"] % name)
+        t["price"] % (name, one), sub, home, key, t["btn"] % name)
 
 
 def extend(g):

@@ -183,7 +183,8 @@ T = {
   buy_full="Mua trọn gói", single_h="Plus từng công cụ", each="mỗi công cụ, mua một lần",
   single_when="Giá mở bán",
   # Christmas prices (site.SALE): the struck price is the regular price
-  sale=dict(full_was=("10,99", "giá thường"), full_price="4,99", full_when="Giá Giáng sinh. <b>Chưa tới 1 USD mỗi công cụ.</b>",
+  sale=dict(desc="Mở rộng Mintbar, Mintangle, Mintdrop, Mintclip, thêm Mintsort. Giá Giáng sinh: trọn gói 4,99 USD hoặc 1,99 USD mỗi công cụ. Dùng thử 14 ngày.",
+            full_was=("10,99", "giá thường"), full_price="4,99", full_when="Giá Giáng sinh. <b>Chưa tới 1 USD mỗi công cụ.</b>",
             single_was=("3,99", "giá thường"), single_price="1,99", single_when="Giá Giáng sinh",
             sums=[("Mua lẻ 2", "3,98 USD", N), ("Mua lẻ 3", "5,97 USD", N), ("Mua lẻ 5", "9,95 USD", N), ("Trọn gói cả 5", "4,99 USD", Y)]),
   about=dict(mintbar="Gọn menu bar", mintangle="Gọn cửa sổ", mintdrop="Gọn kéo thả", mintclip="Gọn copy", mintsort="Gọn Tải về, Desktop"),
@@ -303,7 +304,8 @@ T = {
   sums=[("2 single tools", "$7.98", N), ("3 single tools", "$11.97", N), ("5 single tools", "$19.95", N), ("All five together", "$10.99", Y)],
   buy_full="Buy all five", single_h="Plus for one tool", each="per tool, one-time",
   single_when="Launch price",
-  sale=dict(full_was=("$10.99", "regular price"), full_price="$4.99", full_when="Christmas price. <b>Under $1 a tool.</b>",
+  sale=dict(desc="More from Mintbar, Mintangle, Mintdrop and Mintclip, plus Mintsort. Christmas price: $4.99 for all five or $1.99 per tool. Pay once, with a 14-day trial.",
+            full_was=("$10.99", "regular price"), full_price="$4.99", full_when="Christmas price. <b>Under $1 a tool.</b>",
             single_was=("$3.99", "regular price"), single_price="$1.99", single_when="Christmas price",
             sums=[("2 single tools", "$3.98", N), ("3 single tools", "$5.97", N), ("5 single tools", "$9.95", N), ("All five together", "$4.99", Y)]),
   about=dict(mintbar="Tidy menu bar", mintangle="Tidy windows", mintdrop="Tidy drag and drop", mintclip="Tidy clipboard", mintsort="Tidy Downloads, Desktop"),
@@ -537,7 +539,7 @@ def page(k):
     # head
     s = between(s, "<title>", "</title>", "<title>" + t["title"])
     for tag in ('<meta name="description" content="', '<meta property="og:description" content="'):
-        s = between(s, tag, '">', tag + html.escape(t["desc"]))
+        s = between(s, tag, '">', tag + html.escape(t["sale"]["desc"] if S.SALE else t["desc"]))
     s = between(s, '<meta property="og:title" content="', '">', '<meta property="og:title" content="' + t["title"])
     s = between(s, '<meta property="og:url" content="', '">', '<meta property="og:url" content="' + url)
     s = between(s, '<link rel="canonical"', "<link rel=\"icon\"", (

@@ -12,7 +12,7 @@
 - Latest version number: https://tidymint.app/version.txt
 
 ## Key facts
-- Price: cleaning is free. Mintangle, Mintclip, Mintbar and Mintdrop have a free part with no time limit. Tidymint Plus is a one-time purchase in USD: 3.99 per tool (Mintangle, Mintclip, Mintbar, Mintdrop, Mintsort) or 10.99 for all five, which also brings Trash rules and settings sync. 14-day trial, no card. Each key works on 2 Macs. No account, no subscription.
+- Price: cleaning is free. Mintangle, Mintclip, Mintbar and Mintdrop have a free part with no time limit. Tidymint Plus is a one-time purchase in USD: 3.99 per tool (Mintangle, Mintclip, Mintbar, Mintdrop, Mintsort) or 10.99 for all five, which also brings Trash rules and settings sync. Christmas price for now: 1.99 per tool, 4.99 for all five. 14-day trial, no card. Each key works on 2 Macs. No account, no subscription.
 - Free limits: Mintangle 11 actions (Plus 24), Mintclip 100 items (Plus 500), Mintbar 2 groups of 4 apps (Plus no limit), Mintdrop 5 items (Plus no limit). Mintsort (sorts Downloads and Desktop with a preview and Undo) is Plus only.
 - Data: the app checks for updates by itself and adds usage statistics once a day, with no off switch; never files, file names or what is typed or copied. The trial and keys need the internet; Polar handles payment. Details on the privacy page.
 - Safety: cleaning only moves items to the Trash, with Undo for the last clean; items are deleted permanently only when the user empties the Trash or turns on the optional Trash rules of Tidymint Plus (off by default); every cleanup group carries a safety level (safe / review / locked); never touches Photos, Mail, keychains, cloud storage roots or Apple system caches.

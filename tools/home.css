@@ -90,6 +90,8 @@
 .fpv .col.pl{background:var(--panel);border-color:var(--edge)}
 .fpv h3{font-size:18px}
 .amt{font-size:40px;font-weight:700;letter-spacing:-.03em;color:var(--head);margin:10px 0 0;line-height:1.1;white-space:nowrap}
+.amt .amt-was{margin-right:8px;color:var(--sub);font-size:24px;font-weight:600;letter-spacing:0}
+.amt-note s{color:var(--sub)}
 .amt-note{color:var(--sub);font-size:14px;margin:6px 0 0}
 .pts{list-style:none;padding:0;margin:20px 0 24px;display:grid;gap:10px;flex:1;align-content:start}
 .pts li{display:flex;gap:10px;font-size:15px}
