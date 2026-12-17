@@ -28,7 +28,7 @@ From 1.0.1, a new version is downloaded in the background and installed when you
 
 The trial and a key only need to recognise your Mac: no name, no account.
 
-**Trial.** When you start the 14-day trial, the app sends a code worked out from your Mac's hardware ID, never the ID itself. The key service keeps a hash of that code and the start date with no time limit, so each Mac gets one trial.
+**Trial.** When you start the 14-day trial, the app sends a code worked out from your Mac's hardware ID, never the ID itself. The key service keeps a hash of that code and the start date with no time limit, so each Mac gets one trial. While the trial runs, the app asks again about once a day with the same code.
 
 **Key.** When you add a key, the app sends the key and the same code, and asks again about once a day. The key is passed to Polar to be checked. For each key the service keeps the list of Macs (the hashed code and the date added) and a hash of the key, until you remove the Mac in Settings > Key. Removing a Mac works even after a refund. The key and the last signed answer are kept in the Keychain of this Mac and are not synced to iCloud.
 

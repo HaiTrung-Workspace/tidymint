@@ -141,7 +141,10 @@ struct JustUpdatedCard: View {
 @MainActor final class UsageConsent: ObservableObject {
     static let shared = UsageConsent()
     @Published private(set) var answer: Bool? = Usage.consent
-    var asks: Bool { answer == nil && Usage.asks }
+    /// Set for this launch by a card that opens the app (the trial invitation, 1.0.5): the question waits for the next
+    /// launch, so no one meets two questions at once. Nothing is counted or sent meanwhile.
+    @Published var hold = false
+    var asks: Bool { answer == nil && Usage.asks && !hold }
     func set(_ yes: Bool, from: String) { Usage.setConsent(yes, from: from); answer = yes }
     /// Self-test only: read the answer again after the settings were switched.
     func reload() { answer = Usage.consent }

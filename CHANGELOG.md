@@ -2,6 +2,12 @@
 
 All notable changes to Tidymint. Dates are release dates.
 
+## 1.0.5 (2026-12-17)
+
+- New: try every Plus feature for 14 days from the first time you open Tidymint. No card, nothing renews
+- A reminder two days before the trial ends, so nothing locks by surprise
+- Fix: Mintbar: Siri in a group opens its search bar again on macOS 27.3, and no longer takes Time Machine's icon
+
 ## 1.0.4 (2026-12-14)
 
 - The usage data question is shorter and says what it's for. The switch in Settings is now called Share usage data. Your earlier answer stays as it was

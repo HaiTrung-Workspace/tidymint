@@ -342,8 +342,8 @@ struct SettingsView: View {
                     }
                 }
                 settingRow(t("Share usage data", "Chia sẻ số liệu sử dụng"),
-                           t("A few counts go with the daily update check: pages and tools used, how often you clean. Never a file name or anything from inside a file. Off: nothing is counted, and what this Mac kept is cleared.",
-                             "Vài con số đi cùng lần kiểm bản mới mỗi ngày: trang và công cụ đã dùng, số lần dọn. Không bao giờ có tên file hay nội dung file. Tắt: không đếm gì nữa, số máy đang giữ bị xoá.")
+                           t("Share a few numbers about how you use the app to help make Tidymint better. Never your files, file names, or things like your name or email. Turn it off any time, and anything this Mac has counted is cleared.",
+                             "Chia sẻ vài con số về cách bạn dùng app để giúp Tidymint làm tốt hơn. Không bao giờ có file, tên file, hay tên, email của bạn. Tắt lúc nào cũng được, số đã đếm trên máy sẽ được xoá.")
                            + (Uncounted.on ? t(" This copy never sends them.", " Bản này không bao giờ gửi.") : ""),
                            boxed: true) {
                     Toggle("", isOn: Binding(get: { consent.answer == true }, set: { consent.set($0, from: "settings") })).toggleStyle(.switch).labelsHidden().controlSize(.mini)

@@ -1,14 +1,18 @@
 {
-  "version": "1.0.4",
-  "zip": "https://github.com/HaiTrung-Workspace/tidymint/releases/download/v1.0.4/Tidymint.zip",
-  "sha256": "4f5f3a1c2db359c6f4b71bfb9de05e3d82a8d68b0f750213275243367004e86e",
-  "size": 10498095,
+  "version": "1.0.5",
+  "zip": "https://github.com/HaiTrung-Workspace/tidymint/releases/download/v1.0.5/Tidymint.zip",
+  "sha256": "9513bbaf290815fc5970c8cd3ac75bed988201617db6815dc9993f60b19ab70d",
+  "size": 10543382,
   "min_macos": "14.0",
   "inapp": true,
   "notes_en": [
-    "The usage data question is shorter and says what it's for. The switch in Settings is now called Share usage data. Your earlier answer stays as it was"
+    "New: try every Plus feature for 14 days from the first time you open Tidymint. No card, nothing renews",
+    "A reminder two days before the trial ends, so nothing locks by surprise",
+    "Fix: Mintbar: Siri in a group opens its search bar again on macOS 27.3, and no longer takes Time Machine's icon"
   ],
   "notes_vi": [
-    "Câu hỏi về số liệu sử dụng ngắn hơn, nói rõ để làm gì. Công tắc trong Cài đặt đổi tên thành Chia sẻ số liệu sử dụng. Lựa chọn trước đó của bạn giữ nguyên"
+    "Mới: dùng thử đủ tính năng Plus 14 ngày ngay từ lần đầu mở Tidymint. Không cần thẻ, không tự gia hạn",
+    "Nhắc trước 2 ngày khi dùng thử sắp hết, không bất ngờ",
+    "Sửa lỗi: Mintbar: Siri trong nhóm lại mở thanh tìm kiếm trên macOS 27.3, không còn lấy nhầm icon Time Machine"
   ]
 }

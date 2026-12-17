@@ -4,6 +4,15 @@
 # A line that starts with a known label ("New:", "Fix:", "Mới:", "Sửa lỗi:"...) gets that label as a tag on the website.
 # `python3 tools/changelog.py` writes CHANGELOG.md; tools/guides.py renders /changelog/ and /vi/lich-su-cap-nhat/.
 RELEASES = [
+    dict(ver="1.0.5", date="2026-12-17", status="released",
+         intro=dict(en="1.0.5 lets you try every Plus feature from the first time you open Tidymint, and fixes Siri in Mintbar on macOS 27.3.",
+                    vi="1.0.5 cho bạn dùng thử đủ tính năng Plus ngay từ lần đầu mở Tidymint, và sửa Siri trong Mintbar trên macOS 27.3."),
+         en=["New: try every Plus feature for 14 days from the first time you open Tidymint. No card, nothing renews",
+             "A reminder two days before the trial ends, so nothing locks by surprise",
+             "Fix: Mintbar: Siri in a group opens its search bar again on macOS 27.3, and no longer takes Time Machine's icon"],
+         vi=["Mới: dùng thử đủ tính năng Plus 14 ngày ngay từ lần đầu mở Tidymint. Không cần thẻ, không tự gia hạn",
+             "Nhắc trước 2 ngày khi dùng thử sắp hết, không bất ngờ",
+             "Sửa lỗi: Mintbar: Siri trong nhóm lại mở thanh tìm kiếm trên macOS 27.3, không còn lấy nhầm icon Time Machine"]),
     dict(ver="1.0.4", date="2026-12-14", status="released",
          vt=dict(score="0/66", date="2026-12-14", sha="4f5f3a1c2db359c6f4b71bfb9de05e3d82a8d68b0f750213275243367004e86e"),
          intro=dict(en="1.0.4 asks about usage data in fewer, plainer words.",
