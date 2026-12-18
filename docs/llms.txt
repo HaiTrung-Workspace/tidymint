@@ -34,6 +34,7 @@
 - Mintdrop drop shelf (gather files from several folders, drag each one out or all at once with Plus, Undo; move vs copy explained): https://tidymint.app/mintdrop-drop-shelf-mac/
 - Mintdrop tips (short clips: shake to open, ⌃⌥S, drag all out, Undo, convert HEIC to JPEG, clear and hide the shelf): https://tidymint.app/mintdrop-tips/
 - Mintclip clipboard history (the built-in Spotlight clipboard on macOS 26, then Mintclip: search what you copied, text in images included, click to paste, password managers skipped, kept on the Mac unless iCloud sync in Plus is turned on): https://tidymint.app/mintclip-clipboard-history-mac/
+- Mintclip tips (short clips: ⌃⌥V, search, text inside images, click to paste, paste plain, ⌘1 to ⌘9, pin): https://tidymint.app/mintclip-tips/
 - How to split screen on Mac: built-in Split View and tiling, plus Mintangle (shortcuts for halves and corners; drag to edges; Accessibility permission explained): https://tidymint.app/mintangle-window-tiling-mac/
 - Mintbar tidy menu bar (group menu bar icons behind one icon, 2 groups of 4 apps free, no limit with Plus; Accessibility and Screen Recording on macOS 27 explained): https://tidymint.app/mintbar-tidy-menu-bar-mac/
 - (Vietnamese) Tidymint có gửi dữ liệu đi không (quyền riêng tư, chạy trên máy): https://tidymint.app/vi/quyen-rieng-tu-tidymint/

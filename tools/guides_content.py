@@ -2475,7 +2475,7 @@ GUIDES.append(dict(
 <h2 id="mo">Mở danh sách: 2 cách</h2>
 <ul><li>Bấm <b>icon kẹp giấy</b> trên menu bar.</li>
 <li>Nhấn <b>⌃⌥V</b> (Control, Option, V). Muốn phím khác: trang Mintclip, mục Phím tắt, bấm vào ô phím rồi gõ phím mới.</li></ul>
-<p>Danh sách mới nhất ở trên cùng. Bấm ra ngoài, nhấn <b>Esc</b> hay <b>⌘W</b> là đóng. Cần mở lâu khi điền form: bấm <b>nút ghim</b> cạnh ô tìm, danh sách ở yên cạnh chỗ làm. Nắm gạch nhỏ ở mép trên để dời danh sách đi chỗ khác.</p>
+<p>Danh sách mới nhất ở trên cùng. Bấm ra ngoài, nhấn <b>Esc</b> hay <b>⌘W</b> là đóng. Cần mở lâu khi điền form: bấm <b>nút ghim</b> cạnh ô tìm, danh sách ở yên cạnh chỗ làm. Nắm gạch nhỏ ở mép trên để dời danh sách đi chỗ khác. Xem từng thao tác trong clip ngắn ở <a href="{HOME}meo-mintclip/">Mẹo Mintclip</a>.</p>
 <h2 id="tim">Tìm và lọc</h2>
 <ul><li><b>Gõ để tìm</b> ngay khi danh sách mở. Tìm cả chữ trong ảnh: macOS đọc chữ ngay trên máy (tiếng Việt và tiếng Anh).</li>
 <li><b>Lọc theo loại</b>: Tất cả, Chữ, Link, File, Ảnh.</li>
@@ -2514,7 +2514,7 @@ GUIDES.append(dict(
            ("Apple: NSPasteboard accessBehavior (macOS 15.4 hỏi quyền đọc clipboard)", "https://developer.apple.com/documentation/appkit/nspasteboard/accessbehavior-86972"),
            ("nspasteboard.org: quy ước đánh dấu nội dung bí mật và tạm", "http://nspasteboard.org/"),
            ("Chính sách quyền riêng tư của Tidymint (PRIVACY.md)", "https://github.com/HaiTrung-Workspace/tidymint/blob/main/PRIVACY.md")],
-  related=[('So sánh app lịch sử clipboard', '{HOME}app-lich-su-clipboard-mac/'), ("Mintdrop: kệ thả file", "{HOME}mintdrop-ke-tha-file-mac/"), ("Tidymint có gửi dữ liệu đi không?", "{HOME}quyen-rieng-tu-tidymint/"), ("Trang chủ Tidymint", "{HOME}")],
+  related=[("Mẹo Mintclip, có clip ngắn", "{HOME}meo-mintclip/"), ('So sánh app lịch sử clipboard', '{HOME}app-lich-su-clipboard-mac/'), ("Mintdrop: kệ thả file", "{HOME}mintdrop-ke-tha-file-mac/"), ("Tidymint có gửi dữ liệu đi không?", "{HOME}quyen-rieng-tu-tidymint/"), ("Trang chủ Tidymint", "{HOME}")],
   alt="mintclip-clipboard-history-mac",
 ))
 
@@ -2551,7 +2551,7 @@ GUIDES.append(dict(
 <h2 id="open">Open the list: 2 ways</h2>
 <ul><li>Click the <b>paperclip icon</b> in the menu bar.</li>
 <li>Press <b>⌃⌥V</b> (Control, Option, V). Want other keys? On the Mintclip page, under Shortcut, click the keycap and type new keys.</li></ul>
-<p>The newest item is at the top. Click outside, press <b>Esc</b> or <b>⌘W</b> to close it. Filling in a long form? Click the <b>pin button</b> next to the search field and the list stays beside your work. Grab the small bar at the top edge to move it.</p>
+<p>The newest item is at the top. Click outside, press <b>Esc</b> or <b>⌘W</b> to close it. Filling in a long form? Click the <b>pin button</b> next to the search field and the list stays beside your work. Grab the small bar at the top edge to move it. See each trick in a short clip on <a href="{HOME}mintclip-tips/">Mintclip tips</a>.</p>
 <h2 id="search">Search and filter</h2>
 <ul><li><b>Type to search</b> as soon as the list opens, text in images included: macOS reads it right on your Mac (English and Vietnamese).</li>
 <li><b>Filter by kind</b>: All, Text, Link, File, Image.</li>
@@ -2590,7 +2590,7 @@ GUIDES.append(dict(
            ("Apple: NSPasteboard accessBehavior (macOS 15.4 asks before reading the clipboard)", "https://developer.apple.com/documentation/appkit/nspasteboard/accessbehavior-86972"),
            ("nspasteboard.org: marking secret and temporary content", "http://nspasteboard.org/"),
            ("Tidymint privacy policy (PRIVACY.md)", "https://github.com/HaiTrung-Workspace/tidymint/blob/main/PRIVACY.md")],
-  related=[('Clipboard managers for Mac compared', '{HOME}clipboard-managers-mac/'), ("Mintdrop: a drop shelf", "{HOME}mintdrop-drop-shelf-mac/"), ("Does Tidymint send your data anywhere?", "{HOME}tidymint-privacy/"), ("Tidymint home", "{HOME}")],
+  related=[("Mintclip tips, with short clips", "{HOME}mintclip-tips/"), ('Clipboard managers for Mac compared', '{HOME}clipboard-managers-mac/'), ("Mintdrop: a drop shelf", "{HOME}mintdrop-drop-shelf-mac/"), ("Does Tidymint send your data anywhere?", "{HOME}tidymint-privacy/"), ("Tidymint home", "{HOME}")],
   alt="mintclip-lich-su-clipboard-mac",
 ))
 
@@ -6895,4 +6895,119 @@ GUIDES.append(dict(
         ("So sánh app kệ thả file", "{HOME}app-ke-tha-file-mac/", "Mintdrop, Dropover và Yoink đặt cạnh nhau."),
         ("Kéo thả không được trên Mac", "{HOME}keo-tha-khong-duoc-mac/", "Kiểm tra gì khi kéo thả file không ăn.")],
   alt="mintdrop-tips",
+))
+
+# --- Mintclip tips, layout C (same frame as Mintdrop tips). Clips recorded 18/12/2026 on a Dev copy with a sample list.
+GUIDES.append(dict(
+  lang="en", slug="mintclip-tips", topic="start", date="2026-12-18", layout="C", read="", tldr="", toc=[], faq=[], sources=[], body="",
+  title="Mintclip Tips: Get More Out of Clipboard History | Tidymint",
+  desc="Short clips of Mintclip on a real Mac: open the list with ⌃⌥V, search text even inside images, paste with one click, paste plain, pin and use ⌘1 to ⌘9.",
+  crumb="Mintclip tips",
+  h1="Get more out of Mintclip.",
+  dek="A closer look at the small details that make your copy history quicker to use every day. Each clip shows the real app.",
+  groups=[
+   ("opening", "Opening the list.", "Press a shortcut or click the paperclip.", [
+     ("Keyboard shortcut", "Press <kbd>⌃</kbd><kbd>⌥</kbd><kbd>V</kbd> to open the list from any app. The newest item is at the top.",
+      "<p>Want other keys? On the Mintclip page, under Shortcut, click the keycap and type new keys.</p><p>Click outside, press <kbd>Esc</kbd> or <kbd>⌘</kbd><kbd>W</kbd> to close it.</p>",
+      "mintclip/open-shortcut-en.mp4", False),
+     ("Menu bar icon", "Click the paperclip icon in the menu bar to open the same list.",
+      "<p>The icon appears once you turn Mintclip on in Tidymint, under <b>TOOLS › Mintclip</b>.</p>", None, False),
+     ("Keep it beside your work", "Click the pin button next to the search field and the list stays open while you work.",
+      "<p>Handy for filling in a long form. Grab the small bar at the top edge to move the list.</p>", None, False),
+   ]),
+   ("finding", "Finding what you copied.", "Search everything, even the text inside pictures.", [
+     ("Type to search", "Start typing as soon as the list opens. Only the matching items stay.",
+      "<p>Use the up and down arrows to select. The preview below shows the full content, the app you copied from and when.</p>",
+      "mintclip/search-en.mp4", False),
+     ("Text inside images", "Type a word that appears in a screenshot and the picture shows up.",
+      "<p>macOS reads the text in images right on your Mac, in English and Vietnamese. Nothing is sent anywhere.</p>",
+      "mintclip/text-in-image-en.mp4", False),
+     ("Filters", "Show only Text, Link, File or Image, or use the filter button for an app, Today or Last 7 days.",
+      "<p>A colour code like #2FD39F shows a colour dot beside it.</p>", None, False),
+   ]),
+   ("pasting", "Pasting.", "One click pastes straight into the app you're using.", [
+     ("Click to paste", "Click an item, or select it and press <kbd>Return</kbd>. It goes straight into the app you were in, formatting kept.",
+      "<p>Pasting directly needs Accessibility permission for Tidymint. Without it the item goes on the clipboard and you press <kbd>⌘</kbd><kbd>V</kbd> as usual.</p>",
+      "mintclip/click-to-paste-en.mp4", False),
+     ("Paste without formatting", "Hold <kbd>⌥</kbd> and click to paste plain text, without bold, links or colours.",
+      "<p>A normal click keeps the formatting. The clip shows both: plain first, then with its bold and colour.</p>",
+      "mintclip/paste-plain-en.mp4", True),
+     ("Quick paste with ⌘1 to ⌘9", "With the list open, press <kbd>⌘</kbd><kbd>3</kbd> to paste the third item, and so on up to ⌘9.",
+      "<p>Each row shows its number on the right, so you can see which key pastes what.</p>",
+      "mintclip/quick-paste-en.mp4", True),
+     ("Drag it out", "Drag an item out of the list. An image becomes a PNG file; text drops into another app's field.",
+      "<p>A file item can go on the <a href=\"{HOME}mintdrop-tips/\">Mintdrop shelf</a> to gather it with other files.</p>", None, False),
+   ]),
+   ("keeping", "Keeping and removing.", "Pin what you reuse, delete what you don't.", [
+     ("Pin what you use often", "Click the pin beside an item. It moves to the top and stays when older items go.",
+      "<p>Click the pin again to unpin it.</p>",
+      "mintclip/pin-en.mp4", True),
+     ("Delete", "The X beside an item deletes it. The Delete menu at the bottom removes the last 15 minutes, the last hour, or everything.",
+      "<p>You can also let Mintclip remove items on its own after 1 hour, 24 hours or 7 days.</p>", None, False),
+     ("Pause for 10 minutes", "About to copy something private? Click <b>Pause 10 min</b> at the bottom of the list.",
+      "<p>Mintclip already skips password managers such as Passwords, 1Password and Bitwarden, and any app you add to Ignored apps.</p>", None, True),
+   ]),
+  ],
+  box=("Mintclip is part of Tidymint", "Keeping your last 100 items is free. Plus keeps 500 and adds pins, ⌘1 to ⌘9 and pasting without formatting.", "See Mintclip Plus", "{HOME}plus/"),
+  more=[("How Mintclip works", "{HOME}mintclip-clipboard-history-mac/", "Turn it on, open the list, what it keeps and skips, privacy."),
+        ("Clipboard managers compared", "{HOME}clipboard-managers-mac/", "Mintclip, Maccy, Paste and CopyClip side by side."),
+        ("Paste without formatting on Mac", "{HOME}paste-without-formatting-mac/", "The built-in ways, app by app.")],
+  alt="meo-mintclip",
+))
+
+GUIDES.append(dict(
+  lang="vi", slug="meo-mintclip", topic="start", date="2026-12-18", layout="C", read="", tldr="", toc=[], faq=[], sources=[], body="",
+  title="Mẹo dùng Mintclip, lịch sử copy trên Mac | Tidymint",
+  desc="Clip ngắn quay Mintclip trên Mac thật: mở danh sách bằng ⌃⌥V, tìm cả chữ trong ảnh, bấm là dán, dán không định dạng, ghim mục hay dùng và dán bằng ⌘1–⌘9.",
+  crumb="Mẹo Mintclip",
+  h1="Dùng Mintclip thạo hơn.",
+  dek="Xem kỹ những chi tiết nhỏ giúp lịch sử copy tiện hơn mỗi ngày. Mỗi clip quay trên app thật.",
+  groups=[
+   ("mo-danh-sach", "Mở danh sách.", "Nhấn phím tắt hoặc bấm icon kẹp giấy.", [
+     ("Phím tắt", "Nhấn <kbd>⌃</kbd><kbd>⌥</kbd><kbd>V</kbd> để mở danh sách từ app nào cũng được. Mục mới nhất ở trên cùng.",
+      "<p>Muốn phím khác: trang Mintclip, mục Phím tắt, bấm vào ô phím rồi gõ phím mới.</p><p>Bấm ra ngoài, nhấn <kbd>Esc</kbd> hay <kbd>⌘</kbd><kbd>W</kbd> là đóng.</p>",
+      "mintclip/open-shortcut-vi.mp4", False),
+     ("Icon trên menu bar", "Bấm icon kẹp giấy trên menu bar để mở cùng danh sách đó.",
+      "<p>Icon hiện sau khi bạn bật Mintclip trong Tidymint, ở <b>CÔNG CỤ › Mintclip</b>.</p>", None, False),
+     ("Ghim cạnh chỗ làm", "Bấm nút ghim cạnh ô tìm, danh sách ở yên trong lúc bạn làm việc.",
+      "<p>Tiện khi điền form nhiều ô. Nắm gạch nhỏ ở mép trên để dời danh sách đi chỗ khác.</p>", None, False),
+   ]),
+   ("tim-lai", "Tìm lại thứ đã copy.", "Tìm hết, kể cả chữ nằm trong ảnh.", [
+     ("Gõ để tìm", "Gõ ngay khi danh sách mở. Chỉ còn lại các mục khớp.",
+      "<p>Mũi tên lên xuống để chọn. Khung xem trước bên dưới hiện đủ nội dung, app nguồn và giờ copy.</p>",
+      "mintclip/search-vi.mp4", False),
+     ("Chữ trong ảnh", "Gõ một chữ có trong ảnh chụp màn hình là ảnh đó hiện ra.",
+      "<p>macOS đọc chữ trong ảnh ngay trên máy, cả tiếng Việt và tiếng Anh. Không gửi gì ra ngoài.</p>",
+      "mintclip/text-in-image-vi.mp4", False),
+     ("Lọc", "Chỉ hiện Chữ, Link, File hoặc Ảnh, hoặc dùng nút lọc để chọn theo app, Hôm nay, 7 ngày qua.",
+      "<p>Mục là mã màu như #2FD39F có chấm màu bên cạnh để nhận ra nhanh.</p>", None, False),
+   ]),
+   ("dan", "Dán.", "Bấm một lần là dán thẳng vào app đang dùng.", [
+     ("Bấm là dán", "Bấm một mục, hoặc chọn rồi nhấn <kbd>Return</kbd>. Mục được dán thẳng vào app bạn vừa dùng, giữ nguyên định dạng.",
+      "<p>Dán thẳng cần quyền Trợ năng (Accessibility) cho Tidymint. Chưa cấp thì mục được đưa lên clipboard, bạn nhấn <kbd>⌘</kbd><kbd>V</kbd> như thường.</p>",
+      "mintclip/click-to-paste-vi.mp4", False),
+     ("Dán không định dạng", "Giữ <kbd>⌥</kbd> rồi bấm để dán chữ thường, bỏ chữ đậm, link và màu chữ.",
+      "<p>Bấm thường thì giữ định dạng. Clip có cả hai: dán chữ thường trước, rồi dán kèm chữ đậm và màu.</p>",
+      "mintclip/paste-plain-vi.mp4", True),
+     ("Dán nhanh bằng ⌘1 đến ⌘9", "Khi danh sách đang mở, nhấn <kbd>⌘</kbd><kbd>3</kbd> để dán mục thứ ba, cứ thế tới ⌘9.",
+      "<p>Mỗi dòng có số ở bên phải, nhìn là biết phím nào dán mục nào.</p>",
+      "mintclip/quick-paste-vi.mp4", True),
+     ("Kéo ra ngoài", "Kéo một mục ra khỏi danh sách. Ảnh thành một file PNG, chữ thả được vào ô soạn thảo của app khác.",
+      "<p>Mục file có thể thả lên <a href=\"{HOME}meo-mintdrop/\">kệ Mintdrop</a> để gom cùng file khác.</p>", None, False),
+   ]),
+   ("giu-va-xoa", "Giữ lại và xoá.", "Ghim thứ hay dùng, xoá thứ không cần.", [
+     ("Ghim mục hay dùng", "Bấm nút ghim cạnh một mục. Mục nhảy lên đầu và ở lại khi các mục cũ bị xoá.",
+      "<p>Bấm ghim lần nữa để bỏ ghim.</p>",
+      "mintclip/pin-vi.mp4", True),
+     ("Xoá", "Dấu X cạnh mỗi mục là xoá mục đó. Menu Xoá ở dưới cùng xoá 15 phút, 1 giờ gần nhất, hoặc tất cả.",
+      "<p>Bạn cũng có thể để Mintclip tự xoá sau 1 giờ, 24 giờ hoặc 7 ngày.</p>", None, False),
+     ("Tạm dừng 10 phút", "Sắp copy thứ riêng tư? Bấm <b>Tạm dừng 10 phút</b> ở dưới danh sách.",
+      "<p>Mintclip vốn đã bỏ qua trình quản lý mật khẩu như Passwords, 1Password, Bitwarden và app bạn thêm vào danh sách bỏ qua.</p>", None, True),
+   ]),
+  ],
+  box=("Mintclip là một phần của Tidymint", "Giữ 100 mục gần nhất là miễn phí. Plus giữ 500 mục, thêm ghim, ⌘1 đến ⌘9 và dán không định dạng.", "Xem Mintclip Plus", "{HOME}plus/"),
+  more=[("Cách dùng Mintclip", "{HOME}mintclip-lich-su-clipboard-mac/", "Bật Mintclip, mở danh sách, giữ gì và bỏ qua gì, quyền riêng tư."),
+        ("So sánh app lịch sử clipboard", "{HOME}app-lich-su-clipboard-mac/", "Mintclip, Maccy, Paste và CopyClip đặt cạnh nhau."),
+        ("Dán không định dạng trên Mac", "{HOME}dan-khong-dinh-dang-mac/", "Các cách có sẵn, theo từng app.")],
+  alt="mintclip-tips",
 ))

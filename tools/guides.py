@@ -176,7 +176,7 @@ def _guide(g):
     # then the download card. No FAQ, no contents list, as on the model page.
     if g.get("layout") == "C":
         head_extra = '<p class="dek">%s</p><p class="meta">%s %s</p>' % (g["dek"], l["updated"], dstr)
-        body = "".join(tips_group(gr, root, k) for gr in g["groups"]) + TIPS_JS
+        body = "".join(tips_group(gr, root, k) for gr in g["groups"]).replace("{HOME}", home) + TIPS_JS
         ld = [x for x in ld if x["@type"] != "FAQPage"]
         box = ('<div class="box"><img class="bico" src="%sicon.png" alt="" width="56" height="56"><h3>%s</h3><p>%s</p><div class="cta box-cta">'
                '<a class="btn primary" href="%s">%s <span class="arr">↓</span></a><a class="btn ghost" href="%s">%s</a></div></div>'
