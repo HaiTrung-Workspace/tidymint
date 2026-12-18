@@ -3347,7 +3347,7 @@ GUIDES.extend([{'lang': 'en',
           '<li>Hold <kbd>⌥</kbd> and click it.</li>\n'
           '</ol>\n'
           '<figure class="fig-app wide"><img src="../mintclip.jpg" alt="The Mintclip list floating over Tidymint\'s Mintclip page, holding text, links, an image and a colour code" width="1600" '
-          'height="1050" loading="lazy"><figcaption>Mintclip keeps your recent copies. With Plus, hold ⌥ and click to paste one as plain text.</figcaption></figure>\n'
+          'height="1050" loading="lazy"><figcaption>Mintclip keeps your recent copies. With Plus, hold ⌥ and click to paste one as plain text.</figcaption></figure>\n<p>See it in a short clip on <a href="{HOME}mintclip-tips/">Mintclip tips</a>.</p>\n'
           '<p>Pasting straight into an app needs the Accessibility permission for Tidymint. Without it, the item goes on the clipboard and you press <kbd>⌘</kbd> <kbd>V</kbd> yourself.</p>\n',
   'faq': [('What is the shortcut to paste without formatting on Mac?',
            "Option-Shift-Command-V pastes and matches the style of the text around it in most Mac apps. It's the same as Edit, Paste and Match Style. Google Docs uses Shift-Command-V."),
@@ -3449,7 +3449,7 @@ GUIDES.extend([{'lang': 'en',
           'apps you add to its list.</p>\n'
           '<figure class="fig-app wide"><img src="../mintclip.jpg" alt="The Mintclip list floating over Tidymint\'s Mintclip page, holding text, links, an image and a colour code" width="1600" '
           'height="1050" loading="lazy"><figcaption>Mintclip in Tidymint: delete one item, the last hour, or everything you copied.</figcaption></figure>\n'
-          '<p>The full walk-through: <a href="{HOME}mintclip-clipboard-history-mac/">clipboard history on Mac</a>.</p>\n',
+          '<p>The full walk-through: <a href="{HOME}mintclip-clipboard-history-mac/">clipboard history on Mac</a>. Each trick in a short clip: <a href="{HOME}mintclip-tips/">Mintclip tips</a>.</p>\n',
   'faq': [('Why is copy and paste not working on my Mac?',
            "Most often the app doesn't allow it there, and the Edit menu item is dimmed. Otherwise quit and reopen the app, then restart the Mac. Pasting to another device needs Universal Clipboard "
            'set up.'),
@@ -3550,7 +3550,7 @@ GUIDES.extend([{'lang': 'en',
           '<p>Mintclip giữ 100 lần copy gần nhất, cả ảnh và link. Nhấn <kbd>⌃</kbd> <kbd>⌥</kbd> <kbd>V</kbd>, gõ một chữ bạn nhớ, bấm vào mục: Mintclip dán thẳng vào app bạn đang dùng.</p>\n'
           '<figure class="fig-app wide"><img src="../mintclip.jpg" alt="Danh sách Mintclip nổi trên trang Mintclip của Tidymint, đang giữ chữ, link, một ảnh và một mã màu" width="1600" height="1050" '
           'loading="lazy"><figcaption>Mintclip trong Tidymint: các lần copy gần đây, mới nhất ở trên, xem trước ở dưới.</figcaption></figure>\n'
-          '<p>Bật trong Tidymint ở <b>Công cụ → Mintclip</b>. Mọi thứ nằm trên máy bạn. Hướng dẫn đủ: <a href="{HOME}mintclip-lich-su-clipboard-mac/">lịch sử clipboard trên Mac</a>.</p>\n',
+          '<p>Bật trong Tidymint ở <b>Công cụ → Mintclip</b>. Mọi thứ nằm trên máy bạn. Hướng dẫn đủ: <a href="{HOME}mintclip-lich-su-clipboard-mac/">lịch sử clipboard trên Mac</a>. Xem từng mẹo trong clip ngắn: <a href="{HOME}meo-mintclip/">Mẹo Mintclip</a>.</p>\n',
   'faq': [('Phím tắt copy, paste trên MacBook là gì?',
            'Command-C sao chép, Command-X cắt, Command-V dán. Option-Shift-Command-V dán và khớp kiểu chữ xung quanh. Các phím này dùng được ở hầu hết app.'),
           ('Cắt và dán file trên Mac thế nào?', 'Finder không có lệnh Cắt cho file. Chọn file, nhấn Command-C, mở thư mục mới rồi nhấn Option-Command-V. File được chuyển sang chứ không tạo bản sao.'),
@@ -3631,7 +3631,7 @@ GUIDES.extend([{'lang': 'en',
           '<li>Giữ <kbd>⌥</kbd> rồi bấm vào mục.</li>\n'
           '</ol>\n'
           '<figure class="fig-app wide"><img src="../mintclip.jpg" alt="Danh sách Mintclip nổi trên trang Mintclip của Tidymint, đang giữ chữ, link, một ảnh và một mã màu" width="1600" height="1050" '
-          'loading="lazy"><figcaption>Mintclip giữ các lần copy gần đây. Có Plus, giữ ⌥ rồi bấm để dán thành chữ thường.</figcaption></figure>\n'
+          'loading="lazy"><figcaption>Mintclip giữ các lần copy gần đây. Có Plus, giữ ⌥ rồi bấm để dán thành chữ thường.</figcaption></figure>\n<p>Xem thao tác này trong clip ngắn ở <a href="{HOME}meo-mintclip/">Mẹo Mintclip</a>.</p>\n'
           '<p>Dán thẳng vào app cần quyền Trợ năng cho Tidymint. Chưa cấp thì mục được đưa lên clipboard, bạn tự nhấn <kbd>⌘</kbd> <kbd>V</kbd>.</p>\n',
   'faq': [('Phím tắt dán không định dạng trên Mac là gì?',
            'Option-Shift-Command-V dán và khớp kiểu chữ xung quanh ở hầu hết app trên Mac, giống lệnh Sửa, Dán và khớp kiểu. Google Tài liệu dùng Shift-Command-V.'),
@@ -3730,7 +3730,7 @@ GUIDES.extend([{'lang': 'en',
           'app bạn thêm vào danh sách loại trừ.</p>\n'
           '<figure class="fig-app wide"><img src="../mintclip.jpg" alt="Danh sách Mintclip nổi trên trang Mintclip của Tidymint, đang giữ chữ, link, một ảnh và một mã màu" width="1600" height="1050" '
           'loading="lazy"><figcaption>Mintclip trong Tidymint: xoá một mục, một giờ vừa qua, hoặc mọi thứ bạn đã copy.</figcaption></figure>\n'
-          '<p>Hướng dẫn đủ: <a href="{HOME}mintclip-lich-su-clipboard-mac/">lịch sử clipboard trên Mac</a>.</p>\n',
+          '<p>Hướng dẫn đủ: <a href="{HOME}mintclip-lich-su-clipboard-mac/">lịch sử clipboard trên Mac</a>. Xem từng mẹo trong clip ngắn: <a href="{HOME}meo-mintclip/">Mẹo Mintclip</a>.</p>\n',
   'faq': [('Vì sao MacBook không copy, paste được?',
            'Hay gặp nhất là app không cho làm ở đó, mục trong menu Sửa bị mờ. Nếu không, thoát rồi mở lại app, rồi khởi động lại máy. Dán sang thiết bị khác cần thiết lập Bảng nhớ tạm chung.'),
           ('Xoá clipboard trên Mac thế nào?', 'Copy thứ mới là thứ cũ bị thay. Từ macOS 26, mở màn clipboard của Spotlight bằng Command-Space rồi Command-4, bấm nút Thêm và chọn Xoá lịch sử.'),
@@ -3918,7 +3918,7 @@ GUIDES.extend([{'lang': 'en',
           '</ol>\n'
           '<figure class="fig-app wide"><img src="../mintdrop.jpg" alt="The Mintdrop page in Tidymint with the floating shelf holding four files: a photo, an image, a PDF and a text file" '
           'width="1600" height="891" loading="lazy"><figcaption>Mintdrop in Tidymint: files wait on the shelf until you drop each one where it goes.</figcaption></figure>\n'
-          '<p>Dropped in the wrong place? Undo on the shelf puts the file back. The full walk-through: <a href="{HOME}mintdrop-drop-shelf-mac/">gather files on one floating shelf</a>.</p>\n',
+          '<p>Dropped in the wrong place? Undo on the shelf puts the file back. The full walk-through: <a href="{HOME}mintdrop-drop-shelf-mac/">gather files on one floating shelf</a>. Each trick in a short clip: <a href="{HOME}mintdrop-tips/">Mintdrop tips</a>.</p>\n',
   'faq': [('Why is drag and drop not working on my Mac?',
            'Finder may have stopped responding: relaunch it from the Force Quit window. If dragging fails in every app, restart. On a trackpad, check the dragging style in Pointer Control, Trackpad '
            'Options.'),
@@ -4182,7 +4182,7 @@ GUIDES.extend([{'lang': 'en',
           '</ol>\n'
           '<figure class="fig-app wide"><img src="../mintdrop.jpg" alt="Trang Mintdrop của Tidymint với chiếc kệ nổi đang giữ bốn file: một ảnh chụp, một ảnh, một PDF và một file chữ" width="1600" '
           'height="891" loading="lazy"><figcaption>Mintdrop trong Tidymint: file nằm chờ trên kệ tới khi bạn thả từng file đúng chỗ.</figcaption></figure>\n'
-          '<p>Thả nhầm chỗ? Nút Hoàn tác trên kệ đưa file về chỗ cũ. Hướng dẫn đủ: <a href="{HOME}mintdrop-ke-tha-file-mac/">gom file từ nhiều nơi về một kệ nổi</a>.</p>\n',
+          '<p>Thả nhầm chỗ? Nút Hoàn tác trên kệ đưa file về chỗ cũ. Hướng dẫn đủ: <a href="{HOME}mintdrop-ke-tha-file-mac/">gom file từ nhiều nơi về một kệ nổi</a>. Xem từng mẹo trong clip ngắn: <a href="{HOME}meo-mintdrop/">Mẹo Mintdrop</a>.</p>\n',
   'faq': [('Vì sao MacBook không kéo thả được?',
            'Có thể Finder đã treo: khởi chạy lại Finder từ cửa sổ Bắt buộc thoát. Mọi app đều không kéo được thì khởi động lại máy. Dùng bàn di chuột thì kiểm kiểu kéo ở Điều khiển con trỏ, Tùy chọn '
            'bàn di chuột.'),
@@ -4356,7 +4356,7 @@ GUIDES.extend([{'lang': 'en',
           '</ol>\n'
           '<figure class="fig-app wide"><img src="../mintclip.jpg" alt="The Mintclip list floating over Tidymint\'s Mintclip page, holding text, links, an image and a colour code" width="1600" '
           'height="1050" loading="lazy"><figcaption>Mintclip in Tidymint: your recent copies, newest at the top, with a preview below.</figcaption></figure>\n'
-          '<p>Everything stays on your Mac. The full walk-through: <a href="{HOME}mintclip-clipboard-history-mac/">clipboard history on Mac</a>.</p>\n',
+          '<p>Everything stays on your Mac. The full walk-through: <a href="{HOME}mintclip-clipboard-history-mac/">clipboard history on Mac</a>. Each trick in a short clip: <a href="{HOME}mintclip-tips/">Mintclip tips</a>.</p>\n',
   'faq': [('Where is the clipboard on a Mac?', "It isn't an app or a folder. The Mac keeps your last copy in memory. To see it, click Finder and choose Edit, Show Clipboard."),
           ('How do I see clipboard history on Mac?',
            'On macOS 26 and later, press Command-Space, then Command-4, to see recent copies in Spotlight. On older versions, or for a longer history, use a clipboard manager such as Mintclip.'),
@@ -4443,7 +4443,7 @@ GUIDES.extend([{'lang': 'en',
           '</ol>\n'
           '<figure class="fig-app wide"><img src="../mintclip.jpg" alt="Danh sách Mintclip nổi trên trang Mintclip của Tidymint, đang giữ chữ, link, một ảnh và một mã màu" width="1600" height="1050" '
           'loading="lazy"><figcaption>Mintclip trong Tidymint: các lần copy gần đây, mới nhất ở trên, xem trước ở dưới.</figcaption></figure>\n'
-          '<p>Mọi thứ nằm trên máy bạn. Hướng dẫn đủ: <a href="{HOME}mintclip-lich-su-clipboard-mac/">lịch sử clipboard trên Mac</a>.</p>\n',
+          '<p>Mọi thứ nằm trên máy bạn. Hướng dẫn đủ: <a href="{HOME}mintclip-lich-su-clipboard-mac/">lịch sử clipboard trên Mac</a>. Xem từng mẹo trong clip ngắn: <a href="{HOME}meo-mintclip/">Mẹo Mintclip</a>.</p>\n',
   'faq': [('Clipboard trên Mac nằm ở đâu?', 'Clipboard không phải app hay thư mục. Mac giữ lần copy cuối trong bộ nhớ. Muốn xem, bấm Finder rồi chọn Sửa, Hiển thị Bảng nhớ tạm.'),
           ('Xem lịch sử clipboard trên Mac thế nào?',
            'Từ macOS 26, nhấn Command-Space rồi Command-4 để xem các lần copy gần đây trong Spotlight. Bản macOS cũ hơn, hoặc muốn giữ lâu hơn, dùng app lịch sử clipboard như Mintclip.'),
@@ -4568,7 +4568,7 @@ GUIDES.extend([{'lang': 'en',
           '<li>Choose <b>Tools → Mintclip</b> and click <b>Turn on Mintclip</b>. Allow pasting from other apps when macOS asks.</li>\n'
           '<li>Copy as usual, then press <kbd>⌃</kbd> <kbd>⌥</kbd> <kbd>V</kbd> to see your history.</li>\n'
           '</ol>\n'
-          '<p>The full walk-through: <a href="{HOME}mintclip-clipboard-history-mac/">clipboard history on Mac</a>.</p>\n',
+          '<p>The full walk-through: <a href="{HOME}mintclip-clipboard-history-mac/">clipboard history on Mac</a>. Each trick in a short clip: <a href="{HOME}mintclip-tips/">Mintclip tips</a>.</p>\n',
   'faq': [('What is a clipboard manager?', 'An app that keeps a history of what you copy, so you can find an older copy and paste it again. A Mac on its own keeps only the last one.'),
           ('Does macOS have a clipboard history?', 'Yes, since macOS 26 Tahoe: press Command-Space, then Command-4, to see recent copies in Spotlight. Older versions keep only the last copy.'),
           ('Which clipboard managers are free?', "Spotlight's history (macOS 26+), Maccy from GitHub, Raycast's free plan with three months of history, and Mintclip for 100 items."),
@@ -4893,7 +4893,7 @@ GUIDES.extend([{'lang': 'en',
           '<li>Choose <b>Tools → Mintdrop</b> and click <b>Turn on</b>.</li>\n'
           '<li>Drag a file and shake the pointer: the shelf appears under it.</li>\n'
           '</ol>\n'
-          '<p>The full walk-through: <a href="{HOME}mintdrop-drop-shelf-mac/">gather files on one floating shelf</a>.</p>\n',
+          '<p>The full walk-through: <a href="{HOME}mintdrop-drop-shelf-mac/">gather files on one floating shelf</a>. Each trick in a short clip: <a href="{HOME}mintdrop-tips/">Mintdrop tips</a>.</p>\n',
   'faq': [('What is a drop shelf on Mac?',
            'A small floating window that holds files while you get to where they belong. You drop files on it from several places, then drag each one out to a folder or an app.'),
           ('Is Dropover free?',
@@ -5015,7 +5015,7 @@ GUIDES.extend([{'lang': 'en',
           '<li>Chọn <b>Công cụ → Mintclip</b>, bấm <b>Bật Mintclip</b>. Khi macOS hỏi, cho phép dán từ app khác.</li>\n'
           '<li>Copy như thường, rồi nhấn <kbd>⌃</kbd> <kbd>⌥</kbd> <kbd>V</kbd> để xem lịch sử.</li>\n'
           '</ol>\n'
-          '<p>Hướng dẫn đủ: <a href="{HOME}mintclip-lich-su-clipboard-mac/">lịch sử clipboard trên Mac</a>.</p>\n',
+          '<p>Hướng dẫn đủ: <a href="{HOME}mintclip-lich-su-clipboard-mac/">lịch sử clipboard trên Mac</a>. Xem từng mẹo trong clip ngắn: <a href="{HOME}meo-mintclip/">Mẹo Mintclip</a>.</p>\n',
   'faq': [('App lịch sử clipboard là gì?', 'Là app giữ lại những gì bạn copy, để bạn tìm một lần copy cũ và dán lại. Riêng Mac chỉ nhớ lần copy cuối.'),
           ('macOS có lịch sử clipboard không?', 'Có, từ macOS 26 Tahoe: nhấn Command-Space rồi Command-4 để xem các lần copy gần đây trong Spotlight. Bản cũ hơn chỉ giữ lần copy cuối.'),
           ('App clipboard nào miễn phí?', 'Lịch sử trong Spotlight (macOS 26 trở lên), Maccy bản GitHub, gói miễn phí của Raycast với lịch sử 3 tháng, và Mintclip với 100 mục.'),
@@ -5331,7 +5331,7 @@ GUIDES.extend([{'lang': 'en',
           '<li>Chọn <b>Công cụ → Mintdrop</b>, bấm <b>Bật Mintdrop</b>.</li>\n'
           '<li>Kéo một file rồi lắc con trỏ: kệ hiện ngay bên dưới.</li>\n'
           '</ol>\n'
-          '<p>Hướng dẫn đủ: <a href="{HOME}mintdrop-ke-tha-file-mac/">gom file từ nhiều nơi về một kệ nổi</a>.</p>\n',
+          '<p>Hướng dẫn đủ: <a href="{HOME}mintdrop-ke-tha-file-mac/">gom file từ nhiều nơi về một kệ nổi</a>. Xem từng mẹo trong clip ngắn: <a href="{HOME}meo-mintdrop/">Mẹo Mintdrop</a>.</p>\n',
   'faq': [('Kệ thả file trên Mac là gì?', 'Là một cửa sổ nhỏ nổi trên màn hình, giữ file giúp bạn trong lúc đi tới chỗ cần đặt. Bạn thả file vào từ nhiều nơi, rồi kéo từng file ra thư mục hay app.'),
           ('Dropover có miễn phí không?',
            'Tải miễn phí. 14 ngày đầu đủ tính năng; sau đó vẫn miễn phí nhưng phải chờ 3 giây trước khi thao tác với kệ. Dropover Pro, mua một lần 7,99 USD tại Mỹ, bỏ thời gian chờ.'),
@@ -6838,6 +6838,7 @@ GUIDES.append(dict(
   ],
   box=("Mintdrop is part of Tidymint", "The shelf with up to 5 files is free. Plus removes the limit and adds dragging all at once and quick actions.", "See Mintdrop Plus", "{HOME}plus/"),
   more=[("How Mintdrop works", "{HOME}mintdrop-drop-shelf-mac/", "Turn it on, open the shelf, move or copy, privacy."),
+        ("Mintclip tips", "{HOME}mintclip-tips/", "Short clips of the clipboard history: search, paste, pin."),
         ("Drop shelf apps compared", "{HOME}drop-shelf-apps-mac/", "Mintdrop, Dropover and Yoink side by side."),
         ("Drag and drop not working on Mac", "{HOME}drag-and-drop-not-working-mac/", "What to check when dragging files fails.")],
   alt="meo-mintdrop",
@@ -6892,6 +6893,7 @@ GUIDES.append(dict(
   ],
   box=("Mintdrop là một phần của Tidymint", "Kệ giữ tối đa 5 file là miễn phí. Plus bỏ giới hạn, thêm kéo cả kệ một lần và Làm nhanh.", "Xem Mintdrop Plus", "{HOME}plus/"),
   more=[("Cách dùng Mintdrop", "{HOME}mintdrop-ke-tha-file-mac/", "Bật kệ, mở kệ, chuyển hay sao chép, quyền riêng tư."),
+        ("Mẹo Mintclip", "{HOME}meo-mintclip/", "Clip ngắn về lịch sử copy: tìm, dán, ghim."),
         ("So sánh app kệ thả file", "{HOME}app-ke-tha-file-mac/", "Mintdrop, Dropover và Yoink đặt cạnh nhau."),
         ("Kéo thả không được trên Mac", "{HOME}keo-tha-khong-duoc-mac/", "Kiểm tra gì khi kéo thả file không ăn.")],
   alt="mintdrop-tips",

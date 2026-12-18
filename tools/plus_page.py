@@ -417,6 +417,14 @@ def buy_button(product, label, cls, aria=None):
     return '<button class="btn %s" data-buy="%s" type="button" disabled%s>%s</button>' % (cls, product, a, label)
 
 
+# Tips pages with short clips (layout C), linked from the tool's row so a visitor sees the tool at work.
+TIPS_LINK = {
+    "en": {"mintdrop": ' <a class="tips" href="../mintdrop-tips/">See it in short clips&nbsp;→</a>',
+           "mintclip": ' <a class="tips" href="../mintclip-tips/">See it in short clips&nbsp;→</a>'},
+    "vi": {"mintdrop": ' <a class="tips" href="../meo-mintdrop/">Xem clip mẹo dùng&nbsp;→</a>',
+           "mintclip": ' <a class="tips" href="../meo-mintclip/">Xem clip mẹo dùng&nbsp;→</a>'},
+}
+
 def body(k):
     t = T[k]; ok = S.icon("check", 16)
     cur = (" " + t["cur"]) if t["cur"] else ""
@@ -436,7 +444,7 @@ def body(k):
         return ('<li id="plus-%s"><div class="row">%s<span class="name"><b>%s <span class="pl">Plus</span></b><small>%s</small></span>'
                 '<span class="a%s"><small class="k">%s</small>%s</span><span class="b"><small class="k">%s</small>%s</span>%s</div>'
                 '<details class="more"><summary>%s</summary><div class="sub" role="table" aria-label="%s">%s</div></details></li>') % (
-            key, S.icon(ic, 22), name, t["about"][key], " no" if not had else "", t["cols"][1], free, t["cols"][2], plus,
+            key, S.icon(ic, 22), name, t["about"][key] + TIPS_LINK[k].get(key, ""), " no" if not had else "", t["cols"][1], free, t["cols"][2], plus,
             buy_button(key, t["buy"], "ghost", "%s %s Plus" % (t["buy"], name)),
             (t["adds"] if had else t["only_plus"]) % len(new), name, table)
     singles = "".join(tool(*x) for x in TOOLS)
