@@ -2239,7 +2239,7 @@ GUIDES.append(dict(
 <h2 id="bao-loi">Thấy lỗi bảo mật? Báo cho chúng tôi</h2>
 <p>Gửi email tới <b>hello@tidymint.app</b> (tiêu đề "Security"), hoặc bấm <b>Report a vulnerability</b> trong thẻ Security của <a href="https://github.com/HaiTrung-Workspace/tidymint/security">kho GitHub</a>. Bạn sẽ nhận phản hồi trong 24 giờ.</p>
 """,
-  faq=[("Dọn dẹp miễn phí thì kiếm tiền từ đâu?", "Tidymint không bán dữ liệu và không chạy quảng cáo. Phần trả tiền là Tidymint Plus, mua một lần: 3,99 USD mỗi công cụ hoặc 10,99 USD trọn gói. Ngoài ra có tiền ủng hộ tự nguyện qua GitHub Sponsors. Dọn dẹp vẫn miễn phí."),
+  faq=[("Dọn dẹp miễn phí thì kiếm tiền từ đâu?", "Tidymint không bán dữ liệu và không chạy quảng cáo. Phần trả tiền là Tidymint Plus, mua một lần, giá ở trang Plus. Ngoài ra có tiền ủng hộ tự nguyện qua GitHub Sponsors. Dọn dẹp vẫn miễn phí."),
        ("Phần mềm diệt virus trên máy tôi báo Tidymint thì sao?", "Hãy gửi email cho chúng tôi kèm tên phần mềm và ảnh chụp thông báo. Bạn cũng có thể so mã SHA-256 và xem kết quả VirusTotal như hướng dẫn ở trên để biết file có đúng là bản chính thức không."),
        ("Vì sao macOS báo không thể xác minh nhà phát triển?", "Bản 0.6.0 trở về trước chưa được công chứng. Hãy tải bản mới nhất. Bản mới vẫn báo như vậy thì đừng mở: tải lại từ tidymint.app và làm mục Cách bạn tự kiểm file vừa tải về."),
        ("Tidymint có đọc nội dung file của tôi không?", "Khi dọn, phần lớn chỉ đọc tên, kích thước, ngày. Nội dung chỉ được đọc khi tìm file trùng và khi kiểm script trong thư mục dự án bạn tự khai. Các công cụ Mint đọc nội dung khi làm việc bạn giao, ví dụ tìm chữ trong ảnh hay đổi định dạng. Việc đọc đều diễn ra trên máy."),
@@ -2338,7 +2338,7 @@ GUIDES.append(dict(
 <h2 id="report">Found a security issue? Tell us</h2>
 <p>Email <b>hello@tidymint.app</b> (subject "Security"), or click <b>Report a vulnerability</b> on the Security tab of the <a href="https://github.com/HaiTrung-Workspace/tidymint/security">GitHub repository</a>. You'll get a reply within 24 hours.</p>
 """,
-  faq=[("If it's free, how does Tidymint make money?", "Tidymint doesn't sell data and shows no ads. The paid part is Tidymint Plus, a one-time purchase: $3.99 per tool or $10.99 for all five. There is also voluntary support through GitHub Sponsors. Cleaning stays free."),
+  faq=[("If it's free, how does Tidymint make money?", "Tidymint doesn't sell data and shows no ads. The paid part is Tidymint Plus, a one-time purchase; prices are on the Plus page. There is also voluntary support through GitHub Sponsors. Cleaning stays free."),
        ("My antivirus flags Tidymint. What now?", "Email us with the name of the antivirus and a screenshot of the warning. You can also compare the SHA-256 and check the VirusTotal result as shown above, to confirm the file is the official one."),
        ("Why does macOS say it can't verify the developer?", "Version 0.6.0 and earlier are not notarized. Download the latest version instead. If the latest version says the same, don't open it: download it again from tidymint.app and follow How to check the file you downloaded."),
        ("Does Tidymint read the contents of my files?", "When cleaning, mostly it reads only names, sizes and dates, and contents only when finding duplicates and when checking scripts in project folders you add yourself. The Mint tools read contents to do what you ask, like finding text in an image or converting it. All of that reading happens on your Mac."),
@@ -6728,7 +6728,7 @@ GUIDES.extend([{'lang': 'en',
           'display connected, Mintangle tells you so and leaves the window where it is.</p>\n'
           '<div class="ptip"><p><b>Pro tip:</b> under <b>Pressing the same shortcut again</b>, choose <b>Jump to the next display</b>. Then pressing <kbd>⌃⌥←</kbd> twice moves the window to the '
           'display on the left.</p></div>\n'
-          '<p>Moving windows between displays is part of Plus, a one-time purchase: $3.99 per tool or $10.99 for all five. Halves, corners and drag to an edge stay free; see <a '
+          '<p>Moving windows between displays is part of Plus, a one-time purchase: see the <a href="{HOME}plus/">Plus page</a>. Halves, corners and drag to an edge stay free; see <a '
           'href="{HOME}mintangle-window-tiling-mac/">how to split screen on Mac</a>.</p>\n',
   'faq': [('How do I move a window to another monitor on Mac?',
            'Set your displays to extend the desktop in System Settings, Displays. Then drag the window by its title bar across the edge of the screen onto the other monitor, and let go.'),
@@ -6802,7 +6802,7 @@ GUIDES.extend([{'lang': 'en',
           'màn hình, Mintangle báo cho bạn và để cửa sổ yên chỗ cũ.</p>\n'
           '<div class="ptip"><p><b>Mẹo:</b> ở mục <b>Bấm một phím tắt nhiều lần liền</b>, chọn <b>Nhảy sang màn hình bên cạnh</b>. Khi đó nhấn <kbd>⌃⌥←</kbd> hai lần là cửa sổ sang màn hình bên '
           'trái.</p></div>\n'
-          '<p>Đổi cửa sổ giữa các màn hình nằm trong Plus, mua một lần: 3,99 USD mỗi công cụ hoặc 10,99 USD trọn gói. Nửa màn hình, góc và kéo vào mép vẫn miễn phí; xem <a '
+          '<p>Đổi cửa sổ giữa các màn hình nằm trong Plus, mua một lần: xem <a href="{HOME}plus/">trang Plus</a>. Nửa màn hình, góc và kéo vào mép vẫn miễn phí; xem <a '
           'href="{HOME}mintangle-xep-cua-so-mac/">cách chia đôi màn hình MacBook</a>.</p>\n',
   'faq': [('Làm sao đổi cửa sổ sang màn hình khác trên Mac?',
            'Đặt hai màn hình ở chế độ mở rộng màn hình nền trong Cài đặt hệ thống, Màn hình. Sau đó kéo cửa sổ bằng thanh tiêu đề qua mép màn hình sang màn hình kia rồi thả ra.'),
