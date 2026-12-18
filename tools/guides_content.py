@@ -127,7 +127,7 @@ dict(
 
 <h2 id="cach-2-trinh-go">Cách 2: Dùng trình gỡ cài đặt của app</h2>
 <p>Một số app lớn có trình gỡ riêng, ví dụ bộ Adobe, Microsoft Office, phần mềm diệt virus, driver máy in. Tìm file tên <b>Uninstall</b> hoặc <b>Uninstaller</b> trong thư mục của app, hoặc mục gỡ cài đặt trong phần Cài đặt của app.</p>
-<p>Apple khuyên đây là <b>cách tốt nhất</b> nếu app có, vì trình gỡ xoá được cả mục khởi động cùng máy, tiện ích mở rộng và dữ liệu nằm ở nơi khác.</p>
+<p>Apple khuyên đây là <b>cách tốt nhất</b> nếu app có, vì trình gỡ xoá được cả mục khởi động cùng máy, tiện ích mở rộng và dữ liệu nằm ở nơi khác. Từng bước với hai app hay dùng: <a href="{HOME}go-chrome-tren-mac/">Google Chrome</a> và <a href="{HOME}go-zoom-tren-mac/">Zoom</a>.</p>
 
 <h2 id="macos-26">Lưu ý trên macOS 26 Tahoe</h2>
 <p>Trên các bản macOS cũ, bạn có thể vào Launchpad, giữ biểu tượng app đến khi rung rồi bấm dấu X. Từ <b>macOS 26 Tahoe</b>, Launchpad được gộp vào Spotlight và <b>không còn nút xoá app</b>. Vì vậy trên macOS 26, hãy dùng Finder (cách 1) hoặc trình gỡ cài đặt (cách 2). Không biết máy mình bản nào thì vào <b>menu Apple › Giới thiệu về máy Mac này</b>.</p>
@@ -462,7 +462,7 @@ dict(
 <p>Sáu chỗ ở trên là đúng những thư mục Tidymint quét: <b>Dọn ngay</b> gom bộ nhớ đệm, nhật ký, file cài đặt cũ thành từng nhóm có nhãn an toàn và chỉ dọn khi bạn bấm; <b>Bản đồ ổ đĩa</b> vẽ snapshot, sao lưu iPhone, thư mục Xcode, Docker, Ollama thành bóng to nhỏ kèm chú thích; <b>Dọn theo ứng dụng</b> cho thấy Zalo, Chrome, CapCut giữ gì, ảnh và video Zalo xếp theo tháng. Mọi thứ chỉ vào Thùng rác, có Hoàn tác. Dọn dẹp miễn phí, lõi mã nguồn mở, tiếng Việt.</p>
 <h3>Để ổ không đầy lại</h3>
 <ul>
-<li><b>Khởi động lại mỗi tuần.</b> macOS dọn file tạm và phần "có thể xoá" khi khởi động lại.</li>
+<li><b>Thiếu chỗ lúc cần cập nhật?</b> Theo Apple, khởi động ở chế độ an toàn sẽ xoá một số bộ nhớ đệm hệ thống; chúng được tạo lại khi cần.</li>
 <li><b>Đổ Thùng rác.</b> File trong Thùng rác vẫn tính dung lượng. Finder › Cài đặt › Nâng cao › Xoá các mục khỏi Thùng rác sau 30 ngày sẽ làm hộ bạn.</li>
 <li><b>Đặt giới hạn ở app nào cho phép:</b> đính kèm Mail để Gần đây, Tin nhắn giữ một năm, Docker giới hạn file ổ đĩa, Spotify giới hạn cache.</li>
 <li><b>Mỗi tháng xem một lần.</b> Năm phút nhìn bản đồ ổ đĩa đỡ hơn một lần hoảng khi hiện "ổ đĩa sắp đầy".</li>
@@ -551,7 +551,7 @@ dict(
 <p>The six places above are exactly what Tidymint scans: <b>Clean Now</b> groups caches, logs and old installers with a safety label on each group and cleans only when you click; <b>Space Lens</b> draws snapshots, iPhone backups, Xcode, Docker and Ollama folders as bubbles with plain-language notes; <b>Clean by App</b> shows what Zalo, Chrome and CapCut keep, with Zalo media sorted by month. Everything goes to the Trash, with Undo. Free to clean, open-source core.</p>
 <h3>Keep it from coming back</h3>
 <ul>
-<li><b>Restart once a week.</b> macOS purges temporary files and purgeable space on restart.</li>
+<li><b>Short on space for an update?</b> Apple says starting up in safe mode clears some system caches; they are rebuilt when needed.</li>
 <li><b>Empty the Trash.</b> Files in the Trash still count. Finder › Settings › Advanced › Remove items from the Trash after 30 days does it for you.</li>
 <li><b>Set limits where the app allows it:</b> Mail attachments to Recent, Messages to one year, Docker disk image size, Spotify cache size.</li>
 <li><b>Check once a month.</b> Five minutes in a disk map beats a panic when the "disk almost full" warning appears.</li>
@@ -890,7 +890,7 @@ dict(
 <ol class="steps">
 <li><b>Empty the Trash.</b> Deleted files keep using space until you do. In Storage you can also turn on <b>Empty Trash Automatically</b> after 30 days.</li>
 <li><b>Clear Downloads.</b> Sort by size and remove old installers (<code>.dmg</code>, <code>.pkg</code>) and archives you have already opened.</li>
-<li><b>Turn on Optimize Storage.</b> If you pay for iCloud, macOS can keep only recent files on your Mac and download the rest on demand.</li>
+<li><b>Turn on Optimize Storage.</b> If you pay for iCloud, macOS can keep only recent files on your Mac and download the rest on demand. What each recommendation does: <a href="{HOME}optimize-storage-mac/">Optimize Storage on Mac, explained</a>.</li>
 <li><b>Clear browser and app caches.</b> See the steps below.</li>
 <li><b>Find large files.</b> In Storage, open <b>Documents</b> and sort by size. Videos and old project exports are usually at the top. Step by step: <a href="{HOME}find-large-files-mac/">how to find large files on Mac</a>.</li>
 <li><b>Remove duplicate files.</b> Photos and downloads often exist two or three times under different names.</li>
@@ -1109,7 +1109,7 @@ dict(
 <ol class="steps">
 <li><b>Đổ Thùng rác.</b> File đã xoá vẫn chiếm chỗ cho tới khi bạn đổ. Trong mục Dung lượng có thể bật tự động đổ Thùng rác sau 30 ngày.</li>
 <li><b>Dọn thư mục Tải về.</b> Sắp xếp theo kích thước, bỏ các file cài đặt cũ (<code>.dmg</code>, <code>.pkg</code>) và file nén đã giải nén xong.</li>
-<li><b>Bật Tối ưu hoá dung lượng</b> (Optimize Storage). Nếu bạn có gói iCloud, macOS chỉ giữ file mới trên máy, file cũ tải về khi bạn mở.</li>
+<li><b>Bật Tối ưu hoá dung lượng</b> (Optimize Storage). Nếu bạn có gói iCloud, macOS chỉ giữ file mới trên máy, file cũ tải về khi bạn mở. Từng đề xuất làm gì: <a href="{HOME}toi-uu-dung-luong-mac/">tối ưu hóa dung lượng trên Mac</a>.</li>
 <li><b>Xoá bộ nhớ đệm trình duyệt và app.</b> Xem cách làm ở dưới.</li>
 <li><b>Tìm file lớn.</b> Trong mục Dung lượng, mở <b>Tài liệu</b> rồi sắp xếp theo kích thước. Video và file xuất dự án cũ thường đứng đầu. Từng bước có trong bài <a href="{HOME}tim-file-lon-tren-mac/">cách tìm file lớn trên Mac</a>.</li>
 <li><b>Xoá file trùng.</b> Ảnh và file tải về hay có hai ba bản dưới tên khác nhau.</li>
@@ -1316,7 +1316,7 @@ dict(
 
 <h2 id="uninstaller">Way 2: Use the app's own uninstaller</h2>
 <p>Some big apps ship with their own uninstaller: Adobe apps, Microsoft Office, antivirus tools, printer drivers. Look for an app named <b>Uninstall</b> or <b>Uninstaller</b> in the app's folder, or a remove or reset option in the app's settings.</p>
-<p>Apple calls this the best way when it exists, because the uninstaller also removes login items, extensions and data stored elsewhere.</p>
+<p>Apple calls this the best way when it exists, because the uninstaller also removes login items, extensions and data stored elsewhere. Step by step for two common apps: <a href="{HOME}uninstall-chrome-mac/">Google Chrome</a> and <a href="{HOME}uninstall-zoom-mac/">Zoom</a>.</p>
 
 <h2 id="tahoe">A note on macOS 26 Tahoe</h2>
 <p>On older macOS versions you could open Launchpad, hold an icon until it jiggles and click the X. In <b>macOS 26 Tahoe</b>, Launchpad is folded into Spotlight and that delete button is gone. On macOS 26, use Finder (way 1) or the app's uninstaller (way 2). To check your version, open <b>Apple menu › About This Mac</b>.</p>
@@ -1470,6 +1470,13 @@ docker system df</pre>
 <li><b>node_modules</b> in projects you no longer work on can be deleted. <code>npm install</code> brings them back from <code>package.json</code> and the lock file.</li>
 <li>The <b>npm cache</b> lives in <code>~/.npm</code>. npm's own docs say clearing it is usually unnecessary because the cache is self-healing, which is why <code>npm cache clean --force</code> needs the force flag. Clear it only to get the space back.</li>
 </ul>
+<h3>How to clear the npm cache</h3>
+<p>npm doesn't remove cache data by itself: the cache grows as you install packages.</p>
+<ol>
+<li>See how big it is: <code class="cp">du -sh ~/.npm</code></li>
+<li>To tidy it without emptying it, run <code class="cp">npm cache verify</code>. It checks the cache and garbage-collects data it no longer needs.</li>
+<li>To empty it, run <code class="cp">npm cache clean --force</code>. The next install downloads packages again.</li>
+</ol>
 
 <h2 id="brew">Homebrew and pip</h2>
 <ul>
@@ -1514,7 +1521,7 @@ docker system df</pre>
   sources=[
     ("Docker docs: docker system prune", "https://docs.docker.com/reference/cli/docker/system/prune/"),
     ("Docker docs: Prune unused objects", "https://docs.docker.com/engine/manage-resources/pruning/"),
-    ("npm docs: npm cache", "https://docs.npmjs.com/cli/v10/commands/npm-cache"),
+    ("npm docs: npm cache", "https://docs.npmjs.com/cli/v11/commands/npm-cache"),
     ("Homebrew FAQ", "https://docs.brew.sh/FAQ"),
     ("pip docs: pip cache", "https://pip.pypa.io/en/stable/cli/pip_cache/"),
     ("Ollama FAQ: where models are stored", "https://docs.ollama.com/faq"),
@@ -1564,6 +1571,13 @@ docker system df</pre>
 <li><b>node_modules</b> trong dự án đã thôi làm xoá được. Chạy <code>npm install</code> là có lại, theo <code>package.json</code> và file lock.</li>
 <li><b>Bộ nhớ đệm npm</b> nằm ở <code>~/.npm</code>. Tài liệu của npm nói thường không cần xoá vì bộ nhớ đệm tự sửa lỗi, nên lệnh <code>npm cache clean --force</code> mới bắt thêm cờ force. Chỉ xoá khi cần lấy lại chỗ.</li>
 </ul>
+<h3>Cách xoá bộ nhớ đệm npm</h3>
+<p>npm không tự xoá dữ liệu trong bộ nhớ đệm: bộ nhớ đệm lớn dần theo số gói bạn cài.</p>
+<ol>
+<li>Xem nó nặng bao nhiêu: <code class="cp">du -sh ~/.npm</code></li>
+<li>Muốn dọn gọn mà không xoá hết, chạy <code class="cp">npm cache verify</code>. Lệnh này kiểm bộ nhớ đệm và bỏ phần dữ liệu không còn cần.</li>
+<li>Muốn xoá hết, chạy <code class="cp">npm cache clean --force</code>. Lần cài sau npm tải lại gói.</li>
+</ol>
 
 <h2 id="brew">Homebrew và pip</h2>
 <ul>
@@ -1608,7 +1622,7 @@ docker system df</pre>
   sources=[
     ("Docker: docker system prune", "https://docs.docker.com/reference/cli/docker/system/prune/"),
     ("Docker: dọn đối tượng không dùng", "https://docs.docker.com/engine/manage-resources/pruning/"),
-    ("npm: npm cache", "https://docs.npmjs.com/cli/v10/commands/npm-cache"),
+    ("npm: npm cache", "https://docs.npmjs.com/cli/v11/commands/npm-cache"),
     ("Homebrew FAQ", "https://docs.brew.sh/FAQ"),
     ("pip: pip cache", "https://pip.pypa.io/en/stable/cli/pip_cache/"),
     ("Ollama FAQ: nơi lưu mô hình", "https://docs.ollama.com/faq"),
@@ -5331,3 +5345,1443 @@ GUIDES.extend([{'lang': 'en',
            ('So sánh app xếp cửa sổ Mac', '{HOME}app-xep-cua-so-mac/', 'Rectangle, Magnet, BetterSnapTool và Mintangle.'),
            ('So sánh app lịch sử clipboard', '{HOME}app-lich-su-clipboard-mac/', 'Maccy, CopyClip, Paste, Raycast và Mintclip.')],
   'alt': 'drop-shelf-apps-mac'}])
+
+# Wave 3 guides (content plan research/2026-12-18_web-content-plan.md), layout A, 18/12/2026: uninstall Chrome, uninstall Zoom
+GUIDES.extend([
+dict(
+  lang="en", slug="uninstall-chrome-mac", topic="apps", date="2026-12-18", read="6 min read", layout="A",
+  title="How to Uninstall Google Chrome on Mac (2026) | Tidymint",
+  desc="Uninstall Google Chrome on Mac: save your bookmarks, move the app to the Trash, delete the profile data it leaves and see what happens to Google's updater.",
+  crumb="Uninstall Chrome",
+  h1="How to Uninstall Google Chrome on Mac",
+  dek="Remove Chrome from your Mac and keep what you want to keep. How to save your bookmarks, delete the app, clear the profile data it leaves behind and deal with Google's updater.",
+  side="Clear Chrome's cache and remove apps. Everything goes to the Trash first.",
+  tldr="", toc=[("bookmarks","Save your bookmarks first"),("finder","Delete Chrome in Finder"),("profile","Delete Chrome's profile data"),("tidymint","Uninstall Chrome with Tidymint"),("updater","What about Google's updater?"),("faq","FAQ")],
+  howto=("Uninstall Google Chrome on Mac", ["Right-click Chrome in the Dock and choose Quit.", "Open Finder and click Applications in the sidebar.", "Drag Google Chrome to the Trash.", "Choose Finder, Empty Trash."]),
+  body="""
+<p>You moved to Safari or Firefox, but Chrome still sits in Applications and its cache still fills your Library. Or Chrome keeps acting up and you want a clean reinstall.</p>
+<p class="answer"><b>The short answer:</b> quit Chrome with <kbd>⌘</kbd><kbd>Q</kbd>, then drag <b>Google Chrome</b> from <b>Applications</b> to the Trash. Your bookmarks and history stay in <code>~/Library/Application Support/Google/Chrome</code>. To remove them too, open that folder with <kbd>⇧</kbd><kbd>⌘</kbd><kbd>G</kbd> and move its folders to the Trash. Export your bookmarks first if you want to keep them.</p>
+<div class="tbl"><table class="ways"><tr><th>Way</th><th>What it removes</th><th>Note</th></tr>
+<tr><td>Finder</td><td>The Chrome app</td><td>Google's way; your profile stays</td></tr>
+<tr><td>Profile folder</td><td>Bookmarks, history, settings on this Mac</td><td>Data in your Google Account stays</td></tr>
+<tr><td>Tidymint</td><td>Chrome, its cache and files named after it</td><td>Logins and history stay locked</td></tr>
+<tr><td>Google's updater</td><td>Nothing to do by hand</td><td>Removes itself after the last Google app</td></tr></table></div>
+
+<h2 id="bookmarks">Save your bookmarks first</h2>
+<p>Deleting the profile folder removes your bookmarks from this Mac. Export them to a file first, so another browser or a new Chrome can import them.</p>
+<ol>
+<li>Open Chrome. At the top right, click <b>More</b> (⋮) <b>→ Bookmarks and lists → Bookmark Manager</b>.</li>
+<li>At the top of the Bookmark Manager, click <b>More</b> (⋮) <b>→ Export bookmarks</b>.</li>
+<li>Choose where to save the file.</li>
+</ol>
+<p>Chrome saves your bookmarks as an HTML file. Keep it somewhere outside Chrome's folders, such as Documents.</p>
+<div class="ptip"><p><b>Pro tip:</b> if you sign in to Chrome, the bookmarks, passwords and settings you save go to your Google Account. Sign in again after a reinstall, or on another computer, and they come back.</p></div>
+
+<h2 id="finder">Delete Chrome in Finder</h2>
+<p>This is the way Google describes. It removes the app and leaves your profile data in place.</p>
+<ol>
+<li>In the Dock, right-click Chrome and choose <b>Quit</b>.</li>
+<li>Open <b>Finder</b> and click <b>Applications</b> in the sidebar.</li>
+<li>Drag <b>Google Chrome</b> to the Trash. Enter an administrator password if your Mac asks.</li>
+<li>Choose <b>Finder → Empty Trash</b> when you're sure.</li>
+</ol>
+<p>Chrome is gone, but your bookmarks, history and settings are still on your Mac until you delete them.</p>
+<h3>Remove sites you installed as apps</h3>
+<p>Installed a website as an app, such as Google Docs? Remove it from Chrome before you delete Chrome: open the app, click <b>More</b> (⋮) and choose <b>Uninstall</b>. Their shortcuts live in <code>~/Applications/Chrome Apps</code>.</p>
+
+<h2 id="profile">Delete Chrome's profile data</h2>
+<p>Chrome keeps your bookmarks, history and settings in one folder. Google lists deleting it as an optional step.</p>
+<ol>
+<li>In Finder, choose <b>Go → Go to Folder</b>, or press <kbd>⇧</kbd><kbd>⌘</kbd><kbd>G</kbd>.</li>
+<li>Type <code>~/Library/Application Support/Google/Chrome</code> and press <kbd>Return</kbd>.</li>
+<li>Select all the folders inside and drag them to the Trash.</li>
+</ol>
+<p>Your Chrome data is now off this Mac. If you were signed in, what you saved to your Google Account is still there. Leave the <code>Google</code> folder itself: other Google apps may use it.</p>
+
+<h2 id="tidymint">Uninstall Chrome with Tidymint</h2>
+<p>Chrome keeps most of its web cache apart from the profile, in <code>~/Library/Caches/Google/Chrome</code>. On our test Mac it held 3 GB. Tidymint clears it first, then removes the app.</p>
+<ol>
+<li>Quit Chrome. In Tidymint, click <b>Clean by App</b>, then <b>Google Chrome</b>. <b>Browser cache</b> is ticked, <b>On-device AI models</b> wait for you, and <b>Logins, history, passwords</b> are locked.</li>
+<li>Click <b>Move to Trash</b>.</li>
+<li>Click <b>Uninstaller</b>, select <b>Google Chrome</b> and check the files listed with it, such as its settings file.</li>
+<li>Click <b>Uninstall</b>.</li>
+</ol>
+<figure class="fig-app wide"><img src="../byapp.jpg" alt="Clean by App in Tidymint: Google Chrome with its browser cache, on-device AI models and logins listed apart" width="1600" height="1079" loading="lazy"><figcaption>Clean by App in Tidymint: Google Chrome with its browser cache, on-device AI models and logins listed apart.</figcaption></figure>
+<p>Everything goes to the Trash, and Undo puts it back while it's still there. The Uninstaller doesn't list the profile folder, so your bookmarks stay unless you delete it yourself. AppCleaner and Pearcleaner are free alternatives that list an app's related files.</p>
+
+<h2 id="updater">What about Google's updater?</h2>
+<p>Chrome is kept up to date by Google Software Update, which also updates other Google apps. It has its own folders, such as <code>~/Library/Google/GoogleSoftwareUpdate</code>, so deleting Chrome doesn't delete it.</p>
+<p>You don't need to remove it by hand. Chromium's updater documentation says it checks every hour for apps that are gone. When the last app it updates is uninstalled, it uninstalls itself and leaves only a small log file. While you use another Google app, it stays to keep that app updated.</p>
+""",
+  faq=[("Does deleting Chrome delete my bookmarks?", "No. Dragging Chrome to the Trash removes only the app. Bookmarks, history and settings stay in ~/Library/Application Support/Google/Chrome until you delete that folder. If you were signed in, bookmarks saved to your Google Account stay there too."),
+       ("How do I keep my bookmarks before uninstalling Chrome?", "Export them. In Chrome, click More, Bookmarks and lists, Bookmark Manager, then More and Export bookmarks. Chrome saves an HTML file that another browser can import. Signing in to Chrome also saves them to your Google Account."),
+       ("Does Google's updater stay after I uninstall Chrome?", "For a while. Chromium's updater documentation says it checks every hour for removed apps and uninstalls itself once the last app it updates is gone. If you still use another Google app, it stays to keep that app updated."),
+       ("Can I clear Chrome's cache instead of uninstalling it?", "Yes. Clean by App in Tidymint lists Chrome's browser cache and on-device AI models apart from logins, history and passwords, which stay locked. Pages and images load from the network again, and Chrome downloads the models again when a feature needs them.")],
+  sources=[("Google Chrome Help: Uninstall Google Chrome", "https://support.google.com/chrome/answer/95319?co=GENIE.Platform%3DDesktop"),
+           ("Google Chrome Help: Import Chrome bookmarks &amp; settings (export bookmarks)", "https://support.google.com/chrome/answer/96816"),
+           ("Google Chrome Help: Get your bookmarks, passwords and more on all your devices", "https://support.google.com/chrome/answer/165139"),
+           ("Google Chrome Help: Use web apps", "https://support.google.com/chrome/answer/9658361"),
+           ("Chrome Enterprise Help: Manage Chrome updates (Mac)", "https://support.google.com/chrome/a/answer/7591084"),
+           ("Chromium: Updater functional specification (Uninstallation)", "https://chromium.googlesource.com/chromium/src/+/main/docs/updater/functional_spec.md"),
+           ("Apple: Delete or uninstall apps on Mac", "https://support.apple.com/en-us/102610"),
+           ("Apple: Mac keyboard shortcuts", "https://support.apple.com/en-us/102650")],
+  related=[],
+  more=[("How to uninstall apps on Mac completely", "{HOME}uninstall-apps-mac/", "Delete an app and the settings and caches it leaves behind."),
+        ("How to clear cache on Mac", "{HOME}clear-cache-mac/", "What is safe to delete in your caches, and what to leave alone."),
+        ("Why your Mac keeps filling up on its own", "{HOME}mac-storage-keeps-filling-up/", "Six things that quietly eat space, and how to stop each one."),
+        ("How to stop apps opening at startup on Mac", "{HOME}stop-apps-opening-at-startup-mac/", "Remove login items, background activity and launch agents.")],
+  alt="go-chrome-tren-mac",
+),
+
+dict(
+  lang="vi", slug="go-chrome-tren-mac", topic="apps", date="2026-12-18", read="6 phút đọc", layout="A",
+  title="Cách gỡ Google Chrome trên Mac sạch sẽ (2026) | Tidymint",
+  desc="Gỡ Google Chrome trên Mac: lưu dấu trang trước, chuyển app vào Thùng rác, xoá dữ liệu hồ sơ Chrome để lại và biết trình cập nhật của Google sẽ ra sao.",
+  crumb="Gỡ Chrome",
+  h1="Cách gỡ Google Chrome trên Mac",
+  dek="Gỡ Chrome khỏi Mac mà vẫn giữ được thứ bạn cần. Cách lưu dấu trang, xoá app, dọn dữ liệu hồ sơ Chrome để lại và xử lý trình cập nhật của Google.",
+  side="Dọn bộ nhớ đệm Chrome và gỡ app. Mọi thứ luôn vào Thùng rác trước.",
+  tldr="", toc=[("dau-trang","Lưu dấu trang trước"),("finder","Xoá Chrome bằng Finder"),("ho-so","Xoá dữ liệu hồ sơ Chrome"),("tidymint","Gỡ Chrome bằng Tidymint"),("cap-nhat","Trình cập nhật của Google thì sao?"),("faq","Câu hỏi thường gặp")],
+  howto=("Gỡ Google Chrome trên Mac", ["Nhấp chuột phải vào Chrome trong Dock, chọn Thoát.", "Mở Finder, bấm Ứng dụng ở thanh bên.", "Kéo Google Chrome vào Thùng rác.", "Chọn Finder, Dọn sạch Thùng rác."]),
+  body="""
+<p>Bạn đã chuyển sang Safari hay Firefox, nhưng Chrome vẫn nằm trong Ứng dụng và bộ nhớ đệm của nó vẫn chiếm chỗ trong Thư viện. Hoặc Chrome hay lỗi và bạn muốn cài lại từ đầu.</p>
+<p class="answer"><b>Trả lời ngắn:</b> thoát Chrome bằng <kbd>⌘</kbd><kbd>Q</kbd>, rồi kéo <b>Google Chrome</b> từ <b>Ứng dụng</b> vào Thùng rác. Dấu trang và lịch sử vẫn nằm trong <code>~/Library/Application Support/Google/Chrome</code>. Muốn xoá luôn, mở thư mục đó bằng <kbd>⇧</kbd><kbd>⌘</kbd><kbd>G</kbd> rồi chuyển các thư mục bên trong vào Thùng rác. Cần giữ dấu trang thì xuất ra file trước.</p>
+<div class="tbl"><table class="ways"><tr><th>Cách</th><th>Xoá được gì</th><th>Ghi chú</th></tr>
+<tr><td>Finder</td><td>App Chrome</td><td>Cách của Google; hồ sơ vẫn còn</td></tr>
+<tr><td>Thư mục hồ sơ</td><td>Dấu trang, lịch sử, cài đặt trên máy này</td><td>Dữ liệu trong Tài khoản Google vẫn còn</td></tr>
+<tr><td>Tidymint</td><td>Chrome, bộ nhớ đệm và file mang tên Chrome</td><td>Đăng nhập, lịch sử luôn được khoá</td></tr>
+<tr><td>Trình cập nhật của Google</td><td>Không cần xoá tay</td><td>Tự gỡ khi app Google cuối cùng không còn</td></tr></table></div>
+
+<h2 id="dau-trang">Lưu dấu trang trước</h2>
+<p>Xoá thư mục hồ sơ là mất dấu trang trên máy này. Xuất dấu trang ra file trước, để trình duyệt khác hay Chrome cài lại nhập vào được.</p>
+<ol>
+<li>Mở Chrome. Ở trên cùng bên phải, bấm <b>Tuỳ chọn khác</b> (⋮) <b>→ Dấu trang và danh sách → Trình quản lý dấu trang</b>.</li>
+<li>Ở trên cùng của Trình quản lý dấu trang, bấm <b>Tuỳ chọn khác</b> (⋮) <b>→ Xuất dấu trang</b>.</li>
+<li>Chọn nơi lưu file.</li>
+</ol>
+<p>Chrome lưu dấu trang thành một file HTML. Để file này ngoài thư mục của Chrome, ví dụ trong Tài liệu.</p>
+<div class="ptip"><p><b>Mẹo:</b> nếu bạn đăng nhập Chrome, dấu trang, mật khẩu và cài đặt sẽ được lưu vào Tài khoản Google. Cài lại Chrome hay dùng máy khác, đăng nhập lại là có lại đủ.</p></div>
+
+<h2 id="finder">Xoá Chrome bằng Finder</h2>
+<p>Đây là cách Google hướng dẫn. Cách này xoá app, còn dữ liệu hồ sơ vẫn giữ nguyên.</p>
+<ol>
+<li>Trong Dock, nhấp chuột phải vào Chrome, chọn <b>Thoát</b>.</li>
+<li>Mở <b>Finder</b>, bấm <b>Ứng dụng</b> ở thanh bên.</li>
+<li>Kéo <b>Google Chrome</b> vào Thùng rác. Nhập mật khẩu quản trị nếu máy hỏi.</li>
+<li>Chọn <b>Finder → Dọn sạch Thùng rác</b> khi đã chắc chắn.</li>
+</ol>
+<p>Chrome đã gỡ, nhưng dấu trang, lịch sử và cài đặt vẫn còn trên máy cho tới khi bạn tự xoá.</p>
+<h3>Gỡ các trang web đã cài thành app</h3>
+<p>Bạn từng cài một trang web thành app, như Google Docs? Gỡ trong Chrome trước khi xoá Chrome: mở app đó, bấm <b>Tuỳ chọn khác</b> (⋮) rồi chọn <b>Gỡ cài đặt</b>. Lối tắt của các app này nằm trong <code>~/Applications/Chrome Apps</code>.</p>
+
+<h2 id="ho-so">Xoá dữ liệu hồ sơ Chrome</h2>
+<p>Chrome giữ dấu trang, lịch sử và cài đặt trong một thư mục. Google ghi bước xoá thư mục này là không bắt buộc.</p>
+<ol>
+<li>Trong Finder, chọn <b>Đi → Đi tới thư mục</b>, hoặc nhấn <kbd>⇧</kbd><kbd>⌘</kbd><kbd>G</kbd>.</li>
+<li>Gõ <code>~/Library/Application Support/Google/Chrome</code> rồi nhấn <kbd>Return</kbd>.</li>
+<li>Chọn mọi thư mục bên trong, kéo vào Thùng rác.</li>
+</ol>
+<p>Dữ liệu Chrome đã rời khỏi máy này. Nếu bạn từng đăng nhập, những gì đã lưu vào Tài khoản Google vẫn còn ở đó. Giữ nguyên thư mục <code>Google</code> bên ngoài: app Google khác có thể đang dùng.</p>
+
+<h2 id="tidymint">Gỡ Chrome bằng Tidymint</h2>
+<p>Phần lớn bộ nhớ đệm của Chrome nằm riêng, ngoài thư mục hồ sơ, ở <code>~/Library/Caches/Google/Chrome</code>. Trên máy thử của chúng tôi, thư mục này chiếm 3 GB. Tidymint dọn phần này trước, rồi mới gỡ app.</p>
+<ol>
+<li>Thoát Chrome. Trong Tidymint, bấm <b>Dọn theo ứng dụng</b>, rồi <b>Google Chrome</b>. <b>Bộ nhớ đệm trình duyệt</b> được chọn sẵn, <b>Mô hình AI chạy tại máy</b> để bạn tự quyết, còn <b>Đăng nhập, lịch sử, mật khẩu</b> luôn được khoá.</li>
+<li>Bấm <b>Chuyển vào Thùng rác</b>.</li>
+<li>Bấm <b>Gỡ app</b>, chọn <b>Google Chrome</b> và xem các file đi kèm, như file cài đặt của Chrome.</li>
+<li>Bấm nút <b>Gỡ app</b>.</li>
+</ol>
+<figure class="fig-app wide"><img src="../byapp.jpg" alt="Trang Dọn theo ứng dụng của Tidymint: Google Chrome với bộ nhớ đệm trình duyệt, mô hình AI chạy tại máy và mục đăng nhập tách riêng" width="1600" height="1079" loading="lazy"><figcaption>Dọn theo ứng dụng trong Tidymint: Google Chrome với bộ nhớ đệm trình duyệt, mô hình AI chạy tại máy và mục đăng nhập tách riêng.</figcaption></figure>
+<p>Mọi thứ luôn vào Thùng rác trước, còn trong Thùng rác thì bấm Hoàn tác là về chỗ cũ. Gỡ app không liệt kê thư mục hồ sơ, nên dấu trang vẫn còn trừ khi bạn tự xoá. AppCleaner và Pearcleaner là hai lựa chọn miễn phí khác, cũng liệt kê file đi kèm của app.</p>
+
+<h2 id="cap-nhat">Trình cập nhật của Google thì sao?</h2>
+<p>Chrome được cập nhật nhờ Google Software Update, trình này cũng cập nhật các app Google khác. Nó có thư mục riêng, như <code>~/Library/Google/GoogleSoftwareUpdate</code>, nên xoá Chrome không xoá theo trình cập nhật.</p>
+<p>Bạn không cần tự xoá. Tài liệu trình cập nhật của Chromium ghi: mỗi giờ nó kiểm tra app nào đã bị gỡ. Khi app cuối cùng nó cập nhật không còn, nó tự gỡ và chỉ để lại một file nhật ký nhỏ. Bạn còn dùng app Google khác thì nó ở lại để cập nhật app đó.</p>
+""",
+  faq=[("Xoá Chrome có mất dấu trang không?", "Không. Kéo Chrome vào Thùng rác chỉ xoá app. Dấu trang, lịch sử và cài đặt vẫn nằm trong ~/Library/Application Support/Google/Chrome cho tới khi bạn xoá thư mục đó. Dấu trang đã lưu vào Tài khoản Google cũng vẫn còn."),
+       ("Làm sao giữ dấu trang trước khi gỡ Chrome?", "Xuất ra file: trong Chrome, bấm Tuỳ chọn khác, Dấu trang và danh sách, Trình quản lý dấu trang, rồi Tuỳ chọn khác, Xuất dấu trang. Chrome lưu một file HTML mà trình duyệt khác nhập được."),
+       ("Gỡ Chrome rồi trình cập nhật của Google có còn không?", "Còn một thời gian. Theo tài liệu của Chromium, mỗi giờ nó kiểm tra app đã bị gỡ và tự gỡ khi app cuối cùng nó cập nhật không còn. Còn app Google khác thì nó ở lại."),
+       ("Chỉ dọn bộ nhớ đệm Chrome thay vì gỡ được không?", "Được. Dọn theo ứng dụng trong Tidymint tách bộ nhớ đệm trình duyệt và mô hình AI chạy tại máy khỏi đăng nhập, lịch sử, mật khẩu, phần này luôn được khoá. Trang web sẽ tải lại từ mạng khi bạn mở.")],
+  sources=[("Google Chrome Help: Gỡ cài đặt Google Chrome", "https://support.google.com/chrome/answer/95319?co=GENIE.Platform%3DDesktop&amp;hl=vi"),
+           ("Google Chrome Help: Nhập chế độ cài đặt và dấu trang trên Chrome (xuất dấu trang)", "https://support.google.com/chrome/answer/96816?hl=vi"),
+           ("Google Chrome Help: Sử dụng dấu trang, mật khẩu và nhiều nội dung khác trên mọi thiết bị", "https://support.google.com/chrome/answer/165139?hl=vi"),
+           ("Google Chrome Help: Sử dụng ứng dụng web", "https://support.google.com/chrome/answer/9658361?hl=vi"),
+           ("Chrome Enterprise Help: Manage Chrome updates (Mac) (tiếng Anh)", "https://support.google.com/chrome/a/answer/7591084"),
+           ("Chromium: Updater functional specification, mục Uninstallation (tiếng Anh)", "https://chromium.googlesource.com/chromium/src/+/main/docs/updater/functional_spec.md"),
+           ("Apple: Xóa hoặc gỡ cài đặt ứng dụng trên máy Mac", "https://support.apple.com/vi-vn/102610"),
+           ("Apple: Phím tắt trên máy Mac", "https://support.apple.com/vi-vn/102650")],
+  related=[],
+  more=[("Cách gỡ app trên MacBook sạch sẽ", "{HOME}xoa-ung-dung-macbook/", "Xoá app cùng cài đặt và bộ nhớ đệm nó để lại."),
+        ("Xoá bộ nhớ đệm MacBook", "{HOME}xoa-bo-nho-dem-macbook/", "Bộ nhớ đệm nào xoá được, nào nên để yên."),
+        ("Vì sao Mac tự đầy ổ", "{HOME}mac-tu-day-o/", "Sáu thứ âm thầm chiếm chỗ, và cách chặn từng thứ."),
+        ("Cách tắt app tự mở khi khởi động MacBook", "{HOME}tat-app-tu-mo-khi-khoi-dong-mac/", "Xoá mục đăng nhập, tắt chạy nền, kiểm tra launch agent.")],
+  alt="uninstall-chrome-mac",
+),
+
+dict(
+  lang="en", slug="uninstall-zoom-mac", topic="apps", date="2026-12-18", read="5 min read", layout="A",
+  title="How to Uninstall Zoom on Mac Completely (2026) | Tidymint",
+  desc="Uninstall Zoom on Mac with its built-in uninstaller, fix it when the menu won't work, check for files left in Library and decide on the Zoom Safe keys.",
+  crumb="Uninstall Zoom",
+  h1="How to Uninstall Zoom on Mac",
+  dek="Remove Zoom Workplace from your Mac the way Zoom recommends. How to use its built-in uninstaller, what to do when the menu won't work, and how to check for files left behind.",
+  side="See what an app leaves in Library before it goes to the Trash.",
+  tldr="", toc=[("zoom-menu","Use Zoom's built-in uninstaller"),("zoom-uninstaller","When the menu doesn't work"),("finder","Delete Zoom in Finder"),("tidymint","Uninstall Zoom with Tidymint"),("keychain","Remove the Zoom Safe keys"),("faq","FAQ")],
+  howto=("Uninstall Zoom on Mac", ["Open the Zoom Workplace app.", "In the menu bar, click Zoom Workplace.", "Choose Uninstall Zoom Workplace.", "Click OK to confirm."]),
+  body="""
+<p>Your last Zoom call was months ago, or Zoom won't update and support asks you to reinstall it. Either way, you want it off your Mac, not just out of the Dock.</p>
+<p class="answer"><b>The short answer:</b> open Zoom, click <b>Zoom Workplace</b> in the menu bar, choose <b>Uninstall Zoom Workplace</b> and click <b>OK</b>. Zoom removes the app and its components. Older versions call the menu <b>zoom.us</b>. Dragging Zoom to the Trash, or selecting it and pressing <kbd>⌘</kbd><kbd>Delete</kbd>, removes only the app.</p>
+<div class="tbl"><table class="ways"><tr><th>Way</th><th>What it removes</th><th>Note</th></tr>
+<tr><td>Zoom's built-in uninstaller</td><td>The app and its components</td><td>Zoom's own way</td></tr>
+<tr><td>ZoomUninstaller</td><td>The same, when the menu fails</td><td>Inside the app's package</td></tr>
+<tr><td>Finder</td><td>The app only</td><td>Its files stay in Library</td></tr>
+<tr><td>Tidymint Uninstaller</td><td>The app and files that match it</td><td>Everything goes to the Trash first</td></tr></table></div>
+
+<h2 id="zoom-menu">Use Zoom's built-in uninstaller</h2>
+<p>Zoom has its own uninstaller in the app menu. Apple recommends an app's own uninstaller when it has one, because it also removes the parts stored elsewhere.</p>
+<ol>
+<li>Open the <b>Zoom Workplace</b> app.</li>
+<li>In the menu bar, click <b>Zoom Workplace</b>.</li>
+<li>Choose <b>Uninstall Zoom Workplace</b>.</li>
+<li>Click <b>OK</b> to confirm.</li>
+</ol>
+<p>Zoom removes the desktop app and all its components. On older versions, click <b>zoom.us</b> in the menu bar and choose <b>Uninstall Zoom</b>.</p>
+<div class="ptip"><p><b>Pro tip:</b> fixing Zoom rather than leaving it? Uninstall this way, then download the latest version from Zoom's Download Center. Skip the Zoom Safe step below, so you keep access to encrypted Zoom Mail and voicemails.</p></div>
+
+<h2 id="zoom-uninstaller">When the menu doesn't work</h2>
+<p>If Zoom won't open, or the uninstall fails, run the uninstaller that ships inside the app. Zoom gives these steps in its own troubleshooting guide.</p>
+<ol>
+<li>In Finder, open <b>Applications</b> and right-click <b>Zoom</b>.</li>
+<li>Choose <b>Show Package Contents</b>.</li>
+<li>Open <b>Contents → Frameworks</b> and double-click <b>ZoomUninstaller</b>.</li>
+<li>Restart your Mac from the <b>Apple menu</b>.</li>
+</ol>
+<p>After the restart, download Zoom again from its Download Center if you still need it.</p>
+
+<h2 id="finder">Delete Zoom in Finder</h2>
+<p>This works for any app, but it removes only Zoom itself.</p>
+<ol>
+<li>Quit Zoom.</li>
+<li>In Finder, click <b>Applications</b> and drag Zoom to the Trash, or select it and press <kbd>⌘</kbd><kbd>Delete</kbd>.</li>
+<li>Enter an administrator password if your Mac asks.</li>
+<li>Choose <b>Finder → Empty Trash</b> when you're sure.</li>
+</ol>
+<p>The app is gone, but files Zoom created stay in your Library folder until you remove them. Apple also notes that deleting an app doesn't cancel a subscription you bought through it.</p>
+
+<h2 id="tidymint">Uninstall Zoom with Tidymint</h2>
+<p>Tidymint shows Zoom together with the files it left in Library, so you see everything before it moves.</p>
+<ol>
+<li>Quit Zoom. In Tidymint, click <b>Uninstaller</b> and select Zoom.</li>
+<li>Check the list. Files that match Zoom's app id are ticked; folders that only share its name are listed for you to decide.</li>
+<li>Click <b>Uninstall</b>. If Zoom was installed for every user, macOS asks for an administrator password in its own window. Tidymint never sees it.</li>
+</ol>
+<figure class="fig-app wide"><img src="../apps.jpg" alt="The Uninstaller in Tidymint: Slack selected, with its files in Library listed before anything moves to the Trash" width="1600" height="1079" loading="lazy"><figcaption>The Uninstaller in Tidymint: Slack selected, with its files in Library listed before anything moves to the Trash.</figcaption></figure>
+<p>The app and the ticked files go to the Trash, and Undo puts them back while they're still there. Already deleted Zoom? The <b>Leftovers</b> tab lists files from apps that are no longer installed; only what an app rebuilds, such as caches, is ticked. AppCleaner and Pearcleaner are free alternatives.</p>
+
+<h2 id="keychain">Remove the Zoom Safe keys</h2>
+<p>Zoom stores keys in your keychain under names that start with <b>Zoom Safe</b>. The uninstaller leaves them. Zoom warns that deleting them can stop you from decrypting end-to-end encrypted Zoom Mail emails and Zoom Phone voicemails, likely for good, unless you have a backup key. If you plan to reinstall Zoom on this Mac, Zoom suggests the standard uninstall only.</p>
+<p>Only remove them if you won't use Zoom on this Mac again.</p>
+<ol>
+<li>Press <kbd>⌘</kbd><kbd>Space</kbd> and open <b>Keychain Access</b>.</li>
+<li>Type <b>Zoom Safe</b> in the search field.</li>
+<li>Select every entry that starts with Zoom Safe and delete it.</li>
+</ol>
+""",
+  faq=[("Does dragging Zoom to the Trash uninstall it?", "It removes the app, but files Zoom created stay in your Library folder. Zoom's built-in uninstaller also removes its components, and Apple recommends an app's own uninstaller when it has one."),
+       ("Why can't I find Uninstall Zoom in the menu?", "Check the menu name. Newer versions call it Zoom Workplace, with Uninstall Zoom Workplace inside. Older versions call it zoom.us, with Uninstall Zoom. If Zoom won't open, run ZoomUninstaller from inside the app's package."),
+       ("Should I delete the Zoom Safe entries in Keychain Access?", "Only if you won't use Zoom on this Mac again. Zoom warns that removing them can stop you from decrypting end-to-end encrypted Zoom Mail emails and Zoom Phone voicemails, likely for good, unless you have a backup key."),
+       ("Will I lose my files if I uninstall Zoom?", "No. Apple says deleting or uninstalling an app doesn't remove documents or files you created with it. Recordings and files you saved stay where they are, though you may need an app to open some of them.")],
+  sources=[("Zoom Support: Uninstalling and reinstalling the Zoom application", "https://support.zoom.com/hc/en/article?id=zm_kb&amp;sysparm_article=KB0065146"),
+           ("Zoom Support: Zoom error code 10004 (ZoomUninstaller on macOS)", "https://support.zoom.com/hc/en/article?id=zm_kb&amp;sysparm_article=KB0069590"),
+           ("Apple: Delete or uninstall apps on Mac", "https://support.apple.com/en-us/102610"),
+           ("Apple: Mac keyboard shortcuts", "https://support.apple.com/en-us/102650"),
+           ("Apple: What is Keychain Access on Mac?", "https://support.apple.com/guide/keychain-access/kyca1083/mac")],
+  related=[],
+  more=[("How to uninstall apps on Mac completely", "{HOME}uninstall-apps-mac/", "Delete an app and the settings and caches it leaves behind."),
+        ("How to stop apps opening at startup on Mac", "{HOME}stop-apps-opening-at-startup-mac/", "Remove login items, background activity and launch agents."),
+        ("How to clear cache on Mac", "{HOME}clear-cache-mac/", "What is safe to delete in your caches, and what to leave alone."),
+        ("How to free up space on Mac", "{HOME}free-up-space-mac/", "Ten safe ways to get space back, biggest wins first.")],
+  alt="go-zoom-tren-mac",
+),
+
+dict(
+  lang="vi", slug="go-zoom-tren-mac", topic="apps", date="2026-12-18", read="5 phút đọc", layout="A",
+  title="Cách gỡ Zoom trên Mac, không sót file (2026) | Tidymint",
+  desc="Gỡ Zoom trên Mac bằng trình gỡ có sẵn trong app, cách xử lý khi menu không chạy, kiểm tra file còn sót trong Thư viện và có nên xoá khoá Zoom Safe.",
+  crumb="Gỡ Zoom",
+  h1="Cách gỡ Zoom trên Mac",
+  dek="Gỡ Zoom Workplace khỏi Mac theo đúng cách Zoom hướng dẫn. Cách dùng trình gỡ có sẵn trong app, xử lý khi menu không chạy, và kiểm tra file còn sót lại.",
+  side="Xem app để lại gì trong Thư viện trước khi chuyển vào Thùng rác.",
+  tldr="", toc=[("menu-zoom","Dùng trình gỡ có sẵn của Zoom"),("zoomuninstaller","Khi menu không chạy"),("finder","Xoá Zoom bằng Finder"),("tidymint","Gỡ Zoom bằng Tidymint"),("chuoi-khoa","Xoá khoá Zoom Safe"),("faq","Câu hỏi thường gặp")],
+  howto=("Gỡ Zoom trên Mac", ["Mở app Zoom Workplace.", "Trên menu bar, bấm Zoom Workplace.", "Chọn Uninstall Zoom Workplace.", "Bấm OK để xác nhận."]),
+  body="""
+<p>Cuộc gọi Zoom cuối cùng đã cách đây mấy tháng, hoặc Zoom không cập nhật được và bộ phận hỗ trợ bảo bạn cài lại. Dù vì lý do nào, bạn muốn gỡ hẳn Zoom khỏi máy, không chỉ bỏ khỏi Dock.</p>
+<p class="answer"><b>Trả lời ngắn:</b> mở Zoom, bấm <b>Zoom Workplace</b> trên menu bar, chọn <b>Uninstall Zoom Workplace</b> rồi bấm <b>OK</b>. Zoom gỡ app cùng các thành phần đi kèm. Bản cũ đặt tên menu là <b>zoom.us</b>. Kéo Zoom vào Thùng rác, hay chọn app rồi nhấn <kbd>⌘</kbd><kbd>Delete</kbd>, chỉ xoá mỗi app.</p>
+<div class="tbl"><table class="ways"><tr><th>Cách</th><th>Xoá được gì</th><th>Ghi chú</th></tr>
+<tr><td>Trình gỡ có sẵn của Zoom</td><td>App và các thành phần đi kèm</td><td>Cách của Zoom</td></tr>
+<tr><td>ZoomUninstaller</td><td>Như trên, khi menu không chạy</td><td>Nằm trong gói app</td></tr>
+<tr><td>Finder</td><td>Chỉ app</td><td>File của app còn lại trong Thư viện</td></tr>
+<tr><td>Gỡ app của Tidymint</td><td>App và file khớp với app</td><td>Mọi thứ luôn vào Thùng rác trước</td></tr></table></div>
+
+<h2 id="menu-zoom">Dùng trình gỡ có sẵn của Zoom</h2>
+<p>Zoom có sẵn trình gỡ ngay trong menu của app. Apple khuyên dùng trình gỡ riêng của app nếu có, vì nó gỡ cả những phần nằm ở nơi khác. Tên mục dưới đây theo giao diện tiếng Anh của Zoom.</p>
+<ol>
+<li>Mở app <b>Zoom Workplace</b>.</li>
+<li>Trên menu bar, bấm <b>Zoom Workplace</b>.</li>
+<li>Chọn <b>Uninstall Zoom Workplace</b>.</li>
+<li>Bấm <b>OK</b> để xác nhận.</li>
+</ol>
+<p>Zoom gỡ app và mọi thành phần đi kèm. Với bản cũ, bấm <b>zoom.us</b> trên menu bar rồi chọn <b>Uninstall Zoom</b>.</p>
+<div class="ptip"><p><b>Mẹo:</b> gỡ để sửa lỗi chứ không bỏ hẳn Zoom? Gỡ theo cách này, rồi tải bản mới nhất từ Trung tâm tải xuống của Zoom. Bỏ qua bước xoá khoá Zoom Safe bên dưới, để vẫn đọc được thư Zoom Mail và thư thoại đã mã hoá.</p></div>
+
+<h2 id="zoomuninstaller">Khi menu không chạy</h2>
+<p>Zoom không mở được, hoặc gỡ không thành công, thì chạy trình gỡ nằm sẵn trong app. Zoom ghi các bước này trong bài hướng dẫn xử lý lỗi của hãng.</p>
+<ol>
+<li>Trong Finder, mở <b>Ứng dụng</b>, nhấp chuột phải vào <b>Zoom</b>.</li>
+<li>Chọn <b>Hiển thị nội dung gói</b> (Show Package Contents).</li>
+<li>Mở <b>Contents → Frameworks</b>, bấm đúp vào <b>ZoomUninstaller</b>.</li>
+<li>Khởi động lại máy từ <b>menu Apple</b>.</li>
+</ol>
+<p>Khởi động lại xong, nếu vẫn cần Zoom thì tải lại từ Trung tâm tải xuống của Zoom.</p>
+
+<h2 id="finder">Xoá Zoom bằng Finder</h2>
+<p>Cách này dùng được cho mọi app, nhưng chỉ xoá mỗi app Zoom.</p>
+<ol>
+<li>Thoát Zoom.</li>
+<li>Trong Finder, bấm <b>Ứng dụng</b>, kéo Zoom vào Thùng rác, hoặc chọn app rồi nhấn <kbd>⌘</kbd><kbd>Delete</kbd>.</li>
+<li>Nhập mật khẩu quản trị nếu máy hỏi.</li>
+<li>Chọn <b>Finder → Dọn sạch Thùng rác</b> khi đã chắc chắn.</li>
+</ol>
+<p>App đã xoá, nhưng file Zoom tạo ra vẫn nằm trong thư mục Thư viện cho tới khi bạn tự dọn. Apple cũng lưu ý: xoá app không huỷ gói thuê bao bạn đã mua qua app.</p>
+
+<h2 id="tidymint">Gỡ Zoom bằng Tidymint</h2>
+<p>Tidymint hiện Zoom cùng các file app để lại trong Thư viện, nên bạn thấy hết trước khi chuyển đi.</p>
+<ol>
+<li>Thoát Zoom. Trong Tidymint, bấm <b>Gỡ app</b> rồi chọn Zoom.</li>
+<li>Xem danh sách. File khớp đúng mã app của Zoom được chọn sẵn; thư mục chỉ trùng tên thì để bạn tự quyết.</li>
+<li>Bấm nút <b>Gỡ app</b>. Nếu Zoom được cài cho mọi tài khoản, macOS hỏi mật khẩu quản trị trong hộp thoại của macOS. Tidymint không thấy mật khẩu của bạn.</li>
+</ol>
+<figure class="fig-app wide"><img src="../apps.jpg" alt="Trang Gỡ app của Tidymint: Zalo đang được chọn, các file của app trong Thư viện hiện ra trước khi chuyển vào Thùng rác" width="1600" height="1079" loading="lazy"><figcaption>Trang Gỡ app của Tidymint: Zalo đang được chọn, các file của app trong Thư viện hiện ra trước khi chuyển vào Thùng rác.</figcaption></figure>
+<p>App và các file đã chọn luôn vào Thùng rác trước, còn trong Thùng rác thì bấm Hoàn tác là về chỗ cũ. Đã xoá Zoom từ trước? Tab <b>File sót</b> liệt kê file của các app không còn trên máy; chỉ những thứ app tự tạo lại được, như bộ nhớ đệm, mới được chọn sẵn. AppCleaner và Pearcleaner là hai lựa chọn miễn phí khác.</p>
+
+<h2 id="chuoi-khoa">Xoá khoá Zoom Safe</h2>
+<p>Zoom lưu khoá trong chuỗi khoá của bạn, tên bắt đầu bằng <b>Zoom Safe</b>. Trình gỡ không xoá các khoá này. Zoom cảnh báo: xoá đi thì có thể không giải mã được thư Zoom Mail và thư thoại Zoom Phone mã hoá đầu cuối, nhiều khả năng không lấy lại được, trừ khi bạn có khoá dự phòng. Nếu định cài lại Zoom trên máy này, Zoom khuyên chỉ gỡ theo cách thường.</p>
+<p>Chỉ xoá khi bạn sẽ không dùng Zoom trên máy này nữa.</p>
+<ol>
+<li>Nhấn <kbd>⌘</kbd><kbd>Space</kbd>, mở <b>Truy cập chuỗi khóa</b>.</li>
+<li>Gõ <b>Zoom Safe</b> vào ô tìm kiếm.</li>
+<li>Chọn mọi mục bắt đầu bằng Zoom Safe rồi xoá.</li>
+</ol>
+""",
+  faq=[("Kéo Zoom vào Thùng rác đã gỡ hết chưa?", "Chưa. Cách này chỉ xoá app, file Zoom tạo ra vẫn nằm trong thư mục Thư viện. Trình gỡ có sẵn của Zoom gỡ cả các thành phần đi kèm, và Apple cũng khuyên dùng trình gỡ riêng của app nếu có."),
+       ("Sao không thấy mục Uninstall Zoom trong menu?", "Xem lại tên menu. Bản mới gọi là Zoom Workplace, bên trong có Uninstall Zoom Workplace. Bản cũ gọi là zoom.us, bên trong có Uninstall Zoom. Zoom không mở được thì chạy ZoomUninstaller nằm trong gói app."),
+       ("Có nên xoá các mục Zoom Safe trong Truy cập chuỗi khóa?", "Chỉ khi không dùng Zoom trên máy này nữa. Zoom cảnh báo xoá đi có thể không giải mã được thư Zoom Mail và thư thoại Zoom Phone mã hoá đầu cuối, nhiều khả năng không lấy lại được, trừ khi có khoá dự phòng."),
+       ("Gỡ Zoom có mất file của tôi không?", "Không. Apple cho biết xoá hay gỡ app không xoá tài liệu và file bạn tạo bằng app đó. Bản ghi và file bạn đã lưu vẫn nằm nguyên chỗ cũ, dù một số file có thể cần app để mở.")],
+  sources=[("Zoom Support: Uninstalling and reinstalling the Zoom application (tiếng Anh)", "https://support.zoom.com/hc/en/article?id=zm_kb&amp;sysparm_article=KB0065146"),
+           ("Zoom Support: Zoom error code 10004, ZoomUninstaller trên macOS (tiếng Anh)", "https://support.zoom.com/hc/en/article?id=zm_kb&amp;sysparm_article=KB0069590"),
+           ("Apple: Xóa hoặc gỡ cài đặt ứng dụng trên máy Mac", "https://support.apple.com/vi-vn/102610"),
+           ("Apple: Phím tắt trên máy Mac", "https://support.apple.com/vi-vn/102650"),
+           ("Apple: Truy cập chuỗi khóa trên máy Mac là gì?", "https://support.apple.com/vi-vn/guide/keychain-access/kyca1083/mac")],
+  related=[],
+  more=[("Cách gỡ app trên MacBook sạch sẽ", "{HOME}xoa-ung-dung-macbook/", "Xoá app cùng cài đặt và bộ nhớ đệm nó để lại."),
+        ("Cách tắt app tự mở khi khởi động MacBook", "{HOME}tat-app-tu-mo-khi-khoi-dong-mac/", "Xoá mục đăng nhập, tắt chạy nền, kiểm tra launch agent."),
+        ("Xoá bộ nhớ đệm MacBook", "{HOME}xoa-bo-nho-dem-macbook/", "Bộ nhớ đệm nào xoá được, nào nên để yên."),
+        ("10 cách giải phóng dung lượng MacBook an toàn", "{HOME}giai-phong-dung-luong-macbook/", "Mười cách lấy lại dung lượng, việc lớn làm trước.")],
+  alt="uninstall-zoom-mac",
+),
+])
+
+# Wave 3 (drafted in a parallel session): optimize storage, purgeable space (EN, VI), 18/12/2026
+GUIDES.extend([{'lang': 'en',
+  'slug': 'optimize-storage-mac',
+  'topic': 'disk',
+  'date': '2026-12-18',
+  'read': '6 min read',
+  'layout': 'A',
+  'title': 'How to Optimize Storage on Mac: What to Turn On | Tidymint',
+  'desc': 'Optimize storage on Mac: what Store in iCloud, Optimize Storage and Empty Trash automatically do, what each one costs you, and which ones to turn on.',
+  'crumb': 'Optimize storage',
+  'h1': 'How to Optimize Storage on Mac',
+  'dek': 'Storage settings offer three recommendations: Store in iCloud, Optimize Storage and Empty Trash automatically. Here is what each one moves or deletes, what you give up, and which to turn '
+         'on.',
+  'side': 'Clean caches and logs. Everything goes to the Trash first.',
+  'tldr': '',
+  'toc': [('open', 'Find the recommendations'),
+          ('icloud', 'Store in iCloud'),
+          ('optimize', 'Optimize Storage'),
+          ('trash', 'Empty Trash automatically'),
+          ('choose', 'Which ones to turn on'),
+          ('tidymint', 'Clean what they skip with Tidymint'),
+          ('faq', 'FAQ')],
+  'howto': ('Optimize storage on Mac',
+            ['Choose Apple menu, System Settings, then click General.',
+             'Click Storage.',
+             'Read each recommendation: Store in iCloud, Optimize Storage, Empty Trash automatically.',
+             'Turn on the ones that fit how you use your Mac.']),
+  'body': '\n'
+          '<p>Your Mac says the disk is almost full, and Storage settings shows a few recommendations with buttons next to them. Before you click one, it helps to know what it moves, what it '
+          'deletes, and what stays.</p>\n'
+          '<p class="answer"><b>The short answer:</b> open <b>System Settings → General → Storage</b>. <b>Store in iCloud</b> keeps older files in iCloud and downloads them when you open them. '
+          "<b>Optimize Storage</b> removes Apple TV movies and shows you've watched. <b>Empty Trash automatically</b> erases Trash items after 30 days, for good. To change that later, press "
+          '<kbd>⌘</kbd> <kbd>,</kbd> in Finder.</p>\n'
+          '<div class="tbl"><table class="ways"><tr><th>Recommendation</th><th>What it does</th><th>What you give up</th></tr>\n'
+          '<tr><td>Store in iCloud</td><td>Older files live in iCloud, recent ones stay on your Mac</td><td>Uses your iCloud storage plan</td></tr>\n'
+          '<tr><td>Optimize Storage</td><td>Removes watched Apple TV titles, keeps only recent email attachments</td><td>Download them again to watch or open</td></tr>\n'
+          '<tr><td>Empty Trash automatically</td><td>Erases items in the Trash after 30 days</td><td>No way back once they are erased</td></tr>\n'
+          '<tr><td>Clean Now in Tidymint</td><td>Caches, logs, old downloads you choose</td><td>Little: undo works while items are in the Trash</td></tr></table></div>\n'
+          '\n'
+          '<h2 id="open">Find the recommendations</h2>\n'
+          '<ol>\n'
+          '<li>Choose <b>Apple menu → System Settings</b>, then click <b>General</b> in the sidebar. You may need to scroll down.</li>\n'
+          '<li>Click <b>Storage</b>.</li>\n'
+          '<li>Read the list of recommendations under the storage bar chart.</li>\n'
+          '</ol>\n'
+          '<p>The bar chart shows used and available storage by app and file type. If your disk is partitioned, the recommendations apply only to the partition with your home folder.</p>\n'
+          '\n'
+          '<h2 id="icloud">Store in iCloud: older files live in iCloud</h2>\n'
+          "<p>Good for you if your iCloud plan has room and you're usually online. It moves your Desktop and Documents folders to iCloud Drive, photos and videos to iCloud Photos, and messages to "
+          'iCloud.</p>\n'
+          '<p>When space is needed, your Mac keeps only recently opened files on disk. Older files stay in iCloud, and you download the original when you need it. The cost: everything counts against '
+          'your iCloud storage plan, so a full plan means buying more.</p>\n'
+          '<h3>Keep a folder on your Mac anyway</h3>\n'
+          '<ol>\n'
+          '<li>In Finder, click <b>iCloud Drive</b> in the sidebar.</li>\n'
+          '<li>Control-click the file or folder, then choose <b>Keep Downloaded</b>.</li>\n'
+          '</ol>\n'
+          '<p>To get a file back right away, Control-click it and choose <b>Download Now</b>. To turn the whole thing off later, Apple points to the iCloud pane of Apple Account settings, Photos '
+          'settings and Messages settings.</p>\n'
+          '<h3>Photos only</h3>\n'
+          '<p>In Photos, choose <b>Photos → Settings</b>, click <b>iCloud</b>, then select <b>Optimize Mac Storage</b>. Your Mac keeps smaller versions, and the full-size originals stay in iCloud. '
+          'To bring them back, select <b>Download Originals to this Mac</b>.</p>\n'
+          '\n'
+          '<h2 id="optimize">Optimize Storage: watched movies and old attachments</h2>\n'
+          "<p>Good for you if you buy movies and shows in the Apple TV app, or keep years of email in Mail. It removes Apple TV movies and TV shows you've already watched. When space is needed, it "
+          'also keeps only recent email attachments on this Mac.</p>\n'
+          "<p>Purchases from the TV app can be downloaded again. You change these choices later in the Apple TV app's Files settings and in Mail's Account Information settings.</p>\n"
+          '\n'
+          '<h2 id="trash">Empty Trash automatically: 30 days, then gone</h2>\n'
+          '<p>Good for you if you rarely pull anything back out of the Trash. Items that have been in the Trash for more than 30 days are erased on their own.</p>\n'
+          '<p>Apple is clear that items removed this way are permanently deleted. To check or turn it off:</p>\n'
+          '<ol>\n'
+          '<li>In Finder, choose <b>Finder → Settings</b>, or press <kbd>⌘</kbd> <kbd>,</kbd>.</li>\n'
+          '<li>Click <b>Advanced</b>.</li>\n'
+          '<li>Select or deselect <b>Remove items from the Trash after 30 days</b>.</li>\n'
+          '</ol>\n'
+          '<p>Items you move to the Trash from iCloud Drive are emptied after 30 days whatever this setting says.</p>\n'
+          '<div class="ptip"><p><b>Pro tip:</b> turn this on only if you have a Time Machine backup or another copy of your files. That is how Apple suggests getting back something that was erased '
+          'from the Trash.</p></div>\n'
+          '\n'
+          '<h2 id="choose">Which ones to turn on</h2>\n'
+          '<ul>\n'
+          '<li><b>Store in iCloud:</b> yes if your iCloud plan has spare room and you work online. Skip it if you often work offline with older files.</li>\n'
+          '<li><b>Optimize Storage:</b> yes if you watch in the Apple TV app or get large attachments in Mail. If you use neither app, it has little to remove.</li>\n'
+          '<li><b>Empty Trash automatically:</b> yes if you keep backups. Leave it off if the Trash is your safety net.</li>\n'
+          '</ul>\n'
+          '<p>Even with all three off, macOS clears caches and logs that are safe to delete when space is needed: temporary database files, interrupted downloads, staged macOS and app updates, '
+          'Safari website data and more.</p>\n'
+          '\n'
+          '<h2 id="tidymint">Clean what they skip with Tidymint</h2>\n'
+          "<p>Clean Now in Tidymint shows caches, logs and old downloads in one place, with a line on what each one is. It's free to clean.</p>\n"
+          '<ol>\n'
+          '<li>In Tidymint, click <b>Clean Now</b>.</li>\n'
+          '<li>Check the cards. Items marked <b>Safe</b> are ticked; <b>Old Downloads (14+ days)</b> and <b>Project Drafts</b> wait for you to choose.</li>\n'
+          '<li>Click <b>Review</b> on any card to see each item, then click <b>Clean</b>.</li>\n'
+          '</ol>\n'
+          '<figure class="fig-app wide"><img src="../smart.jpg" alt="Clean Now in Tidymint: safe items are ticked, old downloads wait for you to choose." width="1600" height="1079" '
+          'loading="lazy"><figcaption>Clean Now in Tidymint: safe items are ticked, old downloads wait for you to choose.</figcaption></figure>\n'
+          '<p>Everything goes to the Trash first, and Undo puts the last clean back while the items are still there. Using iCloud Drive? <b>Advanced → Cloud</b> shows how much of it is stored on '
+          'this Mac, and <b>Remove Download</b> frees the local copy while the file stays in iCloud. For more ideas, see <a href="{HOME}free-up-space-mac/">10 safe ways to free up space</a>.</p>\n',
+  'faq': [('Should I turn on Optimize Storage on Mac?',
+           "Turn it on if you watch movies in the Apple TV app or get large attachments in Mail. It removes titles you've watched and keeps only recent attachments when space is needed. You can "
+           'download both again.'),
+          ('What happens when I click Store in iCloud?',
+           'Your Desktop and Documents folders move to iCloud Drive, and photos and messages go to iCloud. When space is needed, only recently opened files stay on your Mac. It uses your iCloud '
+           'storage plan.'),
+          ('Does Empty Trash automatically delete files for good?',
+           "Yes. Items in the Trash for more than 30 days are erased and can't be brought back from the Trash. Turn it off in Finder, Settings, Advanced, by deselecting Remove items from the Trash "
+           'after 30 days.'),
+          ('Where is Optimize Storage on a Mac?',
+           'Choose Apple menu, System Settings, then General and Storage. The recommendations sit under the storage bar chart. On macOS versions before Ventura, open About This Mac and click Storage '
+           'instead.')],
+  'sources': [('Apple: Optimize storage space on your Mac', 'https://support.apple.com/guide/mac-help/sysp4ee93ca4/mac'),
+              ('Apple: Change Storage settings on Mac', 'https://support.apple.com/guide/mac-help/mchl3d437fbc/mac'),
+              ('Apple: Store files in iCloud Drive on Mac', 'https://support.apple.com/guide/mac-help/mchl1a02d711/mac'),
+              ('Apple: Optimize storage in Photos on Mac', 'https://support.apple.com/guide/photos/phta9b4673b4/mac'),
+              ('Apple: Delete files and folders on Mac', 'https://support.apple.com/guide/mac-help/mchlp1093/mac'),
+              ('Apple: Free up storage space on your Mac', 'https://support.apple.com/102624'),
+              ('Apple: Mac keyboard shortcuts', 'https://support.apple.com/102650')],
+  'related': [],
+  'more': [('How to free up space on Mac: 10 safe ways', '{HOME}free-up-space-mac/', 'Caches, downloads, large and duplicate files, old apps.'),
+           ('How to find large files on Mac', '{HOME}find-large-files-mac/', 'See which files and folders take the most space.'),
+           ('What is purgeable space on Mac?', '{HOME}purgeable-space-mac/', 'Space macOS can free on its own, and why numbers differ.'),
+           ('How to clear System Data on Mac, safely', '{HOME}clear-system-data-mac/', 'What it contains, and 7 safe ways to shrink it.')],
+  'alt': 'toi-uu-dung-luong-mac'},
+ {'lang': 'vi',
+  'slug': 'toi-uu-dung-luong-mac',
+  'topic': 'disk',
+  'date': '2026-12-18',
+  'read': '6 phút đọc',
+  'layout': 'A',
+  'title': 'Tối ưu hóa dung lượng Mac: nên bật mục nào (2026) | Tidymint',
+  'desc': 'Tối ưu hóa dung lượng trên Mac: Lưu trữ vào iCloud, Tối ưu hóa Dung lượng, Tự động dọn sạch Thùng rác làm gì, mất gì khi bật, và nên bật mục nào.',
+  'crumb': 'Tối ưu hóa dung lượng',
+  'h1': 'Tối ưu hóa dung lượng trên Mac: nên bật mục nào',
+  'dek': 'Cài đặt Dung lượng có ba đề xuất: Lưu trữ vào iCloud, Tối ưu hóa Dung lượng, Tự động dọn sạch Thùng rác. Mỗi mục chuyển hay xoá gì, bạn mất gì, nên bật mục nào.',
+  'side': 'Dọn bộ nhớ đệm, nhật ký. Mọi thứ luôn vào Thùng rác trước.',
+  'tldr': '',
+  'toc': [('mo', 'Tìm các đề xuất'),
+          ('icloud', 'Lưu trữ vào iCloud'),
+          ('toi-uu', 'Tối ưu hóa Dung lượng'),
+          ('thung-rac', 'Tự động dọn sạch Thùng rác'),
+          ('chon', 'Nên bật mục nào'),
+          ('tidymint', 'Dọn phần còn lại bằng Tidymint'),
+          ('faq', 'Câu hỏi thường gặp')],
+  'howto': ('Tối ưu hóa dung lượng trên Mac',
+            ['Chọn menu Apple, Cài đặt hệ thống, rồi bấm Cài đặt chung.',
+             'Bấm Dung lượng.',
+             'Đọc từng đề xuất: Lưu trữ vào iCloud, Tối ưu hóa Dung lượng, Tự động dọn sạch Thùng rác.',
+             'Bật mục hợp với cách bạn dùng máy.']),
+  'body': '\n'
+          '<p>Mac báo ổ gần đầy, và cài đặt Dung lượng hiện vài đề xuất kèm nút bấm. Trước khi bấm, nên biết mỗi mục sẽ chuyển gì đi, xoá gì, và giữ lại gì.</p>\n'
+          '<p class="answer"><b>Trả lời ngắn:</b> mở <b>Cài đặt hệ thống → Cài đặt chung → Dung lượng</b>. <b>Lưu trữ vào iCloud</b> để tệp cũ trên iCloud, mở tới đâu tải về tới đó. <b>Tối ưu hóa '
+          'Dung lượng</b> xoá phim Apple TV đã xem. <b>Tự động dọn sạch Thùng rác</b> xoá hẳn mục trong Thùng rác sau 30 ngày; đổi lại bằng <kbd>⌘</kbd> <kbd>,</kbd> trong Finder.</p>\n'
+          '<div class="tbl"><table class="ways"><tr><th>Đề xuất</th><th>Làm gì</th><th>Bạn mất gì</th></tr>\n'
+          '<tr><td>Lưu trữ vào iCloud</td><td>Tệp cũ nằm trên iCloud, tệp mới mở vẫn ở trên máy</td><td>Tốn dung lượng gói iCloud</td></tr>\n'
+          '<tr><td>Tối ưu hóa Dung lượng</td><td>Xoá phim Apple TV đã xem, chỉ giữ tệp đính kèm email gần đây</td><td>Muốn xem, mở lại thì tải về</td></tr>\n'
+          '<tr><td>Tự động dọn sạch Thùng rác</td><td>Xoá mục nằm trong Thùng rác quá 30 ngày</td><td>Đã xoá là không lấy lại được</td></tr>\n'
+          '<tr><td>Dọn ngay trong Tidymint</td><td>Bộ nhớ đệm, nhật ký, Downloads cũ do bạn chọn</td><td>Lấy lại được khi còn trong Thùng rác</td></tr></table></div>\n'
+          '\n'
+          '<h2 id="mo">Tìm các đề xuất</h2>\n'
+          '<ol>\n'
+          '<li>Chọn <b>menu Apple → Cài đặt hệ thống</b>, bấm <b>Cài đặt chung</b> ở thanh bên. Có thể bạn phải cuộn xuống.</li>\n'
+          '<li>Bấm <b>Dung lượng</b>.</li>\n'
+          '<li>Đọc danh sách đề xuất bên dưới biểu đồ thanh Dung lượng.</li>\n'
+          '</ol>\n'
+          '<p>Biểu đồ cho thấy dung lượng đã dùng và còn khả dụng, chia theo app và loại tệp. Nếu ổ đĩa có phân vùng, các đề xuất chỉ áp cho phân vùng chứa thư mục chính của bạn.</p>\n'
+          '\n'
+          '<h2 id="icloud">Lưu trữ vào iCloud: tệp cũ nằm trên iCloud</h2>\n'
+          '<p>Hợp với bạn nếu gói iCloud còn chỗ và máy thường có mạng. Mục này chuyển thư mục Màn hình nền và Tài liệu lên iCloud Drive, ảnh và video lên Ảnh iCloud, tin nhắn lên iCloud.</p>\n'
+          '<p>Khi cần dung lượng, máy chỉ giữ những tệp mới mở gần đây. Tệp cũ nằm trên iCloud, cần thì tải bản gốc về. Cái giá: mọi thứ tính vào gói dung lượng iCloud, gói đầy thì phải mua '
+          'thêm.</p>\n'
+          '<h3>Giữ một thư mục luôn ở trên máy</h3>\n'
+          '<ol>\n'
+          '<li>Trong Finder, bấm <b>iCloud Drive</b> ở thanh bên.</li>\n'
+          '<li>Giữ Control khi bấm vào tệp hay thư mục, chọn <b>Giữ các mục đã tải về</b>.</li>\n'
+          '</ol>\n'
+          '<p>Cần tệp ngay, giữ Control khi bấm rồi chọn <b>Tải về bây giờ</b>. Muốn tắt hẳn, Apple chỉ tới khung iCloud của cài đặt Tài khoản Apple, cài đặt Ảnh và cài đặt Tin nhắn.</p>\n'
+          '<h3>Chỉ riêng Ảnh</h3>\n'
+          '<p>Trong app Ảnh, chọn <b>Ảnh → Cài đặt</b>, bấm <b>iCloud</b>, rồi chọn <b>Tối ưu hóa dung lượng máy Mac</b>. Máy giữ bản nhỏ hơn, ảnh gốc kích cỡ đầy đủ nằm trên iCloud. Muốn lấy lại '
+          'bản gốc, chọn <b>Tải bản gốc về máy Mac này</b>.</p>\n'
+          '\n'
+          '<h2 id="toi-uu">Tối ưu hóa Dung lượng: phim đã xem và tệp đính kèm cũ</h2>\n'
+          '<p>Hợp với bạn nếu hay mua phim, chương trình trong app Apple TV, hoặc giữ email nhiều năm trong Mail. Mục này xoá phim và chương trình TV bạn đã xem. Khi cần dung lượng, máy cũng chỉ giữ '
+          'tệp đính kèm email gần đây.</p>\n'
+          '<p>Phim đã mua trong app TV tải về lại được. Muốn đổi lựa chọn, vào cài đặt Tệp trong app Apple TV và cài đặt Thông tin tài khoản trong Mail.</p>\n'
+          '\n'
+          '<h2 id="thung-rac">Tự động dọn sạch Thùng rác: 30 ngày rồi mất hẳn</h2>\n'
+          '<p>Hợp với bạn nếu hiếm khi lấy gì ra khỏi Thùng rác. Mục nằm trong Thùng rác quá 30 ngày sẽ tự bị xoá.</p>\n'
+          '<p>Apple ghi rõ: mục bị xoá tự động khỏi Thùng rác là xoá vĩnh viễn. Muốn xem lại hay tắt:</p>\n'
+          '<ol>\n'
+          '<li>Trong Finder, chọn <b>Finder → Cài đặt</b>, hoặc nhấn <kbd>⌘</kbd> <kbd>,</kbd>.</li>\n'
+          '<li>Bấm <b>Nâng cao</b>.</li>\n'
+          '<li>Chọn hoặc bỏ chọn <b>Xóa các mục khỏi Thùng rác sau 30 ngày</b>.</li>\n'
+          '</ol>\n'
+          '<p>Mục bạn chuyển vào Thùng rác từ iCloud Drive luôn bị dọn sau 30 ngày, dù cài đặt này bật hay tắt.</p>\n'
+          '<div class="ptip"><p><b>Mẹo:</b> chỉ bật mục này khi đã có bản sao lưu Time Machine hoặc một bản sao khác. Đó là cách Apple gợi ý để lấy lại thứ đã bị xoá khỏi Thùng rác.</p></div>\n'
+          '\n'
+          '<h2 id="chon">Nên bật mục nào</h2>\n'
+          '<ul>\n'
+          '<li><b>Lưu trữ vào iCloud:</b> bật nếu gói iCloud còn dư và bạn hay làm việc có mạng. Bỏ qua nếu bạn hay mở tệp cũ lúc không có mạng.</li>\n'
+          '<li><b>Tối ưu hóa Dung lượng:</b> bật nếu bạn xem phim trong app Apple TV hoặc nhận tệp đính kèm lớn qua Mail. Không dùng hai app này thì mục này gần như không có gì để xoá.</li>\n'
+          '<li><b>Tự động dọn sạch Thùng rác:</b> bật nếu bạn có sao lưu. Để tắt nếu Thùng rác là chỗ bạn dựa vào khi lỡ tay.</li>\n'
+          '</ul>\n'
+          '<p>Kể cả khi tắt cả ba, macOS vẫn tự xoá bộ nhớ đệm và nhật ký xoá được khi cần dung lượng: tệp cơ sở dữ liệu tạm, bản tải về bị gián đoạn, bản cập nhật macOS và app đã tải sẵn, dữ liệu '
+          'trang web Safari.</p>\n'
+          '\n'
+          '<h2 id="tidymint">Dọn phần còn lại bằng Tidymint</h2>\n'
+          '<p>Trang Dọn ngay của Tidymint gom bộ nhớ đệm, nhật ký và Downloads cũ vào một chỗ, mỗi mục có một dòng nói rõ là gì. Dọn dẹp miễn phí.</p>\n'
+          '<ol>\n'
+          '<li>Trong Tidymint, bấm <b>Dọn ngay</b>.</li>\n'
+          '<li>Xem các thẻ. Mục gắn nhãn <b>An toàn</b> đã được tick sẵn; <b>Downloads cũ hơn 14 ngày</b> và <b>Nháp trong thư mục dự án</b> thì bạn tự chọn.</li>\n'
+          '<li>Bấm <b>Xem</b> ở thẻ bất kỳ để xem từng mục, rồi bấm <b>Dọn</b>.</li>\n'
+          '</ol>\n'
+          '<figure class="fig-app wide"><img src="../smart.jpg" alt="Dọn ngay trong Tidymint: mục an toàn được tick sẵn, Downloads cũ chờ bạn tự chọn." width="1600" height="1079" '
+          'loading="lazy"><figcaption>Dọn ngay trong Tidymint: mục an toàn được tick sẵn, Downloads cũ chờ bạn tự chọn.</figcaption></figure>\n'
+          '<p>Mọi thứ luôn vào Thùng rác trước, và Hoàn tác trả lần dọn gần nhất về chỗ cũ khi các mục còn trong Thùng rác. Dùng iCloud Drive? <b>Nâng cao → Đám mây</b> cho biết iCloud đang chiếm '
+          'bao nhiêu trên máy, và <b>Xoá bản trên máy</b> trả lại chỗ trống mà tệp vẫn còn trên iCloud. Muốn dọn cả máy theo thứ tự, xem <a href="{HOME}giai-phong-dung-luong-macbook/">10 cách giải '
+          'phóng dung lượng MacBook</a>.</p>\n',
+  'faq': [('Có nên bật Tối ưu hóa Dung lượng trên Mac không?',
+           'Nên bật nếu bạn xem phim trong app Apple TV hoặc nhận tệp đính kèm lớn qua Mail. Mục này xoá phim đã xem và chỉ giữ tệp đính kèm gần đây khi cần dung lượng. Cả hai đều tải về lại được.'),
+          ('Bấm Lưu trữ vào iCloud thì chuyện gì xảy ra?',
+           'Thư mục Màn hình nền và Tài liệu chuyển lên iCloud Drive, ảnh và tin nhắn lên iCloud. Khi cần dung lượng, máy chỉ giữ tệp mới mở gần đây. Mọi thứ tính vào gói dung lượng iCloud của bạn.'),
+          ('Tự động dọn sạch Thùng rác có xoá hẳn file không?',
+           'Có. Mục nằm trong Thùng rác quá 30 ngày bị xoá vĩnh viễn, không lấy lại từ Thùng rác được. Muốn tắt, mở Finder, Cài đặt, Nâng cao, bỏ chọn Xóa các mục khỏi Thùng rác sau 30 ngày.'),
+          ('Tối ưu hóa dung lượng trên Mac nằm ở đâu?',
+           'Chọn menu Apple, Cài đặt hệ thống, rồi Cài đặt chung và Dung lượng. Các đề xuất nằm dưới biểu đồ thanh Dung lượng. Với macOS trước Ventura, mở Giới thiệu về máy Mac này rồi bấm Dung '
+           'lượng.')],
+  'sources': [('Apple: Tối ưu hóa dung lượng lưu trữ trên máy Mac', 'https://support.apple.com/vi-vn/guide/mac-help/sysp4ee93ca4/mac'),
+              ('Apple: Thay đổi cài đặt Dung lượng trên máy Mac', 'https://support.apple.com/vi-vn/guide/mac-help/mchl3d437fbc/mac'),
+              ('Apple: Lưu trữ tệp trong iCloud Drive trên máy Mac', 'https://support.apple.com/vi-vn/guide/mac-help/mchl1a02d711/mac'),
+              ('Apple: Tối ưu hóa dung lượng trong Ảnh trên máy Mac', 'https://support.apple.com/vi-vn/guide/photos/phta9b4673b4/mac'),
+              ('Apple: Xóa tệp và thư mục trên máy Mac', 'https://support.apple.com/vi-vn/guide/mac-help/mchlp1093/mac'),
+              ('Apple: Giải phóng dung lượng lưu trữ trên máy Mac', 'https://support.apple.com/vi-vn/102624'),
+              ('Apple: Phím tắt trên máy Mac', 'https://support.apple.com/vi-vn/102650')],
+  'related': [],
+  'more': [('10 cách giải phóng dung lượng MacBook', '{HOME}giai-phong-dung-luong-macbook/', 'Bộ nhớ đệm, file tải về, file lớn, file trùng, app cũ.'),
+           ('Cách tìm file lớn trên Mac', '{HOME}tim-file-lon-tren-mac/', 'Xem file và thư mục nào chiếm nhiều chỗ nhất.'),
+           ('Dung lượng có thể thanh lọc trên Mac là gì?', '{HOME}dung-luong-co-the-xoa-mac/', 'Phần macOS tự giải phóng được, và vì sao số liệu lệch nhau.'),
+           ('Dữ liệu hệ thống trên Mac là gì', '{HOME}du-lieu-he-thong-mac/', 'Bên trong có gì, và 7 cách dọn an toàn.')],
+  'alt': 'optimize-storage-mac'},
+ {'lang': 'en',
+  'slug': 'purgeable-space-mac',
+  'topic': 'disk',
+  'date': '2026-12-18',
+  'read': '5 min read',
+  'layout': 'A',
+  'title': 'What Is Purgeable Space on Mac and How to See It | Tidymint',
+  'desc': 'Purgeable space on Mac is room macOS frees when needed. See it in Disk Utility, learn why free and available differ, and when you need to do anything.',
+  'crumb': 'Purgeable space',
+  'h1': 'What Is Purgeable Space on Mac?',
+  'dek': "Purgeable space is storage macOS can free up on its own when it needs room. See where to find it, why your Mac shows two different free numbers, and when it's worth doing anything.",
+  'side': 'See how much macOS can free on its own, before you clean.',
+  'tldr': '',
+  'toc': [('what', 'What Apple counts as purgeable'),
+          ('see', 'See it in Disk Utility'),
+          ('numbers', 'Why the free space numbers differ'),
+          ('when', 'When to do something'),
+          ('tidymint', 'See it in Tidymint'),
+          ('faq', 'FAQ')],
+  'howto': ('See purgeable space on Mac',
+            ['Press Command-Space, type Disk Utility and open it.', 'Select your startup volume in the sidebar.', 'Click the Info button in the toolbar.', 'Compare Available, Purgeable and Free.']),
+  'body': '\n'
+          '<p>Your Mac lists part of its available space as purgeable, and you\'re not sure whether that space is really yours. A full disk warning while "available" looks fine makes it more '
+          'confusing.</p>\n'
+          '<p class="answer"><b>The short answer:</b> purgeable space is space macOS can free up when needed by removing files. Apple counts it as available, and you can\'t remove those files by '
+          'hand: macOS removes them as space is required. To see it, press <kbd>⌘</kbd> <kbd>Space</kbd>, open <b>Disk Utility</b>, select your volume and click the <b>Info</b> button.</p>\n'
+          '<div class="tbl"><table class="ways"><tr><th>Where to look</th><th>What it shows</th><th>Note</th></tr>\n'
+          '<tr><td>Disk Utility → Info</td><td>Used, Purgeable and Free for a volume</td><td>Built into macOS</td></tr>\n'
+          '<tr><td>Storage settings</td><td>Used and available space by category</td><td>Built into macOS</td></tr>\n'
+          '<tr><td>Time Machine settings</td><td>Local snapshots, counted as available</td><td>Built into macOS</td></tr>\n'
+          '<tr><td>System Data in Tidymint</td><td>How much macOS can free on its own</td><td>Free, shown from 1 GB</td></tr></table></div>\n'
+          '\n'
+          '<h2 id="what">What Apple counts as purgeable</h2>\n'
+          "<p>Apple defines purgeable space in its Disk Utility guide: space macOS can free up by removing files when needed. Apple doesn't publish a full list of what those files are.</p>\n"
+          '<p>Apple does name a few things macOS removes on its own when space runs short:</p>\n'
+          '<ul>\n'
+          '<li><b>Caches and logs that are safe to delete,</b> such as temporary database files, interrupted downloads, staged macOS and app updates, and Safari website data.</li>\n'
+          '<li><b>Time Machine local snapshots.</b> Your Mac counts their space as available, and Time Machine deletes them as they age or as space is needed. It stores them only on disks with '
+          'plenty of free space.</li>\n'
+          '<li><b>Older iCloud Drive files,</b> if you turned on Optimize Mac Storage. They are stored in iCloud when space is needed.</li>\n'
+          '</ul>\n'
+          "<p>Apple doesn't say which of these appear under the Purgeable label, so treat the list as examples, not a breakdown.</p>\n"
+          '\n'
+          '<h2 id="see">See it in Disk Utility</h2>\n'
+          '<ol>\n'
+          '<li>Press <kbd>⌘</kbd> <kbd>Space</kbd>, type <b>Disk Utility</b> and open it.</li>\n'
+          '<li>Select your startup volume in the sidebar. Details show on the right.</li>\n'
+          '<li>Click the <b>Info</b> button in the toolbar for more.</li>\n'
+          '<li>Read <b>Available</b>, <b>Purgeable</b> and <b>Free</b>.</li>\n'
+          '</ol>\n'
+          '<p>Available can include both free space and purgeable space, so it is often the larger number.</p>\n'
+          '\n'
+          '<h2 id="numbers">Why the free space numbers differ</h2>\n'
+          "<p>Two screens can show different amounts because they count different things. A number labeled available can include purgeable space; a number labeled free doesn't. The gap between them "
+          'is roughly what macOS is holding but can release. For example, 120 GB available with 20 GB purgeable means about 100 GB is free right now.</p>\n'
+          '<p>Time Machine adds to the gap. Your Mac counts the space used by local snapshots as available storage, so after a few hours of backups, available can sit well above free.</p>\n'
+          '<p>Storage settings adds a third view: a bar chart of used and available space by category. Its System Data category changes size with the current state of your Mac, so it can move from '
+          "one day to the next. Apple doesn't say exactly which number each screen uses, so compare them in Disk Utility, where they sit side by side.</p>\n"
+          '\n'
+          '<h2 id="when">When to do something</h2>\n'
+          "<p>Usually never. Apple says local snapshots don't use the space needed for downloading files, copying files or installing software, and macOS removes purgeable files as space is "
+          'required.</p>\n'
+          "<p>If you still want local snapshots gone, Apple's way is to pause automatic backups for a few minutes:</p>\n"
+          '<ol>\n'
+          '<li>Choose <b>Apple menu → System Settings → General → Time Machine</b>.</li>\n'
+          '<li>Click <b>Options</b>, choose <b>Manually</b> from <b>Backup Frequency</b>, then click <b>Done</b>.</li>\n'
+          '<li>Wait a few minutes, then set your backup frequency back.</li>\n'
+          '</ol>\n'
+          '<div class="ptip"><p><b>Pro tip:</b> if the disk is really full, check the Trash first. Files you move there still take space until you empty it, and emptying the Trash is '
+          'permanent.</p></div>\n'
+          '<p>If a task such as a macOS update needs more room than you have, Apple suggests starting up in safe mode. Your Mac clears certain system caches, which are created again as needed, then '
+          'you restart normally.</p>\n'
+          '<p>To make lasting room, use the recommendations in Storage settings or remove files you no longer need. Purgeable space looks after itself.</p>\n'
+          '\n'
+          '<h2 id="tidymint">See it in Tidymint</h2>\n'
+          '<p>Tidymint shows the purgeable amount next to the rest of System Data, so you know what is waiting for macOS and what is yours to clean.</p>\n'
+          '<ol>\n'
+          '<li>In Tidymint, click <b>Clean Now</b>, then <b>Disk still full of "System Data"? See what is in it</b>.</li>\n'
+          '<li>Read the line at the top: it shows about how much macOS can free on its own, once that is 1 GB or more. The number comes from macOS, so it drops as macOS frees space.</li>\n'
+          '<li>On the <b>Time Machine snapshots on this Mac</b> card, click <b>Time Machine Settings</b> if you want to change backups.</li>\n'
+          '</ol>\n'
+          '<figure class="fig-app wide"><img src="../sysdata.jpg" alt="What is in System Data, in Tidymint: the top line shows how much macOS can free on its own." width="1600" height="1079" '
+          'loading="lazy"><figcaption>What is in System Data, in Tidymint: the top line shows how much macOS can free on its own.</figcaption></figure>\n'
+          "<p>Each card below the top line says what to do with it: clean it here, handle it elsewhere, or leave it to macOS. Tidymint doesn't remove purgeable data or snapshots: that stays with "
+          'macOS. Items you can clean on this page go to the Trash first. More on the rest of this category: <a href="{HOME}clear-system-data-mac/">how to clear System Data on Mac</a>.</p>\n',
+  'faq': [('What is purgeable space on a Mac?',
+           'It is space macOS can free up when needed by removing files. Apple counts it as available space. Caches and logs that are safe to delete, and Time Machine local snapshots, are things '
+           'macOS removes when space runs short.'),
+          ('Can I delete purgeable space manually?',
+           "Not directly. Apple says you can't manually remove files marked purgeable; macOS removes them as space is required. For Time Machine local snapshots, Apple's way is to turn off automatic "
+           'backups for a few minutes.'),
+          ('Why does my Mac show more available space than free space?',
+           'Available can include purgeable space, and free does not. The difference is purgeable space: files macOS can remove when space is required, without you doing anything. Disk Utility shows '
+           'Available, Purgeable and Free side by side, so you can see the split.'),
+          ('Is purgeable space the same as System Data?',
+           "No. System Data is a category in Storage settings: logs, caches, VM files and other files the system uses. Purgeable describes space macOS can free. Apple doesn't say how much the two "
+           'overlap.')],
+  'sources': [('Apple: Get detailed information about a disk in Disk Utility', 'https://support.apple.com/guide/disk-utility/dskutl1005/mac'),
+              ('Apple: About Time Machine local snapshots', 'https://support.apple.com/102154'),
+              ('Apple: Optimize storage space on your Mac', 'https://support.apple.com/guide/mac-help/sysp4ee93ca4/mac'),
+              ('Apple: Change Storage settings on Mac', 'https://support.apple.com/guide/mac-help/mchl3d437fbc/mac'),
+              ('Apple: Store files in iCloud Drive on Mac', 'https://support.apple.com/guide/mac-help/mchl1a02d711/mac'),
+              ('Apple: Free up storage space on your Mac', 'https://support.apple.com/102624'),
+              ('Apple: Mac keyboard shortcuts', 'https://support.apple.com/102650')],
+  'related': [],
+  'more': [('How to clear System Data on Mac, safely', '{HOME}clear-system-data-mac/', 'What it contains, and 7 safe ways to shrink it.'),
+           ('Time Machine local snapshots: are they eating your storage?', '{HOME}time-machine-local-snapshots-mac/', 'How snapshots use space, and how to remove them.'),
+           ('Optimize Storage on Mac, explained', '{HOME}optimize-storage-mac/', 'What each storage recommendation does, and what you give up.'),
+           ('Why your Mac keeps filling up on its own', '{HOME}mac-storage-keeps-filling-up/', 'Six things that quietly eat space.')],
+  'alt': 'dung-luong-co-the-xoa-mac'},
+ {'lang': 'vi',
+  'slug': 'dung-luong-co-the-xoa-mac',
+  'topic': 'disk',
+  'date': '2026-12-18',
+  'read': '5 phút đọc',
+  'layout': 'A',
+  'title': 'Purgeable trên Mac là gì, có cần dọn không (2026) | Tidymint',
+  'desc': 'Dung lượng có thể thanh lọc (purgeable) là phần macOS tự giải phóng khi cần. Xem trong Tiện ích ổ đĩa, vì sao số trống lệch nhau, khi nào cần làm gì.',
+  'crumb': 'Dung lượng có thể thanh lọc',
+  'h1': 'Dung lượng có thể thanh lọc (purgeable) trên Mac là gì',
+  'dek': 'Đây là phần dung lượng macOS tự giải phóng được khi cần chỗ. Xem nó ở đâu, vì sao Mac báo hai con số trống khác nhau, và khi nào bạn mới cần làm gì.',
+  'side': 'Xem phần macOS tự giải phóng được, trước khi dọn.',
+  'tldr': '',
+  'toc': [('la-gi', 'Apple tính gì là có thể thanh lọc'),
+          ('xem', 'Xem trong Tiện ích ổ đĩa'),
+          ('so-lieu', 'Vì sao số trống lệch nhau'),
+          ('khi-nao', 'Khi nào cần làm gì'),
+          ('tidymint', 'Xem trong Tidymint'),
+          ('faq', 'Câu hỏi thường gặp')],
+  'howto': ('Xem dung lượng có thể thanh lọc trên Mac',
+            ['Nhấn Command-Thanh dấu cách, gõ Tiện ích ổ đĩa rồi mở.', 'Chọn ổ khởi động ở thanh bên.', 'Bấm nút Thông tin.', 'So các số Khả dụng, Có thể thanh lọc và Trống.']),
+  'body': '\n'
+          '<p>Mac ghi một phần dung lượng khả dụng là "có thể thanh lọc" (purgeable, nhiều người gọi là dung lượng có thể xoá), và bạn không chắc phần đó có thật sự trống không. Máy báo ổ đầy trong '
+          'khi số khả dụng vẫn nhiều thì càng khó hiểu.</p>\n'
+          '<p class="answer"><b>Trả lời ngắn:</b> đây là dung lượng macOS giải phóng được khi cần bằng cách xoá tệp. Apple tính nó vào phần khả dụng, và bạn không tự xoá các tệp đó được: macOS xoá '
+          'khi cần dung lượng. Muốn xem, nhấn <kbd>⌘</kbd> <kbd>Space</kbd>, mở <b>Tiện ích ổ đĩa</b>, chọn ổ rồi bấm nút <b>Thông tin</b>.</p>\n'
+          '<div class="tbl"><table class="ways"><tr><th>Xem ở đâu</th><th>Cho thấy</th><th>Ghi chú</th></tr>\n'
+          '<tr><td>Tiện ích ổ đĩa → Thông tin</td><td>Đã sử dụng, Có thể thanh lọc, Trống của một ổ</td><td>Có sẵn trong macOS</td></tr>\n'
+          '<tr><td>Cài đặt Dung lượng</td><td>Dung lượng đã dùng và khả dụng theo nhóm</td><td>Có sẵn trong macOS</td></tr>\n'
+          '<tr><td>Cài đặt Time Machine</td><td>Ảnh chụp nhanh cục bộ, được tính là khả dụng</td><td>Có sẵn trong macOS</td></tr>\n'
+          '<tr><td>System Data trong Tidymint</td><td>Phần macOS tự giải phóng được</td><td>Miễn phí, hiện khi từ 1 GB</td></tr></table></div>\n'
+          '\n'
+          '<h2 id="la-gi">Apple tính gì là có thể thanh lọc</h2>\n'
+          '<p>Apple định nghĩa trong hướng dẫn Tiện ích ổ đĩa: đây là dung lượng macOS giải phóng được khi cần bằng cách xoá tệp. Apple không công bố danh sách đầy đủ các tệp đó.</p>\n'
+          '<p>Apple có nêu vài thứ macOS tự xoá khi thiếu chỗ:</p>\n'
+          '<ul>\n'
+          '<li><b>Bộ nhớ đệm và nhật ký xoá được an toàn,</b> như tệp cơ sở dữ liệu tạm, bản tải về bị gián đoạn, bản cập nhật macOS và app đã tải sẵn, dữ liệu trang web Safari.</li>\n'
+          '<li><b>Ảnh chụp nhanh cục bộ của Time Machine.</b> Mac tính phần chúng chiếm là dung lượng khả dụng, và Time Machine tự xoá khi ảnh cũ đi hoặc khi cần chỗ. Time Machine chỉ lưu chúng trên '
+          'ổ còn nhiều chỗ trống.</li>\n'
+          '<li><b>Tệp iCloud Drive cũ,</b> nếu bạn bật Tối ưu hóa dung lượng máy Mac. Khi cần dung lượng, các tệp này chỉ còn trên iCloud.</li>\n'
+          '</ul>\n'
+          '<p>Apple không nói thứ nào trong số này nằm dưới nhãn "Có thể thanh lọc", nên hãy coi đây là ví dụ, không phải bảng chia chi tiết.</p>\n'
+          '\n'
+          '<h2 id="xem">Xem trong Tiện ích ổ đĩa</h2>\n'
+          '<ol>\n'
+          '<li>Nhấn <kbd>⌘</kbd> <kbd>Space</kbd>, gõ <b>Tiện ích ổ đĩa</b> rồi mở.</li>\n'
+          '<li>Chọn ổ khởi động ở thanh bên. Thông tin hiện ở bên phải.</li>\n'
+          '<li>Bấm nút <b>Thông tin</b> để xem chi tiết hơn.</li>\n'
+          '<li>Đọc các số <b>Khả dụng</b>, <b>Có thể thanh lọc</b> và <b>Trống</b>.</li>\n'
+          '</ol>\n'
+          '<p>Khả dụng có thể gồm cả dung lượng trống và dung lượng có thể thanh lọc, nên số này thường lớn hơn.</p>\n'
+          '\n'
+          '<h2 id="so-lieu">Vì sao số trống lệch nhau</h2>\n'
+          '<p>Hai màn hình có thể báo hai con số vì chúng đếm khác nhau. Số ghi là khả dụng có thể gồm phần có thể thanh lọc; số ghi là trống thì không. Khoảng chênh gần bằng phần macOS đang giữ '
+          'nhưng nhả ra được. Ví dụ: khả dụng 120 GB, có thể thanh lọc 20 GB, thì lúc này trống khoảng 100 GB.</p>\n'
+          '<p>Time Machine làm khoảng chênh rộng thêm. Mac tính phần ảnh chụp nhanh cục bộ chiếm là dung lượng khả dụng, nên sau vài giờ sao lưu, số khả dụng có thể cao hơn hẳn số trống.</p>\n'
+          '<p>Cài đặt Dung lượng còn một cách xem nữa: biểu đồ thanh dung lượng đã dùng và khả dụng theo nhóm. Nhóm Dữ liệu hệ thống to nhỏ theo trạng thái hiện tại của máy, nên có thể đổi từ ngày '
+          'này qua ngày khác. Apple không nói rõ mỗi màn hình dùng con số nào, nên muốn so thì mở Tiện ích ổ đĩa, nơi các số nằm cạnh nhau.</p>\n'
+          '\n'
+          '<h2 id="khi-nao">Khi nào cần làm gì</h2>\n'
+          '<p>Thường là không bao giờ. Apple nói ảnh chụp nhanh cục bộ không dùng tới phần dung lượng cần cho tải về, sao chép tệp hay cài phần mềm, và macOS xoá tệp có thể thanh lọc khi cần '
+          'chỗ.</p>\n'
+          '<p>Nếu vẫn muốn bỏ ảnh chụp nhanh cục bộ, cách của Apple là tạm dừng sao lưu tự động vài phút:</p>\n'
+          '<ol>\n'
+          '<li>Chọn <b>menu Apple → Cài đặt hệ thống → Cài đặt chung → Time Machine</b>.</li>\n'
+          '<li>Bấm <b>Tùy chọn</b>, chọn <b>Thủ công</b> ở <b>Tần suất sao lưu</b>, rồi bấm <b>Xong</b>.</li>\n'
+          '<li>Đợi vài phút, rồi đặt lại tần suất sao lưu như cũ.</li>\n'
+          '</ol>\n'
+          '<div class="ptip"><p><b>Mẹo:</b> ổ đầy thật thì xem Thùng rác trước. File chuyển vào đó vẫn chiếm chỗ cho tới khi bạn dọn sạch Thùng rác, và dọn sạch là xoá hẳn.</p></div>\n'
+          '<p>Nếu một việc như cài bản cập nhật macOS cần nhiều chỗ hơn phần đang trống, Apple gợi ý khởi động máy ở chế độ an toàn. Máy xoá một số bộ nhớ đệm hệ thống, các bộ nhớ đệm này tự tạo lại '
+          'khi cần; xong việc thì khởi động lại như bình thường.</p>\n'
+          '<p>Muốn có thêm chỗ lâu dài, dùng các đề xuất trong cài đặt Dung lượng hoặc bỏ file không còn cần. Phần có thể thanh lọc thì để macOS lo.</p>\n'
+          '\n'
+          '<h2 id="tidymint">Xem trong Tidymint</h2>\n'
+          '<p>Tidymint hiện phần macOS tự giải phóng được ngay cạnh phần còn lại của System Data, để bạn biết phần nào chờ macOS lo, phần nào bạn tự dọn được.</p>\n'
+          '<ol>\n'
+          '<li>Trong Tidymint, bấm <b>Dọn ngay</b>, rồi bấm <b>Ổ vẫn đầy vì "System Data"? Xem nó gồm những gì</b>.</li>\n'
+          '<li>Đọc dòng trên cùng: dòng này cho biết khoảng bao nhiêu macOS tự giải phóng được, khi từ 1 GB trở lên. Con số lấy từ macOS, nên giảm dần khi macOS nhả chỗ.</li>\n'
+          '<li>Ở thẻ <b>Bản sao lưu Time Machine nằm trên máy</b>, bấm <b>Mở cài đặt Time Machine</b> nếu muốn đổi cách sao lưu.</li>\n'
+          '</ol>\n'
+          '<figure class="fig-app wide"><img src="../sysdata.jpg" alt="Trang System Data gồm những gì trong Tidymint: dòng trên cùng cho biết phần macOS tự giải phóng được." width="1600" '
+          'height="1079" loading="lazy"><figcaption>Trang System Data gồm những gì trong Tidymint: dòng trên cùng cho biết phần macOS tự giải phóng được.</figcaption></figure>\n'
+          '<p>Mỗi thẻ bên dưới ghi rõ nên làm gì: dọn ngay ở đây, dọn ở chỗ khác, hay để macOS lo. Tidymint không xoá dữ liệu có thể thanh lọc hay ảnh chụp nhanh: phần đó để macOS lo. Mục dọn được ở '
+          'trang này luôn vào Thùng rác trước. Phần còn lại của nhóm này: <a href="{HOME}du-lieu-he-thong-mac/">dữ liệu hệ thống trên Mac là gì</a>.</p>\n',
+  'faq': [('Dung lượng có thể thanh lọc trên Mac là gì?',
+           'Là dung lượng macOS giải phóng được khi cần bằng cách xoá tệp. Apple tính phần này vào dung lượng khả dụng. Bộ nhớ đệm, nhật ký xoá được an toàn và ảnh chụp nhanh Time Machine là thứ '
+           'macOS tự xoá khi thiếu chỗ.'),
+          ('Tự xoá dung lượng có thể thanh lọc được không?',
+           'Không trực tiếp. Apple nói bạn không thể tự xoá các tệp được đánh dấu có thể thanh lọc; macOS xoá khi cần dung lượng. Với ảnh chụp nhanh Time Machine, cách của Apple là tạm tắt sao lưu '
+           'tự động vài phút.'),
+          ('Vì sao Mac báo khả dụng nhiều hơn trống?',
+           'Số khả dụng có thể gồm phần có thể thanh lọc, số trống thì không. Khoảng chênh chính là phần có thể thanh lọc: tệp macOS tự xoá khi cần dung lượng, bạn không phải làm gì.'),
+          ('Dung lượng có thể thanh lọc có phải Dữ liệu hệ thống không?',
+           'Không. Dữ liệu hệ thống là một nhóm trong cài đặt Dung lượng: tệp bản ghi, bộ nhớ đệm, tệp VM. Có thể thanh lọc là phần macOS giải phóng được. Apple không nói hai phần trùng nhau bao '
+           'nhiêu.')],
+  'sources': [('Apple: Nhận thông tin chi tiết về ổ đĩa trong Tiện ích ổ đĩa', 'https://support.apple.com/vi-vn/guide/disk-utility/dskutl1005/mac'),
+              ('Apple: Giới thiệu về ảnh chụp nhanh cục bộ của Time Machine', 'https://support.apple.com/vi-vn/102154'),
+              ('Apple: Tối ưu hóa dung lượng lưu trữ trên máy Mac', 'https://support.apple.com/vi-vn/guide/mac-help/sysp4ee93ca4/mac'),
+              ('Apple: Thay đổi cài đặt Dung lượng trên máy Mac', 'https://support.apple.com/vi-vn/guide/mac-help/mchl3d437fbc/mac'),
+              ('Apple: Lưu trữ tệp trong iCloud Drive trên máy Mac', 'https://support.apple.com/vi-vn/guide/mac-help/mchl1a02d711/mac'),
+              ('Apple: Giải phóng dung lượng lưu trữ trên máy Mac', 'https://support.apple.com/vi-vn/102624'),
+              ('Apple: Phím tắt trên máy Mac', 'https://support.apple.com/vi-vn/102650')],
+  'related': [],
+  'more': [('Dữ liệu hệ thống trên Mac là gì', '{HOME}du-lieu-he-thong-mac/', 'Bên trong có gì, và 7 cách dọn an toàn.'),
+           ('Tối ưu hóa dung lượng trên Mac', '{HOME}toi-uu-dung-luong-mac/', 'Mỗi đề xuất trong cài đặt Dung lượng làm gì, đổi lại mất gì.'),
+           ('Vì sao Mac tự đầy ổ', '{HOME}mac-tu-day-o/', 'Sáu thứ âm thầm chiếm chỗ.'),
+           ('Cách tìm file lớn trên Mac', '{HOME}tim-file-lon-tren-mac/', 'Xem file và thư mục nào chiếm nhiều chỗ nhất.')],
+  'alt': 'purgeable-space-mac'}])
+
+# Wave 3 (drafted in a parallel session): Mac running slow, CPU and memory in the menu bar, move a window to another monitor (EN, VI), 18/12/2026
+GUIDES.extend([{'lang': 'en',
+  'slug': 'mac-running-slow',
+  'topic': 'start',
+  'date': '2026-12-18',
+  'read': '6 min read',
+  'layout': 'A',
+  'title': 'Mac Running Slow? 6 Things to Check (2026) | Tidymint',
+  'desc': 'Mac running slow? Find the busy app in Activity Monitor, check memory pressure and free disk space, cut login items, update macOS, then restart.',
+  'crumb': 'Mac running slow',
+  'h1': 'Mac Running Slow? What to Check, in Order',
+  'dek': 'Find out why your Mac feels slow with six checks you can do yourself: busy apps, memory, disk space, apps that open at login, updates and a restart.',
+  'side': 'See what fills your disk, and clear it safely.',
+  'tldr': '',
+  'toc': [('cpu', 'Find the app that keeps your Mac busy'),
+          ('memory', 'Check memory pressure'),
+          ('disk', 'Make room on the startup disk'),
+          ('login', 'Stop apps opening at login'),
+          ('update', 'Update macOS'),
+          ('restart', 'Restart your Mac'),
+          ('faq', 'FAQ')],
+  'howto': ('Check why a Mac is running slow',
+            ['Open Activity Monitor, click CPU and quit apps you are not using.',
+             'Click Memory and check the Memory Pressure graph.',
+             'Open System Settings, General, Storage and free up space.',
+             "Remove apps you don't need from Open at Login, install macOS updates, then restart."]),
+  'body': '\n'
+          '<p>The pointer spins when you switch apps, typing lags behind your fingers, and a simple tab takes seconds to load. Apple lists a few causes you can check yourself, without installing '
+          'anything.</p>\n'
+          '<p class="answer"><b>The short answer:</b> open Activity Monitor (press <kbd>⌘</kbd> <kbd>Space</kbd> and type its name) and quit apps you aren\'t using. Then check memory pressure, keep '
+          'free space on the startup disk, remove apps that open at login, install macOS updates and restart your Mac.</p>\n'
+          '<div class="tbl"><table class="ways"><tr><th>Check</th><th>What it tells you</th><th>Note</th></tr>\n'
+          '<tr><td>Activity Monitor, CPU</td><td>Which app keeps the processor busy</td><td>Built into macOS</td></tr>\n'
+          '<tr><td>Memory pressure</td><td>Whether apps need more memory than your Mac has</td><td>Built into macOS</td></tr>\n'
+          '<tr><td>Storage settings</td><td>How much free space the startup disk has</td><td>Built into macOS; Tidymint finds more to clear</td></tr>\n'
+          '<tr><td>Login Items</td><td>Which apps open on their own</td><td>Built into macOS</td></tr></table></div>\n'
+          '\n'
+          '<h2 id="cpu">Find the app that keeps your Mac busy</h2>\n'
+          '<p>Apple notes that the processor usually uses only a small part of its power. Apps that do heavy work use more of it.</p>\n'
+          '<ol>\n'
+          '<li>Press <kbd>⌘</kbd> <kbd>Space</kbd>, type <b>Activity Monitor</b> and press <kbd>Return</kbd>.</li>\n'
+          '<li>Click <b>CPU</b> at the top of the window.</li>\n'
+          '<li>Click the heading of the CPU percentage column to put the busiest app at the top.</li>\n'
+          "<li>Select an app you aren't using, click the stop button at the top left, then choose <b>Quit</b>.</li>\n"
+          '</ol>\n'
+          "<p><b>Quit</b> closes the app only when it's safe to do so. <b>Force Quit</b> closes it at once, and you may lose unsaved work.</p>\n"
+          '<p>With a second screen, you can keep Activity Monitor open there while you work: see <a href="{HOME}move-window-to-another-monitor-mac/">how to move a window to another monitor on '
+          'Mac</a>.</p>\n'
+          '<div class="ptip"><p><b>Pro tip:</b> an app shown in red with <b>(Not Responding)</b> is stuck. Press <kbd>⌥</kbd> <kbd>⌘</kbd> <kbd>Esc</kbd>, select it and click <b>Force Quit</b>. You '
+          "may lose changes you haven't saved.</p></div>\n"
+          '\n'
+          '<h2 id="memory">Check memory pressure</h2>\n'
+          "<p>Apple says an app you're using may need more memory than your Mac has easily available. Activity Monitor shows whether that's the case.</p>\n"
+          '<ol>\n'
+          '<li>In Activity Monitor, click <b>Memory</b>.</li>\n'
+          '<li>Look at the <b>Memory Pressure</b> graph at the bottom of the window.</li>\n'
+          '</ol>\n'
+          '<p>Green means your Mac is using its memory efficiently. Yellow means it might eventually need more. Red means it needs more: quit the apps at the top of the Memory list, or close browser '
+          "tabs you don't need.</p>\n"
+          '<p>A high "Memory Used" number on its own is normal, and a cleaner that empties memory doesn\'t help. More on that in <a href="{HOME}free-up-ram-mac/">do RAM cleaners help a Mac</a>.</p>\n'
+          '<p>To keep an eye on both while you work, see <a href="{HOME}show-cpu-memory-menu-bar-mac/">how to check CPU and memory usage on Mac</a>, including in the menu bar.</p>\n'
+          '<h3>Check what the app needs</h3>\n'
+          "<p>If one app is slow every time, check its system requirements in its documentation. Apple suggests quitting any app that isn't compatible with your Mac, for example one that needs a "
+          'different processor or graphics card. To see your processor, open <b>System Settings → General → About</b>.</p>\n'
+          '\n'
+          '<h2 id="disk">Make room on the startup disk</h2>\n'
+          "<p>The first cause on Apple's list is a startup disk without enough free space. Apple suggests moving files to another disk, then deleting files you no longer need.</p>\n"
+          '<ol>\n'
+          '<li>Choose <b>Apple menu → System Settings</b>, then click <b>General</b>. You may need to scroll down.</li>\n'
+          '<li>Click <b>Storage</b> to see how much space is free.</li>\n'
+          '<li>Click the recommendations you want to use, such as <b>Store in iCloud</b> or <b>Empty Trash automatically</b>.</li>\n'
+          '</ol>\n'
+          '<h3>Let Tidymint find what to clear</h3>\n'
+          "<p>Storage settings show the big groups. Tidymint looks for caches, logs, developer files and old downloads, and tells you what's safe to remove.</p>\n"
+          '<ol>\n'
+          '<li>Open Tidymint and click <b>Clean Now</b> in the sidebar.</li>\n'
+          '<li>Check each group. Click <b>Review</b> on a card, or <b>Review every item</b>, to see the files.</li>\n'
+          '<li>Click <b>Clean</b>.</li>\n'
+          '</ol>\n'
+          '<figure class="fig-app wide"><img src="../smart.jpg" alt="Clean Now in Tidymint: what is safe to clean in six groups, with old downloads and project drafts left for you to choose" '
+          'width="1600" height="1079" loading="lazy"><figcaption>Clean Now in Tidymint: what is safe to clean in six groups, with old downloads and project drafts left for you to '
+          'choose.</figcaption></figure>\n'
+          '<p>Everything goes to the Trash first, so you can put a file back while it\'s still there. Cleaning is free. To find big files by hand, see <a href="{HOME}find-large-files-mac/">how to '
+          'find large files on Mac</a>.</p>\n'
+          '<h3>Check the disk itself</h3>\n'
+          '<p>If your disk has problems, Apple suggests <b>Disk Utility</b> to check it and try to fix them.</p>\n'
+          '\n'
+          '<h2 id="login">Stop apps opening at login</h2>\n'
+          "<p>Apple's advice for a slow Mac includes quitting apps you aren't using. Apps that open at login come back every time you start your Mac.</p>\n"
+          '<ol>\n'
+          '<li>Choose <b>Apple menu → System Settings → General → Login Items &amp; Extensions</b>.</li>\n'
+          "<li>Under <b>Open at Login</b>, select an app you don't need right away, then click <kbd>−</kbd>.</li>\n"
+          '</ol>\n'
+          '<p>The app stays installed and opens when you click it. For background activity and launch agents too, see <a href="{HOME}stop-apps-opening-at-startup-mac/">how to stop apps opening at '
+          'startup</a>.</p>\n'
+          '\n'
+          '<h2 id="update">Update macOS</h2>\n'
+          '<p>Apple recommends the latest macOS your Mac supports, for security, stability and compatibility. Back up your Mac before you install.</p>\n'
+          '<ol>\n'
+          '<li>Choose <b>Apple menu → System Settings → General → Software Update</b>.</li>\n'
+          '<li>If an update is listed, click the button to update, upgrade or restart now.</li>\n'
+          '<li>If not, click <b>Check for Updates</b> to look again.</li>\n'
+          '</ol>\n'
+          "<p>Update your apps too. Apple's list for an app that misbehaves includes checking for software updates.</p>\n"
+          '\n'
+          '<h2 id="restart">Restart your Mac</h2>\n'
+          "<p>When an app has stopped working, Apple's suggestions include restarting.</p>\n"
+          '<ol>\n'
+          '<li>Save your work.</li>\n'
+          '<li>Choose <b>Apple menu → Restart</b>.</li>\n'
+          '</ol>\n'
+          '<p>To start with no apps reopening, untick <b>Reopen windows when logging back in</b> in the dialog.</p>\n',
+  'faq': [('Why is my Mac running so slow?',
+           "Common causes Apple lists are a startup disk without enough free space, an app that needs more memory than your Mac has, and apps running that you aren't using. Activity Monitor and "
+           'Storage settings show which one applies.'),
+          ('Does a full disk slow down a Mac?',
+           'Apple puts low free space on the startup disk first among the causes of a slow Mac. Check System Settings, General, Storage, move files to another disk and delete what you no longer '
+           'need.'),
+          ('Do I need a RAM cleaner app?',
+           "No. Apple says free or unused memory doesn't necessarily improve performance. Check memory pressure in Activity Monitor instead, and quit the apps using the most memory when it's yellow "
+           'or red.'),
+          ('Will restarting fix a slow Mac?',
+           "It can when an app has stopped working: Apple's suggestions for a frozen app include restarting. If the Mac is slow again soon after, go through the other checks: busy apps, memory "
+           'pressure and free space.')],
+  'sources': [('Apple: If your Mac runs slowly', 'https://support.apple.com/guide/mac-help/mchlp1731/mac'),
+              ('Apple: View CPU activity in Activity Monitor', 'https://support.apple.com/guide/activity-monitor/actmntr43452/mac'),
+              ('Apple: Quit an app or process in Activity Monitor', 'https://support.apple.com/guide/activity-monitor/actmntr1002/mac'),
+              ('Apple: Check if your Mac needs more RAM in Activity Monitor', 'https://support.apple.com/guide/activity-monitor/actmntr34865/mac'),
+              ('Apple: Optimize storage space on Mac', 'https://support.apple.com/guide/mac-help/sysp4ee93ca4/mac'),
+              ('Apple: Open items automatically when you log in on Mac', 'https://support.apple.com/guide/mac-help/mh15189/mac'),
+              ('Apple: Update macOS on Mac', 'https://support.apple.com/en-us/108382'),
+              ('Apple: If an app freezes or quits unexpectedly on Mac', 'https://support.apple.com/guide/mac-help/mchlp2579/mac'),
+              ('Apple: Prevent apps and windows from reopening on Mac', 'https://support.apple.com/en-us/102318'),
+              ('Apple: Mac keyboard shortcuts', 'https://support.apple.com/en-us/102650')],
+  'related': [],
+  'more': [('Do RAM cleaners help a Mac?', '{HOME}free-up-ram-mac/', 'What memory pressure tells you, and what actually helps.'),
+           ('How to stop apps opening at startup', '{HOME}stop-apps-opening-at-startup-mac/', 'Login items, background activity and launch agents.'),
+           ('How to free up space on Mac', '{HOME}free-up-space-mac/', 'Ten safe ways to get disk space back.'),
+           ('How to find large files on Mac', '{HOME}find-large-files-mac/', 'Spot the files taking the most room.')],
+  'alt': 'mac-chay-cham'},
+ {'lang': 'vi',
+  'slug': 'mac-chay-cham',
+  'topic': 'start',
+  'date': '2026-12-18',
+  'read': '6 phút đọc',
+  'layout': 'A',
+  'title': 'Mac chạy chậm? 6 việc cần kiểm tra (2026) | Tidymint',
+  'desc': 'Mac chạy chậm: tìm app đang bận trong Giám sát hoạt động, xem áp lực bộ nhớ và dung lượng trống, bớt app tự mở, cập nhật macOS rồi khởi động lại máy.',
+  'crumb': 'Mac chạy chậm',
+  'h1': 'Mac chạy chậm? Kiểm tra theo thứ tự này',
+  'dek': 'Tìm lý do máy Mac chạy chậm qua sáu bước tự kiểm tra: app đang bận, bộ nhớ, dung lượng ổ, app tự mở khi đăng nhập, bản cập nhật và khởi động lại.',
+  'side': 'Xem thứ gì chiếm ổ đĩa, dọn mà không lo xoá nhầm.',
+  'tldr': '',
+  'toc': [('cpu', 'Tìm app đang làm máy bận'),
+          ('bo-nho', 'Xem áp lực bộ nhớ'),
+          ('o-dia', 'Dọn chỗ trên ổ khởi động'),
+          ('dang-nhap', 'Bớt app tự mở khi đăng nhập'),
+          ('cap-nhat', 'Cập nhật macOS'),
+          ('khoi-dong-lai', 'Khởi động lại máy'),
+          ('faq', 'Câu hỏi thường gặp')],
+  'howto': ('Kiểm tra vì sao Mac chạy chậm',
+            ['Mở Giám sát hoạt động, bấm CPU và thoát app bạn không dùng.',
+             'Bấm Bộ nhớ và xem đồ thị Áp lực Bộ nhớ.',
+             'Mở Cài đặt hệ thống, Cài đặt chung, Dung lượng và dọn bớt.',
+             'Xoá app không cần khỏi Mở khi đăng nhập, cài bản cập nhật macOS rồi khởi động lại.']),
+  'body': '\n'
+          '<p>Con trỏ quay vòng mỗi lần chuyển app, gõ chữ hiện chậm hơn tay, mở một tab cũng mất vài giây. Apple có liệt kê vài nguyên nhân bạn tự kiểm tra được, không cần cài thêm gì.</p>\n'
+          '<p class="answer"><b>Trả lời ngắn:</b> mở Giám sát hoạt động (nhấn <kbd>⌘</kbd> <kbd>Space</kbd> rồi gõ tên) và thoát các app bạn không dùng. Sau đó xem áp lực bộ nhớ, giữ chỗ trống trên '
+          'ổ khởi động, bớt app tự mở khi đăng nhập, cài bản cập nhật macOS và khởi động lại máy.</p>\n'
+          '<div class="tbl"><table class="ways"><tr><th>Kiểm tra</th><th>Cho bạn biết gì</th><th>Ghi chú</th></tr>\n'
+          '<tr><td>Giám sát hoạt động, CPU</td><td>App nào làm bộ xử lý bận</td><td>Có sẵn trong macOS</td></tr>\n'
+          '<tr><td>Áp lực bộ nhớ</td><td>App có cần nhiều bộ nhớ hơn máy đang có không</td><td>Có sẵn trong macOS</td></tr>\n'
+          '<tr><td>Cài đặt Dung lượng</td><td>Ổ khởi động còn trống bao nhiêu</td><td>Có sẵn trong macOS; Tidymint tìm thêm thứ dọn được</td></tr>\n'
+          '<tr><td>Mục đăng nhập</td><td>App nào tự mở</td><td>Có sẵn trong macOS</td></tr></table></div>\n'
+          '\n'
+          '<h2 id="cpu">Tìm app đang làm máy bận</h2>\n'
+          '<p>Theo Apple, phần lớn thời gian bộ xử lý chỉ dùng một phần nhỏ công suất. App làm việc nặng sẽ dùng nhiều hơn.</p>\n'
+          '<ol>\n'
+          '<li>Nhấn <kbd>⌘</kbd> <kbd>Space</kbd>, gõ <b>Giám sát hoạt động</b> rồi nhấn <kbd>Return</kbd>.</li>\n'
+          '<li>Bấm <b>CPU</b> ở đầu cửa sổ.</li>\n'
+          '<li>Bấm vào tiêu đề cột phần trăm CPU để app bận nhất lên đầu.</li>\n'
+          '<li>Chọn app bạn không dùng, bấm nút <b>Dừng</b> ở góc trên bên trái, rồi chọn <b>Thoát</b>.</li>\n'
+          '</ol>\n'
+          '<p><b>Thoát</b> chỉ đóng app khi việc đó an toàn. <b>Bắt buộc Thoát</b> đóng ngay, và bạn có thể mất phần chưa lưu.</p>\n'
+          '<p>Có màn hình thứ hai thì để Giám sát hoạt động mở bên đó trong lúc làm việc: xem <a href="{HOME}doi-cua-so-sang-man-hinh-khac-mac/">cách đổi cửa sổ sang màn hình khác trên Mac</a>.</p>\n'
+          '<div class="ptip"><p><b>Mẹo:</b> app hiện màu đỏ kèm chữ <b>(Không phản hồi)</b> là đang bị treo. Nhấn <kbd>⌥</kbd> <kbd>⌘</kbd> <kbd>Esc</kbd>, chọn app đó rồi bấm <b>Bắt buộc thoát</b>. '
+          'Phần chưa lưu có thể bị mất.</p></div>\n'
+          '\n'
+          '<h2 id="bo-nho">Xem áp lực bộ nhớ</h2>\n'
+          '<p>Apple nói app bạn đang dùng có thể cần nhiều bộ nhớ hơn mức máy Mac có sẵn. Giám sát hoạt động cho bạn biết có phải vậy không.</p>\n'
+          '<ol>\n'
+          '<li>Trong Giám sát hoạt động, bấm <b>Bộ nhớ</b>.</li>\n'
+          '<li>Nhìn đồ thị <b>Áp lực Bộ nhớ</b> ở cuối cửa sổ.</li>\n'
+          '</ol>\n'
+          '<p>Màu xanh lục: máy đang dùng RAM hiệu quả. Màu vàng: về sau máy có thể cần thêm RAM. Màu đỏ: máy cần thêm RAM, hãy thoát các app đứng đầu danh sách Bộ nhớ hoặc đóng bớt tab trình '
+          'duyệt.</p>\n'
+          '<p>Số "Bộ nhớ đã dùng" cao không có nghĩa là có lỗi, và app xả RAM không giúp gì. Đọc thêm ở bài <a href="{HOME}giai-phong-ram-mac/">app giải phóng RAM có giúp Mac không</a>.</p>\n'
+          '<p>Muốn theo dõi cả hai trong lúc làm việc, xem <a href="{HOME}xem-cpu-ram-tren-thanh-menu-mac/">cách xem CPU, RAM trên Mac</a>, kể cả ngay trên menu bar.</p>\n'
+          '<h3>Xem app cần gì</h3>\n'
+          '<p>App nào lần nào cũng chậm, hãy xem yêu cầu hệ thống trong tài liệu của app. Apple gợi ý thoát app không tương thích với máy Mac, ví dụ app cần bộ xử lý hay thẻ đồ hoạ khác. Muốn biết '
+          'máy dùng bộ xử lý gì, mở <b>Cài đặt hệ thống → Cài đặt chung → Giới thiệu</b>.</p>\n'
+          '\n'
+          '<h2 id="o-dia">Dọn chỗ trên ổ khởi động</h2>\n'
+          '<p>Nguyên nhân đầu tiên trong danh sách của Apple là ổ khởi động không đủ dung lượng trống. Apple gợi ý chuyển file sang ổ khác, rồi xoá những file không còn cần.</p>\n'
+          '<ol>\n'
+          '<li>Chọn <b>menu Apple → Cài đặt hệ thống</b>, rồi bấm <b>Cài đặt chung</b>. Có thể phải cuộn xuống.</li>\n'
+          '<li>Bấm <b>Dung lượng</b> để xem còn trống bao nhiêu.</li>\n'
+          '<li>Bấm các đề xuất bạn muốn dùng, như <b>Lưu trữ vào iCloud</b> hay <b>Tự động dọn sạch Thùng rác</b>.</li>\n'
+          '</ol>\n'
+          '<h3>Để Tidymint tìm thứ dọn được</h3>\n'
+          '<p>Cài đặt Dung lượng chỉ cho thấy các nhóm lớn. Tidymint tìm bộ nhớ đệm, nhật ký, file lập trình và bản tải về cũ, rồi nói rõ thứ nào dọn an toàn.</p>\n'
+          '<ol>\n'
+          '<li>Mở Tidymint, bấm <b>Dọn ngay</b> ở thanh bên.</li>\n'
+          '<li>Xem từng nhóm. Bấm <b>Xem</b> trên một thẻ, hoặc <b>Xem từng mục</b>, để thấy từng file.</li>\n'
+          '<li>Bấm <b>Dọn</b>.</li>\n'
+          '</ol>\n'
+          '<figure class="fig-app wide"><img src="../smart.jpg" alt="Trang Dọn ngay của Tidymint: thứ an toàn để dọn chia sáu nhóm, bản tải về cũ và nháp dự án để bạn tự chọn" width="1600" '
+          'height="1079" loading="lazy"><figcaption>Dọn ngay trong Tidymint: thứ an toàn để dọn chia sáu nhóm, bản tải về cũ và nháp dự án để bạn tự chọn.</figcaption></figure>\n'
+          '<p>Mọi thứ luôn vào Thùng rác trước, file còn trong Thùng rác thì lấy lại được. Dọn dẹp miễn phí. Muốn tự tìm file lớn, xem <a href="{HOME}tim-file-lon-tren-mac/">cách tìm file lớn trên '
+          'Mac</a>.</p>\n'
+          '<h3>Kiểm tra chính ổ đĩa</h3>\n'
+          '<p>Nếu ổ đĩa có vấn đề, Apple gợi ý dùng <b>Tiện ích ổ đĩa</b> để kiểm tra và thử sửa.</p>\n'
+          '\n'
+          '<h2 id="dang-nhap">Bớt app tự mở khi đăng nhập</h2>\n'
+          '<p>Lời khuyên của Apple cho máy chậm có thoát các app bạn không dùng. App tự mở khi đăng nhập thì mỗi lần bật máy lại quay về.</p>\n'
+          '<ol>\n'
+          '<li>Chọn <b>menu Apple → Cài đặt hệ thống → Cài đặt chung → Mục đăng nhập &amp; Phần mở rộng</b>.</li>\n'
+          '<li>Trong <b>Mở khi đăng nhập</b>, chọn app chưa cần dùng ngay, rồi bấm <kbd>−</kbd>.</li>\n'
+          '</ol>\n'
+          '<p>App vẫn còn trên máy, bấm là mở. Muốn tắt cả hoạt động trong nền và launch agent, xem <a href="{HOME}tat-app-tu-mo-khi-khoi-dong-mac/">cách tắt app tự mở khi khởi động '
+          'MacBook</a>.</p>\n'
+          '\n'
+          '<h2 id="cap-nhat">Cập nhật macOS</h2>\n'
+          '<p>Apple khuyên dùng bản macOS mới nhất máy bạn hỗ trợ, để giữ bảo mật, ổn định và tương thích. Sao lưu máy trước khi cài.</p>\n'
+          '<ol>\n'
+          '<li>Chọn <b>menu Apple → Cài đặt hệ thống → Cài đặt chung → Cập nhật phần mềm</b>.</li>\n'
+          '<li>Có bản cập nhật thì bấm nút cập nhật, nâng cấp hoặc khởi động lại ngay.</li>\n'
+          '<li>Chưa thấy thì bấm <b>Kiểm tra bản cập nhật</b> để tìm lại.</li>\n'
+          '</ol>\n'
+          '<p>Cập nhật cả các app. Danh sách của Apple cho app gặp sự cố có bước tìm bản cập nhật phần mềm.</p>\n'
+          '\n'
+          '<h2 id="khoi-dong-lai">Khởi động lại máy</h2>\n'
+          '<p>Khi một app ngừng hoạt động, các gợi ý của Apple có khởi động lại máy.</p>\n'
+          '<ol>\n'
+          '<li>Lưu công việc đang làm.</li>\n'
+          '<li>Chọn <b>menu Apple → Khởi động lại</b>.</li>\n'
+          '</ol>\n'
+          '<p>Muốn máy lên mà không app nào mở lại, bỏ chọn <b>Mở lại các cửa sổ khi đăng nhập trở lại</b> trong hộp thoại.</p>\n',
+  'faq': [('Vì sao Mac chạy chậm?',
+           'Apple liệt kê: ổ khởi động thiếu dung lượng trống, app cần nhiều bộ nhớ hơn máy đang có, và app đang chạy mà bạn không dùng. Giám sát hoạt động và cài đặt Dung lượng cho biết là nguyên '
+           'nhân nào.'),
+          ('Ổ đầy có làm Mac chậm không?',
+           'Apple đặt ổ khởi động thiếu chỗ trống lên đầu danh sách nguyên nhân làm máy Mac chậm. Mở Cài đặt hệ thống, Cài đặt chung, Dung lượng, chuyển file sang ổ khác và xoá những gì không còn '
+           'cần.'),
+          ('Có cần app xả RAM không?',
+           'Không. Apple nói bộ nhớ trống hay chưa dùng không nhất thiết làm máy chạy tốt hơn. Hãy xem áp lực bộ nhớ trong Giám sát hoạt động, và thoát app dùng nhiều bộ nhớ nhất khi đồ thị vàng '
+           'hoặc đỏ.'),
+          ('Khởi động lại có hết chậm không?',
+           'Có thể, khi một app đã ngừng hoạt động: gợi ý của Apple cho app bị treo có khởi động lại máy. Nếu máy lại chậm sau đó, hãy đi qua các bước khác: app đang bận, áp lực bộ nhớ và dung lượng '
+           'trống.')],
+  'sources': [('Apple: Nếu máy Mac của bạn chạy chậm', 'https://support.apple.com/vi-vn/guide/mac-help/mchlp1731/mac'),
+              ('Apple: Xem hoạt động của CPU trong Giám sát hoạt động', 'https://support.apple.com/vi-vn/guide/activity-monitor/actmntr43452/mac'),
+              ('Apple: Thoát khỏi ứng dụng hoặc quá trình trong Giám sát hoạt động', 'https://support.apple.com/vi-vn/guide/activity-monitor/actmntr1002/mac'),
+              ('Apple: Kiểm tra xem máy Mac có cần thêm RAM không', 'https://support.apple.com/vi-vn/guide/activity-monitor/actmntr34865/mac'),
+              ('Apple: Tối ưu hóa dung lượng lưu trữ trên máy Mac', 'https://support.apple.com/vi-vn/guide/mac-help/sysp4ee93ca4/mac'),
+              ('Apple: Tự động mở các mục khi bạn đăng nhập trên máy Mac', 'https://support.apple.com/vi-vn/guide/mac-help/mh15189/mac'),
+              ('Apple: Cập nhật macOS trên máy Mac', 'https://support.apple.com/vi-vn/108382'),
+              ('Apple: Nếu một ứng dụng đứng yên hoặc thoát bất ngờ trên máy Mac', 'https://support.apple.com/vi-vn/guide/mac-help/mchlp2579/mac'),
+              ('Apple: Ngăn ứng dụng và cửa sổ mở lại trên máy Mac', 'https://support.apple.com/vi-vn/102318'),
+              ('Apple: Phím tắt trên máy Mac', 'https://support.apple.com/vi-vn/102650')],
+  'related': [],
+  'more': [('App giải phóng RAM có giúp Mac không?', '{HOME}giai-phong-ram-mac/', 'Áp lực bộ nhớ nói gì, và cách nào giúp thật.'),
+           ('Cách tắt app tự mở khi khởi động MacBook', '{HOME}tat-app-tu-mo-khi-khoi-dong-mac/', 'Mục đăng nhập, hoạt động trong nền và launch agent.'),
+           ('10 cách giải phóng dung lượng MacBook an toàn', '{HOME}giai-phong-dung-luong-macbook/', 'Lấy lại chỗ trống mà không lo xoá nhầm.'),
+           ('Cách tìm file lớn trên Mac', '{HOME}tim-file-lon-tren-mac/', 'Tìm ra file nào chiếm chỗ nhiều nhất.')],
+  'alt': 'mac-running-slow'},
+ {'lang': 'en',
+  'slug': 'show-cpu-memory-menu-bar-mac',
+  'topic': 'start',
+  'date': '2026-12-18',
+  'read': '5 min read',
+  'layout': 'A',
+  'title': 'How to Check CPU and Memory Usage on Mac (2026) | Tidymint',
+  'desc': 'Check CPU usage on Mac in Activity Monitor, a CPU History window or the Dock icon, and keep CPU, memory and network numbers in the menu bar with Mintbar.',
+  'crumb': 'Check CPU and memory usage',
+  'h1': 'How to Check CPU and Memory Usage on Mac',
+  'dek': 'See how hard your Mac is working: in Activity Monitor, in a small CPU window, in the Dock icon, or as a live number in the menu bar. Four ways, built in to always visible.',
+  'side': 'CPU, memory and network, right in the menu bar.',
+  'tldr': '',
+  'toc': [('activity', 'Check CPU in Activity Monitor'),
+          ('glance', 'Keep CPU in view: window or Dock'),
+          ('memory', 'Check memory usage'),
+          ('menubar', 'Show CPU and memory in the menu bar'),
+          ('faq', 'FAQ')],
+  'howto': ('Show CPU usage in the Mac menu bar with Mintbar',
+            ['In Tidymint, choose Tools, Mintbar and click Turn on.',
+             'On macOS 27, allow Accessibility and Screen &amp; System Audio Recording when asked.',
+             'Open Widgets and click + CPU, + Memory or + Network.',
+             'Pick an icon or the word, and how often the number updates.']),
+  'body': '\n'
+          '<p>The fan spins up and the Mac feels sluggish, but nothing on screen says why. Checking CPU and memory usage tells you whether one app is busy, or the whole Mac is short of memory.</p>\n'
+          '<p class="answer"><b>The short answer:</b> press <kbd>⌘</kbd> <kbd>Space</kbd>, open <b>Activity Monitor</b> and click <b>CPU</b>: the System, User and Idle figures at the bottom show the '
+          'load. For a glance, choose <b>Window → CPU History</b>, or <b>View → Dock Icon</b> and a Show CPU option. To keep the numbers in the menu bar, add Mintbar widgets.</p>\n'
+          '<div class="tbl"><table class="ways"><tr><th>Way</th><th>Where you see it</th><th>Note</th></tr>\n'
+          '<tr><td>Activity Monitor, CPU and Memory</td><td>A full window with every app</td><td>Built into macOS</td></tr>\n'
+          '<tr><td>CPU Usage or CPU History window</td><td>A small window of its own</td><td>Built into macOS</td></tr>\n'
+          "<tr><td>Dock icon</td><td>Activity Monitor's icon in the Dock</td><td>Built into macOS, Activity Monitor stays open</td></tr>\n"
+          '<tr><td>Mintbar widgets</td><td>A live number in the menu bar</td><td>Tidymint, Plus</td></tr></table></div>\n'
+          '\n'
+          '<h2 id="activity">Check CPU in Activity Monitor</h2>\n'
+          '<p>Activity Monitor is the place to start. It lists every app and background process with the share of the processor it uses.</p>\n'
+          '<ol>\n'
+          '<li>Press <kbd>⌘</kbd> <kbd>Space</kbd>, type <b>Activity Monitor</b> and press <kbd>Return</kbd>.</li>\n'
+          '<li>Click <b>CPU</b> at the top of the window.</li>\n'
+          '<li>Click the heading of the CPU percentage column to sort the list, busiest first.</li>\n'
+          '<li>Read the figures at the bottom: <b>System</b>, <b>User</b> and <b>Idle</b>.</li>\n'
+          '</ol>\n'
+          "<p><b>System</b> is the share used by macOS, <b>User</b> the share used by apps you opened, and <b>Idle</b> what's left unused. Apple notes that most of the time the processor uses only a "
+          'small part of its power.</p>\n'
+          '<p>To close a busy app, select it, click the stop button at the top left and choose <b>Quit</b>. <b>Force Quit</b> closes it at once and can lose unsaved work.</p>\n'
+          '<p>If the whole Mac feels slow, not just one app, go through <a href="{HOME}mac-running-slow/">what to check when your Mac is running slow</a>.</p>\n'
+          '\n'
+          '<h2 id="glance">Keep CPU in view: window or Dock</h2>\n'
+          "<p>You don't need the full window open to keep an eye on the processor. Activity Monitor has two smaller views.</p>\n"
+          '<ul>\n'
+          '<li><b>Window → CPU Usage</b> shows current activity. <b>Window → CPU History</b> shows recent activity.</li>\n'
+          '<li><b>View → Dock Icon</b>, then choose the Show CPU option you want: the Activity Monitor icon in the Dock becomes a live graph.</li>\n'
+          '</ul>\n'
+          '<p>Both only work while Activity Monitor is open. With a second screen, you can park the CPU History window there: see <a href="{HOME}move-window-to-another-monitor-mac/">how to move a '
+          'window to another monitor on Mac</a>.</p>\n'
+          '<div class="ptip"><p><b>Pro tip:</b> choose <b>View → Update Frequency</b> to set how often Activity Monitor refreshes. Apple notes that updating more often can affect overall '
+          'performance, so a short interval is for checking, not for all day.</p></div>\n'
+          '\n'
+          '<h2 id="memory">Check memory usage</h2>\n'
+          '<ol>\n'
+          '<li>In Activity Monitor, click <b>Memory</b>.</li>\n'
+          '<li>Look at the <b>Memory Pressure</b> graph at the bottom.</li>\n'
+          '</ol>\n'
+          "<p>Green means memory is used efficiently. Yellow means your Mac might eventually need more RAM. Red means it needs more. Apple adds that free memory doesn't necessarily make a Mac "
+          'faster, which is why <a href="{HOME}free-up-ram-mac/">RAM cleaners rarely help</a>.</p>\n'
+          '<h3>Network too</h3>\n'
+          "<p>Click <b>Network</b> to see data received and sent, with a per-second figure for each. It's a quick way to spot an app that keeps uploading or downloading.</p>\n"
+          '\n'
+          '<h2 id="menubar">Show CPU and memory in the menu bar</h2>\n'
+          '<p>Apple\'s Menu Bar settings list Wi-Fi, Battery, Sound and more, but no CPU or memory item (see <a href="{HOME}customize-menu-bar-mac/">how to customize the menu bar on Mac</a>). '
+          'Mintbar, the menu bar tool in Tidymint, adds them as widgets: a live number next to your other icons.</p>\n'
+          '<ol>\n'
+          '<li>In Tidymint, choose <b>Tools → Mintbar</b> and click <b>Turn on</b>.</li>\n'
+          '<li>On macOS 27, allow Accessibility and Screen &amp; System Audio Recording for Tidymint when asked.</li>\n'
+          '<li>Open <b>Widgets</b> and click <b>+ CPU</b>, <b>+ Memory</b> or <b>+ Network</b>.</li>\n'
+          '<li>For each widget, pick an icon or the word, and how often it updates: every 1, 2, 5 or 10 seconds.</li>\n'
+          '</ol>\n'
+          '<figure class="fig-app wide"><img src="../mintbar.jpg" alt="The Mintbar page in Tidymint: apps with a menu bar icon, two groups, and Widgets at the bottom of the page" width="1600" '
+          'height="1079" loading="lazy"><figcaption>The Mintbar page in Tidymint: apps with a menu bar icon, two groups, and Widgets at the bottom of the page.</figcaption></figure>\n'
+          '<p>The CPU widget shows the share in use across all cores; memory shows how much is used; network shows download and upload speed. Click a widget for the breakdown, named as in Activity '
+          'Monitor: System and User, or App Memory, Wired, Compressed, Cached Files, Swap Used and memory pressure. <b>Open Activity Monitor</b> sits at the bottom of that menu.</p>\n'
+          '<p>The CPU number turns yellow from 60% and red from 80%, only after staying there for 10 seconds; memory turns yellow, then red, with memory pressure. Widgets pause while the screen '
+          'sleeps or the Mac is locked. Drag one widget onto another to show them as one item.</p>\n'
+          '<p>Widgets are part of Plus, a one-time purchase: $3.99 per tool or $10.99 for all five.</p>\n',
+  'faq': [('How do I check CPU usage on Mac?',
+           'Open Activity Monitor with Command-Space and click CPU. Sort by the CPU percentage column to see the busiest app, and read System, User and Idle at the bottom of the window for the whole '
+           'Mac.'),
+          ('Can I show CPU usage in the Mac menu bar?',
+           'Not with macOS alone: Menu Bar settings have no CPU item. Activity Monitor can show CPU in its Dock icon instead. To put CPU, memory and network numbers in the menu bar, use Mintbar '
+           'widgets in Tidymint.'),
+          ('What do System, User and Idle mean?',
+           'System is the share of the processor used by macOS processes. User is the share used by apps you opened and the processes they started. Idle is the share not being used at that moment.'),
+          ('How do I check memory usage on Mac?',
+           'In Activity Monitor, click Memory and look at the Memory Pressure graph. Green is fine, yellow means your Mac might eventually need more RAM, and red means it needs more right now.')],
+  'sources': [('Apple: View CPU activity in Activity Monitor', 'https://support.apple.com/guide/activity-monitor/actmntr43452/mac'),
+              ('Apple: Quit an app or process in Activity Monitor', 'https://support.apple.com/guide/activity-monitor/actmntr1002/mac'),
+              ('Apple: Change how often information is updated in Activity Monitor', 'https://support.apple.com/guide/activity-monitor/actmntr2224/mac'),
+              ('Apple: Check if your Mac needs more RAM in Activity Monitor', 'https://support.apple.com/guide/activity-monitor/actmntr34865/mac'),
+              ('Apple: Change Menu Bar settings on Mac', 'https://support.apple.com/guide/mac-help/mchlad96d366/mac'),
+              ('Apple: Mac keyboard shortcuts', 'https://support.apple.com/en-us/102650')],
+  'related': [],
+  'more': [('Do RAM cleaners help a Mac?', '{HOME}free-up-ram-mac/', 'What memory pressure tells you, and what actually helps.'),
+           ('How to customize the menu bar on Mac', '{HOME}customize-menu-bar-mac/', 'Choose, move and hide menu bar icons.'),
+           ('Tidy a crowded menu bar with Mintbar', '{HOME}mintbar-tidy-menu-bar-mac/', 'Gather icons into groups, each one click away.'),
+           ('Bartender, Ice or Hidden Bar? Menu bar apps compared', '{HOME}menu-bar-apps-mac/', 'How the menu bar tidying apps compare.')],
+  'alt': 'xem-cpu-ram-tren-thanh-menu-mac'},
+ {'lang': 'vi',
+  'slug': 'xem-cpu-ram-tren-thanh-menu-mac',
+  'topic': 'start',
+  'date': '2026-12-18',
+  'read': '5 phút đọc',
+  'layout': 'A',
+  'title': 'Cách xem CPU, RAM trên Mac và thanh menu (2026) | Tidymint',
+  'desc': 'Xem mức dùng CPU trên Mac bằng Giám sát hoạt động, cửa sổ Lịch sử CPU hay icon Dock, và để số CPU, RAM, mạng luôn hiện trên thanh menu bằng Mintbar.',
+  'crumb': 'Xem CPU, RAM',
+  'h1': 'Cách xem CPU, RAM trên Mac và trên menu bar (thanh menu)',
+  'dek': 'Biết máy Mac đang làm việc nặng cỡ nào: trong Giám sát hoạt động, một cửa sổ CPU nhỏ, icon Dock, hoặc con số luôn hiện trên menu bar. Bốn cách, có sẵn tới luôn hiện.',
+  'side': 'CPU, bộ nhớ, mạng hiện ngay trên menu bar.',
+  'tldr': '',
+  'toc': [('giam-sat', 'Xem CPU trong Giám sát hoạt động'),
+          ('lien-tuc', 'Để CPU luôn trong tầm mắt: cửa sổ hoặc Dock'),
+          ('bo-nho', 'Xem mức dùng bộ nhớ'),
+          ('menu-bar', 'Hiện CPU, RAM trên menu bar'),
+          ('faq', 'Câu hỏi thường gặp')],
+  'howto': ('Hiện CPU trên thanh menu Mac bằng Mintbar',
+            ['Trong Tidymint, chọn Công cụ, Mintbar rồi bấm Bật Mintbar.',
+             'Trên macOS 27, cho phép Trợ năng và Ghi màn hình khi được hỏi.',
+             'Mở mục Tiện ích, bấm + CPU, + Bộ nhớ hoặc + Mạng.',
+             'Chọn icon hay chữ, và bao lâu cập nhật số một lần.']),
+  'body': '\n'
+          '<p>Quạt kêu to, máy ì ạch, mà màn hình không cho biết vì sao. Xem mức dùng CPU và bộ nhớ sẽ cho bạn biết là một app đang bận, hay cả máy đang thiếu bộ nhớ.</p>\n'
+          '<p class="answer"><b>Trả lời ngắn:</b> nhấn <kbd>⌘</kbd> <kbd>Space</kbd>, mở <b>Giám sát hoạt động</b>, bấm <b>CPU</b> rồi đọc Hệ thống, Người dùng, Nhàn rỗi ở cuối cửa sổ. Muốn liếc '
+          'nhanh, chọn <b>Cửa sổ → Lịch sử CPU</b> hoặc <b>Xem → Biểu tượng Dock</b>. Muốn số luôn nằm trên menu bar, thêm tiện ích của Mintbar.</p>\n'
+          '<div class="tbl"><table class="ways"><tr><th>Cách</th><th>Thấy ở đâu</th><th>Ghi chú</th></tr>\n'
+          '<tr><td>Giám sát hoạt động, CPU và Bộ nhớ</td><td>Cửa sổ đầy đủ, có mọi app</td><td>Có sẵn trong macOS</td></tr>\n'
+          '<tr><td>Cửa sổ Sử dụng CPU, Lịch sử CPU</td><td>Một cửa sổ nhỏ riêng</td><td>Có sẵn trong macOS</td></tr>\n'
+          '<tr><td>Icon Dock</td><td>Icon Giám sát hoạt động trên Dock</td><td>Có sẵn, cần để Giám sát hoạt động mở</td></tr>\n'
+          '<tr><td>Tiện ích của Mintbar</td><td>Con số luôn hiện trên menu bar</td><td>Tidymint, Plus</td></tr></table></div>\n'
+          '\n'
+          '<h2 id="giam-sat">Xem CPU trong Giám sát hoạt động</h2>\n'
+          '<p>Giám sát hoạt động là chỗ bắt đầu. App liệt kê mọi ứng dụng và quá trình chạy nền, kèm phần bộ xử lý mỗi thứ đang dùng.</p>\n'
+          '<ol>\n'
+          '<li>Nhấn <kbd>⌘</kbd> <kbd>Space</kbd>, gõ <b>Giám sát hoạt động</b> rồi nhấn <kbd>Return</kbd>.</li>\n'
+          '<li>Bấm <b>CPU</b> ở đầu cửa sổ.</li>\n'
+          '<li>Bấm vào tiêu đề cột phần trăm CPU để xếp app bận nhất lên đầu.</li>\n'
+          '<li>Đọc các số ở cuối cửa sổ: <b>Hệ thống</b>, <b>Người dùng</b>, <b>Nhàn rỗi</b>.</li>\n'
+          '</ol>\n'
+          '<p><b>Hệ thống</b> là phần macOS đang dùng, <b>Người dùng</b> là phần các app bạn mở đang dùng, <b>Nhàn rỗi</b> là phần còn trống. Theo Apple, phần lớn thời gian bộ xử lý chỉ dùng một '
+          'phần nhỏ công suất.</p>\n'
+          '<p>Muốn đóng app đang bận, chọn app, bấm nút <b>Dừng</b> ở góc trên bên trái rồi chọn <b>Thoát</b>. <b>Bắt buộc Thoát</b> đóng ngay và có thể làm mất phần chưa lưu.</p>\n'
+          '<p>Nếu cả máy đều chậm chứ không riêng một app, xem <a href="{HOME}mac-chay-cham/">Mac chạy chậm thì kiểm tra những gì</a>.</p>\n'
+          '\n'
+          '<h2 id="lien-tuc">Để CPU luôn trong tầm mắt: cửa sổ hoặc Dock</h2>\n'
+          '<p>Không cần mở cả cửa sổ lớn để theo dõi bộ xử lý. Giám sát hoạt động có hai cách xem gọn hơn.</p>\n'
+          '<ul>\n'
+          '<li><b>Cửa sổ → Sử dụng CPU</b> cho thấy hoạt động lúc này. <b>Cửa sổ → Lịch sử CPU</b> cho thấy hoạt động gần đây.</li>\n'
+          '<li><b>Xem → Biểu tượng Dock</b>, rồi chọn tuỳ chọn Hiển thị CPU bạn muốn: icon Giám sát hoạt động trên Dock thành biểu đồ chạy liên tục.</li>\n'
+          '</ul>\n'
+          '<p>Cả hai cách chỉ chạy khi Giám sát hoạt động đang mở. Có màn hình thứ hai thì để cửa sổ Lịch sử CPU nằm bên đó: xem <a href="{HOME}doi-cua-so-sang-man-hinh-khac-mac/">cách đổi cửa sổ '
+          'sang màn hình khác trên Mac</a>.</p>\n'
+          '<div class="ptip"><p><b>Mẹo:</b> chọn <b>Xem → Tần suất cập nhật</b> để đặt bao lâu Giám sát hoạt động làm mới số một lần. Apple lưu ý cập nhật dày hơn có thể ảnh hưởng hiệu suất chung, '
+          'nên chỉ đặt ngắn lúc cần soi.</p></div>\n'
+          '\n'
+          '<h2 id="bo-nho">Xem mức dùng bộ nhớ</h2>\n'
+          '<ol>\n'
+          '<li>Trong Giám sát hoạt động, bấm <b>Bộ nhớ</b>.</li>\n'
+          '<li>Nhìn đồ thị <b>Áp lực Bộ nhớ</b> ở cuối cửa sổ.</li>\n'
+          '</ol>\n'
+          '<p>Màu xanh lục: máy đang dùng RAM hiệu quả. Màu vàng: về sau máy có thể cần thêm RAM. Màu đỏ: máy cần thêm RAM. Apple cũng nói bộ nhớ trống không nhất thiết làm máy chạy tốt hơn, nên <a '
+          'href="{HOME}giai-phong-ram-mac/">app xả RAM hiếm khi giúp được</a>.</p>\n'
+          '<h3>Xem cả mạng</h3>\n'
+          '<p>Bấm <b>Mạng</b> để xem dữ liệu đã nhận, đã gửi, kèm số mỗi giây. Đây là cách nhanh để tìm app cứ tải lên hay tải xuống liên tục.</p>\n'
+          '\n'
+          '<h2 id="menu-bar">Hiện CPU, RAM trên menu bar</h2>\n'
+          '<p>Cài đặt Thanh menu của Apple có Wi-Fi, Pin, Âm thanh và nhiều mục khác, nhưng không có CPU hay bộ nhớ (xem <a href="{HOME}tuy-chinh-thanh-menu-mac/">cách tuỳ chỉnh menu bar trên '
+          'Mac</a>). Mintbar, phần gom icon menu bar của Tidymint, thêm các số này thành tiện ích: con số chạy liên tục cạnh các icon khác.</p>\n'
+          '<ol>\n'
+          '<li>Trong Tidymint, chọn <b>Công cụ → Mintbar</b>, bấm <b>Bật Mintbar</b>.</li>\n'
+          '<li>Trên macOS 27, cho phép Trợ năng và Ghi màn hình cho Tidymint khi được hỏi.</li>\n'
+          '<li>Mở mục <b>Tiện ích</b>, bấm <b>+ CPU</b>, <b>+ Bộ nhớ</b> hoặc <b>+ Mạng</b>.</li>\n'
+          '<li>Với mỗi tiện ích, chọn icon hay chữ, và bao lâu cập nhật một lần: 1, 2, 5 hoặc 10 giây.</li>\n'
+          '</ol>\n'
+          '<figure class="fig-app wide"><img src="../mintbar.jpg" alt="Trang Mintbar của Tidymint: các app có icon trên menu bar, hai nhóm, và mục Tiện ích ở cuối trang" width="1600" height="1079" '
+          'loading="lazy"><figcaption>Trang Mintbar của Tidymint: các app có icon trên menu bar, hai nhóm, và mục Tiện ích ở cuối trang.</figcaption></figure>\n'
+          '<p>Tiện ích CPU hiện phần trăm đang dùng, tính chung mọi nhân; bộ nhớ hiện dung lượng đã dùng; mạng hiện tốc độ tải xuống và tải lên. Bấm vào tiện ích để xem chi tiết, gọi tên như Giám '
+          'sát hoạt động: Hệ thống và Người dùng, hoặc Bộ nhớ app, Wired, Đã nén, File đệm, Swap đã dùng và áp lực bộ nhớ. Cuối menu có nút <b>Mở Giám sát hoạt động</b>.</p>\n'
+          '<p>Số CPU chuyển vàng từ 60%, đỏ từ 80%, chỉ khi ở mức đó liền 10 giây; số bộ nhớ chuyển vàng rồi đỏ theo áp lực bộ nhớ. Tiện ích tạm dừng khi màn hình ngủ hoặc máy đang khoá. Kéo một '
+          'tiện ích thả vào tiện ích khác để gộp thành một ô.</p>\n'
+          '<p>Tiện ích nằm trong Plus, mua một lần: 3,99 USD mỗi công cụ hoặc 10,99 USD trọn gói.</p>\n',
+  'faq': [('Xem mức dùng CPU trên Mac ở đâu?',
+           'Mở Giám sát hoạt động bằng Command và phím Space, rồi bấm CPU. Xếp theo cột phần trăm CPU để thấy app bận nhất, và đọc Hệ thống, Người dùng, Nhàn rỗi ở cuối cửa sổ để biết cả máy.'),
+          ('Có hiện CPU trên thanh menu Mac được không?',
+           'Chỉ với macOS thì không: cài đặt Thanh menu không có mục CPU. Giám sát hoạt động có thể hiện CPU trên icon Dock thay vào đó. Muốn số CPU, bộ nhớ, mạng nằm trên menu bar, dùng tiện ích '
+           'của Mintbar trong Tidymint.'),
+          ('Hệ thống, Người dùng, Nhàn rỗi nghĩa là gì?',
+           'Hệ thống là phần bộ xử lý các quá trình của macOS đang dùng. Người dùng là phần các app bạn mở và quá trình do chúng mở đang dùng. Nhàn rỗi là phần chưa được dùng tới lúc đó.'),
+          ('Xem mức dùng RAM trên Mac thế nào?',
+           'Trong Giám sát hoạt động, bấm Bộ nhớ và nhìn đồ thị Áp lực Bộ nhớ. Xanh lục là ổn, vàng là về sau máy có thể cần thêm RAM, đỏ là máy đang cần thêm RAM ngay lúc này.')],
+  'sources': [('Apple: Xem hoạt động của CPU trong Giám sát hoạt động', 'https://support.apple.com/vi-vn/guide/activity-monitor/actmntr43452/mac'),
+              ('Apple: Thoát khỏi ứng dụng hoặc quá trình trong Giám sát hoạt động', 'https://support.apple.com/vi-vn/guide/activity-monitor/actmntr1002/mac'),
+              ('Apple: Thay đổi tần suất cập nhật thông tin trong Giám sát hoạt động', 'https://support.apple.com/vi-vn/guide/activity-monitor/actmntr2224/mac'),
+              ('Apple: Kiểm tra xem máy Mac có cần thêm RAM không', 'https://support.apple.com/vi-vn/guide/activity-monitor/actmntr34865/mac'),
+              ('Apple: Thay đổi cài đặt Thanh menu trên máy Mac', 'https://support.apple.com/vi-vn/guide/mac-help/mchlad96d366/mac'),
+              ('Apple: Phím tắt trên máy Mac', 'https://support.apple.com/vi-vn/102650')],
+  'related': [],
+  'more': [('App giải phóng RAM có giúp Mac không?', '{HOME}giai-phong-ram-mac/', 'Áp lực bộ nhớ nói gì, và cách nào giúp thật.'),
+           ('Cách tuỳ chỉnh thanh menu trên Mac', '{HOME}tuy-chinh-thanh-menu-mac/', 'Chọn, đổi chỗ và ẩn icon menu bar.'),
+           ('Gom icon thanh menu Mac bằng Mintbar', '{HOME}mintbar-gon-thanh-menu-mac/', 'Gom icon theo nhóm, bấm là mở.'),
+           ('So sánh app gọn menu bar: Bartender, Ice, Hidden Bar', '{HOME}app-gon-thanh-menu-mac/', 'Các app gọn menu bar đặt cạnh nhau.')],
+  'alt': 'show-cpu-memory-menu-bar-mac'},
+ {'lang': 'en',
+  'slug': 'move-window-to-another-monitor-mac',
+  'topic': 'start',
+  'date': '2026-12-18',
+  'read': '3 min read',
+  'layout': 'A',
+  'title': 'Move a Window to Another Monitor on Mac (2026) | Tidymint',
+  'desc': 'Move a window to another monitor on Mac: drag it by the title bar across an extended desktop, or press one Mintangle shortcut to send it to the next display.',
+  'crumb': 'Move a window to another monitor',
+  'h1': 'How to Move a Window to Another Monitor on Mac',
+  'dek': "Send a window from your Mac's screen to an external monitor and back. Drag it across with the mouse, or press one shortcut with Mintangle. Two ways, and how to set up your displays first.",
+  'side': 'Send any window to the next display with one key.',
+  'tldr': '',
+  'toc': [('drag', 'Drag the window across'), ('mintangle', 'Send it with one key in Mintangle'), ('faq', 'FAQ')],
+  'howto': ('Move a window to another monitor on Mac',
+            ['Open System Settings, Displays, and set the external display to extend your desktop.',
+             'Drag the window by its title bar toward the other display.',
+             'Keep dragging across the edge of the screen, then let go.']),
+  'body': '\n'
+          '<p>You plug in a second monitor, and every window still opens on the laptop screen. Moving each one across is quick once the displays are set up the right way.</p>\n'
+          '<p class="answer"><b>The short answer:</b> drag the window by its title bar across the edge of the screen onto the other display. Your displays need to extend the desktop, not mirror it: '
+          'check <b>System Settings → Displays</b>. With Mintangle, press <kbd>⌃⌥⌘→</kbd> to send the front window to the next display.</p>\n'
+          '<div class="tbl"><table class="ways"><tr><th>Way</th><th>How</th><th>Note</th></tr>\n'
+          '<tr><td>Drag by the title bar</td><td>Mouse or trackpad</td><td>Built into macOS</td></tr>\n'
+          '<tr><td>Displays settings, Arrange</td><td>Sets where each display sits</td><td>Built into macOS</td></tr>\n'
+          '<tr><td>Mintangle, Next display</td><td><kbd>⌃⌥⌘→</kbd> and <kbd>⌃⌥⌘←</kbd></td><td>Tidymint, Plus</td></tr></table></div>\n'
+          '\n'
+          '<h2 id="drag">Drag the window across</h2>\n'
+          "<p>This works with any window that can be moved, and needs nothing extra. Apple notes that some windows can't be moved.</p>\n"
+          '<ol>\n'
+          '<li>Choose <b>Apple menu → System Settings</b>, click <b>Displays</b>, click the external display and use the <b>Use as</b> menu to extend your desktop.</li>\n'
+          '<li>Drag the window by its title bar toward the other display.</li>\n'
+          '<li>Keep going past the edge of the screen, then let go.</li>\n'
+          '</ol>\n'
+          '<p>If your Mac feels slow while you move windows around, see <a href="{HOME}mac-running-slow/">what to check when your Mac is running slow</a>.</p>\n'
+          '<h3>Line up the displays</h3>\n'
+          '<p>In <b>System Settings → Displays</b>, <b>Arrange</b> sets the position of the displays and of the menu bar. Place the display icons the way the screens sit on your desk. Arrange only '
+          'appears when an external display is connected. To choose what sits in the menu bar itself, see <a href="{HOME}customize-menu-bar-mac/">how to customize the menu bar on Mac</a>.</p>\n'
+          '\n'
+          '<h2 id="mintangle">Send it with one key in Mintangle</h2>\n'
+          "<p>Apple's window tiling shortcuts move a window within its own display. Mintangle, the window tool in Tidymint, adds one key to send the front window to the next display.</p>\n"
+          '<ol>\n'
+          '<li>In Tidymint, choose <b>Tools → Mintangle</b> and click <b>Turn on and grant permission</b>, then allow Accessibility.</li>\n'
+          '<li>Click the window you want to move.</li>\n'
+          '<li>Press <kbd>⌃⌥⌘→</kbd> for <b>Next display</b>, or <kbd>⌃⌥⌘←</kbd> for <b>Previous display</b>.</li>\n'
+          '</ol>\n'
+          '<figure class="fig-app wide"><img src="../mintangle.jpg" alt="The Mintangle page in Tidymint: every shortcut with its key, and the Displays group at the bottom" width="1600" height="1079" '
+          'loading="lazy"><figcaption>The Mintangle page in Tidymint: every shortcut with its key, and the Displays group at the bottom.</figcaption></figure>\n'
+          '<p>A window you snapped to a half or a corner lands in the same spot on the next display. Any other window keeps its size and place, made smaller if the next display is smaller. With one '
+          'display connected, Mintangle tells you so and leaves the window where it is.</p>\n'
+          '<div class="ptip"><p><b>Pro tip:</b> under <b>Pressing the same shortcut again</b>, choose <b>Jump to the next display</b>. Then pressing <kbd>⌃⌥←</kbd> twice moves the window to the '
+          'display on the left.</p></div>\n'
+          '<p>Moving windows between displays is part of Plus, a one-time purchase: $3.99 per tool or $10.99 for all five. Halves, corners and drag to an edge stay free; see <a '
+          'href="{HOME}mintangle-window-tiling-mac/">how to split screen on Mac</a>.</p>\n',
+  'faq': [('How do I move a window to another monitor on Mac?',
+           'Set your displays to extend the desktop in System Settings, Displays. Then drag the window by its title bar across the edge of the screen onto the other monitor, and let go.'),
+          ('Is there a keyboard shortcut to move a window to another display?',
+           "Apple's window tiling shortcuts arrange a window within its own display, and Apple lists none for another display. Mintangle adds Control-Option-Command-Right Arrow for the next display "
+           'and Left Arrow for the previous one.'),
+          ("Why can't I drag a window to my second monitor?",
+           "Check System Settings, Displays: if the displays mirror each other, both show the same desktop, so set the external one to extend it instead. Apple also notes that some windows can't be "
+           'moved at all.'),
+          ('Does the window keep its size on the other display?',
+           'When you drag it, yes. With Mintangle, a window snapped to a half or corner takes the same spot on the next display, and any other window keeps its size unless the next display is '
+           'smaller.')],
+  'sources': [('Apple: Move and arrange app windows on Mac', 'https://support.apple.com/guide/mac-help/mchlp2469/mac'),
+              ('Apple: Extend or mirror your Mac desktop across multiple displays', 'https://support.apple.com/guide/mac-help/mchlb5f905a1/mac'),
+              ('Apple: Displays settings on Mac', 'https://support.apple.com/guide/mac-help/mh40768/mac'),
+              ('Apple: Window tiling icons and keyboard shortcuts', 'https://support.apple.com/guide/mac-help/mchl9674d0b0/mac'),
+              ('Apple: Allow accessibility apps to access your Mac', 'https://support.apple.com/guide/mac-help/mh43185/mac')],
+  'related': [],
+  'more': [('How to split screen on Mac', '{HOME}mintangle-window-tiling-mac/', 'Two windows side by side, with one key.'),
+           ('Rectangle vs Magnet: window managers compared', '{HOME}window-manager-mac/', 'Window apps for Mac, side by side.'),
+           ('How to customize the menu bar on Mac', '{HOME}customize-menu-bar-mac/', 'Choose, move and hide menu bar icons.'),
+           ('Drag and drop not working on Mac', '{HOME}drag-and-drop-not-working-mac/', 'What to check when dragging stops working.')],
+  'alt': 'doi-cua-so-sang-man-hinh-khac-mac'},
+ {'lang': 'vi',
+  'slug': 'doi-cua-so-sang-man-hinh-khac-mac',
+  'topic': 'start',
+  'date': '2026-12-18',
+  'read': '3 phút đọc',
+  'layout': 'A',
+  'title': 'Đổi cửa sổ sang màn hình khác trên Mac (2026) | Tidymint',
+  'desc': 'Đổi cửa sổ sang màn hình khác trên Mac: kéo thanh tiêu đề qua màn hình nền mở rộng, hoặc nhấn một phím tắt của Mintangle để đưa sang màn hình kế tiếp.',
+  'crumb': 'Đổi cửa sổ sang màn hình khác',
+  'h1': 'Cách đổi cửa sổ sang màn hình khác trên Mac',
+  'dek': 'Đưa cửa sổ từ màn hình máy Mac sang màn hình rời và ngược lại. Kéo bằng chuột, hoặc nhấn một phím tắt với Mintangle. Hai cách, và cách cài đặt màn hình trước.',
+  'side': 'Đưa cửa sổ sang màn hình kế tiếp bằng một phím.',
+  'tldr': '',
+  'toc': [('keo', 'Kéo cửa sổ sang'), ('mintangle', 'Đổi bằng một phím với Mintangle'), ('faq', 'Câu hỏi thường gặp')],
+  'howto': ('Đổi cửa sổ sang màn hình khác trên Mac',
+            ['Mở Cài đặt hệ thống, Màn hình, đặt màn hình rời ở chế độ mở rộng màn hình nền.', 'Kéo cửa sổ bằng thanh tiêu đề về phía màn hình kia.', 'Kéo tiếp qua mép màn hình rồi thả.']),
+  'body': '\n'
+          '<p>Bạn cắm thêm màn hình rời, mà cửa sổ nào cũng vẫn mở trên màn hình laptop. Cài đặt màn hình đúng một lần, việc đưa từng cửa sổ sang chỉ mất một giây.</p>\n'
+          '<p class="answer"><b>Trả lời ngắn:</b> kéo cửa sổ bằng thanh tiêu đề qua mép màn hình sang màn hình kia. Hai màn hình cần mở rộng màn hình nền, không phản chiếu: kiểm tra ở <b>Cài đặt hệ '
+          'thống → Màn hình</b>. Với Mintangle, nhấn <kbd>⌃⌥⌘→</kbd> để đưa cửa sổ phía trước sang màn hình kế tiếp.</p>\n'
+          '<div class="tbl"><table class="ways"><tr><th>Cách</th><th>Làm thế nào</th><th>Ghi chú</th></tr>\n'
+          '<tr><td>Kéo thanh tiêu đề</td><td>Chuột hoặc bàn di chuột</td><td>Có sẵn trong macOS</td></tr>\n'
+          '<tr><td>Cài đặt Màn hình, Sắp xếp</td><td>Đặt vị trí từng màn hình</td><td>Có sẵn trong macOS</td></tr>\n'
+          '<tr><td>Mintangle, sang màn hình kế tiếp</td><td><kbd>⌃⌥⌘→</kbd> và <kbd>⌃⌥⌘←</kbd></td><td>Tidymint, Plus</td></tr></table></div>\n'
+          '\n'
+          '<h2 id="keo">Kéo cửa sổ sang</h2>\n'
+          '<p>Cách này dùng được với mọi cửa sổ di chuyển được, không cần cài thêm gì. Apple lưu ý có một số cửa sổ không di chuyển được.</p>\n'
+          '<ol>\n'
+          '<li>Chọn <b>menu Apple → Cài đặt hệ thống</b>, bấm <b>Màn hình</b>, bấm tên màn hình rời rồi dùng menu <b>Sử dụng làm</b> để mở rộng màn hình nền.</li>\n'
+          '<li>Kéo cửa sổ bằng thanh tiêu đề về phía màn hình kia.</li>\n'
+          '<li>Kéo tiếp qua mép màn hình rồi thả.</li>\n'
+          '</ol>\n'
+          '<p>Nếu máy ì ạch khi bạn kéo cửa sổ qua lại, xem <a href="{HOME}mac-chay-cham/">Mac chạy chậm thì kiểm tra những gì</a>.</p>\n'
+          '<h3>Xếp vị trí các màn hình</h3>\n'
+          '<p>Trong <b>Cài đặt hệ thống → Màn hình</b>, mục <b>Sắp xếp</b> đặt vị trí của các màn hình và của menu bar. Đặt icon màn hình đúng như màn hình thật trên bàn. Mục Sắp xếp chỉ hiện khi có '
+          'màn hình rời đang cắm. Muốn chọn thứ gì nằm trên menu bar, xem <a href="{HOME}tuy-chinh-thanh-menu-mac/">cách tuỳ chỉnh menu bar trên Mac</a>.</p>\n'
+          '\n'
+          '<h2 id="mintangle">Đổi bằng một phím với Mintangle</h2>\n'
+          '<p>Phím tắt xếp cửa sổ của Apple chỉ dời cửa sổ trong màn hình của nó. Mintangle, phần xếp cửa sổ của Tidymint, thêm một phím để đưa cửa sổ phía trước sang màn hình kế tiếp.</p>\n'
+          '<ol>\n'
+          '<li>Trong Tidymint, chọn <b>Công cụ → Mintangle</b>, bấm <b>Bật và cấp quyền</b>, rồi cho phép Trợ năng.</li>\n'
+          '<li>Bấm vào cửa sổ muốn đổi.</li>\n'
+          '<li>Nhấn <kbd>⌃⌥⌘→</kbd> để <b>Sang màn hình thật kế tiếp</b>, hoặc <kbd>⌃⌥⌘←</kbd> để <b>Về màn hình thật trước</b>.</li>\n'
+          '</ol>\n'
+          '<figure class="fig-app wide"><img src="../mintangle.jpg" alt="Trang Mintangle của Tidymint: mọi phím tắt kèm phím, nhóm Màn hình thật ở cuối" width="1600" height="1079" '
+          'loading="lazy"><figcaption>Trang Mintangle của Tidymint: mọi phím tắt kèm phím, nhóm Màn hình thật ở cuối.</figcaption></figure>\n'
+          '<p>Cửa sổ bạn đã xếp vào một nửa hay một góc sẽ nằm đúng chỗ đó ở màn hình kế tiếp. Cửa sổ khác giữ nguyên cỡ và vị trí, chỉ thu nhỏ lại nếu màn hình kế tiếp nhỏ hơn. Khi máy chỉ nối một '
+          'màn hình, Mintangle báo cho bạn và để cửa sổ yên chỗ cũ.</p>\n'
+          '<div class="ptip"><p><b>Mẹo:</b> ở mục <b>Bấm một phím tắt nhiều lần liền</b>, chọn <b>Nhảy sang màn hình bên cạnh</b>. Khi đó nhấn <kbd>⌃⌥←</kbd> hai lần là cửa sổ sang màn hình bên '
+          'trái.</p></div>\n'
+          '<p>Đổi cửa sổ giữa các màn hình nằm trong Plus, mua một lần: 3,99 USD mỗi công cụ hoặc 10,99 USD trọn gói. Nửa màn hình, góc và kéo vào mép vẫn miễn phí; xem <a '
+          'href="{HOME}mintangle-xep-cua-so-mac/">cách chia đôi màn hình MacBook</a>.</p>\n',
+  'faq': [('Làm sao đổi cửa sổ sang màn hình khác trên Mac?',
+           'Đặt hai màn hình ở chế độ mở rộng màn hình nền trong Cài đặt hệ thống, Màn hình. Sau đó kéo cửa sổ bằng thanh tiêu đề qua mép màn hình sang màn hình kia rồi thả ra.'),
+          ('Có phím tắt đổi cửa sổ sang màn hình khác không?',
+           'Phím tắt xếp cửa sổ của Apple chỉ xếp trong màn hình hiện tại, không có phím sang màn hình khác. Mintangle thêm Control, Option, Command và mũi tên phải cho màn hình kế tiếp, mũi tên '
+           'trái cho màn hình trước.'),
+          ('Vì sao không kéo được cửa sổ sang màn hình thứ hai?',
+           'Mở Cài đặt hệ thống, Màn hình: nếu hai màn hình đang phản chiếu thì cả hai hiện cùng màn hình nền, hãy chuyển màn hình rời sang mở rộng. Apple cũng lưu ý một số cửa sổ không di chuyển '
+           'được.'),
+          ('Cửa sổ có giữ nguyên cỡ ở màn hình kia không?',
+           'Khi kéo bằng tay thì có. Với Mintangle, cửa sổ đã xếp vào một nửa hay một góc sẽ vào đúng chỗ đó ở màn hình kế tiếp, cửa sổ khác giữ nguyên cỡ trừ khi màn hình kế tiếp nhỏ hơn.')],
+  'sources': [('Apple: Di chuyển và sắp xếp các cửa sổ ứng dụng trên máy Mac', 'https://support.apple.com/vi-vn/guide/mac-help/mchlp2469/mac'),
+              ('Apple: Mở rộng hoặc phản chiếu màn hình nền máy Mac trên nhiều màn hình', 'https://support.apple.com/vi-vn/guide/mac-help/mchlb5f905a1/mac'),
+              ('Apple: Cài đặt Màn hình trên máy Mac', 'https://support.apple.com/vi-vn/guide/mac-help/mh40768/mac'),
+              ('Apple: Biểu tượng và phím tắt xếp cửa sổ trên máy Mac', 'https://support.apple.com/vi-vn/guide/mac-help/mchl9674d0b0/mac'),
+              ('Apple: Cho phép ứng dụng trợ năng truy cập vào máy Mac', 'https://support.apple.com/vi-vn/guide/mac-help/mh43185/mac')],
+  'related': [],
+  'more': [('Cách chia đôi màn hình MacBook bằng một phím', '{HOME}mintangle-xep-cua-so-mac/', 'Hai cửa sổ cạnh nhau, chỉ một phím.'),
+           ('So sánh app xếp cửa sổ Mac: Rectangle, Magnet', '{HOME}app-xep-cua-so-mac/', 'Các app xếp cửa sổ đặt cạnh nhau.'),
+           ('Cách tuỳ chỉnh thanh menu trên Mac', '{HOME}tuy-chinh-thanh-menu-mac/', 'Chọn, đổi chỗ và ẩn icon menu bar.'),
+           ('Kéo thả không được trên Mac', '{HOME}keo-tha-khong-duoc-mac/', 'Kiểm tra gì khi kéo thả ngừng hoạt động.')],
+  'alt': 'move-window-to-another-monitor-mac'}])

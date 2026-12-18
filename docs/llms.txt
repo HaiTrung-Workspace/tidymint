@@ -51,12 +51,19 @@
 - (Vietnamese) Khôi phục file Google Drive đã xoá vĩnh viễn, file .gsheet chỉ là đường dẫn: https://tidymint.app/vi/khoi-phuc-file-google-drive-da-xoa/
 - How to uninstall apps on Mac completely: https://tidymint.app/uninstall-apps-mac/
 - How to stop apps from opening at startup on Mac: https://tidymint.app/stop-apps-opening-at-startup-mac/
+- How to uninstall Google Chrome on Mac: export bookmarks, delete the app and profile data, what happens to Google's updater: https://tidymint.app/uninstall-chrome-mac/
+- How to uninstall Zoom on Mac: built-in uninstaller, ZoomUninstaller, leftovers, Zoom Safe keychain keys: https://tidymint.app/uninstall-zoom-mac/
 - How to copy and paste on Mac: https://tidymint.app/how-to-copy-and-paste-on-mac/
 - How to paste without formatting on Mac: https://tidymint.app/paste-without-formatting-mac/
 - Copy and paste not working on Mac: how to fix it: https://tidymint.app/copy-paste-not-working-mac/
 - How to customize the menu bar on Mac: https://tidymint.app/customize-menu-bar-mac/
 - Drag and drop not working on Mac: how to fix it: https://tidymint.app/drag-and-drop-not-working-mac/
 - How to find large files on Mac: https://tidymint.app/find-large-files-mac/
+- Optimize Storage on Mac, explained: https://tidymint.app/optimize-storage-mac/
+- What is purgeable space on Mac: https://tidymint.app/purgeable-space-mac/
+- Mac Running Slow? What to Check, in Order: https://tidymint.app/mac-running-slow/
+- How to Check CPU and Memory Usage on Mac: https://tidymint.app/show-cpu-memory-menu-bar-mac/
+- How to Move a Window to Another Monitor on Mac: https://tidymint.app/move-window-to-another-monitor-mac/
 - Where is the clipboard on Mac: https://tidymint.app/where-is-the-clipboard-on-mac/
 - Clipboard managers for Mac compared: https://tidymint.app/clipboard-managers-mac/
 - Bartender, Ice or Hidden Bar? Menu bar apps compared: https://tidymint.app/menu-bar-apps-mac/
@@ -72,12 +79,19 @@
 - (Vietnamese) CleanMyMac miễn phí, lựa chọn hợp pháp: https://tidymint.app/vi/cleanmymac-mien-phi/
 - (Vietnamese) Cách xoá ứng dụng trên MacBook sạch hoàn toàn: https://tidymint.app/vi/xoa-ung-dung-macbook/
 - (Vietnamese) Cách tắt app tự mở khi khởi động MacBook: https://tidymint.app/vi/tat-app-tu-mo-khi-khoi-dong-mac/
+- (Vietnamese) Cách gỡ Google Chrome trên Mac, giữ dấu trang, xoá dữ liệu hồ sơ: https://tidymint.app/vi/go-chrome-tren-mac/
+- (Vietnamese) Cách gỡ Zoom trên Mac, không sót file: https://tidymint.app/vi/go-zoom-tren-mac/
 - (Vietnamese) Cách copy, paste trên MacBook: https://tidymint.app/vi/cach-copy-paste-tren-macbook/
 - (Vietnamese) Cách dán không định dạng trên Mac: https://tidymint.app/vi/dan-khong-dinh-dang-mac/
 - (Vietnamese) Copy, paste không được trên Mac: cách sửa: https://tidymint.app/vi/copy-paste-khong-duoc-mac/
 - (Vietnamese) Cách tuỳ chỉnh thanh menu trên Mac: https://tidymint.app/vi/tuy-chinh-thanh-menu-mac/
 - (Vietnamese) Kéo thả không được trên Mac: cách sửa: https://tidymint.app/vi/keo-tha-khong-duoc-mac/
 - (Vietnamese) Cách tìm file lớn trên Mac: https://tidymint.app/vi/tim-file-lon-tren-mac/
+- (Vietnamese) Tối ưu hóa dung lượng trên Mac: https://tidymint.app/vi/toi-uu-dung-luong-mac/
+- (Vietnamese) Dung lượng có thể thanh lọc trên Mac: https://tidymint.app/vi/dung-luong-co-the-xoa-mac/
+- (Vietnamese) Mac chạy chậm? Kiểm tra theo thứ tự này: https://tidymint.app/vi/mac-chay-cham/
+- (Vietnamese) Cách xem CPU, RAM trên Mac và trên menu bar (thanh menu): https://tidymint.app/vi/xem-cpu-ram-tren-thanh-menu-mac/
+- (Vietnamese) Cách đổi cửa sổ sang màn hình khác trên Mac: https://tidymint.app/vi/doi-cua-so-sang-man-hinh-khac-mac/
 - (Vietnamese) Clipboard trên Mac ở đâu: https://tidymint.app/vi/clipboard-o-dau-tren-mac/
 - (Vietnamese) So sánh app lịch sử clipboard cho Mac: https://tidymint.app/vi/app-lich-su-clipboard-mac/
 - (Vietnamese) So sánh app gọn thanh menu Mac: https://tidymint.app/vi/app-gon-thanh-menu-mac/
