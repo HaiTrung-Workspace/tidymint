@@ -235,6 +235,7 @@ T = {
           ("Guides",[("install/","Install step by step"),("mac-storage-keeps-filling-up/","Mac keeps filling up"),("clear-system-data-mac/","Clear System Data"),("adobe-storage-mac/","Adobe taking up space"),("free-up-space-mac/","Free up space on Mac"),("cleanmymac-alternative/","CleanMyMac alternative"),(GH+"/issues","Report a bug")]),
           ("Legal",[("safety/","Safety and transparency"),(GH+"/blob/main/PRIVACY.md","Privacy"),(GH+"/blob/main/LICENSE","MIT License"),("mailto:hello@tidymint.app","hello@tidymint.app")])],
   copy="© 2026 Tidymint", extra_footer="", follow="Follow Tidymint",
+  legal_line=[("seller/","Seller info"),("terms/","Terms"),("tidymint-privacy/","Privacy")],
   msg=dict(bad="Please enter a valid email.",sending="Sending...",ok="Thanks! You are on the list.",err="Could not send right now. Please try again later."),
   src="website", img="", shot="", aria_lang="Language", top="Back to top",
   ck_text="This website uses Google Analytics cookies to count visits.", ck_yes="Accept", ck_no="Decline", ck_link="Cookie settings", ck_more="Privacy"),
@@ -314,6 +315,7 @@ T = {
   f_cols=[("Sản phẩm",[("#tinh-nang","Tính năng"),("#cach-dung","Cách dùng"),("#cai-dat","Cài đặt"),("lich-su-cap-nhat/","Lịch sử cập nhật"),(GH+"/releases","Các phiên bản"),("ung-ho/","Ủng hộ dự án")]),
           ("Hướng dẫn",[("cai-dat/","Cài đặt từng bước"),("mac-tu-day-o/","Mac tự đầy ổ"),("zalo-chiem-dung-luong-macbook/","Zalo chiếm dung lượng"),("adobe-chiem-dung-luong-mac/","Adobe chiếm dung lượng"),("cleanmymac-mien-phi/","CleanMyMac miễn phí?"),("xoa-ung-dung-macbook/","Xoá ứng dụng trên MacBook"),(GH,"Mã nguồn"),(GH+"/issues","Báo lỗi")]),
           ("Pháp lý",[("an-toan/","An toàn và minh bạch"),(GH+"/blob/main/PRIVACY.md","Quyền riêng tư"),(GH+"/blob/main/LICENSE","Giấy phép MIT"),("mailto:hello@tidymint.app","hello@tidymint.app")])],
+  legal_line=[("thong-tin-nguoi-ban/","Thông tin người bán"),("dieu-khoan/","Điều khoản"),("quyen-rieng-tu-tidymint/","Quyền riêng tư")],
   follow="Theo dõi Tidymint", copy="© 2026 Tidymint", extra_footer=' · Cùng tác giả: <a href="https://concao.org/?utm_source=tidymint&amp;utm_medium=web&amp;utm_campaign=footer">Cồn Cào</a>',
   msg=dict(bad="Email chưa đúng.",sending="Đang gửi...",ok="Cảm ơn bạn! Đã đăng ký.",err="Chưa gửi được, bạn thử lại sau nhé."),
   src="website-vi", img="../", shot="", aria_lang="Ngôn ngữ", top="Lên đầu trang",
@@ -505,6 +507,10 @@ T["en"].update(dict(
 
 IDS = {"en": dict(f="features", h="how", q="faq", i="install", s="signup"),
        "vi": dict(f="tinh-nang", h="cach-dung", q="hoi-dap", i="cai-dat", s="dang-ky")}
+
+def legal_line(t, home):
+    """Seller info, Terms, Privacy in the bottom line of every page (Luật TMĐT 122/2025 điều 11, NĐ 248/2026 điều 4, 17; owner approved 18/12/2026)."""
+    return "".join(' · <a href="%s%s">%s</a>' % (home, u, n) for u, n in t["legal_line"])
 
 def marquee(t, img=None):
     img = t["img"] if img is None else img
@@ -723,7 +729,7 @@ gtag('js',new Date());gtag('config','{GA_ID}');
   <div><a class="brand" href="./"><img class="lg-d" src="{img}logo.svg" alt="" width="36" height="36"><img class="lg-l" src="{img}logo-light.svg" alt="" width="36" height="36"><span>Tidy<span class="mint">mint</span></span></a><p class="tagline">{t["tagline"]}</p><p>{t["f_blurb"]}</p>{social(t["follow"])}</div>
   {fcols}
 </div>
-<footer><span>{t["copy"]}{t["extra_footer"]} · <button class="linkbtn" id="ckOpen" type="button">{t["ck_link"]}</button></span></footer>
+<footer><span>{t["copy"]}{legal_line(t, "")}{t["extra_footer"]} · <button class="linkbtn" id="ckOpen" type="button">{t["ck_link"]}</button></span></footer>
 </div>
 <button class="up" id="up" type="button" aria-label="{t["top"]}" title="{t["top"]}">↑</button>
 <div class="ck" id="ck" role="dialog" aria-live="polite" aria-label="Cookies"><p>{t["ck_text"]} <a href="{GH}/blob/main/PRIVACY.md">{t["ck_more"]}</a></p><div class="row"><button class="yes" id="ckY" type="button">{t["ck_yes"]}</button><button id="ckN" type="button">{t["ck_no"]}</button></div></div>

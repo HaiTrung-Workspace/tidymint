@@ -175,7 +175,7 @@ gtag('js',new Date());gtag('config','{S.GA_ID}');
   <div><a class="brand" href="{home}"><img class="lg-d" src="{root}logo.svg" alt="" width="36" height="36"><img class="lg-l" src="{root}logo-light.svg" alt="" width="36" height="36"><span>Tidy<span class="mint">mint</span></span></a><p>{t["f_blurb"]}</p>{S.social(t["follow"])}</div>
   {fcols}
 </div>
-<footer><span>{t["copy"]}{t["extra_footer"]} · <button class="linkbtn" id="ckOpen" type="button">{t["ck_link"]}</button></span></footer>
+<footer><span>{t["copy"]}{S.legal_line(t, home)}{t["extra_footer"]} · <button class="linkbtn" id="ckOpen" type="button">{t["ck_link"]}</button></span></footer>
 </div>
 <button class="up" id="up" type="button" aria-label="{t["top"]}" title="{t["top"]}">↑</button>
 <div class="ck" id="ck" role="dialog" aria-live="polite" aria-label="Cookies"><p>{t["ck_text"]} <a href="{S.GH}/blob/main/PRIVACY.md">{t["ck_more"]}</a></p><div class="row"><button class="yes" id="ckY" type="button">{t["ck_yes"]}</button><button id="ckN" type="button">{t["ck_no"]}</button></div></div>
@@ -404,13 +404,17 @@ def sponsorpage(k):
 # terms-vi.md, approved by the owner); the licence texts are copied as they are (LICENSE, libwebp COPYING and PATENTS).
 LEGAL_DIR = os.path.join(os.path.dirname(os.path.abspath(__file__)), "legal")
 LG = {
- "vi": dict(terms=dict(slug="dieu-khoan", alt="terms", title="Điều khoản sử dụng Tidymint Plus", crumb="Điều khoản", date="2026-12-14",
+ "vi": dict(seller=dict(slug="thong-tin-nguoi-ban", alt="seller", title="Thông tin người bán Tidymint", crumb="Thông tin người bán", date="2026-12-18",
+                        desc="Ai làm chủ tidymint.app, ai nhận tiền khi bạn mua Tidymint Plus, gửi góp ý và khiếu nại ở đâu."),
+            terms=dict(slug="dieu-khoan", alt="terms", title="Điều khoản sử dụng Tidymint Plus", crumb="Điều khoản", date="2026-12-14",
                        desc="Điều khoản khi mua và dùng Tidymint Plus: quyền dùng key, dùng thử, cập nhật, hoàn tiền trong 14 ngày."),
             lic=dict(slug="giay-phep", alt="licenses", title="Giấy phép mã nguồn mở của Tidymint", crumb="Giấy phép", date="2026-12-14",
                      h1="Giấy phép mã nguồn mở",
                      desc="Giấy phép MIT của lõi dọn dẹp và giấy phép của libwebp mà Mintdrop dùng.",
                      intro="Lõi dọn dẹp của Tidymint là mã nguồn mở theo giấy phép MIT. Mintdrop dùng libwebp 1.6.0 để chuyển ảnh sang WebP. libwebp là của dự án WebM, bản quyền 2010 Google Inc., chia sẻ theo giấy phép BSD 3 điều khoản kèm quyền sáng chế. Nguyên văn giấy phép (tiếng Anh) ở dưới.")),
- "en": dict(terms=dict(slug="terms", alt="dieu-khoan", title="Tidymint Plus Terms", crumb="Terms", date="2026-12-14",
+ "en": dict(seller=dict(slug="seller", alt="thong-tin-nguoi-ban", title="Tidymint Seller Info", crumb="Seller info", date="2026-12-18",
+                        desc="Who runs tidymint.app, who takes your payment for Tidymint Plus, and where to send questions or complaints."),
+            terms=dict(slug="terms", alt="dieu-khoan", title="Tidymint Plus Terms", crumb="Terms", date="2026-12-14",
                        desc="The terms for buying and using Tidymint Plus: your key, the trial, updates, and the 14-day refund."),
             lic=dict(slug="licenses", alt="giay-phep", title="Tidymint Open-Source Licences", crumb="Licences", date="2026-12-14",
                      h1="Open-source licences",
@@ -423,8 +427,9 @@ def legal_links(s):
     s = re.sub(r"\b([\w.+-]+@[\w-]+\.[\w.]+\w)", r'<a href="mailto:\1">\1</a>', s)
     site = lambda m: '<a href="https://%s%s">%s</a>' % (m.group(1), "/" if m.group(1).startswith("tidymint.app/") else "", m.group(1))
     return re.sub(r"(?<![\w/@.])((?:tidymint\.app|polar\.sh)(?:/[\w/-]*[\w-])?)", site, s)
-def termspage(k):
-    h = dict(LG[k]["terms"]); lines = [x.rstrip() for x in open(os.path.join(LEGAL_DIR, "terms-%s.md" % k), encoding="utf-8")]
+def termspage(k, which="terms"):
+    """Terms (tools/legal/terms-*.md) and the seller info page (seller-*.md, 18/12/2026): same approved-words format."""
+    h = dict(LG[k][which]); lines = [x.rstrip() for x in open(os.path.join(LEGAL_DIR, "%s-%s.md" % (which, k)), encoding="utf-8")]
     lines = [x for x in lines if x.strip()]
     title = lines[0].strip("*"); updated = lines[1]
     out, ul = [], []
@@ -452,7 +457,7 @@ def licensespage(k):
 
 if __name__ == "__main__":
     for k in ("vi", "en"):
-        for h in (termspage(k), licensespage(k)):
+        for h in (termspage(k), licensespage(k), termspage(k, "seller")):
             out = os.path.join(ROOT, "docs", "vi" if k == "vi" else "", h["slug"], "index.html")
             os.makedirs(os.path.dirname(out), exist_ok=True)
             open(out, "w").write(stamp(guide(h), out, ROOT)); print("wrote", os.path.relpath(out, ROOT))
