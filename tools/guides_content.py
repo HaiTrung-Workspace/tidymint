@@ -7339,7 +7339,7 @@ dict(
 </ol>
 <figure class="fig-app wide"><video src="../videos/mintdrop/convert-heic-jpeg-en.mp4" autoplay muted loop playsinline preload="metadata" width="1280" height="720" aria-label="Mintdrop converts HEIC photos to JPEG right on the shelf."></video><figcaption>Mintdrop converts HEIC photos to JPEG right on the shelf.</figcaption></figure>
 <p>Each JPEG is a new file next to its original, which stays as it was. The new files land on the shelf already selected, ready to drag into an email or an upload box. Undo moves them to the Trash. To collect every new file in one folder instead, choose it under <b>Save new files</b> on the Mintdrop page. PNG and WebP are in the same menu, and AVIF when your macOS can write it. More short clips: <a href="{HOME}mintdrop-tips/">Mintdrop tips</a>.</p>
-<p>Quick actions come with Mintdrop Plus, a one-time purchase: $3.99 per tool or $10.99 for all five. <a href="{HOME}plus/">See what Mintdrop Plus adds</a>.</p>
+<p>Quick actions come with Mintdrop Plus, a one-time purchase. <a href="{HOME}plus/">See what Mintdrop Plus adds</a>.</p>
 ''',
   faq=[("Does converting HEIC to JPG lose quality?",
         "JPEG uses image compression, and Apple calls HEIC the more efficient way to store images. Preview and Photos let you choose the JPEG quality when you export, so pick a high setting for photos you plan to print or edit."),
@@ -7431,7 +7431,7 @@ dict(
 </ol>
 <figure class="fig-app wide"><video src="../../videos/mintdrop/convert-heic-jpeg-vi.mp4" autoplay muted loop playsinline preload="metadata" width="1280" height="720" aria-label="Mintdrop đổi ảnh HEIC sang JPEG ngay trên kệ."></video><figcaption>Mintdrop đổi ảnh HEIC sang JPEG ngay trên kệ.</figcaption></figure>
 <p>Mỗi ảnh JPEG là một file mới nằm cạnh file gốc, file gốc giữ nguyên. File mới hiện lên kệ, đã được chọn sẵn, kéo thẳng vào email hay ô tải lên là xong. Hoàn tác chuyển các file mới vào Thùng rác. Muốn gom mọi file mới vào một thư mục, chọn thư mục đó ở <b>Lưu file mới</b> trên trang Mintdrop. Cùng menu còn có PNG, WebP, và AVIF khi bản macOS của bạn ghi được. Xem thêm clip ngắn ở <a href="{HOME}meo-mintdrop/">Mẹo Mintdrop</a>.</p>
-<p>Làm nhanh có trong Mintdrop Plus, mua một lần: 3,99 USD mỗi công cụ hoặc 10,99 USD trọn gói. <a href="{HOME}plus/">Xem Mintdrop Plus có gì</a>.</p>
+<p>Làm nhanh có trong Mintdrop Plus, mua một lần. <a href="{HOME}plus/">Xem Mintdrop Plus có gì</a>.</p>
 ''',
   faq=[("Đổi HEIC sang JPG có làm ảnh xấu đi không?",
         "JPEG có nén ảnh, còn Apple gọi HEIC là cách lưu ảnh hiệu quả hơn. Xem trước và Ảnh cho bạn chọn chất lượng JPEG lúc xuất, nên chọn mức cao cho ảnh định in hoặc chỉnh sửa tiếp."),
@@ -7512,7 +7512,7 @@ dict(
 <figure class="fig-app wide"><img src="../mintdrop-merge-pdf.jpg" alt="The Mintdrop shelf with two PDFs and a photo: Quick actions → Merge into one PDF." width="1600" height="1386" loading="lazy"><figcaption>The Mintdrop shelf with two PDFs and a photo: Quick actions → Merge into one PDF.</figcaption></figure>
 <p>Pages follow the order of the files on the shelf. PDFs keep their own page size, and each photo becomes an A4 page, portrait or landscape like the photo. The new file, named after the first one with "(merged)", goes next to it, and the originals stay as they were. A PDF locked with a password is left out, and the shelf says which. Undo moves the new PDF to the Trash. With a single photo selected, the same line reads <b>Make a PDF</b>.</p>
 <p>Too big to send? <b>Compress PDF → For email: under 20 MB</b> in the same menu shrinks it. More clips: <a href="{HOME}mintdrop-tips/">Mintdrop tips</a>.</p>
-<p>Quick actions come with Mintdrop Plus, a one-time purchase: $3.99 per tool or $10.99 for all five. <a href="{HOME}plus/">See what Mintdrop Plus adds</a>.</p>
+<p>Quick actions come with Mintdrop Plus, a one-time purchase. <a href="{HOME}plus/">See what Mintdrop Plus adds</a>.</p>
 ''',
   faq=[("How do I put the pages in the right order?",
         "In Finder, select the files in the order you want: Create PDF follows that order. In Preview, drag thumbnails up or down in the sidebar. On the Mintdrop shelf, pages follow the order of the files on the shelf."),
@@ -7595,7 +7595,7 @@ dict(
 <figure class="fig-app wide"><img src="../mintdrop-merge-pdf.jpg" alt="Kệ Mintdrop có hai PDF và một ảnh: Làm nhanh → Gộp thành một PDF." width="1600" height="1386" loading="lazy"><figcaption>Kệ Mintdrop có hai PDF và một ảnh: Làm nhanh → Gộp thành một PDF.</figcaption></figure>
 <p>Trang xếp theo thứ tự file trên kệ. PDF giữ nguyên cỡ trang, còn mỗi ảnh thành một trang A4, dọc hay ngang theo ảnh. File mới mang tên file đầu kèm chữ "(gộp)", nằm cạnh file đó, các file gốc giữ nguyên. PDF có mật khẩu bị bỏ qua, và kệ báo rõ file nào. Hoàn tác chuyển PDF mới vào Thùng rác. Chỉ chọn một ảnh thì dòng đó thành <b>Tạo PDF</b>.</p>
 <p>Nặng quá không gửi được? Cùng menu có <b>Nén PDF → Gửi email: dưới 20 MB</b>. Xem thêm clip ở <a href="{HOME}meo-mintdrop/">Mẹo Mintdrop</a>.</p>
-<p>Làm nhanh có trong Mintdrop Plus, mua một lần: 3,99 USD mỗi công cụ hoặc 10,99 USD trọn gói. <a href="{HOME}plus/">Xem Mintdrop Plus có gì</a>.</p>
+<p>Làm nhanh có trong Mintdrop Plus, mua một lần. <a href="{HOME}plus/">Xem Mintdrop Plus có gì</a>.</p>
 ''',
   faq=[("Làm sao để các trang đúng thứ tự?",
         "Trong Finder, chọn các file theo thứ tự bạn muốn: Tạo PDF làm theo đúng thứ tự đó. Trong Xem trước, kéo hình thu nhỏ lên xuống ở thanh bên. Trên kệ Mintdrop, trang xếp theo thứ tự file trên kệ."),
@@ -7696,7 +7696,7 @@ dict(
 </ol>
 <figure class="fig-app wide"><img src="../mintdrop-select.jpg" alt="Three of five files selected on the Mintdrop shelf with ⌘-click." width="1244" height="860" loading="lazy"><figcaption>Three of five files selected on the Mintdrop shelf with ⌘-click.</figcaption></figure>
 <p>The free shelf holds up to 5 files, and you drag them out one at a time. Press <kbd>Space</kbd> to preview a selected file. <kbd>⌘</kbd> <kbd>⌫</kbd> takes the selected rows off the shelf; the files themselves are not deleted. Mintdrop Plus removes the limit, drags the whole selection out in one move, and runs Quick actions such as zip or merge on it. With nothing selected, Quick actions work on every file on the shelf. More clips: <a href="{HOME}mintdrop-tips/">Mintdrop tips</a>.</p>
-<p>The shelf is free for up to 5 files. Mintdrop Plus is a one-time purchase: $3.99 per tool or $10.99 for all five. <a href="{HOME}plus/">See what Mintdrop Plus adds</a>.</p>
+<p>The shelf is free for up to 5 files. Mintdrop Plus is a one-time purchase. <a href="{HOME}plus/">See what Mintdrop Plus adds</a>.</p>
 ''',
   faq=[("How do I select multiple files on a Mac trackpad?",
         "Hold Command and click each file with the trackpad, the same as with a mouse. Or click near the first file, press and hold the trackpad, and drag over the others to draw a selection box."),
@@ -7796,7 +7796,7 @@ dict(
 </ol>
 <figure class="fig-app wide"><img src="../mintdrop-select.jpg" alt="Chọn 3 trong 5 file trên kệ Mintdrop bằng ⌘ + bấm." width="1244" height="860" loading="lazy"><figcaption>Chọn 3 trong 5 file trên kệ Mintdrop bằng ⌘ + bấm.</figcaption></figure>
 <p>Kệ miễn phí giữ tối đa 5 file, kéo ra từng file một. Nhấn <kbd>Space</kbd> để xem nhanh file đang chọn. <kbd>⌘</kbd> <kbd>⌫</kbd> bỏ các dòng đã chọn khỏi kệ; file vẫn còn nguyên, không bị xoá. Mintdrop Plus bỏ giới hạn, kéo cả nhóm đã chọn đi một lần, và chạy Làm nhanh như nén hay gộp PDF trên nhóm đó. Không chọn dòng nào thì Làm nhanh áp cho mọi file trên kệ. Xem thêm clip ở <a href="{HOME}meo-mintdrop/">Mẹo Mintdrop</a>.</p>
-<p>Kệ miễn phí tới 5 file. Mintdrop Plus mua một lần: 3,99 USD mỗi công cụ hoặc 10,99 USD trọn gói. <a href="{HOME}plus/">Xem Mintdrop Plus có gì</a>.</p>
+<p>Kệ miễn phí tới 5 file. Mintdrop Plus mua một lần. <a href="{HOME}plus/">Xem Mintdrop Plus có gì</a>.</p>
 ''',
   faq=[("Chọn nhiều file trên MacBook bằng bàn di chuột thế nào?",
         "Giữ Command rồi bấm từng file bằng bàn di chuột, giống hệt khi dùng chuột. Hoặc bấm gần file đầu, nhấn giữ bàn di chuột rồi kéo qua các file khác để khoanh vùng chọn."),
@@ -7888,7 +7888,7 @@ dict(
 </ol>
 <figure class="fig-app wide"><img src="../mintdrop-resize.jpg" alt="Four photos on the Mintdrop shelf: Quick actions → Resize image, long side from 3840 to 640 px." width="1600" height="1362" loading="lazy"><figcaption>Four photos on the Mintdrop shelf: Quick actions → Resize image, long side from 3840 to 640 px.</figcaption></figure>
 <p>Each result is a new file next to the original, named like "photo (1920px).jpg", in the same format when your Mac can write it. The originals stay as they were. Photos already smaller than the size you chose are left alone, and the shelf says how many. <b>Other size…</b> asks for the long side in pixels, and <b>Save new files</b> on the Mintdrop page can send every result to one folder. Undo moves the new files to the Trash. More clips: <a href="{HOME}mintdrop-tips/">Mintdrop tips</a>.</p>
-<p>Quick actions come with Mintdrop Plus, a one-time purchase: $3.99 per tool or $10.99 for all five. <a href="{HOME}plus/">See what Mintdrop Plus adds</a>.</p>
+<p>Quick actions come with Mintdrop Plus, a one-time purchase. <a href="{HOME}plus/">See what Mintdrop Plus adds</a>.</p>
 ''',
   faq=[("How do I resize an image on Mac without losing quality?",
         "In Preview, choose Tools, Adjust Size and deselect Resample image before you change the width or height. Apple says the dimensions then shrink without losing any detail. Keep a duplicate of the original either way."),
@@ -7980,7 +7980,7 @@ dict(
 </ol>
 <figure class="fig-app wide"><img src="../mintdrop-resize.jpg" alt="Bốn ảnh trên kệ Mintdrop: Làm nhanh → Đổi cỡ ảnh, cạnh dài từ 3840 tới 640 px." width="1600" height="1362" loading="lazy"><figcaption>Bốn ảnh trên kệ Mintdrop: Làm nhanh → Đổi cỡ ảnh, cạnh dài từ 3840 tới 640 px.</figcaption></figure>
 <p>Mỗi kết quả là một file mới cạnh file gốc, tên kiểu "anh (1920px).jpg", cùng định dạng nếu máy ghi được. File gốc giữ nguyên. Ảnh vốn nhỏ hơn cỡ đã chọn thì để nguyên, kệ báo có mấy ảnh như vậy. <b>Tự nhập…</b> hỏi cạnh dài bao nhiêu px, còn <b>Lưu file mới</b> trên trang Mintdrop gom mọi kết quả vào một thư mục. Hoàn tác chuyển các file mới vào Thùng rác. Xem thêm clip ở <a href="{HOME}meo-mintdrop/">Mẹo Mintdrop</a>.</p>
-<p>Làm nhanh có trong Mintdrop Plus, mua một lần: 3,99 USD mỗi công cụ hoặc 10,99 USD trọn gói. <a href="{HOME}plus/">Xem Mintdrop Plus có gì</a>.</p>
+<p>Làm nhanh có trong Mintdrop Plus, mua một lần. <a href="{HOME}plus/">Xem Mintdrop Plus có gì</a>.</p>
 ''',
   faq=[("Đổi kích thước ảnh trên Mac mà không giảm chất lượng được không?",
         "Trong Xem trước, chọn Công cụ, Điều chỉnh kích cỡ và bỏ chọn Lấy mẫu lại hình ảnh trước khi đổi chiều rộng, chiều cao. Theo Apple, kích thước nhỏ đi mà không mất chi tiết. Dù sao vẫn nên giữ một bản gốc."),
@@ -8069,7 +8069,7 @@ dict(
 </ol>
 <figure class="fig-app wide"><img src="../mintdrop-zip.jpg" alt="Four files from different folders on the shelf: Quick actions → Compress 4 items into one .zip." width="1600" height="1386" loading="lazy"><figcaption>Four files from different folders on the shelf: Quick actions → Compress 4 items into one .zip.</figcaption></figure>
 <p>When the files come from different folders, Mintdrop asks where to save the .zip and suggests Downloads. Files from one folder are zipped right there. Names follow Finder: one item becomes "name.zip", several become "Archive.zip". Folders go in with everything inside them. Each item keeps its own name inside the archive, and the .zip is checked before it's put in place. A file with the same name is never overwritten: Mintdrop picks a new name, or the save panel asks first. It lands on the shelf, ready to drag into an email; Undo moves it to the Trash. More clips: <a href="{HOME}mintdrop-tips/">Mintdrop tips</a>.</p>
-<p>Quick actions come with Mintdrop Plus, a one-time purchase: $3.99 per tool or $10.99 for all five. <a href="{HOME}plus/">See what Mintdrop Plus adds</a>.</p>
+<p>Quick actions come with Mintdrop Plus, a one-time purchase. <a href="{HOME}plus/">See what Mintdrop Plus adds</a>.</p>
 ''',
   faq=[("How do I zip multiple files on a Mac?",
         "Select the files in Finder with Command-click or Command-A, Control-click the selection and choose Compress. macOS makes one file called Archive.zip. Rename it before you send it so the name says what's inside."),
@@ -8156,7 +8156,7 @@ dict(
 </ol>
 <figure class="fig-app wide"><img src="../mintdrop-zip.jpg" alt="Bốn file từ nhiều thư mục trên kệ: Làm nhanh → Nén 4 mục thành một .zip." width="1600" height="1386" loading="lazy"><figcaption>Bốn file từ nhiều thư mục trên kệ: Làm nhanh → Nén 4 mục thành một .zip.</figcaption></figure>
 <p>File đến từ nhiều thư mục thì Mintdrop hỏi lưu .zip ở đâu, gợi ý thư mục Downloads. File cùng một thư mục thì nén ngay tại đó. Một mục thành "tên.zip", nhiều mục thành "Lưu trữ.zip". Thư mục được nén cùng mọi thứ bên trong. Mỗi mục giữ đúng tên của nó trong file nén, và file .zip được kiểm tra trước khi đặt vào chỗ. File trùng tên không bao giờ bị ghi đè: Mintdrop đặt tên mới, hoặc hộp lưu hỏi bạn trước. File .zip hiện lên kệ, kéo thẳng vào email được; Hoàn tác chuyển nó vào Thùng rác. Xem thêm clip ở <a href="{HOME}meo-mintdrop/">Mẹo Mintdrop</a>.</p>
-<p>Làm nhanh có trong Mintdrop Plus, mua một lần: 3,99 USD mỗi công cụ hoặc 10,99 USD trọn gói. <a href="{HOME}plus/">Xem Mintdrop Plus có gì</a>.</p>
+<p>Làm nhanh có trong Mintdrop Plus, mua một lần. <a href="{HOME}plus/">Xem Mintdrop Plus có gì</a>.</p>
 ''',
   faq=[("Nén nhiều file trên MacBook thế nào?",
         "Chọn các file trong Finder bằng Command + bấm hoặc Command-A, giữ Control khi bấm vào phần đã chọn rồi chọn Nén. macOS tạo một file tên Archive.zip. Đổi tên trước khi gửi để tên nói rõ bên trong có gì."),
@@ -8243,7 +8243,7 @@ dict(
 </ol>
 <figure class="fig-app wide"><img src="../mintdrop-compress-video.jpg" alt="A 180 MB video on the shelf: Quick actions → Compress video (MP4), three size levels." width="1600" height="1362" loading="lazy"><figcaption>A 180 MB video on the shelf: Quick actions → Compress video (MP4), three size levels.</figcaption></figure>
 <p>The result is an H.264 MP4 with its sound, and a phone video stays upright. The shelf shows progress and time left, and you can cancel. By default the smaller file takes the original's place and the original goes to the Trash; Undo puts it back. To keep both, turn on <b>Keep originals when compressing</b> on the Mintdrop page. A video already under the size is left as it is. Select several videos and each one is compressed in turn. Levels of your own, with a size limit or a maximum picture size, can be added under Quick actions on the Mintdrop page. More clips: <a href="{HOME}mintdrop-tips/">Mintdrop tips</a>.</p>
-<p>Quick actions come with Mintdrop Plus, a one-time purchase: $3.99 per tool or $10.99 for all five. <a href="{HOME}plus/">See what Mintdrop Plus adds</a>.</p>
+<p>Quick actions come with Mintdrop Plus, a one-time purchase. <a href="{HOME}plus/">See what Mintdrop Plus adds</a>.</p>
 ''',
   faq=[("Can QuickTime Player export a video as MP4?",
         "No. Apple says QuickTime Player exports movies as QuickTime .mov files using H.264 or HEVC, and doesn't export MP4. For an MP4, use Mintdrop's Compress video (MP4) or another app that writes MP4."),
@@ -8331,7 +8331,7 @@ dict(
 </ol>
 <figure class="fig-app wide"><img src="../mintdrop-compress-video.jpg" alt="Video 180 MB trên kệ: Làm nhanh → Nén video (MP4), ba mức dung lượng." width="1600" height="1362" loading="lazy"><figcaption>Video 180 MB trên kệ: Làm nhanh → Nén video (MP4), ba mức dung lượng.</figcaption></figure>
 <p>Kết quả là file MP4 H.264 còn nguyên tiếng, video quay dọc vẫn đứng đúng chiều. Kệ hiện phần trăm và thời gian còn lại, bạn huỷ giữa chừng được. Mặc định file nhẹ hơn thế chỗ file gốc, file gốc vào Thùng rác; Hoàn tác trả lại. Muốn giữ cả hai, bật <b>Giữ file gốc khi nén</b> trên trang Mintdrop. Video vốn đã dưới mức thì để nguyên. Chọn nhiều video thì kệ nén lần lượt từng cái. Muốn có mức riêng, với giới hạn dung lượng hay cỡ khung tối đa, thêm ở mục Làm nhanh trên trang Mintdrop. Xem thêm clip ở <a href="{HOME}meo-mintdrop/">Mẹo Mintdrop</a>.</p>
-<p>Làm nhanh có trong Mintdrop Plus, mua một lần: 3,99 USD mỗi công cụ hoặc 10,99 USD trọn gói. <a href="{HOME}plus/">Xem Mintdrop Plus có gì</a>.</p>
+<p>Làm nhanh có trong Mintdrop Plus, mua một lần. <a href="{HOME}plus/">Xem Mintdrop Plus có gì</a>.</p>
 ''',
   faq=[("QuickTime Player xuất video MP4 được không?",
         "Không. Apple ghi QuickTime Player xuất phim dạng .mov của QuickTime bằng H.264 hoặc HEVC, không xuất MP4. Cần MP4 thì dùng Nén video (MP4) của Mintdrop hoặc một app khác ghi được MP4."),
