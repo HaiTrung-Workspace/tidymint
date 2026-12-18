@@ -300,11 +300,11 @@ def sitemap(guides):
             'xmlns:xhtml="http://www.w3.org/1999/xhtml">\n' + "\n".join(rows) + "\n</urlset>\n")
 
 HUB = {
- "vi": dict(slug="huong-dan", title="Hướng dẫn dọn dẹp và tăng dung lượng Mac | Tidymint", crumb="Hướng dẫn",
-            h1="Hướng dẫn giữ máy Mac gọn gàng", desc="Các bài hướng dẫn dọn dẹp MacBook, gỡ ứng dụng và lấy lại dung lượng trên Mac, viết dễ hiểu, có nguồn chính thức.",
+ "vi": dict(slug="huong-dan", title="Hướng dẫn Mac: dọn ổ, cửa sổ, menu bar, copy dán | Tidymint", crumb="Hướng dẫn",
+            h1="Hướng dẫn giữ máy Mac gọn gàng", desc="Hướng dẫn Mac dễ hiểu, có nguồn chính thức: lấy lại dung lượng, dọn theo từng app, xếp cửa sổ, gọn menu bar, kéo thả file, copy dán và lịch sử clipboard.",
             lead='<p class="lead" style="margin-top:6px">Bài viết dễ hiểu, có nguồn chính thức, chỉ cách làm tay trước rồi mới gợi ý công cụ.</p>'),
- "en": dict(slug="guides", title="Mac Cleanup and Storage Guides | Tidymint", crumb="Guides",
-            h1="Guides to a tidy Mac", desc="Plain-language guides to clearing System Data, freeing up space and uninstalling apps on macOS, with official sources.",
+ "en": dict(slug="guides", title="Mac Guides: Storage, Windows, Menu Bar, Clipboard | Tidymint", crumb="Guides",
+            h1="Guides to a tidy Mac", desc="Plain-language Mac guides with official sources: free up storage, clean app by app, tile windows, tidy the menu bar, drag and drop files, copy and paste.",
             lead='<p class="lead" style="margin-top:6px">Plain-language guides with official sources. Manual steps first, tools second.</p>'),
 }
 # "Manual vs Tidymint" box, shown before the download box on disk and app guides.
@@ -330,11 +330,49 @@ TOPICS = [
     ("apps", "Dọn theo từng app", "App by app"),
     ("compare", "So sánh app dọn máy", "Cleaner apps compared"),
 ]
+# Guides hub sections (Chú chốt 18/12/2026): one per Tidymint area. Each section lists its guides in this
+# order (EN slugs; a VI guide follows its "alt"), then any other guide of the section, newest first.
+# A guide not listed falls back to its topic: disk, apps, compare; "start" goes to "about".
+HUB_SHOW = 6
+SECTIONS = [
+    ("about", "Bắt đầu với Tidymint", "Getting started with Tidymint",
+     ["install", "safety", "tidymint-privacy"]),
+    ("disk", "Ổ đĩa và dọn dẹp", "Disk space and cleanup",
+     ["free-up-space-mac", "clear-system-data-mac", "clear-cache-mac", "mac-storage-keeps-filling-up", "find-large-files-mac",
+      "uninstall-apps-mac", "empty-trash-mac", "purgeable-space-mac", "optimize-storage-mac", "time-machine-local-snapshots-mac",
+      "remove-duplicate-files-mac", "clean-developer-files-mac", "stop-apps-opening-at-startup-mac", "recover-deleted-google-drive-files"]),
+    ("apps", "Dọn theo từng app", "App by app",
+     ["adobe-storage-mac", "uninstall-chrome-mac", "uninstall-zoom-mac", "clear-outlook-cache-mac", "clear-vscode-cache-mac",
+      "delete-local-ai-models-mac"]),
+    ("drop", "Kéo thả và file (Mintdrop)", "Drag and drop, files (Mintdrop)",
+     ["mintdrop-drop-shelf-mac", "mintdrop-tips", "convert-heic-to-jpg-mac", "combine-pdf-mac", "select-multiple-files-mac",
+      "resize-image-mac", "zip-files-mac", "compress-video-mac", "drag-and-drop-not-working-mac"]),
+    ("clip", "Copy, dán (Mintclip)", "Copy and paste (Mintclip)",
+     ["mintclip-clipboard-history-mac", "mintclip-tips", "how-to-copy-and-paste-on-mac", "where-is-the-clipboard-on-mac",
+      "paste-without-formatting-mac", "copy-paste-not-working-mac"]),
+    ("window", "Cửa sổ (Mintangle)", "Windows (Mintangle)",
+     ["mintangle-window-tiling-mac", "mintangle-tips", "switch-between-windows-mac", "full-screen-mac", "move-window-to-another-monitor-mac"]),
+    ("menubar", "Menu bar và tốc độ máy (Mintbar)", "Menu bar and speed (Mintbar)",
+     ["mintbar-tidy-menu-bar-mac", "mintbar-tips", "customize-menu-bar-mac", "show-cpu-memory-menu-bar-mac", "mac-running-slow",
+      "free-up-ram-mac"]),
+    ("compare", "So sánh app", "Apps compared",
+     ["cleanmymac-alternative", "clipboard-managers-mac", "menu-bar-apps-mac", "window-manager-mac", "drop-shelf-apps-mac"]),
+]
+def hub_section(g):
+    key = g["slug"] if g["lang"] == "en" else g.get("alt", "")
+    for sid, _, _, slugs in SECTIONS:
+        if key in slugs: return sid, slugs.index(key)
+    t = g.get("topic", "disk")
+    return ("about" if t == "start" else t), 999
 SEARCH_JS = """<script>
-(function(){var q=document.getElementById('gq');if(!q)return;var cards=[].slice.call(document.querySelectorAll('.rel a[data-t]'));
+(function(){var q=document.getElementById('gq');if(!q)return;var hub=q.closest('.art')||document.body;
+var cards=[].slice.call(document.querySelectorAll('.rel a[data-t]'));
 var secs=[].slice.call(document.querySelectorAll('.gsec'));var none=document.getElementById('gnone');
-function norm(s){return s.toLowerCase().normalize('NFD').replace(/[\u0300-\u036f]/g,'');}
-q.addEventListener('input',function(){var v=norm(q.value.trim());var n=0;
+[].slice.call(document.querySelectorAll('.gall')).forEach(function(b){b.addEventListener('click',function(){
+var s=b.closest('.gsec');var o=s.classList.toggle('open');b.setAttribute('aria-expanded',o?'true':'false');
+b.firstChild.nodeValue=o?b.getAttribute('data-less'):b.getAttribute('data-more');});});
+function norm(s){return s.toLowerCase().normalize('NFD').replace(/[\u0300-\u036f]/g,'').replace(/\u0111/g,'d');}
+q.addEventListener('input',function(){var v=norm(q.value.trim());var n=0;hub.classList.toggle('gsearching',!!v);
 cards.forEach(function(c){var hit=!v||norm(c.getAttribute('data-t')).indexOf(v)>-1;c.style.display=hit?'':'none';if(hit)n++;});
 secs.forEach(function(s){s.style.display=s.querySelector('.rel a:not([style*="none"])')?'':'none';});
 if(none)none.style.display=n?'none':'';});})();
@@ -343,14 +381,25 @@ def hubpage(k):
     h = dict(HUB[k]); items = [g for g in C.GUIDES if g["lang"] == k]
     ph = "Tìm bài: Zalo, System Data, Adobe..." if k == "vi" else "Search guides: Zalo, System Data, Adobe..."
     body = '<p class="gsearch"><input id="gq" type="search" placeholder="%s" aria-label="%s"></p>' % (ph, ph)
+    groups = []
+    for sid, tvi, ten, _ in SECTIONS:
+        grp = [g for g in items if hub_section(g)[0] == sid]
+        grp.sort(key=lambda g: (hub_section(g)[1], "".join(chr(0x10FFFF - ord(ch)) for ch in g["date"])))
+        if grp: groups.append((sid, tvi if k == "vi" else ten, grp))
+    body += '<nav class="gjump" aria-label="%s">%s</nav>' % ("Các mục" if k == "vi" else "Sections",
+            "".join('<a href="#%s">%s <span>%d</span></a>' % (sid, name, len(grp)) for sid, name, grp in groups))
     body += '<p id="gnone" class="small" style="display:none">%s</p>' % ("Không có bài nào khớp." if k == "vi" else "No guide matches.")
-    for tid, tvi, ten in TOPICS:
-        grp = sorted([g for g in items if g.get("topic", "disk") == tid], key=lambda g: g["date"], reverse=True)
-        if not grp: continue
-        more = "Xem thêm" if k == "vi" else "Read more"
-        cards = "".join('<a href="../%s/" data-t="%s"><b class="gt">%s</b><span class="gd">%s</span><span class="gm">%s <span class="arr">→</span></span></a>'
-                        % (g["slug"], html.escape(g["h1"] + " " + g["desc"], quote=True), g["h1"], g["desc"], more) for g in grp)
-        body += '<div class="gsec"><h2>%s</h2><div class="rel gcards">%s</div></div>' % (tvi if k == "vi" else ten, cards)
+    more = "Xem thêm" if k == "vi" else "Read more"
+    for sid, name, grp in groups:
+        cards = "".join('<a href="../%s/" data-t="%s"%s><b class="gt">%s</b><span class="gd">%s</span><span class="gm">%s <span class="arr">→</span></span></a>'
+                        % (g["slug"], html.escape(g["h1"] + " " + g["desc"], quote=True), ' class="gx"' if i >= HUB_SHOW else "",
+                           g["h1"], g["desc"], more) for i, g in enumerate(grp))
+        btn = ""
+        if len(grp) > HUB_SHOW:
+            m = ("Xem tất cả %d bài" if k == "vi" else "Show all %d guides") % len(grp)
+            l = "Thu gọn" if k == "vi" else "Show fewer"
+            btn = '<p class="gmore"><button type="button" class="gall" aria-expanded="false" data-more="%s" data-less="%s">%s</button></p>' % (m, l, m)
+        body += '<div class="gsec" id="%s"><h2>%s</h2><div class="rel gcards">%s</div>%s</div>' % (sid, name, cards, btn)
     body += SEARCH_JS
     h.update(lang=k, date=max(g["date"] for g in C.GUIDES), hub=True, read="", tldr="", toc=[], faq=[], sources=[],
              body=body, alt=("guides" if k == "vi" else "huong-dan"))
