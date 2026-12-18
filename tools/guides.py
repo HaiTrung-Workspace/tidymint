@@ -29,7 +29,13 @@ L = {
             nav=[("../#features","Features"),("../guides/","Guides"),("../plus/","Plus"),("../#faq","FAQ"),(S.GH,"GitHub")]),
 }
 
-TLOG_CSS = '.tlog .relv .ver{font-size:16px;white-space:nowrap}.tlog .relv summary{align-items:baseline}.tlog .relv p{margin:0 0 16px}'
+# Labels of layout A (context/61 §4).
+LA = {
+ "vi": dict(dl="Tải Tidymint", faq="Câu hỏi thường gặp", more="Bài hướng dẫn khác", answer="Trả lời ngắn:", tip="Mẹo:"),
+ "en": dict(dl="Download Tidymint", faq="Frequently asked questions", more="More guides", answer="The short answer:", tip="Pro tip:"),
+}
+
+TLOG_CSS ='.tlog .relv .ver{font-size:16px;white-space:nowrap}.tlog .relv summary{align-items:baseline}.tlog .relv p{margin:0 0 16px}'
 
 def log_details(body):
     """Transparency log: one closed <details> per entry. Summary = date + first sentence, the rest opens on click."""
@@ -125,6 +131,26 @@ def _guide(g):
     d = datetime.date.fromisoformat(g["date"])
     dstr = d.strftime("%d/%m/%Y") if k == "vi" else d.strftime("%B %-d, %Y")
     head_extra = head_extra.replace("{DSTR}", dstr)
+    # Layout A (context/61 §4, copied from Raycast Guides, 18/12/2026): line under the H1, "Updated" date, a sticky
+    # left column with the contents and a download card, FAQ as open questions, "More guides" cards, HowTo schema.
+    art_open, art_close = '<article class="art">', '</article>'
+    if g.get("layout") == "A":
+        a = LA[k]
+        head_extra = '<p class="dek">%s</p><p class="meta">%s %s</p>' % (g["dek"], l["updated"], dstr)
+        side = ('<aside class="side" aria-label="%s"><b>%s</b><ol>%s</ol><div class="scard"><img src="%sicon.png" alt="" width="40" height="40">'
+                '<p>%s</p><a class="btn primary" href="%s">%s</a></div></aside>') % (l["toc"], l["toc"], toc, root, g["side"], S.DL, a["dl"])
+        # FAQ: the shared folded card (style guide §4 and §5, Chú chốt 18/12/2026), not Raycast's open questions.
+        tail = ('<h2 id="faq">%s</h2>%s<div class="mqs">%s</div>%s<h2>%s</h2><ul class="src">%s</ul>'
+                % (l["faq"], faq, S.marquee(t, root), cta[len(mvt):], l["src"], srcs))
+        rel = "".join('<a href="%s"><span class="gt">%s</span><span class="gd">%s</span></a>' % (u.replace("{HOME}", home), n, dd)
+                      for n, u, dd in g.get("more", []))
+        l = dict(l, rel=a["more"])
+        art_open = '<div class="lay-a">%s<article class="art a">' % side
+        art_close = '</article></div>'
+        if g.get("howto"):
+            name, steps = g["howto"]
+            ld.append({"@context":"https://schema.org","@type":"HowTo","name":name,"inLanguage":k,
+                       "step":[{"@type":"HowToStep","position":i + 1,"text":strip(s)} for i, s in enumerate(steps)]})
     return f'''<!doctype html>
 <html lang="{k}">
 <head>
@@ -162,14 +188,14 @@ gtag('js',new Date());gtag('config','{S.GA_ID}');
   <div class="navr"><div class="links">{nav}</div><a class="btn primary navcta" href="{S.DL}">{t["navcta"]}</a>{S.theme_switch(k)}<div class="lang" role="group" aria-label="{t["aria_lang"]}"><a {vi_on}href="{vi_href}" data-l="vi">VI</a><a {en_on}href="{en_href}" data-l="en">EN</a></div><button class="mbtn" id="mbtn" type="button" aria-label="Menu" aria-expanded="false">☰</button></div>
 </nav></div></div>
 <div class="wrap">
-<article class="art">
+{art_open}
   <p class="crumb"><a href="{home}">{l["homename"]}</a> › {g["crumb"]}</p>
   <h1>{g["h1"]}</h1>
   {head_extra}
   <div class="{"hubbody" if hub else "body"}">{body}</div>
   {tail}
   {"<h2>%s</h2><div class=\"rel\">%s</div>" % (l["rel"], rel) if rel else ""}
-</article>
+{art_close}
 <div class="topbar"><a href="#top" id="toTop">↑ {t["top"]}</a></div>
 <div class="fcols">
   <div><a class="brand" href="{home}"><img class="lg-d" src="{root}logo.svg" alt="" width="36" height="36"><img class="lg-l" src="{root}logo-light.svg" alt="" width="36" height="36"><span>Tidy<span class="mint">mint</span></span></a><p>{t["f_blurb"]}</p>{S.social(t["follow"])}</div>

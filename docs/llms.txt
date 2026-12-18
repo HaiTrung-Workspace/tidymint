@@ -50,6 +50,14 @@
 - Recover permanently deleted Google Drive files (.gsheet/.gdoc on Mac are only links; check, export, request recovery within 25 days): https://tidymint.app/recover-deleted-google-drive-files/
 - (Vietnamese) Khôi phục file Google Drive đã xoá vĩnh viễn, file .gsheet chỉ là đường dẫn: https://tidymint.app/vi/khoi-phuc-file-google-drive-da-xoa/
 - How to uninstall apps on Mac completely: https://tidymint.app/uninstall-apps-mac/
+- How to stop apps from opening at startup on Mac: https://tidymint.app/stop-apps-opening-at-startup-mac/
+- How to copy and paste on Mac: https://tidymint.app/how-to-copy-and-paste-on-mac/
+- How to paste without formatting on Mac: https://tidymint.app/paste-without-formatting-mac/
+- Copy and paste not working on Mac: how to fix it: https://tidymint.app/copy-paste-not-working-mac/
+- How to customize the menu bar on Mac: https://tidymint.app/customize-menu-bar-mac/
+- Drag and drop not working on Mac: how to fix it: https://tidymint.app/drag-and-drop-not-working-mac/
+- How to find large files on Mac: https://tidymint.app/find-large-files-mac/
+- Where is the clipboard on Mac: https://tidymint.app/where-is-the-clipboard-on-mac/
 - Xcode, Docker, node_modules: cleaning developer files on Mac: https://tidymint.app/clean-developer-files-mac/
 - (Vietnamese) Dọn dữ liệu lập trình trên Mac: https://tidymint.app/vi/don-du-lieu-lap-trinh-mac/
 - Remove duplicate files on Mac without breaking projects: https://tidymint.app/remove-duplicate-files-mac/
@@ -59,5 +67,13 @@
 - Free CleanMyMac alternatives compared: https://tidymint.app/cleanmymac-alternative/
 - (Vietnamese) CleanMyMac miễn phí, lựa chọn hợp pháp: https://tidymint.app/vi/cleanmymac-mien-phi/
 - (Vietnamese) Cách xoá ứng dụng trên MacBook sạch hoàn toàn: https://tidymint.app/vi/xoa-ung-dung-macbook/
+- (Vietnamese) Cách tắt app tự mở khi khởi động MacBook: https://tidymint.app/vi/tat-app-tu-mo-khi-khoi-dong-mac/
+- (Vietnamese) Cách copy, paste trên MacBook: https://tidymint.app/vi/cach-copy-paste-tren-macbook/
+- (Vietnamese) Cách dán không định dạng trên Mac: https://tidymint.app/vi/dan-khong-dinh-dang-mac/
+- (Vietnamese) Copy, paste không được trên Mac: cách sửa: https://tidymint.app/vi/copy-paste-khong-duoc-mac/
+- (Vietnamese) Cách tuỳ chỉnh thanh menu trên Mac: https://tidymint.app/vi/tuy-chinh-thanh-menu-mac/
+- (Vietnamese) Kéo thả không được trên Mac: cách sửa: https://tidymint.app/vi/keo-tha-khong-duoc-mac/
+- (Vietnamese) Cách tìm file lớn trên Mac: https://tidymint.app/vi/tim-file-lon-tren-mac/
+- (Vietnamese) Clipboard trên Mac ở đâu: https://tidymint.app/vi/clipboard-o-dau-tren-mac/
 - (Vietnamese) Zalo chiếm bao nhiêu GB trên MacBook và dọn thế nào: https://tidymint.app/vi/zalo-chiem-dung-luong-macbook/
 - (Vietnamese) CapCut chiếm dung lượng Mac, dọn sao an toàn: https://tidymint.app/vi/capcut-chiem-dung-luong-mac/

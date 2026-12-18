@@ -370,6 +370,30 @@ html[data-theme=light]{--body:#0A0A0A;--bad:#9F1239;--warn-bg:#FEFCE8;--warn-edg
  .art .sends td:nth-child(3):lang(vi):before{content:"Gửi đi thông tin gì"}
  .art p,.art li{font-size:16px}.fig-dlg img{max-width:100%}
 }
+/* Layout A (context/61 §4, copied from Raycast Guides 18/12/2026): sticky left column, line under the H1, short answer,
+   ways table, one tip box, keycaps, wide app screenshot, "More guides" cards. Numbered H2s and the folded FAQ card stay as
+   the style guide has them (Chú chốt 18/12/2026). */
+.lay-a{display:grid;grid-template-columns:220px minmax(0,700px);gap:56px;justify-content:center;align-items:start}
+.lay-a .art.a{max-width:700px;margin:0}
+.side{position:sticky;top:96px;margin-top:118px;font-size:14px}
+.side>b{display:block;font-size:12px;font-weight:700;letter-spacing:.06em;text-transform:uppercase;color:var(--sub);margin-bottom:8px}
+.side ol{list-style:none;margin:0 0 22px;padding:0}.side li{margin:0 0 7px;line-height:1.4}
+.side ol a{color:var(--sub);text-decoration:none}
+@media (hover:hover){.side ol a:hover{color:var(--leaf)}}
+.scard{background:var(--panel);border:1px solid var(--edge);border-radius:var(--r);padding:16px}
+.scard img{width:40px;height:40px;margin:0 0 8px;border:0;border-radius:0;box-shadow:none}
+.scard p{margin:0 0 12px;color:var(--text);font-size:14px;line-height:1.5}
+.scard .btn{width:100%;justify-content:center;padding:10px 14px;font-size:14px}
+.art.a .dek{font-size:19px;line-height:1.55;color:var(--sub);margin:0 0 10px}
+.art.a .meta{font-size:13px;letter-spacing:.04em;text-transform:uppercase;margin:0 0 30px;padding-bottom:26px;border-bottom:1px solid var(--line)}
+.art.a .answer{margin:0 0 6px}
+.art.a .ptip{background:var(--bg2);border-radius:12px;padding:16px 20px;margin:22px 0}
+.art.a .ptip p{margin:0;font-size:16px;color:var(--sub)}.art.a .ptip b{color:var(--head)}
+.art kbd{display:inline-block;min-width:1.7em;padding:1px 6px;margin:0 1px;border:1px solid var(--edge);border-bottom-width:2px;border-radius:6px;background:var(--tint);color:var(--leaf);font:600 .82em/1.5 -apple-system,system-ui,sans-serif;text-align:center;vertical-align:1px}
+.art.a figure.wide{margin:32px -60px}
+.art.a .rel a{gap:4px}.art.a .rel .gt{font-weight:600}.art.a .rel .gd{color:var(--sub);font-size:14px;line-height:1.5}
+@media (max-width:1100px){.lay-a{display:block}.side{display:none}.lay-a .art.a{margin:0 auto}.art.a figure.wide{margin:28px 0}}
+.art.a .rel{grid-template-columns:repeat(2,minmax(0,1fr))}@media (max-width:600px){.art.a .rel{grid-template-columns:1fr}}
 </style>
 </head>
 <body id="top">
@@ -414,7 +438,7 @@ html[data-theme=light]{--body:#0A0A0A;--bad:#9F1239;--warn-bg:#FEFCE8;--warn-edg
 <li>The <b>filter button</b> next to the search field: by the app you copied from, Today, Last 7 days.</li>
 <li><b>Up and down arrows</b> select; the preview below shows the full content, the source app and when you copied it.</li></ul>
 <h2 id="paste">Paste</h2>
-<ul><li><b>Click an item</b> (or select it and press Return): Mintclip pastes it straight into the app you're using, formatting kept (bold, links, text colour). With Plus, hold <b>⌥</b> and click to paste without formatting.</li>
+<ul><li><b>Click an item</b> (or select it and press Return): Mintclip pastes it straight into the app you're using, formatting kept (bold, links, text colour). With Plus, hold <b>⌥</b> and click to paste without formatting. The built-in ways: <a href="../paste-without-formatting-mac/">how to paste without formatting on Mac</a>.</li>
 <li>Pasting directly needs <b>Accessibility</b> permission for Tidymint. Without it the item goes on the clipboard and you press <b>⌘V</b> as usual.</li>
 <li>A colour code (like <code>#33AA77</code>) shows a colour dot beside it.</li></ul>
 <h2 id="drag">Drag it out</h2>

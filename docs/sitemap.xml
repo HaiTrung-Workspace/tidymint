@@ -1,15 +1,15 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9" xmlns:xhtml="http://www.w3.org/1999/xhtml">
-  <url><loc>https://tidymint.app/</loc><lastmod>2026-12-14</lastmod><xhtml:link rel="alternate" hreflang="en" href="https://tidymint.app/"/><xhtml:link rel="alternate" hreflang="vi" href="https://tidymint.app/vi/"/></url>
-  <url><loc>https://tidymint.app/vi/</loc><lastmod>2026-12-14</lastmod><xhtml:link rel="alternate" hreflang="en" href="https://tidymint.app/"/><xhtml:link rel="alternate" hreflang="vi" href="https://tidymint.app/vi/"/></url>
-  <url><loc>https://tidymint.app/guides/</loc><lastmod>2026-12-14</lastmod></url>
-  <url><loc>https://tidymint.app/vi/huong-dan/</loc><lastmod>2026-12-14</lastmod></url>
-  <url><loc>https://tidymint.app/changelog/</loc><lastmod>2026-12-14</lastmod></url>
-  <url><loc>https://tidymint.app/vi/lich-su-cap-nhat/</loc><lastmod>2026-12-14</lastmod></url>
+  <url><loc>https://tidymint.app/</loc><lastmod>2026-12-18</lastmod><xhtml:link rel="alternate" hreflang="en" href="https://tidymint.app/"/><xhtml:link rel="alternate" hreflang="vi" href="https://tidymint.app/vi/"/></url>
+  <url><loc>https://tidymint.app/vi/</loc><lastmod>2026-12-18</lastmod><xhtml:link rel="alternate" hreflang="en" href="https://tidymint.app/"/><xhtml:link rel="alternate" hreflang="vi" href="https://tidymint.app/vi/"/></url>
+  <url><loc>https://tidymint.app/guides/</loc><lastmod>2026-12-18</lastmod></url>
+  <url><loc>https://tidymint.app/vi/huong-dan/</loc><lastmod>2026-12-18</lastmod></url>
+  <url><loc>https://tidymint.app/changelog/</loc><lastmod>2026-12-18</lastmod></url>
+  <url><loc>https://tidymint.app/vi/lich-su-cap-nhat/</loc><lastmod>2026-12-18</lastmod></url>
   <url><loc>https://tidymint.app/sponsor/</loc><lastmod>2026-10-30</lastmod></url>
   <url><loc>https://tidymint.app/vi/ung-ho/</loc><lastmod>2026-10-30</lastmod></url>
-  <url><loc>https://tidymint.app/plus/</loc><lastmod>2026-12-14</lastmod><xhtml:link rel="alternate" hreflang="en" href="https://tidymint.app/plus/"/><xhtml:link rel="alternate" hreflang="vi" href="https://tidymint.app/vi/plus/"/></url>
-  <url><loc>https://tidymint.app/vi/plus/</loc><lastmod>2026-12-14</lastmod><xhtml:link rel="alternate" hreflang="en" href="https://tidymint.app/plus/"/><xhtml:link rel="alternate" hreflang="vi" href="https://tidymint.app/vi/plus/"/></url>
+  <url><loc>https://tidymint.app/plus/</loc><lastmod>2026-12-18</lastmod><xhtml:link rel="alternate" hreflang="en" href="https://tidymint.app/plus/"/><xhtml:link rel="alternate" hreflang="vi" href="https://tidymint.app/vi/plus/"/></url>
+  <url><loc>https://tidymint.app/vi/plus/</loc><lastmod>2026-12-18</lastmod><xhtml:link rel="alternate" hreflang="en" href="https://tidymint.app/plus/"/><xhtml:link rel="alternate" hreflang="vi" href="https://tidymint.app/vi/plus/"/></url>
   <url><loc>https://tidymint.app/vi/cleanmymac-mien-phi/</loc><lastmod>2026-11-22</lastmod></url>
   <url><loc>https://tidymint.app/vi/xoa-ung-dung-macbook/</loc><lastmod>2026-10-26</lastmod></url>
   <url><loc>https://tidymint.app/vi/zalo-chiem-dung-luong-macbook/</loc><lastmod>2026-10-27</lastmod></url>
@@ -49,4 +49,20 @@
   <url><loc>https://tidymint.app/mintbar-tidy-menu-bar-mac/</loc><lastmod>2026-11-22</lastmod></url>
   <url><loc>https://tidymint.app/recover-deleted-google-drive-files/</loc><lastmod>2026-12-07</lastmod></url>
   <url><loc>https://tidymint.app/vi/khoi-phuc-file-google-drive-da-xoa/</loc><lastmod>2026-12-07</lastmod></url>
+  <url><loc>https://tidymint.app/stop-apps-opening-at-startup-mac/</loc><lastmod>2026-12-18</lastmod></url>
+  <url><loc>https://tidymint.app/vi/tat-app-tu-mo-khi-khoi-dong-mac/</loc><lastmod>2026-12-18</lastmod></url>
+  <url><loc>https://tidymint.app/how-to-copy-and-paste-on-mac/</loc><lastmod>2026-12-18</lastmod></url>
+  <url><loc>https://tidymint.app/paste-without-formatting-mac/</loc><lastmod>2026-12-18</lastmod></url>
+  <url><loc>https://tidymint.app/copy-paste-not-working-mac/</loc><lastmod>2026-12-18</lastmod></url>
+  <url><loc>https://tidymint.app/vi/cach-copy-paste-tren-macbook/</loc><lastmod>2026-12-18</lastmod></url>
+  <url><loc>https://tidymint.app/vi/dan-khong-dinh-dang-mac/</loc><lastmod>2026-12-18</lastmod></url>
+  <url><loc>https://tidymint.app/vi/copy-paste-khong-duoc-mac/</loc><lastmod>2026-12-18</lastmod></url>
+  <url><loc>https://tidymint.app/customize-menu-bar-mac/</loc><lastmod>2026-12-18</lastmod></url>
+  <url><loc>https://tidymint.app/drag-and-drop-not-working-mac/</loc><lastmod>2026-12-18</lastmod></url>
+  <url><loc>https://tidymint.app/find-large-files-mac/</loc><lastmod>2026-12-18</lastmod></url>
+  <url><loc>https://tidymint.app/vi/tuy-chinh-thanh-menu-mac/</loc><lastmod>2026-12-18</lastmod></url>
+  <url><loc>https://tidymint.app/vi/keo-tha-khong-duoc-mac/</loc><lastmod>2026-12-18</lastmod></url>
+  <url><loc>https://tidymint.app/vi/tim-file-lon-tren-mac/</loc><lastmod>2026-12-18</lastmod></url>
+  <url><loc>https://tidymint.app/where-is-the-clipboard-on-mac/</loc><lastmod>2026-12-18</lastmod></url>
+  <url><loc>https://tidymint.app/vi/clipboard-o-dau-tren-mac/</loc><lastmod>2026-12-18</lastmod></url>
 </urlset>

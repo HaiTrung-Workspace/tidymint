@@ -370,6 +370,30 @@ html[data-theme=light]{--body:#0A0A0A;--bad:#9F1239;--warn-bg:#FEFCE8;--warn-edg
  .art .sends td:nth-child(3):lang(vi):before{content:"Gửi đi thông tin gì"}
  .art p,.art li{font-size:16px}.fig-dlg img{max-width:100%}
 }
+/* Layout A (context/61 §4, copied from Raycast Guides 18/12/2026): sticky left column, line under the H1, short answer,
+   ways table, one tip box, keycaps, wide app screenshot, "More guides" cards. Numbered H2s and the folded FAQ card stay as
+   the style guide has them (Chú chốt 18/12/2026). */
+.lay-a{display:grid;grid-template-columns:220px minmax(0,700px);gap:56px;justify-content:center;align-items:start}
+.lay-a .art.a{max-width:700px;margin:0}
+.side{position:sticky;top:96px;margin-top:118px;font-size:14px}
+.side>b{display:block;font-size:12px;font-weight:700;letter-spacing:.06em;text-transform:uppercase;color:var(--sub);margin-bottom:8px}
+.side ol{list-style:none;margin:0 0 22px;padding:0}.side li{margin:0 0 7px;line-height:1.4}
+.side ol a{color:var(--sub);text-decoration:none}
+@media (hover:hover){.side ol a:hover{color:var(--leaf)}}
+.scard{background:var(--panel);border:1px solid var(--edge);border-radius:var(--r);padding:16px}
+.scard img{width:40px;height:40px;margin:0 0 8px;border:0;border-radius:0;box-shadow:none}
+.scard p{margin:0 0 12px;color:var(--text);font-size:14px;line-height:1.5}
+.scard .btn{width:100%;justify-content:center;padding:10px 14px;font-size:14px}
+.art.a .dek{font-size:19px;line-height:1.55;color:var(--sub);margin:0 0 10px}
+.art.a .meta{font-size:13px;letter-spacing:.04em;text-transform:uppercase;margin:0 0 30px;padding-bottom:26px;border-bottom:1px solid var(--line)}
+.art.a .answer{margin:0 0 6px}
+.art.a .ptip{background:var(--bg2);border-radius:12px;padding:16px 20px;margin:22px 0}
+.art.a .ptip p{margin:0;font-size:16px;color:var(--sub)}.art.a .ptip b{color:var(--head)}
+.art kbd{display:inline-block;min-width:1.7em;padding:1px 6px;margin:0 1px;border:1px solid var(--edge);border-bottom-width:2px;border-radius:6px;background:var(--tint);color:var(--leaf);font:600 .82em/1.5 -apple-system,system-ui,sans-serif;text-align:center;vertical-align:1px}
+.art.a figure.wide{margin:32px -60px}
+.art.a .rel a{gap:4px}.art.a .rel .gt{font-weight:600}.art.a .rel .gd{color:var(--sub);font-size:14px;line-height:1.5}
+@media (max-width:1100px){.lay-a{display:block}.side{display:none}.lay-a .art.a{margin:0 auto}.art.a figure.wide{margin:28px 0}}
+.art.a .rel{grid-template-columns:repeat(2,minmax(0,1fr))}@media (max-width:600px){.art.a .rel{grid-template-columns:1fr}}
 </style>
 </head>
 <body id="top">
@@ -385,7 +409,7 @@ html[data-theme=light]{--body:#0A0A0A;--bad:#9F1239;--warn-bg:#FEFCE8;--warn-edg
   <p class="meta">Updated: November 22, 2026 · 4 min read</p><div class="tldr"><span class="k">Quick answer</span><p>Mintdrop is a small shelf that floats on your screen. Drop files from several folders onto it, then <b>drag each one out</b> where it belongs, or all at once with Plus. Dropping on the shelf <b>copies nothing</b>: it only remembers paths. Part of Tidymint since 0.5.0, off by default, no permission needed.</p></div><div class="toc" role="navigation" aria-label="On this page"><b>On this page</b><ol><li><a href="#when">When to use it</a></li><li><a href="#turn-on">Turn on Mintdrop</a></li><li><a href="#open">Open the shelf</a></li><li><a href="#select">Select several files</a></li><li><a href="#handle">Drag files out</a></li><li><a href="#move-or-copy">Does dragging out move or copy?</a></li><li><a href="#undo">Undo</a></li><li><a href="#privacy">Privacy</a></li><li><a href="#free-and-plus">Free and Plus</a></li><li><a href="#faq">FAQ</a></li></ol></div>
   <div class="body"><h2 id="when">When to use it</h2>
 <ul><li><b>Gather photos to send</b>: a few in Downloads, a few on the Desktop, one in a project folder. Drop them on the shelf, open Mail or a chat app, then drag each one in.</li>
-<li><b>Move a file between two distant folders</b>: drop it on the shelf, open the destination, drag it out. No need for two Finder windows side by side. Changed your mind? Undo.</li>
+<li><b>Move a file between two distant folders</b>: drop it on the shelf, open the destination, drag it out. No need for two Finder windows side by side. Changed your mind? Undo. Dragging keeps failing? See <a href="../drag-and-drop-not-working-mac/">drag and drop not working on Mac</a>.</li>
 <li><b>Hold a file for a moment</b> while you switch windows or desktops.</li></ul>
 <h2 id="turn-on">Turn on Mintdrop</h2>
 <ol class="steps"><li>Open Tidymint and choose <b>TOOLS › Mintdrop</b> in the sidebar.</li><li>Click <b>Turn on</b>. No extra permission is needed.</li></ol>

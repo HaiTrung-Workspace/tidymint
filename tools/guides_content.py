@@ -159,7 +159,7 @@ dict(
 <ul>
 <li><b>Báo "đang được dùng"</b>: thoát hẳn app, kể cả biểu tượng trên menu bar. Vẫn không được thì khởi động lại máy rồi thử lại.</li>
 <li><b>App của Apple</b> như Mail, Nhạc, Sách, Ghi chú, Bản đồ: là một phần của macOS nên không xoá được, và cũng không nên xoá.</li>
-<li><b>App vẫn tự chạy sau khi xoá</b>: còn mục khởi động trong <code>~/Library/LaunchAgents</code> hoặc <b>Cài đặt hệ thống › Cài đặt chung › Mục đăng nhập</b>. Tắt hoặc xoá mục đó.</li>
+<li><b>App vẫn tự chạy sau khi xoá</b>: còn mục khởi động trong <code>~/Library/LaunchAgents</code> hoặc <b>Cài đặt hệ thống › Cài đặt chung › Mục đăng nhập</b>. Tắt hoặc xoá mục đó, từng bước có trong bài <a href="{HOME}tat-app-tu-mo-khi-khoi-dong-mac/">cách tắt app tự mở khi khởi động MacBook</a>.</li>
 </ul>
 """,
   faq=[
@@ -892,7 +892,7 @@ dict(
 <li><b>Clear Downloads.</b> Sort by size and remove old installers (<code>.dmg</code>, <code>.pkg</code>) and archives you have already opened.</li>
 <li><b>Turn on Optimize Storage.</b> If you pay for iCloud, macOS can keep only recent files on your Mac and download the rest on demand.</li>
 <li><b>Clear browser and app caches.</b> See the steps below.</li>
-<li><b>Find large files.</b> In Storage, open <b>Documents</b> and sort by size. Videos and old project exports are usually at the top.</li>
+<li><b>Find large files.</b> In Storage, open <b>Documents</b> and sort by size. Videos and old project exports are usually at the top. Step by step: <a href="{HOME}find-large-files-mac/">how to find large files on Mac</a>.</li>
 <li><b>Remove duplicate files.</b> Photos and downloads often exist two or three times under different names.</li>
 <li><b>Uninstall apps you don't use</b>, together with their caches and settings. Dragging an app to the Trash leaves those behind.</li>
 <li><b>Delete old iPhone and iPad backups</b> under Storage › iOS Files.</li>
@@ -1111,7 +1111,7 @@ dict(
 <li><b>Dọn thư mục Tải về.</b> Sắp xếp theo kích thước, bỏ các file cài đặt cũ (<code>.dmg</code>, <code>.pkg</code>) và file nén đã giải nén xong.</li>
 <li><b>Bật Tối ưu hoá dung lượng</b> (Optimize Storage). Nếu bạn có gói iCloud, macOS chỉ giữ file mới trên máy, file cũ tải về khi bạn mở.</li>
 <li><b>Xoá bộ nhớ đệm trình duyệt và app.</b> Xem cách làm ở dưới.</li>
-<li><b>Tìm file lớn.</b> Trong mục Dung lượng, mở <b>Tài liệu</b> rồi sắp xếp theo kích thước. Video và file xuất dự án cũ thường đứng đầu.</li>
+<li><b>Tìm file lớn.</b> Trong mục Dung lượng, mở <b>Tài liệu</b> rồi sắp xếp theo kích thước. Video và file xuất dự án cũ thường đứng đầu. Từng bước có trong bài <a href="{HOME}tim-file-lon-tren-mac/">cách tìm file lớn trên Mac</a>.</li>
 <li><b>Xoá file trùng.</b> Ảnh và file tải về hay có hai ba bản dưới tên khác nhau.</li>
 <li><b>Gỡ app không dùng</b>, kèm bộ nhớ đệm và cài đặt của nó. Kéo app vào Thùng rác sẽ để sót lại những thứ này, xem bài <a href="{HOME}xoa-ung-dung-macbook/">xoá ứng dụng trên MacBook sạch hoàn toàn</a>.</li>
 <li><b>Dọn dữ liệu Zalo, CapCut.</b> Ảnh, video, file trong Zalo có thể lên vài chục GB. Xem bài <a href="{HOME}zalo-chiem-dung-luong-macbook/">Zalo chiếm bao nhiêu GB</a> và <a href="{HOME}capcut-chiem-dung-luong-mac/">CapCut chiếm dung lượng Mac</a> để dọn mà không mất tin nhắn hay dự án.</li>
@@ -1348,7 +1348,7 @@ dict(
 <ul>
 <li><b>"The item is in use"</b>: quit the app completely, including its menu bar icon. If that fails, restart your Mac and try again.</li>
 <li><b>Apple apps</b> such as Mail, Music, Books, Notes and Maps are part of macOS. You can't delete them, and you shouldn't.</li>
-<li><b>The app still runs after you deleted it</b>: a startup item is left in <code>~/Library/LaunchAgents</code> or in <b>System Settings › General › Login Items</b>. Turn it off or remove it. Tidymint's Startup Items list shows every background item and flags odd names or locations.</li>
+<li><b>The app still runs after you deleted it</b>: a startup item is left in <code>~/Library/LaunchAgents</code> or in <b>System Settings › General › Login Items</b>. Turn it off or remove it. Tidymint's Startup Items list shows every background item and flags odd names or locations. Each list is covered in <a href="{HOME}stop-apps-opening-at-startup-mac/">how to stop apps from opening at startup</a>.</li>
 </ul>
 """,
   faq=[
@@ -1794,7 +1794,7 @@ dict(
 <h2 id="works">What actually helps</h2>
 <ol class="steps">
 <li><b>Find the heavy app.</b> In Activity Monitor › Memory, sort by the Memory column. Browsers with many tabs, video editors and local AI models are common at the top.</li>
-<li><b>Quit what you don't need</b>, or close tabs. That frees memory that was really in use.</li><li><b>Cap apps that reserve memory.</b> Some apps hold a set share of RAM on purpose. Photoshop takes 70% of available RAM by default; lower it in Photoshop › Settings › Performance if you run other heavy apps at the same time (<a href="{HOME}adobe-storage-mac/">details in our Adobe guide</a>).</li>
+<li><b>Quit what you don't need</b>, or close tabs. That frees memory that was really in use. If the same apps open every time you log in, <a href="{HOME}stop-apps-opening-at-startup-mac/">stop apps from opening at startup</a>.</li><li><b>Cap apps that reserve memory.</b> Some apps hold a set share of RAM on purpose. Photoshop takes 70% of available RAM by default; lower it in Photoshop › Settings › Performance if you run other heavy apps at the same time (<a href="{HOME}adobe-storage-mac/">details in our Adobe guide</a>).</li>
 <li><b>Restart</b> if the Mac has been on for weeks or an app seems to leak memory.</li>
 <li><b>Keep free disk space.</b> When RAM is short, macOS swaps to disk, which needs room on the drive.</li>
 <li><b>If pressure is red every day</b>, your workload needs more memory. On Apple silicon Macs, memory can't be upgraded later, so this matters most when choosing your next Mac.</li>
@@ -1851,7 +1851,7 @@ dict(
 <h2 id="cach-dung">Việc có ích cho máy</h2>
 <ol class="steps">
 <li><b>Tìm app nặng.</b> Trong Giám sát hoạt động › Bộ nhớ, bấm cột Bộ nhớ để xếp từ cao xuống. Trình duyệt mở nhiều tab, app dựng video, mô hình AI chạy trên máy hay nằm đầu danh sách.</li>
-<li><b>Tắt app không dùng</b> hoặc đóng bớt tab. Cách này trả lại phần RAM đang dùng thật.</li>
+<li><b>Tắt app không dùng</b> hoặc đóng bớt tab. Cách này trả lại phần RAM đang dùng thật. App nào cứ tự mở mỗi lần bật máy thì xem <a href="{HOME}tat-app-tu-mo-khi-khoi-dong-mac/">cách tắt app tự mở khi khởi động MacBook</a>.</li>
 <li><b>Giới hạn app tự giữ RAM.</b> Vài app cố ý giữ sẵn một phần RAM. Photoshop mặc định giữ 70% RAM khả dụng; hay chạy thêm app nặng cùng lúc thì giảm ở Photoshop › Settings › Performance (<a href="{HOME}adobe-chiem-dung-luong-mac/">cách làm trong bài Adobe</a>).</li>
 <li><b>Khởi động lại</b> khi máy đã chạy nhiều tuần liền, hoặc một app có vẻ ngốn RAM tăng dần.</li>
 <li><b>Giữ ổ cứng còn chỗ trống.</b> Thiếu RAM thì macOS hoán đổi ra ổ cứng, khuyến nghị dọn dẹp ổ cứng cùng Tidymint.</li>
@@ -2332,7 +2332,7 @@ GUIDES.append(dict(
        ("chuyen-hay-chep","Kéo ra là chuyển hay chép?"),("hoan-tac","Hoàn tác"),("rieng-tu","Quyền riêng tư"),("faq","Câu hỏi thường gặp")],
   body="""<h2 id="khi-nao">Dùng khi nào</h2>
 <ul><li><b>Gom ảnh để gửi</b>: vài ảnh ở Downloads, vài ảnh ở Desktop, một file trong thư mục dự án. Thả lên kệ, mở Zalo hay Mail rồi kéo từng ảnh vào.</li>
-<li><b>Chuyển file giữa hai thư mục xa nhau</b>: thả file lên kệ, mở thư mục đích, kéo ra. Không cần mở hai cửa sổ Finder cạnh nhau. Lỡ tay thì Hoàn tác.</li>
+<li><b>Chuyển file giữa hai thư mục xa nhau</b>: thả file lên kệ, mở thư mục đích, kéo ra. Không cần mở hai cửa sổ Finder cạnh nhau. Lỡ tay thì Hoàn tác. Kéo thả hay hỏng? Xem <a href="{HOME}keo-tha-khong-duoc-mac/">cách sửa kéo thả không được trên Mac</a>.</li>
 <li><b>Giữ tạm file</b> trong lúc bạn đổi cửa sổ hay đổi màn hình làm việc.</li></ul>
 <h2 id="bat">Bật Mintdrop</h2>
 <ol class="steps"><li>Mở Tidymint, ở thanh bên chọn nhóm <b>CÔNG CỤ › Mintdrop</b>.</li><li>Bấm <b>Bật Mintdrop</b>. Không cần cấp quyền gì thêm.</li></ol>
@@ -2383,7 +2383,7 @@ GUIDES.append(dict(
        ("move-or-copy","Does dragging out move or copy?"),("undo","Undo"),("privacy","Privacy"),("faq","FAQ")],
   body="""<h2 id="when">When to use it</h2>
 <ul><li><b>Gather photos to send</b>: a few in Downloads, a few on the Desktop, one in a project folder. Drop them on the shelf, open Mail or a chat app, then drag each one in.</li>
-<li><b>Move a file between two distant folders</b>: drop it on the shelf, open the destination, drag it out. No need for two Finder windows side by side. Changed your mind? Undo.</li>
+<li><b>Move a file between two distant folders</b>: drop it on the shelf, open the destination, drag it out. No need for two Finder windows side by side. Changed your mind? Undo. Dragging keeps failing? See <a href="{HOME}drag-and-drop-not-working-mac/">drag and drop not working on Mac</a>.</li>
 <li><b>Hold a file for a moment</b> while you switch windows or desktops.</li></ul>
 <h2 id="turn-on">Turn on Mintdrop</h2>
 <ol class="steps"><li>Open Tidymint and choose <b>TOOLS › Mintdrop</b> in the sidebar.</li><li>Click <b>Turn on</b>. No extra permission is needed.</li></ol>
@@ -2466,7 +2466,7 @@ GUIDES.append(dict(
 <li><b>Nút lọc</b> cạnh ô tìm: theo app đã copy, Hôm nay, 7 ngày qua.</li>
 <li><b>Mũi tên lên xuống</b> để chọn, khung xem trước bên dưới hiện đủ nội dung, app nguồn và giờ copy.</li></ul>
 <h2 id="dan">Dán</h2>
-<ul><li><b>Bấm một mục</b> (hoặc chọn rồi nhấn Return): Mintclip dán thẳng vào app bạn đang dùng, giữ nguyên định dạng (chữ đậm, link, màu chữ). Có Plus: giữ <b>⌥</b> rồi bấm để dán không kèm định dạng.</li>
+<ul><li><b>Bấm một mục</b> (hoặc chọn rồi nhấn Return): Mintclip dán thẳng vào app bạn đang dùng, giữ nguyên định dạng (chữ đậm, link, màu chữ). Có Plus: giữ <b>⌥</b> rồi bấm để dán không kèm định dạng. Cách có sẵn của macOS: <a href="{HOME}dan-khong-dinh-dang-mac/">dán không định dạng trên Mac</a>.</li>
 <li>Dán thẳng cần quyền <b>Trợ năng (Accessibility)</b> cho Tidymint. Chưa cấp thì mục được đưa lên clipboard, bạn nhấn <b>⌘V</b> như thường.</li>
 <li>Mục là mã màu (vd <code>#33AA77</code>) có chấm màu bên cạnh để nhận ra nhanh.</li></ul>
 <h2 id="keo">Kéo ra ngoài</h2>
@@ -2542,7 +2542,7 @@ GUIDES.append(dict(
 <li>The <b>filter button</b> next to the search field: by the app you copied from, Today, Last 7 days.</li>
 <li><b>Up and down arrows</b> select; the preview below shows the full content, the source app and when you copied it.</li></ul>
 <h2 id="paste">Paste</h2>
-<ul><li><b>Click an item</b> (or select it and press Return): Mintclip pastes it straight into the app you're using, formatting kept (bold, links, text colour). With Plus, hold <b>⌥</b> and click to paste without formatting.</li>
+<ul><li><b>Click an item</b> (or select it and press Return): Mintclip pastes it straight into the app you're using, formatting kept (bold, links, text colour). With Plus, hold <b>⌥</b> and click to paste without formatting. The built-in ways: <a href="{HOME}paste-without-formatting-mac/">how to paste without formatting on Mac</a>.</li>
 <li>Pasting directly needs <b>Accessibility</b> permission for Tidymint. Without it the item goes on the clipboard and you press <b>⌘V</b> as usual.</li>
 <li>A colour code (like <code>#33AA77</code>) shows a colour dot beside it.</li></ul>
 <h2 id="drag">Drag it out</h2>
@@ -2604,7 +2604,7 @@ GUIDES.append(dict(
 <li>Quay lại Tidymint: trang Mintangle tự nhận quyền và bắt đầu chạy.</li></ol>
 <figure class="fig-app"><img src="../mintangle.jpg" alt="Trang Mintangle của Tidymint liệt kê phím tắt cho nửa màn hình, góc và vị trí" width="1600" height="1079" loading="lazy"><figcaption>Mọi phím tắt nằm ngay trên trang Mintangle, kèm hình nhỏ cho biết cửa sổ sẽ về đâu.</figcaption></figure>
 <h2 id="phim-tat">Phím tắt mặc định</h2>
-<p>⌃ là Control, ⌥ là Option, ⇧ là Shift, ⌘ là Command.</p>
+<p>Mỗi phím tắt đưa cửa sổ đang dùng vào đúng chỗ. ⌃ là Control, ⌥ là Option, ⇧ là Shift, ⌘ là Command.</p>
 """ + _mt_table(True) + """
 <h2 id="keo">Kéo cửa sổ vào mép</h2>
 <div class="tbl"><table><tr><th>Kéo cửa sổ tới</th><th>Cửa sổ thành</th></tr>
@@ -2633,7 +2633,7 @@ GUIDES.append(dict(
 GUIDES.append(dict(
   lang="en", slug="mintangle-window-tiling-mac", topic="start", date="2026-11-22", read="4 min read",
   title="How to Split Screen on Mac, With One Key | Tidymint",
-  desc="How to split screen on Mac with built-in Split View, or one shortcut with Mintangle: halves, corners, drag to an edge. Off by default until you turn it on.",
+  desc="Split screen on Mac with built-in Split View, or snap windows with one shortcut in Mintangle: halves, corners, drag to an edge. Off until you turn it on.",
   crumb="Mintangle",
   h1="How to Split Screen on Mac: Two Windows Side by Side",
   tldr="Two windows side by side let you read and work without switching back and forth. This guide shows the two built-in ways in macOS, then Mintangle: one key for a half or a corner, with Rectangle-style keys. Mintangle is <b>off by default</b>; macOS asks for <b>Accessibility</b> only when you turn it on.",
@@ -2649,7 +2649,7 @@ GUIDES.append(dict(
 <li>Back in Tidymint, the Mintangle page picks up the permission and starts working.</li></ol>
 <figure class="fig-app"><img src="../mintangle.jpg" alt="The Mintangle page in Tidymint listing shortcuts for halves, corners and position" width="1600" height="1079" loading="lazy"><figcaption>Every shortcut is listed on the Mintangle page, with a small picture of where the window goes.</figcaption></figure>
 <h2 id="shortcuts">Default shortcuts</h2>
-<p>⌃ is Control, ⌥ is Option, ⇧ is Shift, ⌘ is Command.</p>
+<p>Each shortcut snaps the front window into place. ⌃ is Control, ⌥ is Option, ⇧ is Shift, ⌘ is Command.</p>
 """ + _mt_table(False) + """
 <h2 id="drag">Drag windows to an edge</h2>
 <div class="tbl"><table><tr><th>Drag the window to</th><th>It becomes</th></tr>
@@ -2708,7 +2708,7 @@ GUIDES.append(dict(
 <ul><li><b>Bấm icon nhóm</b>: các app mở ra ngay bên dưới. Bấm lần nữa, hoặc nhấn Esc, để đóng.</li>
 <li><b>Bấm một app vừa mở ra</b>: menu hoặc cửa sổ nhỏ của app đó mở ra. App chưa chạy thì được mở lên.</li>
 <li><b>Giữ Option rồi bấm icon nhóm</b>: mở trang Mintbar.</li>
-<li><b>Đổi thứ tự icon</b>: giữ ⌘ rồi kéo icon tới chỗ mới.</li></ul>
+<li><b>Đổi thứ tự icon</b>: giữ ⌘ rồi kéo icon tới chỗ mới. Các cài đặt khác của macOS: <a href="{HOME}tuy-chinh-thanh-menu-mac/">cách tuỳ chỉnh thanh menu trên Mac</a>.</li></ul>
 <figure class="fig-app"><img src="../../mintbar-fan.jpg" alt="Bấm nhóm Tools, bốn app mở ra ngay dưới menu bar" width="900" height="250" loading="lazy"><figcaption>Bấm icon nhóm: app mở ra ngay bên dưới.</figcaption></figure>
 <h2 id="luu-y">Vài điều cần biết</h2>
 <ul><li><b>Đồng hồ và Trung tâm điều khiển luôn ở lại</b> trên menu bar, Mintbar không đưa hai mục này vào nhóm.</li>
@@ -2768,7 +2768,7 @@ GUIDES.append(dict(
 <ul><li><b>Click the group icon</b>: its apps open right below. Click again, or press Esc, to close.</li>
 <li><b>Click one of those apps</b>: its menu or panel opens. An app that is not running is started.</li>
 <li><b>Option-click the group icon</b>: opens the Mintbar page.</li>
-<li><b>Reorder icons</b>: hold ⌘ and drag an icon to its new place.</li></ul>
+<li><b>Reorder icons</b>: hold ⌘ and drag an icon to its new place. Other macOS settings: <a href="{HOME}customize-menu-bar-mac/">how to customize the menu bar on Mac</a>.</li></ul>
 <figure class="fig-app"><img src="../mintbar-fan.jpg" alt="Clicking the Tools group opens its four apps right below the menu bar" width="900" height="250" loading="lazy"><figcaption>Click a group: its apps open right below.</figcaption></figure>
 <h2 id="notes">Good to know</h2>
 <ul><li><b>The clock and Control Center always stay</b> in the menu bar. Mintbar never offers them for a group.</li>
@@ -2999,4 +2999,1448 @@ dict(
   related=[("Giải phóng dung lượng MacBook", "{HOME}giai-phong-dung-luong-macbook/"), ("Vì sao Mac tự đầy ổ", "{HOME}mac-tu-day-o/"), ("Tidymint có an toàn không?", "{HOME}an-toan/")],
   alt="recover-deleted-google-drive-files",
 ),
+
+dict(
+  lang="en", slug="stop-apps-opening-at-startup-mac", topic="disk", date="2026-12-18", read="5 min read", layout="A",
+  title="How to Stop Apps Opening at Startup on Mac (2026) | Tidymint",
+  desc="Stop apps from opening when your Mac starts: remove login items, turn off background activity, stop windows reopening and check launch agents.",
+  crumb="Stop apps opening at startup",
+  h1="How to Stop Apps From Opening at Startup on Mac",
+  dek="Stop apps from opening by themselves every time you log in. How to remove login items, turn off background activity, keep windows from reopening and check the launch agents macOS doesn't list.",
+  side="See every helper that starts with your Mac, and who signed it.",
+  tldr="", toc=[("login-items","Remove apps from Open at Login"),("background","Turn off background activity"),("reopen","Stop windows reopening after a restart"),("tidymint","Check launch agents with Tidymint"),("faq","FAQ")],
+  howto=("Stop an app from opening at login on Mac", ["Choose Apple menu, System Settings, then click General.", "Click Login Items &amp; Extensions.", "Under Open at Login, select the app.", "Click the minus button below the list."]),
+  body="""
+<p>You turn on your Mac to check one email, and five apps open before you can click anything. Some sit in the menu bar, others open a window you close every morning.</p>
+<p class="answer"><b>The short answer:</b> open <b>System Settings → General → Login Items &amp; Extensions</b>, select the app under <b>Open at Login</b> and click <kbd>−</kbd>. To stop an app working while it's closed, turn it off under <b>App Background Activity</b>. To keep apps from reopening after a restart, untick <b>Reopen windows when logging back in</b>.</p>
+<div class="tbl"><table class="ways"><tr><th>Way</th><th>What it stops</th><th>Note</th></tr>
+<tr><td>Open at Login</td><td>Apps that open when you log in</td><td>Built into macOS</td></tr>
+<tr><td>App Background Activity</td><td>Tasks an app runs while it's closed</td><td>Built into macOS</td></tr>
+<tr><td>Reopen windows checkbox</td><td>Apps that were open when you restarted</td><td>Asked at each restart</td></tr>
+<tr><td>Tidymint Startup Items</td><td>Launch agents, with who signed them</td><td>Removes items in your account</td></tr></table></div>
+
+<h2 id="login-items">Remove apps from Open at Login</h2>
+<p>This is where most apps that open at startup live. The list is in System Settings.</p>
+<ol>
+<li>Choose <b>Apple menu → System Settings</b>, then click <b>General</b>.</li>
+<li>Click <b>Login Items &amp; Extensions</b>. You may need to scroll down.</li>
+<li>Under <b>Open at Login</b>, select the app.</li>
+<li>Click <kbd>−</kbd> below the list.</li>
+</ol>
+<p>The app stays installed. It just stops opening when you log in. To bring it back, click <kbd>+</kbd> and choose the app.</p>
+<h3>Check the app's own setting</h3>
+<p>Some apps have their own setting to open when you log in. If an app keeps coming back, look in its settings for an option like <b>Open at login</b> and turn it off.</p>
+
+<h2 id="background">Turn off background activity</h2>
+<p>Some apps run tasks even when they aren't open, such as checking for updates or syncing data. They are listed under <b>App Background Activity</b>, on the same page.</p>
+<ol>
+<li>Open <b>System Settings → General → Login Items &amp; Extensions</b>.</li>
+<li>Under <b>App Background Activity</b>, turn off the app.</li>
+</ol>
+<p>The app then does that work only while it's open. Leave it on for apps you rely on to sync, such as a cloud drive.</p>
+<div class="ptip"><p><b>Pro tip:</b> to skip every login item just once, hold <kbd>Shift</kbd> while you click <b>Log In</b>, and let go when the Dock appears. Your settings don't change.</p></div>
+
+<h2 id="reopen">Stop windows reopening after a restart</h2>
+<p>Apps you had open when you shut down can come back on their own, even if they aren't login items.</p>
+<ol>
+<li>Choose <b>Apple menu → Restart</b>, <b>Shut Down</b> or <b>Log Out</b>.</li>
+<li>In the dialog, untick <b>Reopen windows when logging back in</b>.</li>
+</ol>
+<p>If your Mac restarts without asking, or you hold <kbd>Option</kbd> while choosing the command, it uses your last choice.</p>
+<h3>Stop an app reopening its old windows</h3>
+<p>In <b>System Settings → Desktop &amp; Dock</b>, turn on <b>Close windows when quitting an application</b>. Apps then open with no old windows.</p>
+
+<h2 id="tidymint">Check launch agents with Tidymint</h2>
+<p>Some apps install launch agents: small files that tell macOS to start a helper when you log in. They aren't in the Open at Login list, and they can stay behind after the app is gone. Tidymint shows them in one list.</p>
+<ol>
+<li>In Tidymint, click <b>Startup Items</b> in the sidebar, under <b>Advanced</b>.</li>
+<li>Check each item: who signed it, whether it's running, and <b>App removed</b> when its app is gone.</li>
+<li>Tick the items under <b>Your account</b> you don't want, then click <b>Remove selected</b>.</li>
+</ol>
+<figure class="fig-app wide"><img src="../startup.jpg" alt="Startup Items in Tidymint: each helper with who signed it, and tags on the one worth a look" width="1600" height="1079" loading="lazy"><figcaption>Startup Items in Tidymint: each helper with who signed it, and tags on anything worth a look.</figcaption></figure>
+<p>Tidymint stops each item and moves its file to the Trash. The app itself isn't touched, and an app that still needs its item creates it again the next time it opens.</p>
+<p>Items under <b>All users</b> need an admin password, so Tidymint only lists them: remove those from the app that installed them. Tidymint isn't antivirus. It shows the facts and you decide; for a second opinion, KnockKnock is free and open source.</p>
+""",
+  faq=[("How do I stop apps from opening at startup on Mac?", "Open System Settings, General, Login Items &amp; Extensions. Select the app under Open at Login and click the minus button. Also untick Reopen windows when logging back in when you restart."),
+       ("Is it safe to remove login items?", "Yes. Removing a login item only stops the app opening by itself. The app stays installed, and you can add it back with the plus button in the same list."),
+       ("Why does an app still open after I removed it?", "It may have its own setting to open at login, or it may have installed other software that starts it, such as a launch agent. Check the app's settings, then Startup Items in Tidymint."),
+       ("What is App Background Activity?", "It lets an app do tasks while it isn't open, such as checking for updates or syncing data. Turn an app off there and it does that work only while it's open.")],
+  sources=[("Apple: Open items automatically when you log in on Mac", "https://support.apple.com/guide/mac-help/mh15189/mac"),
+           ("Apple: Change Login Items &amp; Extensions settings on Mac", "https://support.apple.com/guide/mac-help/mtusr003/mac"),
+           ("Apple: Prevent apps and windows from reopening on Mac", "https://support.apple.com/en-us/102318"),
+           ("Apple Platform Deployment: Manage login items and background tasks on Mac", "https://support.apple.com/guide/deployment/depdca572563/web"),
+           ("Apple Developer: Creating Launch Daemons and Agents", "https://developer.apple.com/library/archive/documentation/MacOSX/Conceptual/BPSystemStartup/Chapters/CreatinglaunchdJobs.html")],
+  related=[],
+  more=[("How to uninstall apps on Mac completely", "{HOME}uninstall-apps-mac/", "Delete an app and the settings and caches it leaves behind."),
+        ("Do RAM cleaners help a Mac?", "{HOME}free-up-ram-mac/", "What memory pressure tells you, and what actually helps."),
+        ("Why your Mac keeps filling up on its own", "{HOME}mac-storage-keeps-filling-up/", "Six things that quietly eat space, and how to stop each one."),
+        ("How to clear cache on Mac", "{HOME}clear-cache-mac/", "What is safe to delete in your caches, and what to leave alone.")],
+  alt="tat-app-tu-mo-khi-khoi-dong-mac",
+),
+
+dict(
+  lang="vi", slug="tat-app-tu-mo-khi-khoi-dong-mac", topic="disk", date="2026-12-18", read="5 phút đọc", layout="A",
+  title="Cách tắt app tự mở khi khởi động MacBook (2026) | Tidymint",
+  desc="Tắt app tự mở khi bật MacBook: xoá mục đăng nhập, tắt hoạt động trong nền, không cho cửa sổ mở lại, kiểm tra các launch agent macOS không liệt kê.",
+  crumb="Tắt app tự mở khi khởi động",
+  h1="Cách tắt app tự mở khi khởi động MacBook",
+  dek="Không để app tự mở mỗi lần bạn đăng nhập. Cách xoá mục đăng nhập, tắt hoạt động trong nền, không cho cửa sổ mở lại và kiểm tra các launch agent mà macOS không liệt kê.",
+  side="Xem mọi tiến trình chạy cùng máy, và ai đã ký chúng.",
+  tldr="", toc=[("muc-dang-nhap","Xoá app khỏi Mở khi đăng nhập"),("chay-nen","Tắt hoạt động trong nền"),("mo-lai","Không cho cửa sổ mở lại sau khi khởi động lại"),("tidymint","Kiểm tra launch agent bằng Tidymint"),("faq","Câu hỏi thường gặp")],
+  howto=("Tắt app tự mở khi đăng nhập trên Mac", ["Chọn menu Apple, Cài đặt hệ thống, rồi bấm Cài đặt chung.", "Bấm Mục đăng nhập &amp; Phần mở rộng.", "Trong Mở khi đăng nhập, chọn app.", "Bấm nút trừ bên dưới danh sách."]),
+  body="""
+<p>Bạn bật máy chỉ để xem một email, mà năm app đã mở trước khi bạn kịp bấm gì. App thì nằm trên menu bar, app thì bật cửa sổ sáng nào bạn cũng phải đóng.</p>
+<p class="answer"><b>Trả lời ngắn:</b> mở <b>Cài đặt hệ thống → Cài đặt chung → Mục đăng nhập &amp; Phần mở rộng</b>, chọn app trong <b>Mở khi đăng nhập</b> rồi bấm <kbd>−</kbd>. Muốn app thôi chạy khi đang đóng, tắt app đó ở <b>Hoạt động trong nền của ứng dụng</b>. Muốn app không mở lại sau khi khởi động lại, bỏ chọn <b>Mở lại các cửa sổ khi đăng nhập trở lại</b>.</p>
+<div class="tbl"><table class="ways"><tr><th>Cách</th><th>Chặn được gì</th><th>Ghi chú</th></tr>
+<tr><td>Mở khi đăng nhập</td><td>App tự mở khi bạn đăng nhập</td><td>Có sẵn trong macOS</td></tr>
+<tr><td>Hoạt động trong nền</td><td>Việc app chạy ngầm khi đang đóng</td><td>Có sẵn trong macOS</td></tr>
+<tr><td>Ô Mở lại các cửa sổ</td><td>App đang mở lúc bạn khởi động lại</td><td>Hỏi mỗi lần khởi động lại</td></tr>
+<tr><td>Khởi động cùng máy của Tidymint</td><td>Launch agent, kèm ai đã ký</td><td>Gỡ mục của tài khoản bạn</td></tr></table></div>
+
+<h2 id="muc-dang-nhap">Xoá app khỏi Mở khi đăng nhập</h2>
+<p>Phần lớn app tự mở khi bật máy nằm ở đây. Danh sách này ở Cài đặt hệ thống.</p>
+<ol>
+<li>Chọn <b>menu Apple → Cài đặt hệ thống</b>, rồi bấm <b>Cài đặt chung</b>.</li>
+<li>Bấm <b>Mục đăng nhập &amp; Phần mở rộng</b>. Có thể phải cuộn xuống.</li>
+<li>Trong <b>Mở khi đăng nhập</b>, chọn app.</li>
+<li>Bấm <kbd>−</kbd> bên dưới danh sách.</li>
+</ol>
+<p>App vẫn còn trên máy, chỉ thôi tự mở khi bạn đăng nhập. Muốn bật lại, bấm <kbd>+</kbd> rồi chọn app.</p>
+<h3>Xem cài đặt riêng của app</h3>
+<p>Một số app có cài đặt riêng để tự mở khi đăng nhập. App nào cứ quay lại, mở cài đặt của app, tìm mục kiểu <b>Mở khi đăng nhập</b> (Open at login) và tắt đi.</p>
+
+<h2 id="chay-nen">Tắt hoạt động trong nền</h2>
+<p>Một số app vẫn chạy việc khi không mở, như kiểm tra bản cập nhật hay đồng bộ dữ liệu. Các app này nằm ở <b>Hoạt động trong nền của ứng dụng</b>, cùng trang.</p>
+<ol>
+<li>Mở <b>Cài đặt hệ thống → Cài đặt chung → Mục đăng nhập &amp; Phần mở rộng</b>.</li>
+<li>Trong <b>Hoạt động trong nền của ứng dụng</b>, tắt app đó.</li>
+</ol>
+<p>Từ đó app chỉ làm các việc này khi đang mở. App bạn cần đồng bộ liên tục, như ổ đám mây, thì để bật.</p>
+<div class="ptip"><p><b>Mẹo:</b> muốn bỏ qua mọi mục đăng nhập một lần, giữ <kbd>Shift</kbd> khi bấm <b>Đăng nhập</b>, thả ra khi Dock hiện. Cài đặt của bạn không đổi.</p></div>
+
+<h2 id="mo-lai">Không cho cửa sổ mở lại sau khi khởi động lại</h2>
+<p>App đang mở lúc bạn tắt máy có thể tự mở lại, dù không phải mục đăng nhập.</p>
+<ol>
+<li>Chọn <b>menu Apple → Khởi động lại</b>, <b>Tắt máy</b> hoặc <b>Đăng xuất</b>.</li>
+<li>Trong hộp thoại, bỏ chọn <b>Mở lại các cửa sổ khi đăng nhập trở lại</b>.</li>
+</ol>
+<p>Nếu máy tự khởi động lại không hỏi, hoặc bạn giữ <kbd>Option</kbd> khi chọn lệnh, máy dùng lựa chọn lần trước.</p>
+<h3>Không cho app mở lại cửa sổ cũ</h3>
+<p>Vào <b>Cài đặt hệ thống → Màn hình nền &amp; Dock</b>, bật <b>Đóng các cửa sổ khi thoát ứng dụng</b>. Lần sau app mở ra không kèm cửa sổ cũ.</p>
+
+<h2 id="tidymint">Kiểm tra launch agent bằng Tidymint</h2>
+<p>Một số app cài launch agent: file nhỏ báo macOS chạy một tiến trình phụ khi bạn đăng nhập. Các file này không nằm trong danh sách Mở khi đăng nhập, và có thể còn lại sau khi app đã gỡ. Tidymint gom chúng vào một danh sách.</p>
+<ol>
+<li>Trong Tidymint, bấm <b>Khởi động cùng máy</b> ở thanh bên, nhóm <b>Nâng cao</b>.</li>
+<li>Xem từng mục: ai đã ký, có <b>Đang chạy</b> không, và nhãn <b>App đã gỡ</b> khi app gốc không còn.</li>
+<li>Tick các mục trong <b>Tài khoản của bạn</b> muốn bỏ, rồi bấm <b>Gỡ mục đã chọn</b>.</li>
+</ol>
+<figure class="fig-app wide"><img src="../startup.jpg" alt="Trang Khởi động cùng máy của Tidymint: từng tiến trình kèm ai đã ký, mục đáng để ý có nhãn riêng" width="1600" height="1079" loading="lazy"><figcaption>Khởi động cùng máy trong Tidymint: từng tiến trình kèm ai đã ký, mục đáng để ý có nhãn riêng.</figcaption></figure>
+<p>Tidymint dừng từng mục và chuyển file của nó vào Thùng rác. App gốc không bị đụng tới; nếu app vẫn cần, lần mở sau app sẽ tự tạo lại.</p>
+<p>Mục trong nhóm <b>Cả máy</b> cần mật khẩu quản trị, nên Tidymint chỉ liệt kê: gỡ các mục này bằng app đã cài chúng. Tidymint không phải phần mềm diệt virus. App nêu sự thật, bạn tự quyết; muốn kiểm thêm, có KnockKnock miễn phí, mã nguồn mở.</p>
+""",
+  faq=[("Làm sao tắt app tự mở khi bật MacBook?", "Mở Cài đặt hệ thống, Cài đặt chung, Mục đăng nhập &amp; Phần mở rộng. Chọn app trong Mở khi đăng nhập rồi bấm nút trừ. Khi khởi động lại, bỏ chọn ô Mở lại các cửa sổ khi đăng nhập trở lại."),
+       ("Xoá mục đăng nhập có sao không?", "Không sao. Xoá mục đăng nhập chỉ làm app thôi tự mở. App vẫn còn trên máy, muốn bật lại thì bấm nút cộng trong cùng danh sách."),
+       ("Đã xoá rồi mà app vẫn tự mở, vì sao?", "App có thể có cài đặt riêng để mở khi đăng nhập, hoặc đã cài phần mềm khác khởi động nó, như launch agent. Xem cài đặt của app, rồi xem trang Khởi động cùng máy trong Tidymint."),
+       ("Hoạt động trong nền của ứng dụng là gì?", "Là quyền cho app làm việc khi không mở, như kiểm tra bản cập nhật hay đồng bộ dữ liệu. Tắt app ở đó thì app chỉ làm các việc này khi đang mở.")],
+  sources=[("Apple: Tự động mở các mục khi bạn đăng nhập trên máy Mac", "https://support.apple.com/vi-vn/guide/mac-help/mh15189/mac"),
+           ("Apple: Thay đổi cài đặt Mục đăng nhập &amp; Phần mở rộng trên máy Mac", "https://support.apple.com/vi-vn/guide/mac-help/mtusr003/mac"),
+           ("Apple: Ngăn ứng dụng và cửa sổ mở lại trên máy Mac", "https://support.apple.com/vi-vn/102318"),
+           ("Apple Platform Deployment: Quản lý mục đăng nhập và tác vụ nền trên Mac (tiếng Anh)", "https://support.apple.com/guide/deployment/depdca572563/web"),
+           ("Apple Developer: Creating Launch Daemons and Agents (tiếng Anh)", "https://developer.apple.com/library/archive/documentation/MacOSX/Conceptual/BPSystemStartup/Chapters/CreatinglaunchdJobs.html")],
+  related=[],
+  more=[("Cách gỡ app trên MacBook sạch sẽ", "{HOME}xoa-ung-dung-macbook/", "Xoá app cùng cài đặt và bộ nhớ đệm nó để lại."),
+        ("App giải phóng RAM có giúp Mac không?", "{HOME}giai-phong-ram-mac/", "Áp lực bộ nhớ nói gì, và cách nào giúp thật."),
+        ("Vì sao Mac tự đầy ổ", "{HOME}mac-tu-day-o/", "Sáu thứ âm thầm chiếm chỗ, và cách chặn từng thứ."),
+        ("Xoá bộ nhớ đệm MacBook", "{HOME}xoa-bo-nho-dem-macbook/", "Bộ nhớ đệm nào xoá được, nào nên để yên.")],
+  alt="stop-apps-opening-at-startup-mac",
+),
 ])
+
+# Wave 1 guides (content plan research/2026-12-18_web-content-plan.md), layout A, 18/12/2026
+GUIDES.extend([{'lang': 'en',
+  'slug': 'how-to-copy-and-paste-on-mac',
+  'topic': 'start',
+  'date': '2026-12-18',
+  'read': '5 min read',
+  'layout': 'A',
+  'title': 'How to Copy and Paste on Mac: Every Way (2026) | Tidymint',
+  'desc': 'How to copy and paste on Mac: keyboard shortcuts, the Edit menu, right-click, moving files, pasting between devices and getting back older copies.',
+  'crumb': 'Copy and paste on Mac',
+  'h1': 'How to Copy and Paste on Mac',
+  'dek': 'Copy, cut and paste text, images and files on a Mac. The shortcuts, the menus, moving files in Finder, pasting to your iPhone, and getting back something you copied earlier.',
+  'side': 'Keep everything you copy, and paste it back with one click.',
+  'tldr': '',
+  'toc': [('shortcuts', 'Copy and paste with the keyboard'),
+          ('menus', 'Use the Edit menu or a right-click'),
+          ('files', 'Move files instead of copying them'),
+          ('devices', 'Paste on your iPhone or iPad'),
+          ('history', 'Get back something you copied earlier'),
+          ('faq', 'FAQ')],
+  'howto': ('Copy and paste on Mac', ['Select the text or item.', 'Press Command-C to copy, or Command-X to cut.', 'Click where it should go.', 'Press Command-V to paste.']),
+  'body': '\n'
+          '<p>You switched from Windows, or you just never learned the keys. Copying a line from a web page into an email should take two seconds, not a trip through the menus.</p>\n'
+          '<p class="answer"><b>The short answer:</b> select what you want, press <kbd>⌘</kbd> <kbd>C</kbd> to copy (or <kbd>⌘</kbd> <kbd>X</kbd> to cut), click where it should go and press '
+          '<kbd>⌘</kbd> <kbd>V</kbd>. To make pasted text match the text around it, press <kbd>⌥</kbd> <kbd>⇧</kbd> <kbd>⌘</kbd> <kbd>V</kbd>. A Mac keeps only your last copy; Tidymint keeps the '
+          'ones before it.</p>\n'
+          '<div class="tbl"><table class="ways"><tr><th>What you want</th><th>Keys</th><th>Note</th></tr>\n'
+          '<tr><td>Copy</td><td>⌘C</td><td>Works in most apps</td></tr>\n'
+          '<tr><td>Cut</td><td>⌘X</td><td>Text and items an app lets you cut</td></tr>\n'
+          '<tr><td>Paste</td><td>⌘V</td><td>Pastes your last copy</td></tr>\n'
+          '<tr><td>Paste and match style</td><td>⌥⇧⌘V</td><td>Takes the font of the text around it</td></tr>\n'
+          '<tr><td>Move a file in Finder</td><td>⌘C, then ⌥⌘V</td><td>Finder has no Cut for files</td></tr></table></div>\n'
+          '\n'
+          '<h2 id="shortcuts">Copy and paste with the keyboard</h2>\n'
+          '<p>The keys work the same in almost every app.</p>\n'
+          '<ol>\n'
+          '<li>Select the text, picture or file.</li>\n'
+          '<li>Press <kbd>⌘</kbd> <kbd>C</kbd> to copy it, or <kbd>⌘</kbd> <kbd>X</kbd> to cut it.</li>\n'
+          '<li>Click where you want it.</li>\n'
+          '<li>Press <kbd>⌘</kbd> <kbd>V</kbd>.</li>\n'
+          '</ol>\n'
+          '<p>Using a keyboard made for Windows? Apple says to try the <kbd>Ctrl</kbd> key or the Windows logo key where ⌘ would be.</p>\n'
+          '<h3>Paste without the original formatting</h3>\n'
+          '<p>Text copied from a website brings its font and colour along. Press <kbd>⌥</kbd> <kbd>⇧</kbd> <kbd>⌘</kbd> <kbd>V</kbd> instead, and the text takes the style of the document you paste '
+          'into. More in <a href="{HOME}paste-without-formatting-mac/">how to paste without formatting on Mac</a>.</p>\n'
+          '\n'
+          '<h2 id="menus">Use the Edit menu or a right-click</h2>\n'
+          '<p>If you prefer the mouse, every command is in two places.</p>\n'
+          '<ul>\n'
+          '<li><b>Edit menu:</b> choose <b>Edit → Copy</b>, <b>Cut</b> or <b>Paste</b> in the menu bar.</li>\n'
+          '<li><b>Right-click:</b> Control-click (or right-click) the selection and choose <b>Copy</b>, <b>Cut</b> or <b>Paste</b>.</li>\n'
+          '</ul>\n'
+          "<p>When a command is dimmed, the app doesn't allow it there. Each app decides what can be cut, copied or pasted.</p>\n"
+          '\n'
+          '<h2 id="files">Move files instead of copying them</h2>\n'
+          '<p>Finder has no Cut for files and folders. To move one:</p>\n'
+          '<ol>\n'
+          '<li>Select the file in Finder and press <kbd>⌘</kbd> <kbd>C</kbd>.</li>\n'
+          '<li>Open the folder it should go to.</li>\n'
+          '<li>Press <kbd>⌥</kbd> <kbd>⌘</kbd> <kbd>V</kbd>. The file moves, and is no longer in the old folder.</li>\n'
+          '</ol>\n'
+          '<p>A plain <kbd>⌘</kbd> <kbd>V</kbd> there makes a copy and leaves the original where it was. You can also drag the file to its new folder.</p>\n'
+          '<div class="ptip"><p><b>Pro tip:</b> copy several things in a row, then paste them one by one into a form. Built in, only the last copy survives; with a clipboard history every one '
+          'stays.</p></div>\n'
+          '\n'
+          '<h2 id="devices">Paste on your iPhone or iPad</h2>\n'
+          '<p>Universal Clipboard lets you copy on your Mac and paste on your iPhone or iPad, and back. It works when:</p>\n'
+          '<ul>\n'
+          '<li>The devices are near each other.</li>\n'
+          '<li>Each is signed in with the same Apple Account.</li>\n'
+          '<li>Bluetooth, Wi-Fi and Handoff are on (Handoff is on by default).</li>\n'
+          '</ul>\n'
+          '<p>Copy as usual on one device, then paste as usual on the other. The copy stays there briefly, or until you copy something else.</p>\n'
+          '\n'
+          '<h2 id="history">Get back something you copied earlier</h2>\n'
+          '<p>Copy something new and the old copy is replaced. To see the one on the clipboard now, read <a href="{HOME}where-is-the-clipboard-on-mac/">where the clipboard is on Mac</a>. Two ways to get older ones back.</p>\n'
+          '<h3>Spotlight, on macOS 26 and later</h3>\n'
+          '<p>Press <kbd>⌘</kbd> <kbd>Space</kbd>, then <kbd>⌘</kbd> <kbd>4</kbd> to see recent copies. Select one, press <kbd>⌘</kbd> <kbd>C</kbd>, then paste as usual. The first time, you may need '
+          'to click <b>Enable</b>.</p>\n'
+          '<h3>Mintclip in Tidymint</h3>\n'
+          '<p>Mintclip keeps your last 100 copies, including images and links. Press <kbd>⌃</kbd> <kbd>⌥</kbd> <kbd>V</kbd>, type a word you remember, and click the item: it pastes straight into the '
+          "app you're using.</p>\n"
+          '<figure class="fig-app wide"><img src="../mintclip.jpg" alt="The Mintclip list floating over Tidymint\'s Mintclip page, holding text, links, an image and a colour code" width="1600" '
+          'height="1050" loading="lazy"><figcaption>Mintclip in Tidymint: your recent copies, newest at the top, with a preview below.</figcaption></figure>\n'
+          '<p>Turn it on in Tidymint under <b>Tools → Mintclip</b>. Everything stays on your Mac. The full walk-through: <a href="{HOME}mintclip-clipboard-history-mac/">clipboard history on '
+          'Mac</a>.</p>\n',
+  'faq': [('What is the shortcut to copy and paste on Mac?',
+           'Command-C copies, Command-X cuts and Command-V pastes. Option-Shift-Command-V pastes and matches the style of the text around it. They work in most apps.'),
+          ('How do I cut and paste a file on Mac?',
+           'Finder has no Cut for files. Select the file, press Command-C, open the new folder and press Option-Command-V. The file moves instead of being copied.'),
+          ("Why can't I copy or paste in an app?",
+           "Each app decides what can be copied, cut or pasted. When it isn't allowed, the menu item is dimmed and its shortcut does nothing. Our guide on copy and paste not working covers the "
+           'rest.'),
+          ('Where is the clipboard on a Mac?',
+           'The Mac keeps your last copy, and Finder shows it under Edit, Show Clipboard. On macOS 26 and later, Spotlight shows recent copies: press Command-Space, then Command-4.')],
+  'sources': [('Apple: How to copy and paste on Mac', 'https://support.apple.com/102553'),
+              ('Apple: Mac keyboard shortcuts', 'https://support.apple.com/102650'),
+              ('Apple: Use Universal Clipboard to copy and paste between your Apple devices', 'https://support.apple.com/102430'),
+              ('Apple: Search your Clipboard history on Mac', 'https://support.apple.com/guide/mac-help/search-your-clipboard-history-mchl40d5b86b/26/mac/26')],
+  'related': [],
+  'more': [('How to paste without formatting on Mac', '{HOME}paste-without-formatting-mac/', 'Make pasted text match the document, in any app.'),
+           ('Copy and paste not working on Mac?', '{HOME}copy-paste-not-working-mac/', 'What to check, in order, when ⌘C or ⌘V does nothing.'),
+           ('Clipboard history on Mac', '{HOME}mintclip-clipboard-history-mac/', 'Find and paste back things you copied days ago.'),
+           ('Gather files on one floating shelf', '{HOME}mintdrop-drop-shelf-mac/', 'Drag files from several folders, then drop each where it goes.')],
+  'alt': 'cach-copy-paste-tren-macbook'},
+ {'lang': 'en',
+  'slug': 'paste-without-formatting-mac',
+  'topic': 'start',
+  'date': '2026-12-18',
+  'read': '4 min read',
+  'layout': 'A',
+  'title': 'How to Paste Without Formatting on Mac (2026) | Tidymint',
+  'desc': 'Paste text on Mac without the fonts, colours and links it came with: the Paste and Match Style shortcut, apps that use other keys, and a one-click way.',
+  'crumb': 'Paste without formatting',
+  'h1': 'How to Paste Without Formatting on Mac',
+  'dek': 'Paste text without the fonts, colours and links it came with. The Mac shortcut for Paste and Match Style, the apps that use other keys, and how to make it easier to press.',
+  'side': 'Hold ⌥ and click to paste any copy as plain text.',
+  'tldr': '',
+  'toc': [('match-style', 'Use Paste and Match Style'),
+          ('other-apps', 'Apps that use other keys'),
+          ('shortcut', 'Make the shortcut easier to press'),
+          ('tidymint', 'Paste plain text with Mintclip'),
+          ('faq', 'FAQ')],
+  'howto': ('Paste without formatting on Mac', ['Copy the text with Command-C.', 'Click where it should go.', 'Press Option-Shift-Command-V, or choose Edit, Paste and Match Style.']),
+  'body': '\n'
+          "<p>You copy a paragraph from a website into an email, and it arrives in another font, another size and a blue link you didn't want.</p>\n"
+          '<p class="answer"><b>The short answer:</b> press <kbd>⌥</kbd> <kbd>⇧</kbd> <kbd>⌘</kbd> <kbd>V</kbd>, or choose <b>Edit → Paste and Match Style</b>. The text takes the font, colour and '
+          'size of the text around it. Google Docs uses <kbd>⇧</kbd> <kbd>⌘</kbd> <kbd>V</kbd> instead.</p>\n'
+          '<div class="tbl"><table class="ways"><tr><th>Way</th><th>Works in</th><th>Note</th></tr>\n'
+          '<tr><td>⌥⇧⌘V or Edit → Paste and Match Style</td><td>Apps with that menu item</td><td>Built into macOS</td></tr>\n'
+          "<tr><td>⇧⌘V</td><td>Google Docs</td><td>Google's own shortcut</td></tr>\n"
+          '<tr><td>Your own shortcut</td><td>Apps with that menu item</td><td>Set in Keyboard settings</td></tr>\n'
+          '<tr><td>Mintclip: hold ⌥ and click</td><td>Any app</td><td>Tidymint Plus</td></tr></table></div>\n'
+          '\n'
+          '<h2 id="match-style">Use Paste and Match Style</h2>\n'
+          '<p>This is the built-in way, and it works in Mail, Notes, Pages, TextEdit and most other Mac apps.</p>\n'
+          '<ol>\n'
+          '<li>Copy the text with <kbd>⌘</kbd> <kbd>C</kbd>.</li>\n'
+          '<li>Click where it should go.</li>\n'
+          '<li>Press <kbd>⌥</kbd> <kbd>⇧</kbd> <kbd>⌘</kbd> <kbd>V</kbd>, or choose <b>Edit → Paste and Match Style</b>.</li>\n'
+          '</ol>\n'
+          "<p>The pasted text now looks like the text around it. If the Edit menu has no such item, that app doesn't offer it.</p>\n"
+          '<h3>Paste only the style</h3>\n'
+          '<p>The opposite also exists in many document apps: <kbd>⌥</kbd> <kbd>⌘</kbd> <kbd>C</kbd> copies the style of some text, and <kbd>⌥</kbd> <kbd>⌘</kbd> <kbd>V</kbd> (Paste Style) applies '
+          'it to the selected text.</p>\n'
+          '\n'
+          '<h2 id="other-apps">Apps that use other keys</h2>\n'
+          "<p>Each app decides its own shortcut. Check the app's Edit menu first.</p>\n"
+          '<ul>\n'
+          '<li><b>Google Docs:</b> <kbd>⇧</kbd> <kbd>⌘</kbd> <kbd>V</kbd> pastes without formatting.</li>\n'
+          '<li><b>Other apps:</b> look in the Edit menu for an item such as Paste and Match Style or Paste Special.</li>\n'
+          '</ul>\n'
+          '<div class="ptip"><p><b>Pro tip:</b> no luck in a stubborn app? Paste into a TextEdit window set to plain text (<b>Format → Make Plain Text</b>), copy it again from there, and '
+          'paste.</p></div>\n'
+          '\n'
+          '<h2 id="shortcut">Make the shortcut easier to press</h2>\n'
+          '<p>Four keys is a stretch. You can give Paste and Match Style keys of your own.</p>\n'
+          '<ol>\n'
+          '<li>Open <b>System Settings → Keyboard → Keyboard Shortcuts</b> and select <b>App Shortcuts</b>.</li>\n'
+          '<li>Click <kbd>+</kbd>, then choose <b>All Applications</b> in the Application menu.</li>\n'
+          '<li>Type <b>Paste and Match Style</b> in Menu title, exactly as it appears in the menu.</li>\n'
+          '<li>Press the keys you want, then click <b>Done</b>.</li>\n'
+          '</ol>\n'
+          "<p>Pick keys no other command uses. Apple notes that a shortcut already taken by another command won't work.</p>\n"
+          '\n'
+          '<h2 id="tidymint">Paste plain text with Mintclip</h2>\n'
+          '<p>Mintclip, the clipboard history in Tidymint, keeps your recent copies. Clicking an item pastes it with its formatting. With Tidymint Plus, hold <kbd>⌥</kbd> while you click and it '
+          'pastes as plain text, line breaks kept, in any app.</p>\n'
+          '<ol>\n'
+          '<li>Press <kbd>⌃</kbd> <kbd>⌥</kbd> <kbd>V</kbd> to open the list.</li>\n'
+          '<li>Find the item, or type a word from it.</li>\n'
+          '<li>Hold <kbd>⌥</kbd> and click it.</li>\n'
+          '</ol>\n'
+          '<figure class="fig-app wide"><img src="../mintclip.jpg" alt="The Mintclip list floating over Tidymint\'s Mintclip page, holding text, links, an image and a colour code" width="1600" '
+          'height="1050" loading="lazy"><figcaption>Mintclip keeps your recent copies. With Plus, hold ⌥ and click to paste one as plain text.</figcaption></figure>\n'
+          '<p>Pasting straight into an app needs the Accessibility permission for Tidymint. Without it, the item goes on the clipboard and you press <kbd>⌘</kbd> <kbd>V</kbd> yourself.</p>\n',
+  'faq': [('What is the shortcut to paste without formatting on Mac?',
+           "Option-Shift-Command-V pastes and matches the style of the text around it in most Mac apps. It's the same as Edit, Paste and Match Style. Google Docs uses Shift-Command-V."),
+          ("Why doesn't Option-Shift-Command-V work in some apps?",
+           'Each app decides which paste commands it offers and their keys. If the Edit menu has no Paste and Match Style item, the shortcut does nothing there.'),
+          ('Can I make my Mac always paste without formatting?',
+           'macOS has no setting for that. You can give Paste and Match Style easier keys in Keyboard settings, or hold Option and click an item in Mintclip to paste it as plain text.'),
+          ('What does Paste and Match Style do?',
+           'It pastes your last copy and gives it the font, colour, size and other style of the text around the place you paste, instead of the style it was copied with.')],
+  'sources': [('Apple: How to copy and paste on Mac', 'https://support.apple.com/102553'),
+              ('Apple: Mac keyboard shortcuts', 'https://support.apple.com/102650'),
+              ('Apple: Create keyboard shortcuts for apps on Mac', 'https://support.apple.com/guide/mac-help/mchlp2271/mac'),
+              ('Google: Keyboard shortcuts for Google Docs', 'https://support.google.com/docs/answer/179738'),
+              ('Apple: Create, open, and convert documents in TextEdit', 'https://support.apple.com/guide/textedit/txtee6663a0e/mac')],
+  'related': [],
+  'more': [('How to copy and paste on Mac', '{HOME}how-to-copy-and-paste-on-mac/', 'Every way to copy, cut and paste, including files.'),
+           ('Copy and paste not working on Mac?', '{HOME}copy-paste-not-working-mac/', 'What to check, in order, when ⌘C or ⌘V does nothing.'),
+           ('Clipboard history on Mac', '{HOME}mintclip-clipboard-history-mac/', 'Find and paste back things you copied days ago.'),
+           ('How to split screen on Mac', '{HOME}mintangle-window-tiling-mac/', 'Two windows side by side, with one key.')],
+  'alt': 'dan-khong-dinh-dang-mac'},
+ {'lang': 'en',
+  'slug': 'copy-paste-not-working-mac',
+  'topic': 'start',
+  'date': '2026-12-18',
+  'read': '5 min read',
+  'layout': 'A',
+  'title': 'Copy and Paste Not Working on Mac? How to Fix It | Tidymint',
+  'desc': 'Copy and paste not working on Mac? Check the app, quit and reopen it, allow pasting between apps, fix Universal Clipboard, and clear the clipboard.',
+  'crumb': 'Copy and paste not working',
+  'h1': 'Copy and Paste Not Working on Mac? How to Fix It',
+  'dek': 'When ⌘C or ⌘V does nothing on your Mac. What to check first, how to get pasting back in one app or everywhere, how to fix pasting between devices, and how to clear the clipboard.',
+  'side': 'A clipboard history you can pause and clear.',
+  'tldr': '',
+  'toc': [('check', 'Check what the app allows'),
+          ('restart', 'Quit the app, then restart the Mac'),
+          ('permission', 'Allow an app to paste from other apps'),
+          ('devices', 'Fix pasting between devices'),
+          ('clear', 'Clear the clipboard'),
+          ('faq', 'FAQ')],
+  'howto': ('Fix copy and paste on Mac',
+            ["Check the Edit menu: a dimmed Copy or Paste means the app doesn't allow it there.",
+             'Quit the app with Command-Q and open it again.',
+             'If it still fails, restart your Mac.',
+             'For another device, check the same Apple Account, Bluetooth, Wi-Fi and Handoff.']),
+  'body': '\n'
+          '<p>You press <kbd>⌘</kbd> <kbd>C</kbd>, then <kbd>⌘</kbd> <kbd>V</kbd>, and nothing appears. Or you paste and get the thing you copied an hour ago.</p>\n'
+          '<p class="answer"><b>The short answer:</b> open the <b>Edit</b> menu first. If Copy or Paste is dimmed, the app doesn\'t allow it there. If it isn\'t dimmed, quit the app with '
+          '<kbd>⌘</kbd> <kbd>Q</kbd> and open it again, then restart your Mac if it still fails. Pasting to an iPhone needs the same Apple Account, Bluetooth, Wi-Fi and Handoff on both.</p>\n'
+          '<div class="tbl"><table class="ways"><tr><th>What happens</th><th>Likely cause</th><th>Try</th></tr>\n'
+          "<tr><td>Copy or Paste is dimmed</td><td>The app doesn't allow it there</td><td>Drag the item, or copy from elsewhere</td></tr>\n"
+          '<tr><td>Nothing pastes in one app</td><td>That app is stuck</td><td>Quit it and reopen</td></tr>\n'
+          '<tr><td>Nothing pastes anywhere</td><td>The Mac needs a fresh start</td><td>Restart</td></tr>\n'
+          '<tr><td>An app asks to paste from others</td><td>macOS privacy check</td><td>Allow it, or change it in Settings</td></tr>\n'
+          "<tr><td>iPhone doesn't get your copy</td><td>Universal Clipboard setup</td><td>Same account, Bluetooth, Wi-Fi, Handoff</td></tr></table></div>\n"
+          '\n'
+          '<h2 id="check">Check what the app allows</h2>\n'
+          "<p>Each app decides what can be cut, copied or pasted, and where. When an action isn't possible, its menu item is dimmed and its shortcut does nothing.</p>\n"
+          '<ol>\n'
+          '<li>Select the item again, then open the <b>Edit</b> menu.</li>\n'
+          '<li>Look at <b>Copy</b>, <b>Cut</b> and <b>Paste</b>: dimmed means not here.</li>\n'
+          '</ol>\n'
+          '<p>Files and folders are a common case: Finder offers no Cut for them. Copy with <kbd>⌘</kbd> <kbd>C</kbd> and move with <kbd>⌥</kbd> <kbd>⌘</kbd> <kbd>V</kbd>, or drag the file '
+          'instead.</p>\n'
+          '\n'
+          '<h2 id="restart">Quit the app, then restart the Mac</h2>\n'
+          '<p>If the menu items are there but nothing happens, start small.</p>\n'
+          '<ol>\n'
+          '<li>Press <kbd>⌘</kbd> <kbd>Q</kbd> in the app, then open it again.</li>\n'
+          "<li>If it doesn't quit, press <kbd>⌥</kbd> <kbd>⌘</kbd> <kbd>Esc</kbd>, select the app and click <b>Force Quit</b>. For Finder, the button says <b>Relaunch</b>.</li>\n"
+          '<li>Still broken in every app? Choose <b>Apple menu → Restart</b>.</li>\n'
+          '</ol>\n'
+          "<p>Force Quit doesn't let the app save, so save your work first if you can.</p>\n"
+          '\n'
+          '<h2 id="permission">Allow an app to paste from other apps</h2>\n'
+          '<p>Since macOS 15.4, macOS asks before an app reads the clipboard on its own, without you choosing Paste. Clipboard tools and some chat or form apps trigger this. Choose to allow the app '
+          'you trust.</p>\n'
+          '<p>To change your answer later, open <b>System Settings → Privacy &amp; Security</b> and look for <b>Paste from Other Apps</b>. A normal <kbd>⌘</kbd> <kbd>V</kbd> you press yourself is '
+          'never blocked.</p>\n'
+          '<div class="ptip"><p><b>Pro tip:</b> when a paste brings back an old item, copy the text again and check the Edit menu right away. A dimmed Copy means the first copy never '
+          'happened.</p></div>\n'
+          '\n'
+          '<h2 id="devices">Fix pasting between devices</h2>\n'
+          '<p>Universal Clipboard moves your copy to a nearby iPhone, iPad or Mac. Check each device:</p>\n'
+          '<ul>\n'
+          '<li>Signed in with the same Apple Account.</li>\n'
+          '<li>Bluetooth and Wi-Fi on, Handoff on.</li>\n'
+          '<li>Close to each other.</li>\n'
+          '</ul>\n'
+          '<p>Still nothing? Apple suggests installing updates and restarting both devices. The copy only stays a short while, so paste soon after copying.</p>\n'
+          '\n'
+          '<h2 id="clear">Clear the clipboard</h2>\n'
+          '<p>Copy something new and the old item is replaced. To see what is on the clipboard first, read <a href="{HOME}where-is-the-clipboard-on-mac/">where the clipboard is on Mac</a>. On macOS 26 and later, Spotlight also keeps recent copies:</p>\n'
+          '<ul>\n'
+          '<li><b>See recent copies:</b> press <kbd>⌘</kbd> <kbd>Space</kbd>, then <kbd>⌘</kbd> <kbd>4</kbd>.</li>\n'
+          '<li><b>Clear them:</b> in that view, click the <b>More</b> button next to the search field and choose <b>Clear History</b>.</li>\n'
+          '</ul>\n'
+          '<h3>With Mintclip</h3>\n'
+          '<p>Mintclip, the clipboard history in Tidymint, lets you delete one item, the last 15 minutes, the last hour or everything. It skips content that password managers mark as secret, and '
+          'apps you add to its list.</p>\n'
+          '<figure class="fig-app wide"><img src="../mintclip.jpg" alt="The Mintclip list floating over Tidymint\'s Mintclip page, holding text, links, an image and a colour code" width="1600" '
+          'height="1050" loading="lazy"><figcaption>Mintclip in Tidymint: delete one item, the last hour, or everything you copied.</figcaption></figure>\n'
+          '<p>The full walk-through: <a href="{HOME}mintclip-clipboard-history-mac/">clipboard history on Mac</a>.</p>\n',
+  'faq': [('Why is copy and paste not working on my Mac?',
+           "Most often the app doesn't allow it there, and the Edit menu item is dimmed. Otherwise quit and reopen the app, then restart the Mac. Pasting to another device needs Universal Clipboard "
+           'set up.'),
+          ('How do I clear the clipboard on Mac?',
+           "Copy something new and the old item is replaced. On macOS 26 and later, open Spotlight's clipboard view with Command-Space, then Command-4, click More and choose Clear History."),
+          ('Why does my Mac ask if an app can paste from other apps?',
+           'Since macOS 15.4, macOS asks before an app reads the clipboard without you choosing Paste. Allow apps you trust, and change it later in System Settings, Privacy & Security.'),
+          ("Why can't I paste from my iPhone to my Mac?",
+           'Universal Clipboard needs both devices nearby, signed in with the same Apple Account, with Bluetooth, Wi-Fi and Handoff on. Apple also suggests updating and restarting both.')],
+  'sources': [('Apple: How to copy and paste on Mac', 'https://support.apple.com/102553'),
+              ('Apple: How to force an app to quit on Mac', 'https://support.apple.com/102586'),
+              ('Apple: Use Universal Clipboard to copy and paste between your Apple devices', 'https://support.apple.com/102430'),
+              ('Apple: Search your Clipboard history on Mac', 'https://support.apple.com/guide/mac-help/search-your-clipboard-history-mchl40d5b86b/26/mac/26'),
+              ('Apple Developer: NSPasteboard access behavior (macOS 15.4)', 'https://developer.apple.com/documentation/appkit/nspasteboard/accessbehavior-86972')],
+  'related': [],
+  'more': [('How to copy and paste on Mac', '{HOME}how-to-copy-and-paste-on-mac/', 'Every way to copy, cut and paste, including files.'),
+           ('How to paste without formatting on Mac', '{HOME}paste-without-formatting-mac/', 'Make pasted text match the document, in any app.'),
+           ('Drag and drop not working on Mac?', '{HOME}drag-and-drop-not-working-mac/', "What to check when files won't drag."),
+           ('Clipboard history on Mac', '{HOME}mintclip-clipboard-history-mac/', 'Find and paste back things you copied days ago.')],
+  'alt': 'copy-paste-khong-duoc-mac'},
+ {'lang': 'vi',
+  'slug': 'cach-copy-paste-tren-macbook',
+  'topic': 'start',
+  'date': '2026-12-18',
+  'read': '5 phút đọc',
+  'layout': 'A',
+  'title': 'Cách copy, paste trên MacBook: đủ mọi cách (2026) | Tidymint',
+  'desc': 'Cách copy và dán trên MacBook: phím tắt, menu Sửa, chuột phải, di chuyển file, dán sang iPhone và lấy lại thứ đã copy trước đó. Có ảnh, từng bước.',
+  'crumb': 'Copy, paste trên MacBook',
+  'h1': 'Cách copy, paste trên MacBook',
+  'dek': 'Sao chép, cắt và dán chữ, ảnh, file trên Mac. Phím tắt, menu, di chuyển file trong Finder, dán sang iPhone, và lấy lại thứ bạn đã copy trước đó.',
+  'side': 'Giữ mọi thứ bạn copy, bấm một lần là dán lại.',
+  'tldr': '',
+  'toc': [('phim-tat', 'Copy, dán bằng phím tắt'),
+          ('menu', 'Dùng menu Sửa hoặc chuột phải'),
+          ('file', 'Di chuyển file thay vì chép'),
+          ('thiet-bi', 'Dán sang iPhone, iPad'),
+          ('lich-su', 'Lấy lại thứ đã copy trước đó'),
+          ('faq', 'Câu hỏi thường gặp')],
+  'howto': ('Copy và dán trên Mac', ['Chọn chữ hoặc mục cần chép.', 'Nhấn Command-C để sao chép, hoặc Command-X để cắt.', 'Bấm vào chỗ cần dán.', 'Nhấn Command-V để dán.']),
+  'body': '\n'
+          '<p>Bạn mới chuyển từ Windows sang, hoặc chưa từng học phím tắt. Chép một dòng trên web sang email lẽ ra chỉ mất hai giây, không phải lục menu.</p>\n'
+          '<p class="answer"><b>Trả lời ngắn:</b> chọn thứ cần chép, nhấn <kbd>⌘</kbd> <kbd>C</kbd> để sao chép (hoặc <kbd>⌘</kbd> <kbd>X</kbd> để cắt), bấm vào chỗ cần dán rồi nhấn <kbd>⌘</kbd> '
+          '<kbd>V</kbd>. Muốn chữ dán vào theo kiểu chữ xung quanh, nhấn <kbd>⌥</kbd> <kbd>⇧</kbd> <kbd>⌘</kbd> <kbd>V</kbd>. Mac chỉ nhớ lần copy cuối; Tidymint giữ cả những lần trước đó.</p>\n'
+          '<div class="tbl"><table class="ways"><tr><th>Muốn làm gì</th><th>Phím</th><th>Ghi chú</th></tr>\n'
+          '<tr><td>Sao chép</td><td>⌘C</td><td>Dùng được ở hầu hết app</td></tr>\n'
+          '<tr><td>Cắt</td><td>⌘X</td><td>Chữ và mục app cho cắt</td></tr>\n'
+          '<tr><td>Dán</td><td>⌘V</td><td>Dán lần copy cuối</td></tr>\n'
+          '<tr><td>Dán và khớp kiểu</td><td>⌥⇧⌘V</td><td>Theo phông chữ xung quanh</td></tr>\n'
+          '<tr><td>Di chuyển file trong Finder</td><td>⌘C rồi ⌥⌘V</td><td>Finder không có lệnh Cắt cho file</td></tr></table></div>\n'
+          '\n'
+          '<h2 id="phim-tat">Copy, dán bằng phím tắt</h2>\n'
+          '<p>Các phím này dùng giống nhau ở gần như mọi app.</p>\n'
+          '<ol>\n'
+          '<li>Chọn chữ, ảnh hoặc file.</li>\n'
+          '<li>Nhấn <kbd>⌘</kbd> <kbd>C</kbd> để sao chép, hoặc <kbd>⌘</kbd> <kbd>X</kbd> để cắt.</li>\n'
+          '<li>Bấm vào chỗ cần dán.</li>\n'
+          '<li>Nhấn <kbd>⌘</kbd> <kbd>V</kbd>.</li>\n'
+          '</ol>\n'
+          '<p>Đang dùng bàn phím cho Windows? Apple gợi ý thử phím <kbd>Ctrl</kbd> hoặc phím logo Windows ở chỗ phím ⌘.</p>\n'
+          '<h3>Dán mà không kèm định dạng gốc</h3>\n'
+          '<p>Chữ chép từ web mang theo phông và màu. Nhấn <kbd>⌥</kbd> <kbd>⇧</kbd> <kbd>⌘</kbd> <kbd>V</kbd> thay cho ⌘V, chữ sẽ theo kiểu của tài liệu bạn dán vào. Chi tiết trong bài <a '
+          'href="{HOME}dan-khong-dinh-dang-mac/">cách dán không định dạng trên Mac</a>.</p>\n'
+          '\n'
+          '<h2 id="menu">Dùng menu Sửa hoặc chuột phải</h2>\n'
+          '<p>Quen dùng chuột thì mỗi lệnh có ở hai chỗ.</p>\n'
+          '<ul>\n'
+          '<li><b>Menu Sửa:</b> chọn <b>Sửa → Sao chép</b>, <b>Cắt</b> hoặc <b>Dán</b> trên menu bar (thanh menu).</li>\n'
+          '<li><b>Chuột phải:</b> giữ Control khi bấm (hoặc bấm chuột phải) vào phần đã chọn, rồi chọn <b>Sao chép</b>, <b>Cắt</b> hoặc <b>Dán</b>.</li>\n'
+          '</ul>\n'
+          '<p>Lệnh nào bị mờ là app không cho làm ở đó. Mỗi app tự quyết thứ gì được cắt, chép, dán.</p>\n'
+          '\n'
+          '<h2 id="file">Di chuyển file thay vì chép</h2>\n'
+          '<p>Finder không có lệnh Cắt cho file và thư mục. Muốn chuyển file:</p>\n'
+          '<ol>\n'
+          '<li>Chọn file trong Finder, nhấn <kbd>⌘</kbd> <kbd>C</kbd>.</li>\n'
+          '<li>Mở thư mục cần chuyển tới.</li>\n'
+          '<li>Nhấn <kbd>⌥</kbd> <kbd>⌘</kbd> <kbd>V</kbd>. File được chuyển sang, không còn ở thư mục cũ.</li>\n'
+          '</ol>\n'
+          '<p>Nếu chỉ nhấn <kbd>⌘</kbd> <kbd>V</kbd> thì Finder tạo bản sao, file gốc vẫn ở chỗ cũ. Bạn cũng có thể kéo file sang thư mục mới.</p>\n'
+          '<div class="ptip"><p><b>Mẹo:</b> copy liền mấy thứ rồi dán từng thứ vào một biểu mẫu. Mac chỉ giữ lần copy cuối; có lịch sử clipboard thì thứ nào cũng còn.</p></div>\n'
+          '\n'
+          '<h2 id="thiet-bi">Dán sang iPhone, iPad</h2>\n'
+          '<p>Bảng nhớ tạm chung (Universal Clipboard) cho bạn copy trên Mac rồi dán trên iPhone, iPad, và ngược lại. Tính năng chạy khi:</p>\n'
+          '<ul>\n'
+          '<li>Các thiết bị ở gần nhau.</li>\n'
+          '<li>Cùng đăng nhập một Tài khoản Apple.</li>\n'
+          '<li>Bật Bluetooth, Wi-Fi và Handoff (Handoff bật sẵn).</li>\n'
+          '</ul>\n'
+          '<p>Copy như bình thường trên máy này, dán như bình thường trên máy kia. Nội dung chỉ nằm đó một lúc, hoặc tới khi bạn copy thứ khác.</p>\n'
+          '\n'
+          '<h2 id="lich-su">Lấy lại thứ đã copy trước đó</h2>\n'
+          '<p>Copy thứ mới là thứ cũ bị thay. Muốn xem thứ đang nằm trong clipboard, đọc bài <a href="{HOME}clipboard-o-dau-tren-mac/">clipboard trên Mac ở đâu</a>. Có hai cách lấy lại thứ cũ.</p>\n'
+          '<h3>Spotlight, từ macOS 26</h3>\n'
+          '<p>Nhấn <kbd>⌘</kbd> <kbd>Space</kbd>, rồi <kbd>⌘</kbd> <kbd>4</kbd> để xem các lần copy gần đây. Chọn một mục, nhấn <kbd>⌘</kbd> <kbd>C</kbd>, rồi dán như thường. Lần đầu có thể phải bấm '
+          '<b>Enable</b>.</p>\n'
+          '<h3>Mintclip trong Tidymint</h3>\n'
+          '<p>Mintclip giữ 100 lần copy gần nhất, cả ảnh và link. Nhấn <kbd>⌃</kbd> <kbd>⌥</kbd> <kbd>V</kbd>, gõ một chữ bạn nhớ, bấm vào mục: Mintclip dán thẳng vào app bạn đang dùng.</p>\n'
+          '<figure class="fig-app wide"><img src="../mintclip.jpg" alt="Danh sách Mintclip nổi trên trang Mintclip của Tidymint, đang giữ chữ, link, một ảnh và một mã màu" width="1600" height="1050" '
+          'loading="lazy"><figcaption>Mintclip trong Tidymint: các lần copy gần đây, mới nhất ở trên, xem trước ở dưới.</figcaption></figure>\n'
+          '<p>Bật trong Tidymint ở <b>Công cụ → Mintclip</b>. Mọi thứ nằm trên máy bạn. Hướng dẫn đủ: <a href="{HOME}mintclip-lich-su-clipboard-mac/">lịch sử clipboard trên Mac</a>.</p>\n',
+  'faq': [('Phím tắt copy, paste trên MacBook là gì?',
+           'Command-C sao chép, Command-X cắt, Command-V dán. Option-Shift-Command-V dán và khớp kiểu chữ xung quanh. Các phím này dùng được ở hầu hết app.'),
+          ('Cắt và dán file trên Mac thế nào?', 'Finder không có lệnh Cắt cho file. Chọn file, nhấn Command-C, mở thư mục mới rồi nhấn Option-Command-V. File được chuyển sang chứ không tạo bản sao.'),
+          ('Vì sao không copy, dán được trong một app?',
+           'Mỗi app tự quyết thứ gì được cắt, chép, dán. Khi không được, mục trong menu bị mờ và phím tắt không có tác dụng. Bài copy, paste không được trên Mac nói tiếp các bước.'),
+          ('Clipboard trên Mac nằm ở đâu?', 'Mac chỉ nhớ lần copy cuối, xem được ở Finder, Sửa, Hiển thị Bảng nhớ tạm. Từ macOS 26, Spotlight hiện các lần copy gần đây: nhấn Command-Space rồi Command-4.')],
+  'sources': [('Apple: Cách sao chép và dán trên máy Mac', 'https://support.apple.com/vi-vn/102553'),
+              ('Apple: Phím tắt trên máy Mac', 'https://support.apple.com/vi-vn/102650'),
+              ('Apple: Sử dụng Bảng nhớ tạm chung để sao chép và dán giữa các thiết bị Apple', 'https://support.apple.com/vi-vn/102430'),
+              ('Apple: Tìm kiếm lịch sử Bảng nhớ tạm trên Mac (tiếng Anh)', 'https://support.apple.com/guide/mac-help/search-your-clipboard-history-mchl40d5b86b/26/mac/26')],
+  'related': [],
+  'more': [('Cách dán không định dạng trên Mac', '{HOME}dan-khong-dinh-dang-mac/', 'Chữ dán vào theo kiểu của tài liệu, ở mọi app.'),
+           ('Copy, paste không được trên Mac', '{HOME}copy-paste-khong-duoc-mac/', 'Kiểm gì trước, khi ⌘C hay ⌘V không chạy.'),
+           ('Lịch sử clipboard trên Mac', '{HOME}mintclip-lich-su-clipboard-mac/', 'Tìm và dán lại thứ đã copy từ mấy hôm trước.'),
+           ('Gom file từ nhiều nơi về một kệ nổi', '{HOME}mintdrop-ke-tha-file-mac/', 'Kéo file từ nhiều thư mục, rồi thả từng file đúng chỗ.')],
+  'alt': 'how-to-copy-and-paste-on-mac'},
+ {'lang': 'vi',
+  'slug': 'dan-khong-dinh-dang-mac',
+  'topic': 'start',
+  'date': '2026-12-18',
+  'read': '4 phút đọc',
+  'layout': 'A',
+  'title': 'Cách dán không định dạng trên Mac (2026) | Tidymint',
+  'desc': 'Dán chữ trên Mac không kèm phông, màu và link gốc: phím tắt Dán và khớp kiểu, các app dùng phím khác, đặt phím dễ bấm hơn và cách dán bằng một cú bấm.',
+  'crumb': 'Dán không định dạng',
+  'h1': 'Cách dán không định dạng trên Mac',
+  'dek': 'Dán chữ mà không kèm phông, màu và link gốc. Phím tắt Dán và khớp kiểu của Mac, các app dùng phím khác, và cách đặt phím dễ bấm hơn.',
+  'side': 'Giữ ⌥ rồi bấm để dán mọi thứ thành chữ thường.',
+  'tldr': '',
+  'toc': [('khop-kieu', 'Dùng Dán và khớp kiểu'), ('app-khac', 'App dùng phím khác'), ('phim-tat', 'Đặt phím dễ bấm hơn'), ('tidymint', 'Dán chữ thường bằng Mintclip'), ('faq', 'Câu hỏi thường gặp')],
+  'howto': ('Dán không định dạng trên Mac', ['Sao chép chữ bằng Command-C.', 'Bấm vào chỗ cần dán.', 'Nhấn Option-Shift-Command-V, hoặc chọn Sửa, Dán và khớp kiểu.']),
+  'body': '\n'
+          '<p>Bạn chép một đoạn trên web sang email, và nó hiện ra với phông khác, cỡ khác, kèm một link xanh bạn không cần.</p>\n'
+          '<p class="answer"><b>Trả lời ngắn:</b> nhấn <kbd>⌥</kbd> <kbd>⇧</kbd> <kbd>⌘</kbd> <kbd>V</kbd>, hoặc chọn <b>Sửa → Dán và khớp kiểu</b>. Chữ sẽ theo phông, màu và cỡ của chữ xung quanh. '
+          'Google Tài liệu dùng <kbd>⇧</kbd> <kbd>⌘</kbd> <kbd>V</kbd>.</p>\n'
+          '<div class="tbl"><table class="ways"><tr><th>Cách</th><th>Dùng được ở</th><th>Ghi chú</th></tr>\n'
+          '<tr><td>⌥⇧⌘V hoặc Sửa → Dán và khớp kiểu</td><td>App có mục này</td><td>Có sẵn trong macOS</td></tr>\n'
+          '<tr><td>⇧⌘V</td><td>Google Tài liệu</td><td>Phím riêng của Google</td></tr>\n'
+          '<tr><td>Phím tắt bạn tự đặt</td><td>App có mục này</td><td>Đặt trong cài đặt Bàn phím</td></tr>\n'
+          '<tr><td>Mintclip: giữ ⌥ rồi bấm</td><td>Mọi app</td><td>Tidymint Plus</td></tr></table></div>\n'
+          '\n'
+          '<h2 id="khop-kieu">Dùng Dán và khớp kiểu</h2>\n'
+          '<p>Đây là cách có sẵn, dùng được trong Mail, Ghi chú, Pages, TextEdit và đa số app trên Mac.</p>\n'
+          '<ol>\n'
+          '<li>Sao chép chữ bằng <kbd>⌘</kbd> <kbd>C</kbd>.</li>\n'
+          '<li>Bấm vào chỗ cần dán.</li>\n'
+          '<li>Nhấn <kbd>⌥</kbd> <kbd>⇧</kbd> <kbd>⌘</kbd> <kbd>V</kbd>, hoặc chọn <b>Sửa → Dán và khớp kiểu</b>.</li>\n'
+          '</ol>\n'
+          '<p>Chữ vừa dán giờ giống chữ xung quanh. Menu Sửa không có mục này nghĩa là app đó không hỗ trợ.</p>\n'
+          '<h3>Chỉ dán kiểu chữ</h3>\n'
+          '<p>Nhiều app soạn thảo có cả chiều ngược lại: <kbd>⌥</kbd> <kbd>⌘</kbd> <kbd>C</kbd> chép kiểu của một đoạn chữ, <kbd>⌥</kbd> <kbd>⌘</kbd> <kbd>V</kbd> (Paste Style) áp kiểu đó cho chữ '
+          'đang chọn.</p>\n'
+          '\n'
+          '<h2 id="app-khac">App dùng phím khác</h2>\n'
+          '<p>Mỗi app tự đặt phím tắt. Xem menu Sửa của app trước.</p>\n'
+          '<ul>\n'
+          '<li><b>Google Tài liệu:</b> <kbd>⇧</kbd> <kbd>⌘</kbd> <kbd>V</kbd> dán không kèm định dạng.</li>\n'
+          '<li><b>App khác:</b> tìm trong menu Sửa mục kiểu Dán và khớp kiểu hay Dán đặc biệt (Paste Special).</li>\n'
+          '</ul>\n'
+          '<div class="ptip"><p><b>Mẹo:</b> gặp app khó tính, dán tạm vào một cửa sổ TextEdit đã chuyển sang chữ thường (<b>Định dạng → Tạo văn bản thuần túy</b>), chép lại từ đó rồi dán.</p></div>\n'
+          '\n'
+          '<h2 id="phim-tat">Đặt phím dễ bấm hơn</h2>\n'
+          '<p>Bốn phím khá khó bấm. Bạn có thể đặt phím riêng cho Dán và khớp kiểu.</p>\n'
+          '<ol>\n'
+          '<li>Mở <b>Cài đặt hệ thống → Bàn phím → Phím tắt</b>, chọn <b>Phím tắt ứng dụng</b>.</li>\n'
+          '<li>Bấm nút <b>Thêm</b> (<kbd>+</kbd>), ở menu Ứng dụng chọn <b>Tất cả ứng dụng</b>.</li>\n'
+          '<li>Gõ đúng tên lệnh như trong menu vào ô <b>Tiêu đề menu</b>: <b>Dán và khớp kiểu</b>.</li>\n'
+          '<li>Nhấn tổ hợp phím bạn muốn, rồi bấm <b>Xong</b>.</li>\n'
+          '</ol>\n'
+          '<p>Chọn phím chưa lệnh nào dùng. Apple ghi rõ: phím tắt trùng với lệnh khác sẽ không chạy.</p>\n'
+          '\n'
+          '<h2 id="tidymint">Dán chữ thường bằng Mintclip</h2>\n'
+          '<p>Mintclip, phần lịch sử clipboard của Tidymint, giữ các lần copy gần đây. Bấm một mục là dán kèm định dạng. Có Tidymint Plus, giữ <kbd>⌥</kbd> khi bấm thì mục được dán thành chữ thường, '
+          'vẫn giữ xuống dòng, ở mọi app.</p>\n'
+          '<ol>\n'
+          '<li>Nhấn <kbd>⌃</kbd> <kbd>⌥</kbd> <kbd>V</kbd> để mở danh sách.</li>\n'
+          '<li>Tìm mục cần dán, hoặc gõ một chữ trong đó.</li>\n'
+          '<li>Giữ <kbd>⌥</kbd> rồi bấm vào mục.</li>\n'
+          '</ol>\n'
+          '<figure class="fig-app wide"><img src="../mintclip.jpg" alt="Danh sách Mintclip nổi trên trang Mintclip của Tidymint, đang giữ chữ, link, một ảnh và một mã màu" width="1600" height="1050" '
+          'loading="lazy"><figcaption>Mintclip giữ các lần copy gần đây. Có Plus, giữ ⌥ rồi bấm để dán thành chữ thường.</figcaption></figure>\n'
+          '<p>Dán thẳng vào app cần quyền Trợ năng cho Tidymint. Chưa cấp thì mục được đưa lên clipboard, bạn tự nhấn <kbd>⌘</kbd> <kbd>V</kbd>.</p>\n',
+  'faq': [('Phím tắt dán không định dạng trên Mac là gì?',
+           'Option-Shift-Command-V dán và khớp kiểu chữ xung quanh ở hầu hết app trên Mac, giống lệnh Sửa, Dán và khớp kiểu. Google Tài liệu dùng Shift-Command-V.'),
+          ('Vì sao Option-Shift-Command-V không chạy ở vài app?', 'Mỗi app tự quyết có lệnh dán nào và phím gì. Menu Sửa không có mục Dán và khớp kiểu thì phím tắt này không làm gì ở app đó.'),
+          ('Có cách nào để Mac luôn dán không định dạng?',
+           'macOS không có cài đặt này. Bạn có thể đặt phím dễ bấm hơn cho Dán và khớp kiểu trong cài đặt Bàn phím, hoặc giữ Option rồi bấm một mục trong Mintclip để dán thành chữ thường.'),
+          ('Dán và khớp kiểu làm gì?', 'Lệnh này dán lần copy cuối và cho nó phông, màu, cỡ chữ của đoạn chữ ở chỗ bạn dán, thay vì giữ kiểu chữ lúc copy.')],
+  'sources': [('Apple: Cách sao chép và dán trên máy Mac', 'https://support.apple.com/vi-vn/102553'),
+              ('Apple: Phím tắt trên máy Mac', 'https://support.apple.com/vi-vn/102650'),
+              ('Apple: Tạo phím tắt cho ứng dụng trên Mac', 'https://support.apple.com/vi-vn/guide/mac-help/mchlp2271/mac'),
+              ('Google: Phím tắt cho Google Tài liệu', 'https://support.google.com/docs/answer/179738?hl=vi'),
+              ('Apple: Tạo, mở và chuyển đổi tài liệu trong TextEdit', 'https://support.apple.com/vi-vn/guide/textedit/txtee6663a0e/mac')],
+  'related': [],
+  'more': [('Cách copy, paste trên MacBook', '{HOME}cach-copy-paste-tren-macbook/', 'Đủ mọi cách chép, cắt, dán, cả với file.'),
+           ('Copy, paste không được trên Mac', '{HOME}copy-paste-khong-duoc-mac/', 'Kiểm gì trước, khi ⌘C hay ⌘V không chạy.'),
+           ('Lịch sử clipboard trên Mac', '{HOME}mintclip-lich-su-clipboard-mac/', 'Tìm và dán lại thứ đã copy từ mấy hôm trước.'),
+           ('Chia đôi màn hình MacBook bằng một phím', '{HOME}mintangle-xep-cua-so-mac/', 'Hai cửa sổ cạnh nhau, chỉ một phím.')],
+  'alt': 'paste-without-formatting-mac'},
+ {'lang': 'vi',
+  'slug': 'copy-paste-khong-duoc-mac',
+  'topic': 'start',
+  'date': '2026-12-18',
+  'read': '5 phút đọc',
+  'layout': 'A',
+  'title': 'Copy, paste không được trên Mac: cách sửa | Tidymint',
+  'desc': 'Copy, paste không được trên MacBook? Kiểm app, thoát rồi mở lại, cho phép app dán từ app khác, sửa Bảng nhớ tạm chung và cách xoá clipboard trên Mac.',
+  'crumb': 'Copy, paste không được',
+  'h1': 'Copy, paste không được trên Mac: cách sửa',
+  'dek': 'Khi ⌘C hay ⌘V không làm gì trên Mac. Kiểm gì trước, cách lấy lại việc dán ở một app hay mọi app, sửa việc dán giữa các thiết bị, và cách xoá clipboard.',
+  'side': 'Lịch sử clipboard tạm dừng được, xoá được.',
+  'tldr': '',
+  'toc': [('kiem-app', 'Xem app có cho làm không'),
+          ('mo-lai', 'Thoát app, rồi khởi động lại máy'),
+          ('cho-phep', 'Cho app dán từ app khác'),
+          ('thiet-bi', 'Sửa việc dán giữa các thiết bị'),
+          ('xoa', 'Xoá clipboard'),
+          ('faq', 'Câu hỏi thường gặp')],
+  'howto': ('Sửa copy, paste trên Mac',
+            ['Mở menu Sửa: Sao chép hay Dán bị mờ nghĩa là app không cho làm ở đó.',
+             'Thoát app bằng Command-Q rồi mở lại.',
+             'Vẫn lỗi thì khởi động lại máy.',
+             'Với thiết bị khác, kiểm cùng Tài khoản Apple, Bluetooth, Wi-Fi và Handoff.']),
+  'body': '\n'
+          '<p>Bạn nhấn <kbd>⌘</kbd> <kbd>C</kbd> rồi <kbd>⌘</kbd> <kbd>V</kbd> mà chẳng có gì hiện ra. Hoặc dán ra thứ đã copy từ một tiếng trước.</p>\n'
+          '<p class="answer"><b>Trả lời ngắn:</b> mở menu <b>Sửa</b> trước. Sao chép hay Dán bị mờ là app không cho làm ở đó. Không mờ thì thoát app bằng <kbd>⌘</kbd> <kbd>Q</kbd> rồi mở lại, vẫn '
+          'lỗi thì khởi động lại máy. Dán sang iPhone cần cùng Tài khoản Apple, bật Bluetooth, Wi-Fi và Handoff ở cả hai máy.</p>\n'
+          '<div class="tbl"><table class="ways"><tr><th>Hiện tượng</th><th>Lý do hay gặp</th><th>Thử</th></tr>\n'
+          '<tr><td>Sao chép hay Dán bị mờ</td><td>App không cho làm ở đó</td><td>Kéo thả, hoặc chép từ chỗ khác</td></tr>\n'
+          '<tr><td>Một app không dán được</td><td>App đó bị treo</td><td>Thoát rồi mở lại</td></tr>\n'
+          '<tr><td>Không app nào dán được</td><td>Máy cần khởi động lại</td><td>Khởi động lại</td></tr>\n'
+          '<tr><td>App hỏi xin dán từ app khác</td><td>macOS kiểm quyền riêng tư</td><td>Cho phép, hoặc đổi trong Cài đặt</td></tr>\n'
+          '<tr><td>iPhone không nhận nội dung</td><td>Bảng nhớ tạm chung chưa đủ điều kiện</td><td>Cùng tài khoản, Bluetooth, Wi-Fi, Handoff</td></tr></table></div>\n'
+          '\n'
+          '<h2 id="kiem-app">Xem app có cho làm không</h2>\n'
+          '<p>Mỗi app tự quyết thứ gì được cắt, chép, dán và ở đâu. Khi không được, mục trong menu bị mờ và phím tắt không có tác dụng.</p>\n'
+          '<ol>\n'
+          '<li>Chọn lại thứ cần chép, rồi mở menu <b>Sửa</b>.</li>\n'
+          '<li>Xem <b>Sao chép</b>, <b>Cắt</b>, <b>Dán</b>: bị mờ là không làm được ở đây.</li>\n'
+          '</ol>\n'
+          '<p>File và thư mục là trường hợp hay gặp: Finder không có lệnh Cắt cho chúng. Chép bằng <kbd>⌘</kbd> <kbd>C</kbd>, chuyển bằng <kbd>⌥</kbd> <kbd>⌘</kbd> <kbd>V</kbd>, hoặc kéo file '
+          'sang.</p>\n'
+          '\n'
+          '<h2 id="mo-lai">Thoát app, rồi khởi động lại máy</h2>\n'
+          '<p>Menu vẫn có lệnh mà không có gì xảy ra thì thử từ bước nhỏ.</p>\n'
+          '<ol>\n'
+          '<li>Nhấn <kbd>⌘</kbd> <kbd>Q</kbd> trong app, rồi mở lại app.</li>\n'
+          '<li>App không chịu thoát: nhấn <kbd>⌥</kbd> <kbd>⌘</kbd> <kbd>Esc</kbd>, chọn app, bấm <b>Bắt buộc thoát</b>. Với Finder, nút này là <b>Khởi chạy lại</b>.</li>\n'
+          '<li>Mọi app đều lỗi: chọn <b>menu Apple → Khởi động lại</b>.</li>\n'
+          '</ol>\n'
+          '<p>Bắt buộc thoát không cho app kịp lưu, nên lưu bài trước nếu được.</p>\n'
+          '\n'
+          '<h2 id="cho-phep">Cho app dán từ app khác</h2>\n'
+          '<p>Từ macOS 15.4, macOS hỏi trước khi một app tự đọc clipboard mà bạn không chọn Dán. App lịch sử clipboard và vài app chat, app điền biểu mẫu sẽ gặp hỏi này. Chọn cho phép với app bạn '
+          'tin.</p>\n'
+          '<p>Muốn đổi lại, mở <b>Cài đặt hệ thống → Quyền riêng tư &amp; Bảo mật</b>, tìm mục <b>Paste from Other Apps</b>. Lần <kbd>⌘</kbd> <kbd>V</kbd> do chính bạn nhấn thì không bao giờ bị '
+          'chặn.</p>\n'
+          '<div class="ptip"><p><b>Mẹo:</b> dán ra thứ cũ thì copy lại và mở menu Sửa ngay. Sao chép bị mờ nghĩa là lần copy đầu chưa hề diễn ra.</p></div>\n'
+          '\n'
+          '<h2 id="thiet-bi">Sửa việc dán giữa các thiết bị</h2>\n'
+          '<p>Bảng nhớ tạm chung đưa nội dung bạn copy sang iPhone, iPad hay Mac ở gần. Kiểm từng máy:</p>\n'
+          '<ul>\n'
+          '<li>Cùng đăng nhập một Tài khoản Apple.</li>\n'
+          '<li>Bật Bluetooth, Wi-Fi và Handoff.</li>\n'
+          '<li>Các máy ở gần nhau.</li>\n'
+          '</ul>\n'
+          '<p>Vẫn không được? Apple gợi ý cài bản cập nhật và khởi động lại cả hai máy. Nội dung chỉ nằm đó một lúc, nên dán ngay sau khi copy.</p>\n'
+          '\n'
+          '<h2 id="xoa">Xoá clipboard</h2>\n'
+          '<p>Copy thứ mới là thứ cũ bị thay. Muốn xem clipboard đang giữ gì trước, đọc bài <a href="{HOME}clipboard-o-dau-tren-mac/">clipboard trên Mac ở đâu</a>. Từ macOS 26, Spotlight còn giữ các lần copy gần đây:</p>\n'
+          '<ul>\n'
+          '<li><b>Xem các lần copy gần đây:</b> nhấn <kbd>⌘</kbd> <kbd>Space</kbd>, rồi <kbd>⌘</kbd> <kbd>4</kbd>.</li>\n'
+          '<li><b>Xoá:</b> ở màn đó, bấm nút <b>Thêm</b> (More) cạnh ô tìm, chọn <b>Xoá lịch sử</b> (Clear History).</li>\n'
+          '</ul>\n'
+          '<h3>Với Mintclip</h3>\n'
+          '<p>Mintclip, phần lịch sử clipboard của Tidymint, cho xoá một mục, 15 phút vừa qua, một giờ vừa qua hoặc tất cả. Mintclip bỏ qua nội dung trình quản lý mật khẩu đánh dấu bí mật, và các '
+          'app bạn thêm vào danh sách loại trừ.</p>\n'
+          '<figure class="fig-app wide"><img src="../mintclip.jpg" alt="Danh sách Mintclip nổi trên trang Mintclip của Tidymint, đang giữ chữ, link, một ảnh và một mã màu" width="1600" height="1050" '
+          'loading="lazy"><figcaption>Mintclip trong Tidymint: xoá một mục, một giờ vừa qua, hoặc mọi thứ bạn đã copy.</figcaption></figure>\n'
+          '<p>Hướng dẫn đủ: <a href="{HOME}mintclip-lich-su-clipboard-mac/">lịch sử clipboard trên Mac</a>.</p>\n',
+  'faq': [('Vì sao MacBook không copy, paste được?',
+           'Hay gặp nhất là app không cho làm ở đó, mục trong menu Sửa bị mờ. Nếu không, thoát rồi mở lại app, rồi khởi động lại máy. Dán sang thiết bị khác cần thiết lập Bảng nhớ tạm chung.'),
+          ('Xoá clipboard trên Mac thế nào?', 'Copy thứ mới là thứ cũ bị thay. Từ macOS 26, mở màn clipboard của Spotlight bằng Command-Space rồi Command-4, bấm nút Thêm và chọn Xoá lịch sử.'),
+          ('Vì sao Mac hỏi app có được dán từ app khác không?',
+           'Từ macOS 15.4, macOS hỏi trước khi một app đọc clipboard mà bạn không chọn Dán. Cho phép app bạn tin, đổi lại sau ở Cài đặt hệ thống, Quyền riêng tư & Bảo mật.'),
+          ('Vì sao không dán được từ iPhone sang Mac?',
+           'Bảng nhớ tạm chung cần hai máy ở gần, cùng Tài khoản Apple, bật Bluetooth, Wi-Fi và Handoff. Apple cũng gợi ý cập nhật và khởi động lại cả hai máy.')],
+  'sources': [('Apple: Cách sao chép và dán trên máy Mac', 'https://support.apple.com/vi-vn/102553'),
+              ('Apple: Cách bắt buộc thoát ứng dụng trên máy Mac', 'https://support.apple.com/vi-vn/102586'),
+              ('Apple: Sử dụng Bảng nhớ tạm chung để sao chép và dán giữa các thiết bị Apple', 'https://support.apple.com/vi-vn/102430'),
+              ('Apple: Tìm kiếm lịch sử Bảng nhớ tạm trên Mac (tiếng Anh)', 'https://support.apple.com/guide/mac-help/search-your-clipboard-history-mchl40d5b86b/26/mac/26'),
+              ('Apple Developer: NSPasteboard access behavior, macOS 15.4 (tiếng Anh)', 'https://developer.apple.com/documentation/appkit/nspasteboard/accessbehavior-86972')],
+  'related': [],
+  'more': [('Cách copy, paste trên MacBook', '{HOME}cach-copy-paste-tren-macbook/', 'Đủ mọi cách chép, cắt, dán, cả với file.'),
+           ('Cách dán không định dạng trên Mac', '{HOME}dan-khong-dinh-dang-mac/', 'Chữ dán vào theo kiểu của tài liệu, ở mọi app.'),
+           ('Kéo thả không được trên Mac', '{HOME}keo-tha-khong-duoc-mac/', 'Kiểm gì khi file không kéo được.'),
+           ('Lịch sử clipboard trên Mac', '{HOME}mintclip-lich-su-clipboard-mac/', 'Tìm và dán lại thứ đã copy từ mấy hôm trước.')],
+  'alt': 'copy-paste-not-working-mac'},
+ {'lang': 'en',
+  'slug': 'customize-menu-bar-mac',
+  'topic': 'start',
+  'date': '2026-12-18',
+  'read': '5 min read',
+  'layout': 'A',
+  'title': 'How to Customize the Menu Bar on Mac (2026) | Tidymint',
+  'desc': 'Customize the Mac menu bar: choose which icons show, move or remove them with Command-drag, hide the menu bar, and gather app icons into groups.',
+  'crumb': 'Customize the menu bar',
+  'h1': 'How to Customize the Menu Bar on Mac',
+  'dek': "Choose which icons sit in your Mac's menu bar, put them in the order you like, hide the bar itself, and deal with app icons that crowd it or slide behind the notch.",
+  'side': 'Gather menu bar icons into groups, one click away.',
+  'tldr': '',
+  'toc': [('settings', 'Choose which icons show'),
+          ('move', 'Move or remove an icon'),
+          ('hide', 'Hide the menu bar'),
+          ('crowded', 'When app icons crowd the bar'),
+          ('mintbar', 'Gather icons into groups with Mintbar'),
+          ('faq', 'FAQ')],
+  'howto': ('Choose which icons show in the Mac menu bar',
+            ['Choose Apple menu, System Settings, then click Menu Bar.', 'Under Menu Bar Controls, turn items on or off.', 'Under Allow in the Menu Bar, turn app icons on or off.']),
+  'body': '\n'
+          "<p>Wi-Fi, battery, a VPN, cloud sync, a chat app, a screen recorder: every app you install wants a spot at the top right of your screen, until you can't find the one you need.</p>\n"
+          '<p class="answer"><b>The short answer:</b> open <b>System Settings → Menu Bar</b> to choose which system items and app icons appear. To rearrange icons, hold <kbd>⌘</kbd> and drag them; '
+          'drag one off the bar while holding <kbd>⌘</kbd> to remove it. To keep app icons without the clutter, gather them into groups with Mintbar.</p>\n'
+          '<div class="tbl"><table class="ways"><tr><th>Way</th><th>What it does</th><th>Note</th></tr>\n'
+          '<tr><td>Menu Bar settings</td><td>Shows or hides system items and app icons</td><td>Built into macOS</td></tr>\n'
+          '<tr><td>⌘-drag</td><td>Moves or removes an icon</td><td>Built into macOS</td></tr>\n'
+          '<tr><td>Automatically hide the menu bar</td><td>Hides the whole bar until you point at it</td><td>Built into macOS</td></tr>\n'
+          '<tr><td>Mintbar groups</td><td>Puts app icons behind one group icon</td><td>Tidymint, 2 groups free</td></tr></table></div>\n'
+          '\n'
+          '<h2 id="settings">Choose which icons show</h2>\n'
+          '<p>Most icons can be switched on or off in one place.</p>\n'
+          '<ol>\n'
+          '<li>Choose <b>Apple menu → System Settings</b>, then click <b>Menu Bar</b> in the sidebar.</li>\n'
+          '<li>Under <b>Menu Bar Controls</b>, turn items such as Wi-Fi, Bluetooth, Battery or Sound on or off.</li>\n'
+          "<li>For some items, pick <b>Show When Active</b> to see the icon only while it's in use.</li>\n"
+          "<li>Under <b>Allow in the Menu Bar</b>, turn off the apps whose icon you don't want.</li>\n"
+          '</ol>\n'
+          '<p>The clock always stays. More controls live in Control Center, and you can drag them to the menu bar when you customize Control Center.</p>\n'
+          '<h3>Battery percentage</h3>\n'
+          '<p>Click <b>Battery Options</b> next to Battery on the same page to show the percentage. It always shows when Battery sits in Control Center.</p>\n'
+          '\n'
+          '<h2 id="move">Move or remove an icon</h2>\n'
+          '<ol>\n'
+          '<li>Hold <kbd>⌘</kbd>.</li>\n'
+          '<li>Drag an icon left or right, and let go where you want it.</li>\n'
+          '<li>To remove it, keep holding <kbd>⌘</kbd> and drag the icon off the menu bar.</li>\n'
+          '</ol>\n'
+          '<p>An app you remove this way keeps running. To bring an app icon back, turn it on again under <b>Allow in the Menu Bar</b>.</p>\n'
+          '<div class="ptip"><p><b>Pro tip:</b> put the icons you use most at the right end, next to the clock. On a smaller screen, the ones at the left end are the first to get '
+          'squeezed.</p></div>\n'
+          '\n'
+          '<h2 id="hide">Hide the menu bar</h2>\n'
+          '<p>In <b>System Settings → Menu Bar</b>, set <b>Automatically hide and show the menu bar</b>:</p>\n'
+          '<ul>\n'
+          '<li><b>Always:</b> hidden until you move the pointer to the top of the screen.</li>\n'
+          '<li><b>On Desktop Only</b> or <b>In Full Screen Only:</b> hidden in one case only.</li>\n'
+          '<li><b>Never:</b> always shown.</li>\n'
+          '</ul>\n'
+          '\n'
+          '<h2 id="crowded">When app icons crowd the bar</h2>\n'
+          '<p>App menus on the left and icons on the right share the same bar. When an app has long menus, icons at the left of the icon area can be pushed out of sight. On a MacBook with a notch, '
+          'the space in the middle is taken, and users report icons hidden behind it.</p>\n'
+          '<p>Turning icons off in Menu Bar settings frees space but you lose the icon. To keep every icon reachable, group them.</p>\n'
+          '\n'
+          '<h2 id="mintbar">Gather icons into groups with Mintbar</h2>\n'
+          '<p>Mintbar, the menu bar tool in Tidymint, puts the icons of the apps you choose behind one group icon. Click the group and its apps open right below; click one to open its menu. No app '
+          'is quit.</p>\n'
+          '<ol>\n'
+          '<li>In Tidymint, choose <b>Tools → Mintbar</b> and click <b>Turn on</b>.</li>\n'
+          '<li>On macOS 27, allow Accessibility and Screen &amp; System Audio Recording for Tidymint when asked.</li>\n'
+          '<li>Under <b>Groups</b>, click <b>New group</b>, then tick the apps to gather.</li>\n'
+          '</ol>\n'
+          '<figure class="fig-app wide"><img src="../mintbar.jpg" alt="The Mintbar page in Tidymint: the apps with a menu bar icon and two groups, AI and Connection" width="1600" height="1079" '
+          'loading="lazy"><figcaption>The Mintbar page: which group each app is in, and the two groups in use.</figcaption></figure>\n'
+          '<p>Two groups of 4 apps each are free; Plus has no limit. The full walk-through: <a href="{HOME}mintbar-tidy-menu-bar-mac/">tidy a crowded menu bar with Mintbar</a>.</p>\n',
+  'faq': [('How do I remove icons from the menu bar on Mac?',
+           'Hold Command and drag the icon off the menu bar. Or open System Settings, Menu Bar, and turn the item off under Menu Bar Controls or Allow in the Menu Bar.'),
+          ('How do I rearrange menu bar icons on Mac?', 'Hold the Command key and drag an icon to a new spot in the menu bar, then let go.'),
+          ('How do I hide the menu bar on Mac?', 'Open System Settings, Menu Bar, and set Automatically hide and show the menu bar to Always. Move the pointer to the top of the screen to show it.'),
+          ('Why are some menu bar icons missing?',
+           "They may be turned off in Menu Bar settings, or pushed out of sight when an app's menus are long. On MacBooks with a notch, users also report icons hidden behind it.")],
+  'sources': [("Apple: What's in the menu bar on Mac?", 'https://support.apple.com/guide/mac-help/mchlp1446/mac'),
+              ('Apple: Change Menu Bar settings on Mac', 'https://support.apple.com/guide/mac-help/mchlad96d366/mac'),
+              ('Apple Community: menu bar items hidden by the notch (user reports)', 'https://discussions.apple.com/thread/255503848')],
+  'related': [],
+  'more': [('Tidy a crowded menu bar with Mintbar', '{HOME}mintbar-tidy-menu-bar-mac/', 'Gather icons into groups, each one click away.'),
+           ('How to stop apps opening at startup', '{HOME}stop-apps-opening-at-startup-mac/', 'Fewer apps at login means fewer icons up top.'),
+           ('How to split screen on Mac', '{HOME}mintangle-window-tiling-mac/', 'Two windows side by side, with one key.'),
+           ('How to copy and paste on Mac', '{HOME}how-to-copy-and-paste-on-mac/', 'Every way to copy, cut and paste, including files.')],
+  'alt': 'tuy-chinh-thanh-menu-mac'},
+ {'lang': 'en',
+  'slug': 'drag-and-drop-not-working-mac',
+  'topic': 'start',
+  'date': '2026-12-18',
+  'read': '4 min read',
+  'layout': 'A',
+  'title': 'Drag and Drop Not Working on Mac? How to Fix It | Tidymint',
+  'desc': 'Drag and drop not working on Mac? Relaunch Finder, restart, check trackpad dragging settings, move files with the keyboard, or use a drop shelf.',
+  'crumb': 'Drag and drop not working',
+  'h1': 'Drag and Drop Not Working on Mac? How to Fix It',
+  'dek': "When files won't drag, or snap back when you let go. Relaunch Finder, restart, check how your trackpad drags, and move files with the keyboard or a shelf when dragging is awkward.",
+  'side': 'Gather files on a shelf, then drop each where it belongs.',
+  'tldr': '',
+  'toc': [('finder', 'Relaunch Finder'),
+          ('restart', 'Restart your Mac'),
+          ('trackpad', 'Check how your trackpad drags'),
+          ('keyboard', 'Move files with the keyboard instead'),
+          ('shelf', 'Use a shelf for long drags'),
+          ('faq', 'FAQ')],
+  'howto': ('Fix drag and drop on Mac',
+            ['Press Option-Command-Esc, select Finder and click Relaunch.',
+             'If it still fails, choose Apple menu, Restart.',
+             'On a trackpad, check Accessibility, Pointer Control, Trackpad Options for the dragging style.',
+             'Move files with Command-C, then Option-Command-V.']),
+  'body': '\n'
+          "<p>You drag a file to a folder and nothing happens: it won't lift, or it jumps back the moment you let go.</p>\n"
+          '<p class="answer"><b>The short answer:</b> press <kbd>⌥</kbd> <kbd>⌘</kbd> <kbd>Esc</kbd>, select <b>Finder</b> and click <b>Relaunch</b>. If that doesn\'t help, restart your Mac. On a '
+          'trackpad, check whether you set three finger drag in <b>Accessibility → Pointer Control → Trackpad Options</b>. Meanwhile, move files with <kbd>⌘</kbd> <kbd>C</kbd> then <kbd>⌥</kbd> '
+          '<kbd>⌘</kbd> <kbd>V</kbd>.</p>\n'
+          '<div class="tbl"><table class="ways"><tr><th>Try</th><th>Fixes</th><th>Note</th></tr>\n'
+          '<tr><td>Relaunch Finder</td><td>Finder stuck</td><td>Built into macOS</td></tr>\n'
+          '<tr><td>Restart</td><td>Dragging broken in every app</td><td>Built into macOS</td></tr>\n'
+          '<tr><td>Trackpad Options</td><td>Drags that start or end at the wrong time</td><td>Built into macOS</td></tr>\n'
+          '<tr><td>⌘C, then ⌥⌘V</td><td>Moving files without dragging</td><td>Finder</td></tr>\n'
+          '<tr><td>Mintdrop shelf</td><td>Long drags between far folders</td><td>Tidymint</td></tr></table></div>\n'
+          '\n'
+          '<h2 id="finder">Relaunch Finder</h2>\n'
+          '<p>Finder handles every file drag on your desktop and in its windows. When it stops responding, drags stop too.</p>\n'
+          '<ol>\n'
+          '<li>Press <kbd>⌥</kbd> <kbd>⌘</kbd> <kbd>Esc</kbd>, or choose <b>Apple menu → Force Quit</b>.</li>\n'
+          '<li>Select <b>Finder</b>.</li>\n'
+          '<li>Click <b>Relaunch</b>.</li>\n'
+          '</ol>\n'
+          '<p>Finder windows close and Finder opens again. Your files are not touched.</p>\n'
+          '\n'
+          '<h2 id="restart">Restart your Mac</h2>\n'
+          "<p>If dragging fails in every app, not only in Finder, choose <b>Apple menu → Restart</b>. Save your work first. If the Mac won't restart, Apple's advice is to hold the power button for "
+          'up to 10 seconds until it turns off, then press it again.</p>\n'
+          '\n'
+          '<h2 id="trackpad">Check how your trackpad drags</h2>\n'
+          '<p>On trackpads that support Force Touch, macOS offers other dragging styles, such as three finger drag. If you or someone else turned one on, a normal click-and-drag may not behave as '
+          'you expect.</p>\n'
+          '<ol>\n'
+          '<li>Choose <b>Apple menu → System Settings → Accessibility → Pointer Control</b>.</li>\n'
+          '<li>Click <b>Trackpad Options</b>.</li>\n'
+          '<li>Look at <b>Use trackpad for dragging</b> and the dragging style next to it. Turn it off, or pick the style you want, then click <b>OK</b>.</li>\n'
+          '</ol>\n'
+          '<p>With three finger drag on, you drag items with three fingers, then click or tap to drop them.</p>\n'
+          '<div class="ptip"><p><b>Pro tip:</b> in Finder, dropping a file on a folder of the same disk moves it. Hold <kbd>⌥</kbd> as you drop to make a copy instead.</p></div>\n'
+          '\n'
+          '<h2 id="keyboard">Move files with the keyboard instead</h2>\n'
+          '<ol>\n'
+          '<li>Select the file in Finder and press <kbd>⌘</kbd> <kbd>C</kbd>.</li>\n'
+          '<li>Open the folder it should go to.</li>\n'
+          '<li>Press <kbd>⌥</kbd> <kbd>⌘</kbd> <kbd>V</kbd> to move it there.</li>\n'
+          '</ol>\n'
+          "<p>A plain <kbd>⌘</kbd> <kbd>V</kbd> makes a copy instead. Both work when dragging doesn't.</p>\n"
+          '\n'
+          '<h2 id="shelf">Use a shelf for long drags</h2>\n'
+          '<p>Dragging fails most often on long trips: from Downloads to a folder buried three levels down, or across desktops. Mintdrop, the drop shelf in Tidymint, splits the trip in two.</p>\n'
+          '<ol>\n'
+          '<li>In Tidymint, choose <b>Tools → Mintdrop</b> and click <b>Turn on</b>. No permission is needed.</li>\n'
+          '<li>Drag files and shake the pointer, or press <kbd>⌃</kbd> <kbd>⌥</kbd> <kbd>S</kbd>: the shelf appears. Drop the files on it.</li>\n'
+          '<li>Open the destination, then drag each file off the shelf to where it belongs.</li>\n'
+          '</ol>\n'
+          '<figure class="fig-app wide"><img src="../mintdrop.jpg" alt="The Mintdrop page in Tidymint with the floating shelf holding four files: a photo, an image, a PDF and a text file" '
+          'width="1600" height="891" loading="lazy"><figcaption>Mintdrop in Tidymint: files wait on the shelf until you drop each one where it goes.</figcaption></figure>\n'
+          '<p>Dropped in the wrong place? Undo on the shelf puts the file back. The full walk-through: <a href="{HOME}mintdrop-drop-shelf-mac/">gather files on one floating shelf</a>.</p>\n',
+  'faq': [('Why is drag and drop not working on my Mac?',
+           'Finder may have stopped responding: relaunch it from the Force Quit window. If dragging fails in every app, restart. On a trackpad, check the dragging style in Pointer Control, Trackpad '
+           'Options.'),
+          ('How do I relaunch Finder?', 'Press Option-Command-Esc, or choose Force Quit from the Apple menu. Select Finder and click Relaunch. Finder windows close and Finder opens again.'),
+          ('How do I turn on three finger drag?',
+           'Open System Settings, Accessibility, Pointer Control, Trackpad Options. Turn on Use trackpad for dragging, choose Three Finger Drag, then click OK. It needs a Force Touch trackpad.'),
+          ('How can I move files without dragging?', 'Select the file, press Command-C, open the new folder and press Option-Command-V. The file moves. Command-V alone makes a copy instead.')],
+  'sources': [('Apple: How to force an app to quit on Mac (Relaunch Finder)', 'https://support.apple.com/102586'),
+              ('Apple: Turn on three finger drag for your Mac trackpad', 'https://support.apple.com/102341'),
+              ('Apple: Use Multi-Touch gestures on Mac', 'https://support.apple.com/102482'),
+              ('Apple: Mac keyboard shortcuts', 'https://support.apple.com/102650'),
+              ('Apple: How to copy and paste on Mac', 'https://support.apple.com/102553')],
+  'related': [],
+  'more': [('Gather files on one floating shelf', '{HOME}mintdrop-drop-shelf-mac/', 'Drag files from several folders, then drop each where it goes.'),
+           ('How to copy and paste on Mac', '{HOME}how-to-copy-and-paste-on-mac/', 'Every way to copy, cut and paste, including files.'),
+           ('Copy and paste not working on Mac?', '{HOME}copy-paste-not-working-mac/', 'What to check, in order, when ⌘C or ⌘V does nothing.'),
+           ('How to split screen on Mac', '{HOME}mintangle-window-tiling-mac/', 'Two windows side by side, so you can drag between them.')],
+  'alt': 'keo-tha-khong-duoc-mac'},
+ {'lang': 'en',
+  'slug': 'find-large-files-mac',
+  'topic': 'disk',
+  'date': '2026-12-18',
+  'read': '5 min read',
+  'layout': 'A',
+  'title': 'How to Find Large Files on Mac and Free Up Space | Tidymint',
+  'desc': 'Find large files on Mac: Storage settings sorted by size, the File Browser, and a disk map that shows which folders take the most space. Nothing is ticked.',
+  'crumb': 'Find large files',
+  'h1': 'How to Find Large Files on Mac',
+  'dek': 'See which files and folders take the most space on your Mac. Storage settings sorted by size, the File Browser, and a map of your disk, before you delete anything.',
+  'side': 'See which folders take the most space, then decide.',
+  'tldr': '',
+  'toc': [('storage', 'Sort your documents by size'), ('browser', 'Look folder by folder'), ('before', 'Before you delete'), ('tidymint', 'Find large files with Tidymint'), ('faq', 'FAQ')],
+  'howto': ('Find large files on Mac',
+            ['Choose Apple menu, System Settings, General, Storage.',
+             'Click the Info button next to Documents.',
+             'Click the large files button, or sort by Size.',
+             "Select a file you don't need and click Delete, or Show in Finder."]),
+  'body': '\n'
+          '<p>Your Mac says the disk is almost full, and you have no idea which files are doing it. A few large videos or old exports often take more space than thousands of small files.</p>\n'
+          '<p class="answer"><b>The short answer:</b> open <b>System Settings → General → Storage</b>, click the <b>Info</b> button next to <b>Documents</b>, then view large files or sort by '
+          '<b>Size</b>. <b>File Browser</b> in the same window shows how much each folder takes. To see your whole disk as a map, use Space Lens and Large Files in Tidymint.</p>\n'
+          '<div class="tbl"><table class="ways"><tr><th>Way</th><th>Shows</th><th>Note</th></tr>\n'
+          '<tr><td>Storage → Documents</td><td>Your files, largest first</td><td>Built into macOS</td></tr>\n'
+          '<tr><td>File Browser</td><td>Space used by each folder</td><td>Built into macOS</td></tr>\n'
+          '<tr><td>Large Files in Tidymint</td><td>Files over 100 MB, nothing ticked</td><td>Free</td></tr>\n'
+          '<tr><td>Space Lens in Tidymint</td><td>Every folder as a bubble, by size</td><td>Free</td></tr></table></div>\n'
+          '\n'
+          '<h2 id="storage">Sort your documents by size</h2>\n'
+          '<p>macOS already lists your files by size. It takes four clicks.</p>\n'
+          '<ol>\n'
+          '<li>Choose <b>Apple menu → System Settings</b>, click <b>General</b>, then <b>Storage</b>.</li>\n'
+          '<li>Next to <b>Documents</b>, click the <b>Info</b> button.</li>\n'
+          '<li>Click the button for large files, or click <b>Size</b> at the top to sort.</li>\n'
+          "<li>Select a file you don't need, then click <b>Delete</b>. To look first, click <b>Show in Finder</b>.</li>\n"
+          '</ol>\n'
+          "<p>Documents covers files in your home folder that aren't in another category, including videos and photos outside your photo library.</p>\n"
+          '<h3>Other categories</h3>\n'
+          '<p>The same Storage page has Info buttons for Applications, iOS files, Mail, Messages and more. Messages often holds large videos from old chats.</p>\n'
+          '\n'
+          '<h2 id="browser">Look folder by folder</h2>\n'
+          '<p>In the Documents window, click <b>File Browser</b>. It shows the folders in your file system and how much space each one uses. Open the largest, then the largest inside it.</p>\n'
+          '<div class="ptip"><p><b>Pro tip:</b> sort by <b>Last Accessed</b> instead of Size. A big file you haven\'t opened in a year is usually the easiest one to let go.</p></div>\n'
+          '\n'
+          '<h2 id="before">Before you delete</h2>\n'
+          '<ul>\n'
+          '<li><b>Open it first.</b> A file named "export-final" can still be the only copy.</li>\n'
+          "<li><b>Leave app folders alone.</b> Large files inside an app's own folder are often part of how it works. Clean those from the app or with a tool that knows them.</li>\n"
+          '<li><b>Check System Data separately.</b> macOS manages it and you can\'t delete files there from Storage. Our guide to <a href="{HOME}clear-system-data-mac/">clearing System Data</a> '
+          'covers what you can do.</li>\n'
+          '</ul>\n'
+          '\n'
+          '<h2 id="tidymint">Find large files with Tidymint</h2>\n'
+          '<p>Tidymint has two pages for this, both free to clean, both sending files to the Trash so you can put them back.</p>\n'
+          '<ol>\n'
+          '<li><b>Large Files:</b> click <b>Scan</b>. It lists files over 100 MB, by size or by how long since you opened them. Nothing is ticked: you choose.</li>\n'
+          "<li><b>Space Lens:</b> shows each folder as a bubble, larger for more space. Click a folder to open it, tick what you don't need, and move it to the Trash.</li>\n"
+          '</ol>\n'
+          '<figure class="fig-app wide"><img src="../lens.jpg" alt="Space Lens in Tidymint: each folder is a bubble, sized by the space it takes" width="1600" height="1079" '
+          'loading="lazy"><figcaption>Space Lens in Tidymint: the bigger the bubble, the more space the folder takes.</figcaption></figure>\n'
+          '<p>Space Lens marks protected folders and won\'t remove them. For a full clean-up plan, see <a href="{HOME}free-up-space-mac/">10 safe ways to free up space</a>.</p>\n',
+  'faq': [('How do I find large files on my Mac?',
+           'Open System Settings, General, Storage. Click the Info button next to Documents, then view large files or sort by Size. File Browser shows which folders use the most space.'),
+          ('How do I see what is taking up space on my Mac?',
+           'The Storage page shows a bar by category: Applications, Documents, Photos, System Data and more. Open a category with its Info button to see and remove its files.'),
+          ('Is it safe to delete large files on a Mac?',
+           "Your own files, such as old videos and exports, yes, once you've checked you don't need them. Leave files inside app folders and system folders to the app or macOS."),
+          ('What counts as a large file in Tidymint?', 'The Large Files page lists files over 100 MB. Nothing is ticked, and everything you remove goes to the Trash first.')],
+  'sources': [('Apple: Change Storage settings on Mac', 'https://support.apple.com/guide/mac-help/mchl3d437fbc/mac'),
+              ('Apple: Find and delete files on your Mac', 'https://support.apple.com/guide/mac-help/syspf5a64aa6/mac'),
+              ('Apple: Free up storage space on Mac', 'https://support.apple.com/102624')],
+  'related': [],
+  'more': [('How to free up space on Mac: 10 safe ways', '{HOME}free-up-space-mac/', 'Caches, downloads, large and duplicate files, old apps.'),
+           ('How to clear System Data on Mac', '{HOME}clear-system-data-mac/', 'What it contains, and 7 safe ways to shrink it.'),
+           ('How to remove duplicate files on Mac', '{HOME}remove-duplicate-files-mac/', 'Find copies without breaking a project.'),
+           ('Why your Mac keeps filling up on its own', '{HOME}mac-storage-keeps-filling-up/', 'Six things that quietly eat space.')],
+  'alt': 'tim-file-lon-tren-mac'},
+ {'lang': 'vi',
+  'slug': 'tuy-chinh-thanh-menu-mac',
+  'topic': 'start',
+  'date': '2026-12-18',
+  'read': '5 phút đọc',
+  'layout': 'A',
+  'title': 'Cách tuỳ chỉnh thanh menu trên Mac (2026) | Tidymint',
+  'desc': 'Tuỳ chỉnh thanh menu trên Mac: chọn icon nào hiện, giữ Command để kéo đổi chỗ hay bỏ icon, tự ẩn thanh menu, và gom icon app vào nhóm cho gọn.',
+  'crumb': 'Tuỳ chỉnh thanh menu',
+  'h1': 'Cách tuỳ chỉnh menu bar (thanh menu) trên Mac',
+  'dek': 'Chọn icon nào nằm trên menu bar, xếp theo thứ tự bạn muốn, tự ẩn cả thanh, và xử lý icon app chiếm chỗ hay bị tai thỏ che.',
+  'side': 'Gom icon menu bar vào nhóm, bấm là mở.',
+  'tldr': '',
+  'toc': [('cai-dat', 'Chọn icon nào hiện'),
+          ('doi-cho', 'Đổi chỗ hoặc bỏ một icon'),
+          ('an', 'Tự ẩn menu bar'),
+          ('chat', 'Khi icon app chiếm chỗ'),
+          ('mintbar', 'Gom icon vào nhóm với Mintbar'),
+          ('faq', 'Câu hỏi thường gặp')],
+  'howto': ('Chọn icon hiện trên menu bar của Mac',
+            ['Chọn menu Apple, Cài đặt hệ thống, rồi bấm Thanh menu.', 'Ở Điều khiển thanh menu, bật hoặc tắt từng mục.', 'Ở Cho phép trong thanh menu, bật hoặc tắt icon của từng app.']),
+  'body': '\n'
+          '<p>Wi-Fi, pin, VPN, ổ đám mây, app chat, app quay màn hình: app nào cài vào cũng muốn một chỗ ở góc trên bên phải, tới lúc bạn không tìm ra icon mình cần.</p>\n'
+          '<p class="answer"><b>Trả lời ngắn:</b> mở <b>Cài đặt hệ thống → Thanh menu</b> để chọn mục hệ thống và icon app nào được hiện. Đổi chỗ icon: giữ <kbd>⌘</kbd> rồi kéo; vẫn giữ <kbd>⌘</kbd> '
+          'và kéo icon ra khỏi thanh là bỏ. Muốn giữ icon mà vẫn gọn, gom chúng vào nhóm bằng Mintbar.</p>\n'
+          '<div class="tbl"><table class="ways"><tr><th>Cách</th><th>Làm được gì</th><th>Ghi chú</th></tr>\n'
+          '<tr><td>Cài đặt Thanh menu</td><td>Hiện hoặc ẩn mục hệ thống, icon app</td><td>Có sẵn trong macOS</td></tr>\n'
+          '<tr><td>Giữ ⌘ rồi kéo</td><td>Đổi chỗ hoặc bỏ icon</td><td>Có sẵn trong macOS</td></tr>\n'
+          '<tr><td>Tự động ẩn thanh menu</td><td>Ẩn cả thanh tới khi trỏ chuột lên</td><td>Có sẵn trong macOS</td></tr>\n'
+          '<tr><td>Nhóm của Mintbar</td><td>Gom icon app sau một icon nhóm</td><td>Tidymint, 2 nhóm miễn phí</td></tr></table></div>\n'
+          '\n'
+          '<h2 id="cai-dat">Chọn icon nào hiện</h2>\n'
+          '<p>Phần lớn icon bật tắt được ở một chỗ.</p>\n'
+          '<ol>\n'
+          '<li>Chọn <b>menu Apple → Cài đặt hệ thống</b>, bấm <b>Thanh menu</b> ở thanh bên.</li>\n'
+          '<li>Ở <b>Điều khiển thanh menu</b>, bật hoặc tắt các mục như Wi-Fi, Bluetooth, Pin, Âm thanh.</li>\n'
+          '<li>Với vài mục, chọn <b>Hiển thị khi đang hoạt động</b> để icon chỉ hiện lúc đang dùng.</li>\n'
+          '<li>Ở <b>Cho phép trong thanh menu</b>, tắt những app bạn không muốn thấy icon.</li>\n'
+          '</ol>\n'
+          '<p>Đồng hồ luôn hiện. Các điều khiển khác nằm trong Trung tâm điều khiển; khi tuỳ chỉnh Trung tâm điều khiển, bạn kéo được chúng lên menu bar.</p>\n'
+          '<h3>Hiện phần trăm pin</h3>\n'
+          '<p>Ở cùng trang, bấm <b>Tùy chọn pin</b> cạnh mục Pin để hiện phần trăm. Phần trăm luôn hiện khi Pin nằm trong Trung tâm điều khiển.</p>\n'
+          '\n'
+          '<h2 id="doi-cho">Đổi chỗ hoặc bỏ một icon</h2>\n'
+          '<ol>\n'
+          '<li>Giữ phím <kbd>⌘</kbd>.</li>\n'
+          '<li>Kéo icon sang trái hay phải, thả ở chỗ bạn muốn.</li>\n'
+          '<li>Muốn bỏ, vẫn giữ <kbd>⌘</kbd> và kéo icon ra khỏi menu bar.</li>\n'
+          '</ol>\n'
+          '<p>App bị bỏ icon kiểu này vẫn chạy. Muốn icon app hiện lại, bật lại ở <b>Cho phép trong thanh menu</b>.</p>\n'
+          '<div class="ptip"><p><b>Mẹo:</b> để icon hay dùng nhất ở đầu bên phải, cạnh đồng hồ. Trên màn hình nhỏ, icon ở đầu bên trái là icon bị chèn mất trước.</p></div>\n'
+          '\n'
+          '<h2 id="an">Tự ẩn menu bar</h2>\n'
+          '<p>Ở <b>Cài đặt hệ thống → Thanh menu</b>, chọn <b>Tự động ẩn và hiển thị thanh menu</b>:</p>\n'
+          '<ul>\n'
+          '<li><b>Luôn luôn:</b> ẩn tới khi bạn đưa con trỏ lên mép trên màn hình.</li>\n'
+          '<li><b>Chỉ trên màn hình nền</b> hoặc <b>Chỉ khi ở toàn màn hình:</b> ẩn trong một trường hợp.</li>\n'
+          '<li><b>Không:</b> luôn hiện.</li>\n'
+          '</ul>\n'
+          '\n'
+          '<h2 id="chat">Khi icon app chiếm chỗ</h2>\n'
+          '<p>Menu của app bên trái và icon bên phải dùng chung một thanh. App có menu dài thì icon ở phía trái vùng icon có thể bị đẩy khuất. Trên MacBook có tai thỏ, phần giữa thanh bị chiếm, và '
+          'người dùng báo có icon bị khuất sau tai thỏ.</p>\n'
+          '<p>Tắt icon trong cài đặt Thanh menu thì thoáng hơn nhưng mất icon. Muốn icon nào cũng bấm tới được, hãy gom nhóm.</p>\n'
+          '\n'
+          '<h2 id="mintbar">Gom icon vào nhóm với Mintbar</h2>\n'
+          '<p>Mintbar, phần gom icon menu bar của Tidymint, đưa icon các app bạn chọn vào sau một icon nhóm. Bấm icon nhóm là các app mở ra ngay bên dưới; bấm một app để mở menu của nó. Không app '
+          'nào bị tắt.</p>\n'
+          '<ol>\n'
+          '<li>Trong Tidymint, chọn <b>Công cụ → Mintbar</b>, bấm <b>Bật Mintbar</b>.</li>\n'
+          '<li>Trên macOS 27, cho phép Trợ năng và Ghi màn hình cho Tidymint khi được hỏi.</li>\n'
+          '<li>Ở mục <b>Nhóm</b>, bấm <b>Thêm nhóm</b>, rồi tick các app muốn gom.</li>\n'
+          '</ol>\n'
+          '<figure class="fig-app wide"><img src="../mintbar.jpg" alt="Trang Mintbar của Tidymint: danh sách app có icon trên menu bar và hai nhóm AI, Kết nối" width="1600" height="1079" '
+          'loading="lazy"><figcaption>Trang Mintbar: mỗi app nằm trong nhóm nào, và hai nhóm đang dùng.</figcaption></figure>\n'
+          '<p>2 nhóm, mỗi nhóm 4 app là miễn phí; Plus không giới hạn. Hướng dẫn đủ: <a href="{HOME}mintbar-gon-thanh-menu-mac/">gom icon thanh menu Mac bằng Mintbar</a>.</p>\n',
+  'faq': [('Làm sao bỏ icon trên thanh menu Mac?',
+           'Giữ Command rồi kéo icon ra khỏi menu bar. Hoặc mở Cài đặt hệ thống, Thanh menu, tắt mục đó ở Điều khiển thanh menu hay Cho phép trong thanh menu.'),
+          ('Đổi chỗ icon trên thanh menu Mac thế nào?', 'Giữ phím Command, kéo icon tới chỗ mới trên menu bar rồi thả ra.'),
+          ('Ẩn thanh menu trên Mac thế nào?', 'Mở Cài đặt hệ thống, Thanh menu, chọn Tự động ẩn và hiển thị thanh menu là Luôn luôn. Đưa con trỏ lên mép trên màn hình để hiện lại.'),
+          ('Vì sao vài icon trên thanh menu biến mất?',
+           'Có thể icon đã bị tắt trong cài đặt Thanh menu, hoặc bị đẩy khuất khi menu của app dài. Trên MacBook có tai thỏ, người dùng còn báo icon bị khuất sau tai thỏ.')],
+  'sources': [('Apple: Có gì trên thanh menu trên máy Mac?', 'https://support.apple.com/vi-vn/guide/mac-help/mchlp1446/mac'),
+              ('Apple: Thay đổi cài đặt Thanh menu trên máy Mac', 'https://support.apple.com/vi-vn/guide/mac-help/mchlad96d366/mac'),
+              ('Apple Community: icon bị tai thỏ che (người dùng báo, tiếng Anh)', 'https://discussions.apple.com/thread/255503848')],
+  'related': [],
+  'more': [('Gom icon thanh menu Mac bằng Mintbar', '{HOME}mintbar-gon-thanh-menu-mac/', 'Gom icon theo nhóm, bấm là mở.'),
+           ('Cách tắt app tự mở khi khởi động MacBook', '{HOME}tat-app-tu-mo-khi-khoi-dong-mac/', 'Ít app tự mở thì ít icon trên menu bar.'),
+           ('Chia đôi màn hình MacBook bằng một phím', '{HOME}mintangle-xep-cua-so-mac/', 'Hai cửa sổ cạnh nhau, chỉ một phím.'),
+           ('Cách copy, paste trên MacBook', '{HOME}cach-copy-paste-tren-macbook/', 'Đủ mọi cách chép, cắt, dán, cả với file.')],
+  'alt': 'customize-menu-bar-mac'},
+ {'lang': 'vi',
+  'slug': 'keo-tha-khong-duoc-mac',
+  'topic': 'start',
+  'date': '2026-12-18',
+  'read': '4 phút đọc',
+  'layout': 'A',
+  'title': 'Kéo thả file không được trên MacBook: cách sửa | Tidymint',
+  'desc': 'Kéo thả file không được trên MacBook? Khởi chạy lại Finder, khởi động lại máy, kiểm kiểu kéo của bàn di chuột, chuyển file bằng phím, hoặc dùng kệ thả file.',
+  'crumb': 'Kéo thả không được',
+  'h1': 'Kéo thả không được trên Mac: cách sửa',
+  'dek': 'Khi file không kéo được, hoặc bật về chỗ cũ lúc thả tay. Khởi chạy lại Finder, khởi động lại máy, kiểm kiểu kéo của bàn di chuột, và chuyển file bằng phím hay kệ khi kéo xa khó.',
+  'side': 'Gom file lên kệ, rồi thả từng file đúng chỗ.',
+  'tldr': '',
+  'toc': [('finder', 'Khởi chạy lại Finder'),
+          ('khoi-dong', 'Khởi động lại máy'),
+          ('ban-di-chuot', 'Kiểm kiểu kéo của bàn di chuột'),
+          ('ban-phim', 'Chuyển file bằng phím'),
+          ('ke', 'Dùng kệ cho những lần kéo xa'),
+          ('faq', 'Câu hỏi thường gặp')],
+  'howto': ('Sửa kéo thả trên Mac',
+            ['Nhấn Option-Command-Esc, chọn Finder, bấm Khởi chạy lại.',
+             'Vẫn lỗi thì chọn menu Apple, Khởi động lại.',
+             'Với bàn di chuột, kiểm Trợ năng, Điều khiển con trỏ, Tùy chọn bàn di chuột.',
+             'Chuyển file bằng Command-C rồi Option-Command-V.']),
+  'body': '\n'
+          '<p>Bạn kéo một file vào thư mục mà không có gì xảy ra: file không nhấc lên được, hoặc bật về chỗ cũ ngay lúc thả tay.</p>\n'
+          '<p class="answer"><b>Trả lời ngắn:</b> nhấn <kbd>⌥</kbd> <kbd>⌘</kbd> <kbd>Esc</kbd>, chọn <b>Finder</b>, bấm <b>Khởi chạy lại</b>. Không đỡ thì khởi động lại máy. Dùng bàn di chuột thì '
+          'kiểm xem có bật kéo bằng ba ngón ở <b>Trợ năng → Điều khiển con trỏ → Tùy chọn bàn di chuột</b> không. Trong lúc đó, chuyển file bằng <kbd>⌘</kbd> <kbd>C</kbd> rồi <kbd>⌥</kbd> '
+          '<kbd>⌘</kbd> <kbd>V</kbd>.</p>\n'
+          '<div class="tbl"><table class="ways"><tr><th>Thử</th><th>Sửa được</th><th>Ghi chú</th></tr>\n'
+          '<tr><td>Khởi chạy lại Finder</td><td>Finder bị treo</td><td>Có sẵn trong macOS</td></tr>\n'
+          '<tr><td>Khởi động lại</td><td>Mọi app đều không kéo được</td><td>Có sẵn trong macOS</td></tr>\n'
+          '<tr><td>Tùy chọn bàn di chuột</td><td>Kéo bắt đầu hay dừng sai lúc</td><td>Có sẵn trong macOS</td></tr>\n'
+          '<tr><td>⌘C rồi ⌥⌘V</td><td>Chuyển file không cần kéo</td><td>Finder</td></tr>\n'
+          '<tr><td>Kệ Mintdrop</td><td>Kéo xa giữa các thư mục</td><td>Tidymint</td></tr></table></div>\n'
+          '\n'
+          '<h2 id="finder">Khởi chạy lại Finder</h2>\n'
+          '<p>Finder lo mọi lần kéo file trên màn hình nền và trong cửa sổ của nó. Finder treo thì kéo thả cũng dừng.</p>\n'
+          '<ol>\n'
+          '<li>Nhấn <kbd>⌥</kbd> <kbd>⌘</kbd> <kbd>Esc</kbd>, hoặc chọn <b>menu Apple → Bắt buộc thoát</b>.</li>\n'
+          '<li>Chọn <b>Finder</b>.</li>\n'
+          '<li>Bấm <b>Khởi chạy lại</b>.</li>\n'
+          '</ol>\n'
+          '<p>Các cửa sổ Finder đóng lại rồi Finder mở lại. File của bạn không bị đụng tới.</p>\n'
+          '\n'
+          '<h2 id="khoi-dong">Khởi động lại máy</h2>\n'
+          '<p>Không chỉ Finder mà app nào cũng không kéo được thì chọn <b>menu Apple → Khởi động lại</b>. Lưu bài trước. Máy không chịu khởi động lại thì theo Apple: giữ nút nguồn tối đa 10 giây tới '
+          'khi máy tắt, rồi bấm lại để mở.</p>\n'
+          '\n'
+          '<h2 id="ban-di-chuot">Kiểm kiểu kéo của bàn di chuột</h2>\n'
+          '<p>Với bàn di chuột hỗ trợ Force Touch, macOS có thêm kiểu kéo khác, như kéo bằng ba ngón tay. Nếu bạn hay ai đó đã bật, cách bấm rồi kéo quen thuộc có thể không chạy như bạn nghĩ.</p>\n'
+          '<ol>\n'
+          '<li>Chọn <b>menu Apple → Cài đặt hệ thống → Trợ năng → Điều khiển con trỏ</b>.</li>\n'
+          '<li>Bấm <b>Tùy chọn bàn di chuột</b>.</li>\n'
+          '<li>Xem mục <b>Sử dụng bàn di chuột để kéo</b> và kiểu kéo bên cạnh. Tắt đi, hoặc chọn kiểu bạn muốn, rồi bấm <b>OK</b>.</li>\n'
+          '</ol>\n'
+          '<p>Bật kéo bằng ba ngón tay thì bạn kéo mục bằng ba ngón, rồi bấm hoặc chạm để thả.</p>\n'
+          '<div class="ptip"><p><b>Mẹo:</b> trong Finder, thả file vào thư mục cùng ổ là chuyển file. Giữ <kbd>⌥</kbd> lúc thả để chép thay vì chuyển.</p></div>\n'
+          '\n'
+          '<h2 id="ban-phim">Chuyển file bằng phím</h2>\n'
+          '<ol>\n'
+          '<li>Chọn file trong Finder, nhấn <kbd>⌘</kbd> <kbd>C</kbd>.</li>\n'
+          '<li>Mở thư mục cần chuyển tới.</li>\n'
+          '<li>Nhấn <kbd>⌥</kbd> <kbd>⌘</kbd> <kbd>V</kbd> để chuyển file sang.</li>\n'
+          '</ol>\n'
+          '<p>Chỉ nhấn <kbd>⌘</kbd> <kbd>V</kbd> thì Finder tạo bản sao. Cả hai cách đều dùng được khi kéo không ăn.</p>\n'
+          '\n'
+          '<h2 id="ke">Dùng kệ cho những lần kéo xa</h2>\n'
+          '<p>Kéo hay hỏng nhất ở những lần đi xa: từ Tải về tới một thư mục nằm sâu ba tầng, hoặc sang màn hình nền khác. Mintdrop, kệ thả file của Tidymint, chia chặng đường làm hai.</p>\n'
+          '<ol>\n'
+          '<li>Trong Tidymint, chọn <b>Công cụ → Mintdrop</b>, bấm <b>Bật Mintdrop</b>. Không cần cấp quyền gì.</li>\n'
+          '<li>Kéo file rồi lắc con trỏ, hoặc nhấn <kbd>⌃</kbd> <kbd>⌥</kbd> <kbd>S</kbd>: kệ hiện ra. Thả file lên kệ.</li>\n'
+          '<li>Mở nơi cần tới, rồi kéo từng file trên kệ thả vào đúng chỗ.</li>\n'
+          '</ol>\n'
+          '<figure class="fig-app wide"><img src="../mintdrop.jpg" alt="Trang Mintdrop của Tidymint với chiếc kệ nổi đang giữ bốn file: một ảnh chụp, một ảnh, một PDF và một file chữ" width="1600" '
+          'height="891" loading="lazy"><figcaption>Mintdrop trong Tidymint: file nằm chờ trên kệ tới khi bạn thả từng file đúng chỗ.</figcaption></figure>\n'
+          '<p>Thả nhầm chỗ? Nút Hoàn tác trên kệ đưa file về chỗ cũ. Hướng dẫn đủ: <a href="{HOME}mintdrop-ke-tha-file-mac/">gom file từ nhiều nơi về một kệ nổi</a>.</p>\n',
+  'faq': [('Vì sao MacBook không kéo thả được?',
+           'Có thể Finder đã treo: khởi chạy lại Finder từ cửa sổ Bắt buộc thoát. Mọi app đều không kéo được thì khởi động lại máy. Dùng bàn di chuột thì kiểm kiểu kéo ở Điều khiển con trỏ, Tùy chọn '
+           'bàn di chuột.'),
+          ('Khởi chạy lại Finder thế nào?', 'Nhấn Option-Command-Esc, hoặc chọn Bắt buộc thoát trong menu Apple. Chọn Finder, bấm Khởi chạy lại. Các cửa sổ Finder đóng lại rồi Finder mở lại.'),
+          ('Bật kéo bằng ba ngón tay thế nào?',
+           'Mở Cài đặt hệ thống, Trợ năng, Điều khiển con trỏ, Tùy chọn bàn di chuột. Bật Sử dụng bàn di chuột để kéo, chọn Kéo bằng ba ngón tay, rồi bấm OK. Cần bàn di chuột Force Touch.'),
+          ('Chuyển file mà không cần kéo được không?', 'Được. Chọn file, nhấn Command-C, mở thư mục mới rồi nhấn Option-Command-V để chuyển. Chỉ nhấn Command-V thì Finder tạo bản sao.')],
+  'sources': [('Apple: Cách bắt buộc thoát ứng dụng trên máy Mac (Khởi chạy lại Finder)', 'https://support.apple.com/vi-vn/102586'),
+              ('Apple: Bật tính năng kéo bằng ba ngón tay cho bàn di chuột Mac', 'https://support.apple.com/vi-vn/102341'),
+              ('Apple: Sử dụng các cử chỉ Multi-Touch trên Mac', 'https://support.apple.com/vi-vn/102482'),
+              ('Apple: Phím tắt trên máy Mac', 'https://support.apple.com/vi-vn/102650'),
+              ('Apple: Cách sao chép và dán trên máy Mac', 'https://support.apple.com/vi-vn/102553')],
+  'related': [],
+  'more': [('Gom file từ nhiều nơi về một kệ nổi', '{HOME}mintdrop-ke-tha-file-mac/', 'Kéo file từ nhiều thư mục, rồi thả từng file đúng chỗ.'),
+           ('Cách copy, paste trên MacBook', '{HOME}cach-copy-paste-tren-macbook/', 'Đủ mọi cách chép, cắt, dán, cả với file.'),
+           ('Copy, paste không được trên Mac', '{HOME}copy-paste-khong-duoc-mac/', 'Kiểm gì trước, khi ⌘C hay ⌘V không chạy.'),
+           ('Chia đôi màn hình MacBook bằng một phím', '{HOME}mintangle-xep-cua-so-mac/', 'Hai cửa sổ cạnh nhau, kéo qua lại dễ hơn.')],
+  'alt': 'drag-and-drop-not-working-mac'},
+ {'lang': 'vi',
+  'slug': 'tim-file-lon-tren-mac',
+  'topic': 'disk',
+  'date': '2026-12-18',
+  'read': '5 phút đọc',
+  'layout': 'A',
+  'title': 'Cách tìm file lớn chiếm dung lượng Mac (2026) | Tidymint',
+  'desc': 'Tìm file lớn trên MacBook: cài đặt Dung lượng xếp theo kích cỡ, Trình duyệt tệp, và bản đồ ổ đĩa cho thấy thư mục nào chiếm nhiều chỗ nhất. Không tick sẵn.',
+  'crumb': 'Tìm file lớn',
+  'h1': 'Cách tìm file lớn trên Mac',
+  'dek': 'Xem file và thư mục nào chiếm nhiều chỗ nhất trên Mac. Cài đặt Dung lượng xếp theo kích cỡ, Trình duyệt tệp, và bản đồ ổ đĩa, trước khi xoá bất cứ thứ gì.',
+  'side': 'Xem thư mục nào chiếm nhiều chỗ nhất, rồi mới quyết.',
+  'tldr': '',
+  'toc': [('dung-luong', 'Xếp tài liệu theo kích cỡ'),
+          ('trinh-duyet', 'Xem từng thư mục'),
+          ('truoc-khi-xoa', 'Trước khi xoá'),
+          ('tidymint', 'Tìm file lớn bằng Tidymint'),
+          ('faq', 'Câu hỏi thường gặp')],
+  'howto': ('Tìm file lớn trên Mac',
+            ['Chọn menu Apple, Cài đặt hệ thống, Cài đặt chung, Dung lượng.',
+             'Bấm nút Thông tin cạnh Tài liệu.',
+             'Bấm nút xem tệp lớn, hoặc xếp theo Kích cỡ.',
+             'Chọn file không cần rồi bấm Xoá, hoặc Hiển thị trong Finder.']),
+  'body': '\n'
+          '<p>Mac báo ổ gần đầy, mà bạn không biết file nào gây ra. Vài video lớn hay bản xuất cũ thường chiếm chỗ hơn cả nghìn file nhỏ.</p>\n'
+          '<p class="answer"><b>Trả lời ngắn:</b> mở <b>Cài đặt hệ thống → Cài đặt chung → Dung lượng</b>, bấm nút <b>Thông tin</b> cạnh <b>Tài liệu</b>, rồi xem tệp lớn hoặc xếp theo <b>Kích '
+          'cỡ</b>. <b>Trình duyệt tệp</b> trong cùng cửa sổ cho biết mỗi thư mục chiếm bao nhiêu. Muốn xem cả ổ như một tấm bản đồ, dùng Bản đồ ổ đĩa và File lớn trong Tidymint.</p>\n'
+          '<div class="tbl"><table class="ways"><tr><th>Cách</th><th>Cho thấy</th><th>Ghi chú</th></tr>\n'
+          '<tr><td>Dung lượng → Tài liệu</td><td>File của bạn, lớn nhất trước</td><td>Có sẵn trong macOS</td></tr>\n'
+          '<tr><td>Trình duyệt tệp</td><td>Dung lượng từng thư mục</td><td>Có sẵn trong macOS</td></tr>\n'
+          '<tr><td>File lớn trong Tidymint</td><td>File trên 100 MB, không tick sẵn</td><td>Miễn phí</td></tr>\n'
+          '<tr><td>Bản đồ ổ đĩa trong Tidymint</td><td>Mỗi thư mục một bong bóng, to nhỏ theo dung lượng</td><td>Miễn phí</td></tr></table></div>\n'
+          '\n'
+          '<h2 id="dung-luong">Xếp tài liệu theo kích cỡ</h2>\n'
+          '<p>macOS đã liệt kê sẵn file theo kích cỡ, chỉ cần bốn cú bấm.</p>\n'
+          '<ol>\n'
+          '<li>Chọn <b>menu Apple → Cài đặt hệ thống</b>, bấm <b>Cài đặt chung</b>, rồi <b>Dung lượng</b>.</li>\n'
+          '<li>Cạnh <b>Tài liệu</b>, bấm nút <b>Thông tin</b>.</li>\n'
+          '<li>Bấm nút xem tệp lớn, hoặc bấm <b>Kích cỡ</b> ở trên cùng để xếp.</li>\n'
+          '<li>Chọn file không cần, bấm <b>Xoá</b>. Muốn xem trước, bấm <b>Hiển thị trong Finder</b>.</li>\n'
+          '</ol>\n'
+          '<p>Tài liệu gồm các file trong thư mục chính của bạn không thuộc nhóm nào khác, kể cả video và ảnh nằm ngoài thư viện Ảnh.</p>\n'
+          '<h3>Các nhóm khác</h3>\n'
+          '<p>Cùng trang Dung lượng có nút Thông tin cho Ứng dụng, Tệp iOS, Mail, Tin nhắn và nhiều nhóm khác. Tin nhắn hay giữ video nặng từ các cuộc trò chuyện cũ.</p>\n'
+          '\n'
+          '<h2 id="trinh-duyet">Xem từng thư mục</h2>\n'
+          '<p>Trong cửa sổ Tài liệu, bấm <b>Trình duyệt tệp</b>. Màn này hiện các thư mục trong hệ thống tệp và dung lượng mỗi thư mục dùng. Mở thư mục nặng nhất, rồi thư mục nặng nhất bên trong '
+          'nó.</p>\n'
+          '<div class="ptip"><p><b>Mẹo:</b> xếp theo <b>Truy cập sau cùng</b> thay vì Kích cỡ. File lớn mà cả năm chưa mở thường là file dễ bỏ nhất.</p></div>\n'
+          '\n'
+          '<h2 id="truoc-khi-xoa">Trước khi xoá</h2>\n'
+          '<ul>\n'
+          '<li><b>Mở ra xem trước.</b> File tên "ban-xuat-cuoi" vẫn có thể là bản duy nhất.</li>\n'
+          '<li><b>Để yên thư mục của app.</b> File lớn trong thư mục riêng của app thường là một phần để app chạy. Dọn những file đó trong chính app, hoặc bằng công cụ biết rõ chúng.</li>\n'
+          '<li><b>Dữ liệu hệ thống xem riêng.</b> macOS tự quản phần này, trang Dung lượng không cho xoá file trong đó. Bài <a href="{HOME}du-lieu-he-thong-mac/">dữ liệu hệ thống trên Mac</a> nói '
+          'những gì bạn làm được.</li>\n'
+          '</ul>\n'
+          '\n'
+          '<h2 id="tidymint">Tìm file lớn bằng Tidymint</h2>\n'
+          '<p>Tidymint có hai trang cho việc này, đều dọn dẹp miễn phí, đều chuyển file vào Thùng rác để bạn lấy lại được.</p>\n'
+          '<ol>\n'
+          '<li><b>File lớn:</b> bấm <b>Quét</b>. Trang liệt kê file trên 100 MB, xếp theo dung lượng hoặc theo lâu không mở. Không tick sẵn: bạn tự chọn.</li>\n'
+          '<li><b>Bản đồ ổ đĩa:</b> mỗi thư mục là một bong bóng, càng to càng nặng. Bấm vào thư mục để mở, tick thứ không cần, chuyển vào Thùng rác.</li>\n'
+          '</ol>\n'
+          '<figure class="fig-app wide"><img src="../lens.jpg" alt="Bản đồ ổ đĩa của Tidymint: mỗi thư mục là một bong bóng, to nhỏ theo dung lượng" width="1600" height="1079" '
+          'loading="lazy"><figcaption>Bản đồ ổ đĩa trong Tidymint: bong bóng càng to, thư mục càng nặng.</figcaption></figure>\n'
+          '<p>Bản đồ ổ đĩa đánh dấu thư mục được bảo vệ và không xoá chúng. Muốn dọn cả máy theo thứ tự, xem <a href="{HOME}giai-phong-dung-luong-macbook/">10 cách giải phóng dung lượng '
+          'MacBook</a>.</p>\n',
+  'faq': [('Làm sao tìm file lớn trên Mac?',
+           'Mở Cài đặt hệ thống, Cài đặt chung, Dung lượng. Bấm nút Thông tin cạnh Tài liệu, rồi xem tệp lớn hoặc xếp theo Kích cỡ. Trình duyệt tệp cho biết thư mục nào dùng nhiều chỗ nhất.'),
+          ('Xem thứ gì chiếm dung lượng Mac ở đâu?',
+           'Trang Dung lượng có thanh màu theo nhóm: Ứng dụng, Tài liệu, Ảnh, Dữ liệu hệ thống và các nhóm khác. Mở một nhóm bằng nút Thông tin để xem và xoá file trong đó.'),
+          ('Xoá file lớn trên Mac có an toàn không?',
+           'File của chính bạn, như video và bản xuất cũ, thì được, sau khi đã chắc không cần. File trong thư mục app và thư mục hệ thống thì để app hoặc macOS lo.'),
+          ('Tidymint coi file bao nhiêu là file lớn?', 'Trang File lớn liệt kê file trên 100 MB. Không tick sẵn, và mọi thứ bạn bỏ đều vào Thùng rác trước.')],
+  'sources': [('Apple: Thay đổi cài đặt Dung lượng trên máy Mac', 'https://support.apple.com/vi-vn/guide/mac-help/mchl3d437fbc/mac'),
+              ('Apple: Tìm và xóa tệp trên máy Mac', 'https://support.apple.com/vi-vn/guide/mac-help/syspf5a64aa6/mac'),
+              ('Apple: Giải phóng dung lượng lưu trữ trên máy Mac', 'https://support.apple.com/vi-vn/102624')],
+  'related': [],
+  'more': [('10 cách giải phóng dung lượng MacBook', '{HOME}giai-phong-dung-luong-macbook/', 'Bộ nhớ đệm, file tải về, file lớn, file trùng, app cũ.'),
+           ('Dữ liệu hệ thống trên Mac là gì', '{HOME}du-lieu-he-thong-mac/', 'Bên trong có gì, và 7 cách dọn an toàn.'),
+           ('Cách xoá file trùng trên Mac', '{HOME}xoa-file-trung-mac/', 'Tìm bản trùng mà không làm hỏng dự án.'),
+           ('Vì sao Mac tự đầy ổ', '{HOME}mac-tu-day-o/', 'Sáu thứ âm thầm chiếm chỗ.')],
+  'alt': 'find-large-files-mac'}])
+
+# Wave 1, where is the clipboard (EN, VI), 18/12/2026
+GUIDES.extend([{'lang': 'en',
+  'slug': 'where-is-the-clipboard-on-mac',
+  'topic': 'start',
+  'date': '2026-12-18',
+  'read': '4 min read',
+  'layout': 'A',
+  'title': 'Where Is the Clipboard on Mac? How to See It | Tidymint',
+  'desc': 'Where is the clipboard on a Mac? See your last copy in Finder, recent copies in Spotlight on macOS 26, copy screenshots to it, and keep a longer history.',
+  'crumb': 'Where is the clipboard',
+  'h1': 'Where Is the Clipboard on Mac?',
+  'dek': "The clipboard isn't an app you can open, but you can see what's on it. Your last copy in Finder, recent copies in Spotlight, screenshots straight to the clipboard, and a history that "
+         'lasts.',
+  'side': 'See everything you copied, not only the last item.',
+  'tldr': '',
+  'toc': [('finder', 'See your last copy in Finder'),
+          ('spotlight', 'See recent copies in Spotlight'),
+          ('screenshot', 'Copy a screenshot to the clipboard'),
+          ('devices', 'The clipboard on your other devices'),
+          ('mintclip', 'Keep a longer history with Mintclip'),
+          ('faq', 'FAQ')],
+  'howto': ('See the clipboard on Mac', ['Click Finder in the Dock.', 'Choose Edit, Show Clipboard in the menu bar.', 'A window shows what you copied last.']),
+  'body': '\n'
+          "<p>You copied something an hour ago and want to check it's still there before you paste it into an email. On a Mac there is no clipboard icon to click.</p>\n"
+          '<p class="answer"><b>The short answer:</b> the clipboard holds only your last copy. To see it, click Finder and choose <b>Edit → Show Clipboard</b>. On macOS 26 and later, press '
+          '<kbd>⌘</kbd> <kbd>Space</kbd>, then <kbd>⌘</kbd> <kbd>4</kbd> to see recent copies in Spotlight. For a history that lasts days, use a clipboard manager such as Mintclip.</p>\n'
+          '<div class="tbl"><table class="ways"><tr><th>Way</th><th>Shows</th><th>Note</th></tr>\n'
+          '<tr><td>Finder → Edit → Show Clipboard</td><td>Your last copy</td><td>Built into macOS</td></tr>\n'
+          '<tr><td>Spotlight, ⌘Space then ⌘4</td><td>Recent copies</td><td>macOS 26 and later</td></tr>\n'
+          '<tr><td>Mintclip in Tidymint</td><td>Your last 100 copies, images too</td><td>macOS 14 and later</td></tr></table></div>\n'
+          '\n'
+          '<h2 id="finder">See your last copy in Finder</h2>\n'
+          "<p>Finder has a small window that shows what's on the clipboard right now.</p>\n"
+          '<ol>\n'
+          '<li>Click <b>Finder</b> in the Dock, so its menus show in the menu bar.</li>\n'
+          '<li>Choose <b>Edit → Show Clipboard</b>.</li>\n'
+          '</ol>\n'
+          '<p>The window shows the text or picture you copied last. We checked this menu item on macOS 27.3. It shows one item only: copy something new and the old one is gone.</p>\n'
+          '\n'
+          '<h2 id="spotlight">See recent copies in Spotlight</h2>\n'
+          '<p>Since macOS 26 Tahoe, Spotlight keeps a list of things you copied.</p>\n'
+          '<ol>\n'
+          '<li>Press <kbd>⌘</kbd> <kbd>Space</kbd> to open Spotlight.</li>\n'
+          '<li>Click the Clipboard button next to the search field, or press <kbd>⌘</kbd> <kbd>4</kbd>. The first time, you may need to click <b>Enable</b>.</li>\n'
+          '<li>Select an item and press <kbd>⌘</kbd> <kbd>C</kbd>, then paste as usual.</li>\n'
+          '</ol>\n'
+          '<p>To empty the list, click the <b>More</b> button next to the search field and choose <b>Clear History</b>. Apple notes that sensitive information may appear on the clipboard.</p>\n'
+          '\n'
+          '<h2 id="screenshot">Copy a screenshot to the clipboard</h2>\n'
+          '<p>A screenshot can go straight to the clipboard instead of your desktop, ready to paste into a chat or a document.</p>\n'
+          '<ul>\n'
+          '<li><b>Whole screen:</b> press <kbd>⌃</kbd> <kbd>⇧</kbd> <kbd>⌘</kbd> <kbd>3</kbd>.</li>\n'
+          '<li><b>Part of the screen:</b> press <kbd>⌃</kbd> <kbd>⇧</kbd> <kbd>⌘</kbd> <kbd>4</kbd>, then drag to select.</li>\n'
+          '</ul>\n'
+          '<p>The extra Control key is the only difference from a normal screenshot. Then paste with <kbd>⌘</kbd> <kbd>V</kbd>.</p>\n'
+          '<div class="ptip"><p><b>Pro tip:</b> already took a normal screenshot? Control-click the thumbnail that appears in the corner of the screen and choose <b>Save to Clipboard</b>.</p></div>\n'
+          '\n'
+          '<h2 id="devices">The clipboard on your other devices</h2>\n'
+          '<p>With Universal Clipboard, what you copy on your Mac can be pasted on a nearby iPhone or iPad signed in with the same Apple Account, with Bluetooth, Wi-Fi and Handoff on. It stays there '
+          'briefly. The steps are in <a href="{HOME}how-to-copy-and-paste-on-mac/">how to copy and paste on Mac</a>.</p>\n'
+          '\n'
+          '<h2 id="mintclip">Keep a longer history with Mintclip</h2>\n'
+          "<p>Mintclip, the clipboard history in Tidymint, keeps your last 100 copies on your Mac: text, links, images and files. It runs on macOS 14 and later, so you don't need Tahoe.</p>\n"
+          '<ol>\n'
+          '<li>In Tidymint, choose <b>Tools → Mintclip</b> and click <b>Turn on Mintclip</b>.</li>\n'
+          '<li>Press <kbd>⌃</kbd> <kbd>⌥</kbd> <kbd>V</kbd>, or click the paperclip icon in the menu bar.</li>\n'
+          '<li>Type a word you remember, even one inside an image, then click the item to paste it.</li>\n'
+          '</ol>\n'
+          '<figure class="fig-app wide"><img src="../mintclip.jpg" alt="The Mintclip list floating over Tidymint\'s Mintclip page, holding text, links, an image and a colour code" width="1600" '
+          'height="1050" loading="lazy"><figcaption>Mintclip in Tidymint: your recent copies, newest at the top, with a preview below.</figcaption></figure>\n'
+          '<p>Everything stays on your Mac. The full walk-through: <a href="{HOME}mintclip-clipboard-history-mac/">clipboard history on Mac</a>.</p>\n',
+  'faq': [('Where is the clipboard on a Mac?', "It isn't an app or a folder. The Mac keeps your last copy in memory. To see it, click Finder and choose Edit, Show Clipboard."),
+          ('How do I see clipboard history on Mac?',
+           'On macOS 26 and later, press Command-Space, then Command-4, to see recent copies in Spotlight. On older versions, or for a longer history, use a clipboard manager such as Mintclip.'),
+          ('How do I clear the clipboard on Mac?',
+           "Copy something new and the old item is replaced. In Spotlight's clipboard view, click More and choose Clear History. Mintclip can delete one item, the last hour or everything."),
+          ('How do I copy a screenshot to the clipboard on Mac?',
+           'Add the Control key: Control-Shift-Command-3 for the whole screen, Control-Shift-Command-4 for part of it. The picture goes to the clipboard instead of the desktop.')],
+  'sources': [('Apple: Search your Clipboard history on Mac', 'https://support.apple.com/guide/mac-help/search-your-clipboard-history-mchl40d5b86b/26/mac/26'),
+              ('Apple: Take a screenshot on Mac', 'https://support.apple.com/102646'),
+              ('Apple: Use Universal Clipboard to copy and paste between your Apple devices', 'https://support.apple.com/102430'),
+              ('Apple: How to copy and paste on Mac', 'https://support.apple.com/102553')],
+  'related': [],
+  'more': [('Clipboard history on Mac', '{HOME}mintclip-clipboard-history-mac/', 'Find and paste back things you copied days ago.'),
+           ('How to copy and paste on Mac', '{HOME}how-to-copy-and-paste-on-mac/', 'Every way to copy, cut and paste, including files.'),
+           ('Copy and paste not working on Mac?', '{HOME}copy-paste-not-working-mac/', 'What to check, in order, when ⌘C or ⌘V does nothing.'),
+           ('How to paste without formatting on Mac', '{HOME}paste-without-formatting-mac/', 'Make pasted text match the document, in any app.')],
+  'alt': 'clipboard-o-dau-tren-mac'},
+ {'lang': 'vi',
+  'slug': 'clipboard-o-dau-tren-mac',
+  'topic': 'start',
+  'date': '2026-12-18',
+  'read': '4 phút đọc',
+  'layout': 'A',
+  'title': 'Clipboard trên Mac ở đâu? Cách xem lại (2026) | Tidymint',
+  'desc': 'Clipboard trên Mac ở đâu? Xem lần copy cuối trong Finder, các lần copy gần đây trong Spotlight macOS 26, chép ảnh chụp màn hình vào clipboard, giữ lâu hơn.',
+  'crumb': 'Clipboard ở đâu',
+  'h1': 'Clipboard trên Mac ở đâu?',
+  'dek': 'Clipboard (bảng nhớ tạm) không phải app để mở, nhưng bạn vẫn xem được thứ đang nằm trong đó. Lần copy cuối trong Finder, các lần gần đây trong Spotlight, chụp màn hình thẳng vào clipboard, '
+         'và lịch sử giữ lâu.',
+  'side': 'Xem mọi thứ bạn đã copy, không chỉ lần cuối.',
+  'tldr': '',
+  'toc': [('finder', 'Xem lần copy cuối trong Finder'),
+          ('spotlight', 'Xem các lần copy gần đây trong Spotlight'),
+          ('chup-man-hinh', 'Chép ảnh chụp màn hình vào clipboard'),
+          ('thiet-bi', 'Clipboard trên thiết bị khác'),
+          ('mintclip', 'Giữ lịch sử lâu hơn với Mintclip'),
+          ('faq', 'Câu hỏi thường gặp')],
+  'howto': ('Xem clipboard trên Mac', ['Bấm Finder trên Dock.', 'Chọn Sửa, Hiển thị Bảng nhớ tạm trên menu bar.', 'Một cửa sổ hiện thứ bạn copy lần cuối.']),
+  'body': '\n'
+          '<p>Bạn copy một thứ từ một tiếng trước và muốn xem nó còn không trước khi dán vào email. Trên Mac không có icon clipboard nào để bấm.</p>\n'
+          '<p class="answer"><b>Trả lời ngắn:</b> clipboard chỉ giữ lần copy cuối. Muốn xem, bấm Finder rồi chọn <b>Sửa → Hiển thị Bảng nhớ tạm</b>. Từ macOS 26, nhấn <kbd>⌘</kbd> <kbd>Space</kbd> '
+          'rồi <kbd>⌘</kbd> <kbd>4</kbd> để xem các lần copy gần đây trong Spotlight. Muốn lịch sử giữ nhiều ngày, dùng app lịch sử clipboard như Mintclip.</p>\n'
+          '<div class="tbl"><table class="ways"><tr><th>Cách</th><th>Cho thấy</th><th>Ghi chú</th></tr>\n'
+          '<tr><td>Finder → Sửa → Hiển thị Bảng nhớ tạm</td><td>Lần copy cuối</td><td>Có sẵn trong macOS</td></tr>\n'
+          '<tr><td>Spotlight, ⌘Space rồi ⌘4</td><td>Các lần copy gần đây</td><td>Từ macOS 26</td></tr>\n'
+          '<tr><td>Mintclip trong Tidymint</td><td>100 lần copy gần nhất, cả ảnh</td><td>Từ macOS 14</td></tr></table></div>\n'
+          '\n'
+          '<h2 id="finder">Xem lần copy cuối trong Finder</h2>\n'
+          '<p>Finder có một cửa sổ nhỏ hiện thứ đang nằm trong clipboard.</p>\n'
+          '<ol>\n'
+          '<li>Bấm <b>Finder</b> trên Dock để menu của Finder hiện trên menu bar (thanh menu).</li>\n'
+          '<li>Chọn <b>Sửa → Hiển thị Bảng nhớ tạm</b>.</li>\n'
+          '</ol>\n'
+          '<p>Cửa sổ hiện chữ hoặc ảnh bạn copy lần cuối. Chúng tôi đã kiểm mục này trên macOS 27.3. Cửa sổ chỉ hiện một mục: copy thứ mới là thứ cũ mất.</p>\n'
+          '\n'
+          '<h2 id="spotlight">Xem các lần copy gần đây trong Spotlight</h2>\n'
+          '<p>Từ macOS 26 Tahoe, Spotlight giữ danh sách những thứ bạn đã copy.</p>\n'
+          '<ol>\n'
+          '<li>Nhấn <kbd>⌘</kbd> <kbd>Space</kbd> để mở Spotlight.</li>\n'
+          '<li>Bấm nút Clipboard cạnh ô tìm, hoặc nhấn <kbd>⌘</kbd> <kbd>4</kbd>. Lần đầu có thể phải bấm <b>Enable</b>.</li>\n'
+          '<li>Chọn một mục, nhấn <kbd>⌘</kbd> <kbd>C</kbd>, rồi dán như thường.</li>\n'
+          '</ol>\n'
+          '<p>Muốn xoá danh sách, bấm nút <b>Thêm</b> (More) cạnh ô tìm, chọn <b>Xoá lịch sử</b> (Clear History). Apple lưu ý thông tin nhạy cảm có thể nằm trong clipboard.</p>\n'
+          '\n'
+          '<h2 id="chup-man-hinh">Chép ảnh chụp màn hình vào clipboard</h2>\n'
+          '<p>Ảnh chụp màn hình có thể vào thẳng clipboard thay vì nằm trên màn hình nền, để dán ngay vào khung chat hay tài liệu.</p>\n'
+          '<ul>\n'
+          '<li><b>Cả màn hình:</b> nhấn <kbd>⌃</kbd> <kbd>⇧</kbd> <kbd>⌘</kbd> <kbd>3</kbd>.</li>\n'
+          '<li><b>Một phần màn hình:</b> nhấn <kbd>⌃</kbd> <kbd>⇧</kbd> <kbd>⌘</kbd> <kbd>4</kbd>, rồi kéo để chọn vùng.</li>\n'
+          '</ul>\n'
+          '<p>Khác với chụp thường chỉ là thêm phím Control. Sau đó dán bằng <kbd>⌘</kbd> <kbd>V</kbd>.</p>\n'
+          '<div class="ptip"><p><b>Mẹo:</b> lỡ chụp kiểu thường rồi? Giữ Control khi bấm vào ảnh thu nhỏ hiện ở góc màn hình, chọn <b>Lưu vào Bảng nhớ tạm</b> (Save to Clipboard).</p></div>\n'
+          '\n'
+          '<h2 id="thiet-bi">Clipboard trên thiết bị khác</h2>\n'
+          '<p>Với Bảng nhớ tạm chung, thứ bạn copy trên Mac dán được trên iPhone, iPad ở gần, cùng Tài khoản Apple, bật Bluetooth, Wi-Fi và Handoff. Nội dung chỉ nằm đó một lúc. Các bước có trong '
+          'bài <a href="{HOME}cach-copy-paste-tren-macbook/">cách copy, paste trên MacBook</a>.</p>\n'
+          '\n'
+          '<h2 id="mintclip">Giữ lịch sử lâu hơn với Mintclip</h2>\n'
+          '<p>Mintclip, phần lịch sử clipboard của Tidymint, giữ 100 lần copy gần nhất ngay trên máy: chữ, link, ảnh và file. Mintclip chạy từ macOS 14, không cần lên Tahoe.</p>\n'
+          '<ol>\n'
+          '<li>Trong Tidymint, chọn <b>Công cụ → Mintclip</b>, bấm <b>Bật Mintclip</b>.</li>\n'
+          '<li>Nhấn <kbd>⌃</kbd> <kbd>⌥</kbd> <kbd>V</kbd>, hoặc bấm icon kẹp giấy trên menu bar.</li>\n'
+          '<li>Gõ một chữ bạn nhớ, kể cả chữ nằm trong ảnh, rồi bấm vào mục để dán.</li>\n'
+          '</ol>\n'
+          '<figure class="fig-app wide"><img src="../mintclip.jpg" alt="Danh sách Mintclip nổi trên trang Mintclip của Tidymint, đang giữ chữ, link, một ảnh và một mã màu" width="1600" height="1050" '
+          'loading="lazy"><figcaption>Mintclip trong Tidymint: các lần copy gần đây, mới nhất ở trên, xem trước ở dưới.</figcaption></figure>\n'
+          '<p>Mọi thứ nằm trên máy bạn. Hướng dẫn đủ: <a href="{HOME}mintclip-lich-su-clipboard-mac/">lịch sử clipboard trên Mac</a>.</p>\n',
+  'faq': [('Clipboard trên Mac nằm ở đâu?', 'Clipboard không phải app hay thư mục. Mac giữ lần copy cuối trong bộ nhớ. Muốn xem, bấm Finder rồi chọn Sửa, Hiển thị Bảng nhớ tạm.'),
+          ('Xem lịch sử clipboard trên Mac thế nào?',
+           'Từ macOS 26, nhấn Command-Space rồi Command-4 để xem các lần copy gần đây trong Spotlight. Bản macOS cũ hơn, hoặc muốn giữ lâu hơn, dùng app lịch sử clipboard như Mintclip.'),
+          ('Xoá clipboard trên Mac thế nào?', 'Copy thứ mới là thứ cũ bị thay. Ở màn clipboard của Spotlight, bấm Thêm rồi chọn Xoá lịch sử. Mintclip xoá được một mục, một giờ vừa qua hoặc tất cả.'),
+          ('Chép ảnh chụp màn hình vào clipboard trên Mac thế nào?',
+           'Thêm phím Control: Control-Shift-Command-3 để chụp cả màn hình, Control-Shift-Command-4 để chụp một phần. Ảnh vào clipboard thay vì nằm trên màn hình nền.')],
+  'sources': [('Apple: Tìm kiếm lịch sử Bảng nhớ tạm trên Mac (tiếng Anh)', 'https://support.apple.com/guide/mac-help/search-your-clipboard-history-mchl40d5b86b/26/mac/26'),
+              ('Apple: Chụp ảnh màn hình trên máy Mac', 'https://support.apple.com/vi-vn/102646'),
+              ('Apple: Sử dụng Bảng nhớ tạm chung để sao chép và dán giữa các thiết bị Apple', 'https://support.apple.com/vi-vn/102430'),
+              ('Apple: Cách sao chép và dán trên máy Mac', 'https://support.apple.com/vi-vn/102553')],
+  'related': [],
+  'more': [('Lịch sử clipboard trên Mac', '{HOME}mintclip-lich-su-clipboard-mac/', 'Tìm và dán lại thứ đã copy từ mấy hôm trước.'),
+           ('Cách copy, paste trên MacBook', '{HOME}cach-copy-paste-tren-macbook/', 'Đủ mọi cách chép, cắt, dán, cả với file.'),
+           ('Copy, paste không được trên Mac', '{HOME}copy-paste-khong-duoc-mac/', 'Kiểm gì trước, khi ⌘C hay ⌘V không chạy.'),
+           ('Cách dán không định dạng trên Mac', '{HOME}dan-khong-dinh-dang-mac/', 'Chữ dán vào theo kiểu của tài liệu, ở mọi app.')],
+  'alt': 'where-is-the-clipboard-on-mac'}])
