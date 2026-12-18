@@ -54,8 +54,6 @@ def log_details(body):
 
 # While the sale runs (site.SALE) these price sentences in the guides' text give the sale price; each must be found.
 SALE_TEXT = [
-    ("Plus cho công cụ Mint: mua một lần, từ 3,99 USD", "Plus cho công cụ Mint: mua một lần, từ 1,99 USD (giá Giáng sinh, giá thường 3,99 USD)"),
-    ("Plus for the Mint tools: one-time, from $3.99", "Plus for the Mint tools: one-time, from $1.99 (Christmas price, regular $3.99)"),
     ("mua một lần: 3,99 USD mỗi công cụ hoặc 10,99 USD trọn gói.", "mua một lần, giá Giáng sinh: 1,99 USD mỗi công cụ hoặc 4,99 USD trọn gói (giá thường 3,99 và 10,99 USD)."),
     ("a one-time purchase: $3.99 per tool or $10.99 for all five.", "a one-time purchase, Christmas price: $1.99 per tool or $4.99 for all five (regular $3.99 and $10.99)."),
 ]

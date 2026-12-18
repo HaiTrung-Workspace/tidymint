@@ -66,7 +66,7 @@ dict(
 <figure class="fig-app"><img src="../smart.jpg" alt="Trang đầu Tidymint sau khi quét: phần an toàn để dọn, chia nhóm và ghi dung lượng" width="1600" height="1079" loading="lazy"><figcaption>Trang đầu Tidymint sau khi quét: phần an toàn để dọn, chia nhóm, ghi rõ dung lượng.</figcaption></figure>
 <div class="tbl"><table>
 <tr><th></th><th>Tidymint</th><th>CleanMyMac</th></tr>
-<tr><td>Giá</td><td class="y">Dọn dẹp miễn phí, không tài khoản. Plus cho công cụ Mint: mua một lần, từ 3,99 USD</td><td>Khoảng 40 USD/năm/máy</td></tr>
+<tr><td>Giá</td><td class="y">Dọn dẹp miễn phí, không tài khoản. Plus cho công cụ Mint: mua một lần</td><td>Khoảng 40 USD/năm/máy</td></tr>
 <tr><td>Mã nguồn</td><td class="y">Lõi dọn dẹp mở (ai cũng đọc được)</td><td>Đóng</td></tr>
 <tr><td>Khi dọn</td><td class="y">Chuyển vào Thùng rác, có Hoàn tác</td><td>Dọn theo thiết lập của app</td></tr>
 <tr><td>Bảo vệ khỏi mã độc</td><td>Dựa vào XProtect và Gatekeeper sẵn trong macOS</td><td class="y">Có bộ quét riêng</td></tr>
@@ -997,7 +997,7 @@ dict(
 <p>To be clear: Tidymint does not replace all of CleanMyMac. As a cleaner, it focuses on cleaning and disk space. The Mint tools (menu bar, windows, drag and drop, clipboard) are extras, not in this table.</p>
 <div class="tbl"><table>
 <tr><th></th><th>Tidymint</th><th>CleanMyMac</th></tr>
-<tr><td>Price</td><td class="y">Free to clean, no account. Plus for the Mint tools: one-time, from $3.99</td><td>About $40/year per Mac</td></tr>
+<tr><td>Price</td><td class="y">Free to clean, no account. Plus for the Mint tools: one-time purchase</td><td>About $40/year per Mac</td></tr>
 <tr><td>Source code</td><td class="y">Cleaning core open (MIT)</td><td>Closed</td></tr>
 <tr><td>When cleaning</td><td class="y">Moves to Trash, with Undo</td><td>Follows the app's own settings</td></tr>
 <tr><td>Malware protection</td><td>Relies on XProtect and Gatekeeper built into macOS</td><td class="y">Own scanner</td></tr>
@@ -4586,7 +4586,7 @@ GUIDES.extend([{'lang': 'en',
           '<ul>\n'
           "<li><b>Good for:</b> a private history with images on macOS 14 or later, alongside Tidymint's other tools.</li>\n"
           '<li><b>Trade-offs:</b> Mac only. Plain-text paste, 500 items, pinboards and iCloud sync between Macs need Plus.</li>\n'
-          '<li><b>Price:</b> free for 100 items. Tidymint Plus is a one-time purchase: $3.99 per tool or $10.99 for all five.</li>\n'
+          '<li><b>Price:</b> free for 100 items. Tidymint Plus is a one-time purchase, see the <a href="{HOME}plus/">Plus page</a>.</li>\n'
           '<li><b>Runs on:</b> macOS 14 and later.</li>\n'
           '</ul>\n'
           '\n'
@@ -4702,7 +4702,7 @@ GUIDES.extend([{'lang': 'en',
           '<ul>\n'
           '<li><b>Good for:</b> keeping every icon reachable in groups, on macOS 27.</li>\n'
           '<li><b>Trade-offs:</b> on macOS 27 it needs Accessibility and Screen Recording. Free is 2 groups of 4 apps; more needs Plus.</li>\n'
-          '<li><b>Price:</b> free for 2 groups. Tidymint Plus is a one-time purchase: $3.99 per tool or $10.99 for all five.</li>\n'
+          '<li><b>Price:</b> free for 2 groups. Tidymint Plus is a one-time purchase, see the <a href="{HOME}plus/">Plus page</a>.</li>\n'
           '<li><b>Runs on:</b> macOS 14 and later; groups on macOS 27.</li>\n'
           '</ul>\n'
           '\n'
@@ -4815,7 +4815,7 @@ GUIDES.extend([{'lang': 'en',
           '<ul>\n'
           "<li><b>Good for:</b> halves and corners with one key, on macOS 14 or later, next to Tidymint's other tools.</li>\n"
           '<li><b>Trade-offs:</b> thirds, moving to the next screen or desktop, and pressing a key again to change width need Plus.</li>\n'
-          '<li><b>Price:</b> free for the basic positions. Tidymint Plus is a one-time purchase: $3.99 per tool or $10.99 for all five.</li>\n'
+          '<li><b>Price:</b> free for the basic positions. Tidymint Plus is a one-time purchase, see the <a href="{HOME}plus/">Plus page</a>.</li>\n'
           '<li><b>Runs on:</b> macOS 14 and later.</li>\n'
           '</ul>\n'
           '\n'
@@ -4913,7 +4913,7 @@ GUIDES.extend([{'lang': 'en',
           '<ul>\n'
           "<li><b>Good for:</b> a light shelf with Undo, next to Tidymint's other tools.</li>\n"
           '<li><b>Trade-offs:</b> one shelf. Free holds 5 files; dragging all at once, Move to, and image actions (resize, convert, text, zip) need Plus.</li>\n'
-          '<li><b>Price:</b> free for 5 files. Tidymint Plus is a one-time purchase: $3.99 per tool or $10.99 for all five.</li>\n'
+          '<li><b>Price:</b> free for 5 files. Tidymint Plus is a one-time purchase, see the <a href="{HOME}plus/">Plus page</a>.</li>\n'
           '<li><b>Runs on:</b> macOS 14 and later.</li>\n'
           '</ul>\n'
           '\n'
@@ -5033,7 +5033,7 @@ GUIDES.extend([{'lang': 'en',
           '<ul>\n'
           '<li><b>Hợp với:</b> lịch sử riêng tư có cả ảnh, trên macOS 14 trở lên, đi cùng các công cụ khác của Tidymint.</li>\n'
           '<li><b>Đổi lại:</b> chỉ có trên Mac. Dán chữ thường, 500 mục, bảng ghim và đồng bộ iCloud cần Plus.</li>\n'
-          '<li><b>Giá:</b> miễn phí 100 mục. Tidymint Plus mua một lần: 3,99 USD mỗi công cụ hoặc 10,99 USD trọn gói.</li>\n'
+          '<li><b>Giá:</b> miễn phí 100 mục. Tidymint Plus mua một lần, xem <a href="{HOME}plus/">trang Plus</a>.</li>\n'
           '<li><b>Chạy trên:</b> macOS 14 trở lên.</li>\n'
           '</ul>\n'
           '\n'
@@ -5148,7 +5148,7 @@ GUIDES.extend([{'lang': 'en',
           '<ul>\n'
           '<li><b>Hợp với:</b> giữ icon nào cũng bấm tới được theo nhóm, trên macOS 27.</li>\n'
           '<li><b>Đổi lại:</b> trên macOS 27 cần quyền Trợ năng và Ghi màn hình. Miễn phí 2 nhóm, mỗi nhóm 4 app; nhiều hơn cần Plus.</li>\n'
-          '<li><b>Giá:</b> miễn phí 2 nhóm. Tidymint Plus mua một lần: 3,99 USD mỗi công cụ hoặc 10,99 USD trọn gói.</li>\n'
+          '<li><b>Giá:</b> miễn phí 2 nhóm. Tidymint Plus mua một lần, xem <a href="{HOME}plus/">trang Plus</a>.</li>\n'
           '<li><b>Chạy trên:</b> macOS 14 trở lên; nhóm có trên macOS 27.</li>\n'
           '</ul>\n'
           '\n'
@@ -5258,7 +5258,7 @@ GUIDES.extend([{'lang': 'en',
           '<ul>\n'
           '<li><b>Hợp với:</b> nửa màn hình và góc chỉ một phím, trên macOS 14 trở lên, đi cùng các công cụ khác của Tidymint.</li>\n'
           '<li><b>Đổi lại:</b> một phần ba màn hình, chuyển sang màn hình hay Desktop khác, bấm lại phím để đổi độ rộng cần Plus.</li>\n'
-          '<li><b>Giá:</b> miễn phí cho các vị trí cơ bản. Tidymint Plus mua một lần: 3,99 USD mỗi công cụ hoặc 10,99 USD trọn gói.</li>\n'
+          '<li><b>Giá:</b> miễn phí cho các vị trí cơ bản. Tidymint Plus mua một lần, xem <a href="{HOME}plus/">trang Plus</a>.</li>\n'
           '<li><b>Chạy trên:</b> macOS 14 trở lên.</li>\n'
           '</ul>\n'
           '\n'
@@ -5352,7 +5352,7 @@ GUIDES.extend([{'lang': 'en',
           '<ul>\n'
           '<li><b>Hợp với:</b> một kệ nhẹ có Hoàn tác, đi cùng các công cụ khác của Tidymint.</li>\n'
           '<li><b>Đổi lại:</b> một kệ. Miễn phí giữ 5 file; kéo cả nhóm, Chuyển tới, và thao tác ảnh (đổi cỡ, đổi định dạng, lấy chữ, nén) cần Plus.</li>\n'
-          '<li><b>Giá:</b> miễn phí 5 file. Tidymint Plus mua một lần: 3,99 USD mỗi công cụ hoặc 10,99 USD trọn gói.</li>\n'
+          '<li><b>Giá:</b> miễn phí 5 file. Tidymint Plus mua một lần, xem <a href="{HOME}plus/">trang Plus</a>.</li>\n'
           '<li><b>Chạy trên:</b> macOS 14 trở lên.</li>\n'
           '</ul>\n'
           '\n'
@@ -6549,7 +6549,7 @@ GUIDES.extend([{'lang': 'en',
           'Monitor: System and User, or App Memory, Wired, Compressed, Cached Files, Swap Used and memory pressure. <b>Open Activity Monitor</b> sits at the bottom of that menu.</p>\n'
           '<p>The CPU number turns yellow from 60% and red from 80%, only after staying there for 10 seconds; memory turns yellow, then red, with memory pressure. Widgets pause while the screen '
           'sleeps or the Mac is locked. Drag one widget onto another to show them as one item.</p>\n'
-          '<p>Widgets are part of Plus, a one-time purchase: $3.99 per tool or $10.99 for all five.</p>\n',
+          '<p>Widgets are part of Plus, a one-time purchase: see the <a href="{HOME}plus/">Plus page</a>.</p>\n',
   'faq': [('How do I check CPU usage on Mac?',
            'Open Activity Monitor with Command-Space and click CPU. Sort by the CPU percentage column to see the busiest app, and read System, User and Idle at the bottom of the window for the whole '
            'Mac.'),
@@ -6654,7 +6654,7 @@ GUIDES.extend([{'lang': 'en',
           'sát hoạt động: Hệ thống và Người dùng, hoặc Bộ nhớ app, Wired, Đã nén, File đệm, Swap đã dùng và áp lực bộ nhớ. Cuối menu có nút <b>Mở Giám sát hoạt động</b>.</p>\n'
           '<p>Số CPU chuyển vàng từ 60%, đỏ từ 80%, chỉ khi ở mức đó liền 10 giây; số bộ nhớ chuyển vàng rồi đỏ theo áp lực bộ nhớ. Tiện ích tạm dừng khi màn hình ngủ hoặc máy đang khoá. Kéo một '
           'tiện ích thả vào tiện ích khác để gộp thành một ô.</p>\n'
-          '<p>Tiện ích nằm trong Plus, mua một lần: 3,99 USD mỗi công cụ hoặc 10,99 USD trọn gói.</p>\n',
+          '<p>Tiện ích nằm trong Plus, mua một lần: xem <a href="{HOME}plus/">trang Plus</a>.</p>\n',
   'faq': [('Xem mức dùng CPU trên Mac ở đâu?',
            'Mở Giám sát hoạt động bằng Command và phím Space, rồi bấm CPU. Xếp theo cột phần trăm CPU để thấy app bận nhất, và đọc Hệ thống, Người dùng, Nhàn rỗi ở cuối cửa sổ để biết cả máy.'),
           ('Có hiện CPU trên thanh menu Mac được không?',
