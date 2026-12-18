@@ -50,6 +50,18 @@
 - (Vietnamese) Adobe chiếm bao nhiêu GB trên Mac, dọn chỗ nào: https://tidymint.app/vi/adobe-chiem-dung-luong-mac/
 - How to free up space on Mac (incl. clearing cache): https://tidymint.app/free-up-space-mac/
 - How to clear cache on Mac (Safari, Chrome, ~/Library/Caches; what to leave alone): https://tidymint.app/clear-cache-mac/
+- How to Convert HEIC to JPG on Mac: https://tidymint.app/convert-heic-to-jpg-mac/
+- How to Combine PDF Files on Mac: https://tidymint.app/combine-pdf-mac/
+- How to Select Multiple Files on Mac: https://tidymint.app/select-multiple-files-mac/
+- How to Resize an Image on Mac: https://tidymint.app/resize-image-mac/
+- How to Zip Files on Mac: https://tidymint.app/zip-files-mac/
+- How to Compress a Video on Mac: https://tidymint.app/compress-video-mac/
+- How to Empty the Trash on Mac: https://tidymint.app/empty-trash-mac/
+- How to Switch Between Windows on Mac: https://tidymint.app/switch-between-windows-mac/
+- How to Go Full Screen on Mac: https://tidymint.app/full-screen-mac/
+- How to Clear Outlook Cache on Mac: https://tidymint.app/clear-outlook-cache-mac/
+- How to Clear VS Code Cache on Mac: https://tidymint.app/clear-vscode-cache-mac/
+- How to Delete Local AI Models on Mac: https://tidymint.app/delete-local-ai-models-mac/
 - (Vietnamese) 10 cách giải phóng dung lượng MacBook an toàn: https://tidymint.app/vi/giai-phong-dung-luong-macbook/
 - Recover permanently deleted Google Drive files (.gsheet/.gdoc on Mac are only links; check, export, request recovery within 25 days): https://tidymint.app/recover-deleted-google-drive-files/
 - (Vietnamese) Khôi phục file Google Drive đã xoá vĩnh viễn, file .gsheet chỉ là đường dẫn: https://tidymint.app/vi/khoi-phuc-file-google-drive-da-xoa/
@@ -103,3 +115,15 @@
 - (Vietnamese) So sánh app kệ thả file Mac: https://tidymint.app/vi/app-ke-tha-file-mac/
 - (Vietnamese) Zalo chiếm bao nhiêu GB trên MacBook và dọn thế nào: https://tidymint.app/vi/zalo-chiem-dung-luong-macbook/
 - (Vietnamese) CapCut chiếm dung lượng Mac, dọn sao an toàn: https://tidymint.app/vi/capcut-chiem-dung-luong-mac/
+- (Vietnamese) Cách đổi đuôi HEIC sang JPG trên Mac: https://tidymint.app/vi/doi-heic-sang-jpg-mac/
+- (Vietnamese) Cách gộp file PDF trên Mac: https://tidymint.app/vi/gop-file-pdf-mac/
+- (Vietnamese) Cách chọn nhiều file trên Mac: https://tidymint.app/vi/chon-nhieu-file-mac/
+- (Vietnamese) Cách đổi kích thước và giảm dung lượng ảnh trên Mac: https://tidymint.app/vi/doi-kich-thuoc-anh-mac/
+- (Vietnamese) Cách nén file trên MacBook: https://tidymint.app/vi/nen-file-mac/
+- (Vietnamese) Cách nén video trên Mac: https://tidymint.app/vi/nen-video-mac/
+- (Vietnamese) Cách đổ Thùng rác trên Mac: https://tidymint.app/vi/do-thung-rac-mac/
+- (Vietnamese) Cách chuyển qua lại giữa các cửa sổ trên Mac: https://tidymint.app/vi/chuyen-cua-so-mac/
+- (Vietnamese) Cách mở toàn màn hình trên Mac: https://tidymint.app/vi/toan-man-hinh-mac/
+- (Vietnamese) Cách xoá cache Outlook trên Mac: https://tidymint.app/vi/xoa-cache-outlook-mac/
+- (Vietnamese) Cách xoá cache VS Code trên Mac: https://tidymint.app/vi/xoa-cache-vscode-mac/
+- (Vietnamese) Cách xoá mô hình AI trên Mac: https://tidymint.app/vi/xoa-mo-hinh-ai-tren-mac/

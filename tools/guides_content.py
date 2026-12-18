@@ -574,14 +574,23 @@ dict(
   alt="mac-tu-day-o",
 ),
 dict(
-  lang="vi", slug="adobe-chiem-dung-luong-mac", topic="apps", date="2026-10-27", read="6 phút đọc",
+  lang="vi", slug="adobe-chiem-dung-luong-mac", topic="apps", date="2026-12-18", read="6 phút đọc",
   title="Adobe chiếm bao nhiêu GB trên Mac, dọn chỗ nào | Tidymint",
   desc="Photoshop, Premiere, Lightroom ngốn hàng chục GB trên Mac. Phần nào là app, bộ nhớ đệm nào xoá được (Media Cache, Camera Raw, Experimentation), cách giới hạn.",
   crumb="Adobe chiếm dung lượng",
   h1="Adobe chiếm bao nhiêu GB trên Mac và chỗ nào dọn được",
   tldr="Bộ Adobe trên Mac gồm hai phần rất khác nhau: <b>phần cài đặt</b> (app, thư viện dùng chung, Camera Raw, plug-in) chiếm 10–15 GB và không dọn được, và <b>phần bộ nhớ đệm</b> (Media Cache của Premiere và After Effects, bộ nhớ đệm Camera Raw của Lightroom và Photoshop, file tạm Photoshop) có thể phình tới hàng trăm GB nhưng xoá được và app tự tạo lại. Bài này chỉ đúng chỗ của từng phần, kèm số đo thật trên một máy chỉ cài Photoshop.",
-  toc=[("hai-phan","Hai phần của Adobe trên ổ"),("do","Số đo thật trên một máy chỉ có Photoshop"),("media-cache","Media Cache của Premiere và After Effects"),("camera-raw","Bộ nhớ đệm Camera Raw"),("experimentation","Thư mục Experimentation và CCX Welcome"),("temp","File tạm Photoshop"),("cu","Bản cũ và bộ cài"),("gioi-han","Đặt giới hạn để không phải dọn lại"),("tidymint","Tìm nhanh với Tidymint")],
+  toc=[("xoa-nhanh","Cách xoá cache Adobe: bản ngắn"),("hai-phan","Hai phần của Adobe trên ổ"),("do","Số đo thật trên một máy chỉ có Photoshop"),("media-cache","Media Cache của Premiere và After Effects"),("camera-raw","Bộ nhớ đệm Camera Raw"),("experimentation","Thư mục Experimentation và CCX Welcome"),("temp","File tạm Photoshop"),("cu","Bản cũ và bộ cài"),("gioi-han","Đặt giới hạn để không phải dọn lại"),("tidymint","Tìm nhanh với Tidymint")],
   body="""
+<h2 id="xoa-nhanh">Cách xoá cache Adobe: bản ngắn</h2>
+<p>Thoát mọi app Adobe trước. Rồi xoá từng bộ nhớ đệm ngay trong app của nó, để app biết file đã mất:</p>
+<ol class="steps">
+<li><b>Premiere:</b> <b>Premiere › Settings › Media Cache</b>, bấm <b>Delete</b> cạnh "Remove Media Cache Files". <b>After Effects:</b> <b>Preferences › Media &amp; Disk Cache</b>, bấm <b>Empty Disk Cache</b> và <b>Clean Database &amp; Cache</b>.</li>
+<li><b>Lightroom Classic:</b> <b>Preferences › File Handling</b>, bấm <b>Purge Cache</b> ở mục Camera Raw Cache Settings. <b>Photoshop:</b> nút tương tự nằm trong Camera Raw Preferences › Performance.</li>
+<li><b>Phần còn lại trong thư mục cache Adobe:</b> trong Finder bấm <b>Đi › Đi tới thư mục</b>, gõ <code>~/Library/Caches/Adobe</code>, xem các thư mục to nhất. Với <code>Experimentation</code> và <code>CCX Welcome</code>, đổi tên trước, một hai tuần sau mới xoá (chi tiết ở dưới).</li>
+<li>Đổ Thùng rác để lấy lại dung lượng.</li>
+</ol>
+<p>Ảnh, dự án và chỉnh sửa của bạn không nằm trong các bộ nhớ đệm này. Thứ không giảm được khi xoá cache là phần cài đặt, nên xoá xong Adobe vẫn có thể chiếm từ 10 GB trở lên. Các mục dưới giải thích từng phần.</p>
 <h2 id="hai-phan">Hai phần của Adobe trên ổ</h2>
 <p>Nhiều người mở mục Dung lượng thấy Adobe chiếm vài chục GB rồi đi xoá cache mà số vẫn không giảm. Lý do: phần lớn dung lượng Adobe là <b>phần cài đặt</b>, không phải rác.</p>
 <ul>
@@ -656,6 +665,7 @@ dict(
   faq=[
     ("Xoá bộ nhớ đệm Adobe có mất ảnh hay dự án không?", "Không. Media Cache, bộ nhớ đệm Camera Raw và file tạm là bản dựng sẵn từ file gốc; file gốc và dự án nằm ở chỗ bạn lưu. Xoá xong app dựng lại, chỉ chậm hơn lúc mở."),
     ("Sao xoá cache rồi mà Adobe vẫn chiếm 10 GB?", "Đó là phần cài đặt: app, thư viện dùng chung, Camera Raw, plug-in. Chỉ giảm khi gỡ app hoặc gỡ bản cũ."),
+    ("Bộ nhớ đệm Camera Raw của Adobe có xoá được không?", "Được. Đó là thư mục Adobe Camera Raw 2 trong ~/Library/Caches, trừ khi bạn đã dời đi chỗ khác. Xoá bằng nút Purge Cache trong Lightroom Classic (Preferences › File Handling) hoặc Photoshop (Camera Raw Preferences › Performance). Ảnh gốc và chỉnh sửa vẫn còn; lần sau mở ảnh, bản xem dựng lâu hơn một chút."),
     ("Thư mục CameraRaw 2 GB trong /Library/Application Support có xoá được không?", "Không nên. Đó là hồ sơ ống kính và model AI của Camera Raw, không phải bộ nhớ đệm. Xoá thì Photoshop tải lại hoặc lỗi khi mở ảnh RAW."),
     ("Xoá Media Cache bằng Finder hay trong Premiere?", "Trong Premiere an toàn hơn vì app biết file nào dự án đang mở còn dùng. Xoá bằng Finder chỉ nên làm khi đã thoát mọi app Adobe."),
     ("Dời Photoshop hay file tạm sang ổ ngoài có giảm RAM không?", "Không. Photoshop dùng bao nhiêu RAM do ô Let Photoshop Use trong Settings › Performance quyết định, cài ở ổ nào cũng vậy. Ổ ngoài chỉ nhận phần Photoshop ghi tạm (scratch disk) khi thiếu RAM, giúp ổ trong đỡ đầy."),
@@ -679,14 +689,23 @@ dict(
   alt="adobe-storage-mac",
 ),
 dict(
-  lang="en", slug="adobe-storage-mac", topic="apps", date="2026-10-27", read="6 min read",
-  title="Adobe Taking Up Space on Mac? What You Can Delete | Tidymint",
-  desc="Photoshop, Premiere, Lightroom eat tens of GB on a Mac. What is the app, what cache you can clear (Media Cache, Camera Raw, Experimentation), how to cap it.",
+  lang="en", slug="adobe-storage-mac", topic="apps", date="2026-12-18", read="6 min read",
+  title="Clear Adobe Cache on Mac: What Is Safe to Delete | Tidymint",
+  desc="How to clear Adobe cache on Mac: Media Cache, Camera Raw and Experimentation. What is safe to delete, what is the app itself, and how to cap the cache.",
   crumb="Adobe storage",
   h1="How much space Adobe takes on a Mac, and what you can actually delete",
   tldr="Adobe on a Mac is two very different things: the <b>installation</b> (apps, shared libraries, Camera Raw, plug-ins) at 10–15 GB that you cannot trim, and the <b>caches</b> (Premiere and After Effects Media Cache, the Camera Raw cache used by Lightroom and Photoshop, Photoshop scratch files) that can grow to hundreds of GB but are safe to clear because the apps rebuild them. This guide points at each one, with real numbers from a Mac that only has Photoshop installed.",
-  toc=[("two-parts","The two parts of Adobe on your disk"),("measured","Real numbers from a Photoshop-only Mac"),("media-cache","Premiere and After Effects Media Cache"),("camera-raw","Camera Raw cache"),("experimentation","Experimentation and CCX Welcome folders"),("scratch","Photoshop scratch files"),("old","Old versions and installers"),("caps","Set limits so you never clean again"),("tidymint","Find it fast with Tidymint")],
+  toc=[("clear","How to clear Adobe cache: the short version"),("two-parts","The two parts of Adobe on your disk"),("measured","Real numbers from a Photoshop-only Mac"),("media-cache","Premiere and After Effects Media Cache"),("camera-raw","Camera Raw cache"),("experimentation","Experimentation and CCX Welcome folders"),("scratch","Photoshop scratch files"),("old","Old versions and installers"),("caps","Set limits so you never clean again"),("tidymint","Find it fast with Tidymint")],
   body="""
+<h2 id="clear">How to clear Adobe cache: the short version</h2>
+<p>Quit every Adobe app first. Then clear each cache from inside its own app, so the app knows the files are gone:</p>
+<ol class="steps">
+<li><b>Premiere:</b> <b>Premiere › Settings › Media Cache</b>, click <b>Delete</b> next to "Remove Media Cache Files". <b>After Effects:</b> <b>Preferences › Media &amp; Disk Cache</b>, then <b>Empty Disk Cache</b> and <b>Clean Database &amp; Cache</b>.</li>
+<li><b>Lightroom Classic:</b> <b>Preferences › File Handling</b>, click <b>Purge Cache</b> under Camera Raw Cache Settings. <b>Photoshop:</b> the same button sits in Camera Raw Preferences › Performance.</li>
+<li><b>The rest of the Adobe cache folder:</b> in Finder choose <b>Go › Go to Folder</b>, paste <code>~/Library/Caches/Adobe</code> and look at the biggest folders. For <code>Experimentation</code> and <code>CCX Welcome</code>, rename the folder first and delete it a week or two later (details below).</li>
+<li>Empty the Trash to get the space back.</li>
+</ol>
+<p>Your photos, projects and edits are not part of any of these caches. What clearing cannot shrink is the installation itself, which is why Adobe can still show 10 GB or more afterwards. The sections below explain each part.</p>
 <h2 id="two-parts">The two parts of Adobe on your disk</h2>
 <p>People open Storage settings, see Adobe at tens of GB, clear a cache, and the number barely moves. The reason: most of Adobe's footprint is the <b>installation</b>, not junk.</p>
 <ul>
@@ -761,6 +780,7 @@ dict(
   faq=[
     ("Does clearing Adobe caches lose photos or projects?", "No. Media Cache, the Camera Raw cache and scratch files are built from your originals; the originals and projects stay where you saved them. The apps rebuild the caches, just slower on the next open."),
     ("I cleared the cache and Adobe still takes 10 GB. Why?", "That is the installation: apps, shared libraries, Camera Raw, plug-ins. It only shrinks when you uninstall an app or an old version."),
+    ("Can I delete the Adobe Camera Raw cache?", "Yes. It is the Adobe Camera Raw 2 folder in ~/Library/Caches, unless you moved it. Purge it from Lightroom Classic (Preferences › File Handling) or Photoshop (Camera Raw Preferences › Performance). Originals and edits stay; previews take a moment longer to build the next time."),
     ("Can I delete the 2 GB CameraRaw folder in /Library/Application Support?", "Better not. Those are lens profiles and Camera Raw AI models, not a cache. Remove them and Photoshop re-downloads them or fails on RAW files."),
     ("Delete Media Cache in Finder or inside Premiere?", "Inside Premiere is safer because the app knows which files open projects still use. Finder only once every Adobe app is closed."),
     ("Does moving Photoshop or its scratch files to an external drive reduce RAM use?", "No. How much RAM Photoshop uses is set by Let Photoshop Use in Settings › Performance, whatever drive it is installed on. An external drive only takes the scratch data Photoshop writes when RAM runs short, which keeps the internal drive from filling."),
@@ -799,7 +819,7 @@ dict(
 <h2 id="what">What is System Data?</h2>
 <p>Apple describes System Data (called "Other" on older macOS) as a general category that measures storage used by Apple and third-party files that don't fit a more specific category. In practice, it usually includes:</p>
 <ul>
-<li>App and browser <b>caches</b>, logs and temporary files (Adobe's caches alone can reach hundreds of GB, see <a href="{HOME}adobe-storage-mac/">what Adobe keeps on a Mac</a>)</li>
+<li>App and browser <b>caches</b>, logs and temporary files (<a href="{HOME}clear-cache-mac/">how to clear cache safely</a>; Adobe's caches alone can reach hundreds of GB, see <a href="{HOME}adobe-storage-mac/">how to clear Adobe cache</a>)</li>
 <li><b>Local Time Machine snapshots</b> stored on your internal drive</li>
 <li>Old <b>iPhone and iPad backups</b></li>
 <li><b>Developer files</b>: Xcode build data, simulators, Docker disk images</li>
@@ -888,10 +908,10 @@ dict(
 
 <h2 id="ways">10 safe ways</h2>
 <ol class="steps">
-<li><b>Empty the Trash.</b> Deleted files keep using space until you do. In Storage you can also turn on <b>Empty Trash Automatically</b> after 30 days.</li>
+<li><b>Empty the Trash.</b> Deleted files keep using space until you do (<a href="{HOME}empty-trash-mac/">every way to empty the Trash on Mac</a>). In Storage you can also turn on <b>Empty Trash Automatically</b> after 30 days.</li>
 <li><b>Clear Downloads.</b> Sort by size and remove old installers (<code>.dmg</code>, <code>.pkg</code>) and archives you have already opened.</li>
 <li><b>Turn on Optimize Storage.</b> If you pay for iCloud, macOS can keep only recent files on your Mac and download the rest on demand. What each recommendation does: <a href="{HOME}optimize-storage-mac/">Optimize Storage on Mac, explained</a>.</li>
-<li><b>Clear browser and app caches.</b> See the steps below.</li>
+<li><b>Clear browser and app caches.</b> See the steps below, or the full guide on <a href="{HOME}clear-cache-mac/">how to clear cache on Mac without losing data</a>.</li>
 <li><b>Find large files.</b> In Storage, open <b>Documents</b> and sort by size. Videos and old project exports are usually at the top. Step by step: <a href="{HOME}find-large-files-mac/">how to find large files on Mac</a>.</li>
 <li><b>Remove duplicate files.</b> Photos and downloads often exist two or three times under different names.</li>
 <li><b>Uninstall apps you don't use</b>, together with their caches and settings. Dragging an app to the Trash leaves those behind.</li>
@@ -1022,7 +1042,7 @@ dict(
 <h2 id="la-gi">Dữ liệu hệ thống là gì?</h2>
 <p>Theo Apple, đây là nhóm chung, đo dung lượng của mọi file của Apple và của app khác <b>không xếp được vào nhóm cụ thể nào</b>. Trên máy thật, trong đó thường có:</p>
 <ul>
-<li><b>Bộ nhớ đệm</b> của app và trình duyệt, nhật ký, file tạm (riêng bộ nhớ đệm Adobe có máy lên tới hàng trăm GB, xem <a href="{HOME}adobe-chiem-dung-luong-mac/">Adobe chiếm dung lượng ở đâu</a>)</li>
+<li><b>Bộ nhớ đệm</b> của app và trình duyệt, nhật ký, file tạm (<a href="{HOME}xoa-bo-nho-dem-macbook/">cách xoá bộ nhớ đệm an toàn</a>; riêng bộ nhớ đệm Adobe có máy lên tới hàng trăm GB, xem <a href="{HOME}adobe-chiem-dung-luong-mac/">cách xoá cache Adobe</a>)</li>
 <li><b>Bản sao lưu iPhone, iPad</b> cũ</li>
 <li><b>Dữ liệu lập trình</b>: dữ liệu build của Xcode, máy ảo giả lập, ổ đĩa Docker</li>
 <li>File macOS cần để chạy, như bộ nhớ ảo (để yên những file này)</li>
@@ -1107,10 +1127,10 @@ dict(
 
 <h2 id="cach">10 cách an toàn</h2>
 <ol class="steps">
-<li><b>Đổ Thùng rác.</b> File đã xoá vẫn chiếm chỗ cho tới khi bạn đổ. Trong mục Dung lượng có thể bật tự động đổ Thùng rác sau 30 ngày.</li>
+<li><b>Đổ Thùng rác.</b> File đã xoá vẫn chiếm chỗ cho tới khi bạn đổ (<a href="{HOME}do-thung-rac-mac/">các cách đổ Thùng rác trên Mac</a>). Trong mục Dung lượng có thể bật tự động đổ Thùng rác sau 30 ngày.</li>
 <li><b>Dọn thư mục Tải về.</b> Sắp xếp theo kích thước, bỏ các file cài đặt cũ (<code>.dmg</code>, <code>.pkg</code>) và file nén đã giải nén xong.</li>
 <li><b>Bật Tối ưu hoá dung lượng</b> (Optimize Storage). Nếu bạn có gói iCloud, macOS chỉ giữ file mới trên máy, file cũ tải về khi bạn mở. Từng đề xuất làm gì: <a href="{HOME}toi-uu-dung-luong-mac/">tối ưu hóa dung lượng trên Mac</a>.</li>
-<li><b>Xoá bộ nhớ đệm trình duyệt và app.</b> Xem cách làm ở dưới.</li>
+<li><b>Xoá bộ nhớ đệm trình duyệt và app.</b> Xem cách làm ở dưới, hoặc bài đầy đủ về <a href="{HOME}xoa-bo-nho-dem-macbook/">cách xoá bộ nhớ đệm trên MacBook an toàn</a>.</li>
 <li><b>Tìm file lớn.</b> Trong mục Dung lượng, mở <b>Tài liệu</b> rồi sắp xếp theo kích thước. Video và file xuất dự án cũ thường đứng đầu. Từng bước có trong bài <a href="{HOME}tim-file-lon-tren-mac/">cách tìm file lớn trên Mac</a>.</li>
 <li><b>Xoá file trùng.</b> Ảnh và file tải về hay có hai ba bản dưới tên khác nhau.</li>
 <li><b>Gỡ app không dùng</b>, kèm bộ nhớ đệm và cài đặt của nó. Kéo app vào Thùng rác sẽ để sót lại những thứ này, xem bài <a href="{HOME}xoa-ung-dung-macbook/">xoá ứng dụng trên MacBook sạch hoàn toàn</a>.</li>
@@ -1190,7 +1210,7 @@ dict(
 <li>Tìm thư mục mang tên app hoặc mã app, ví dụ <code>com.spotify.client</code>. Chuột phải › <b>Lấy thông tin</b> (Get Info) để xem dung lượng.</li>
 <li>Kéo đúng thư mục đó vào Thùng rác. Mở lại app kiểm tra chạy bình thường rồi mới đổ Thùng rác.</li>
 </ol>
-<p>Một số app lưu bộ nhớ đệm trong <code>~/Library/Application Support</code> (thư mục con tên <code>Cache</code>, <code>Code Cache</code>, <code>GPUCache</code>), nhất là Chrome, Slack, Notion, VS Code. Chỉ xoá đúng các thư mục con đó, không xoá cả thư mục của app.</p>
+<p>Một số app lưu bộ nhớ đệm trong <code>~/Library/Application Support</code> (thư mục con tên <code>Cache</code>, <code>Code Cache</code>, <code>GPUCache</code>), nhất là Chrome, Slack, Notion, VS Code (riêng VS Code xem bài <a href="{HOME}xoa-cache-vscode-mac/">xoá cache VS Code trên Mac</a>). Chỉ xoá đúng các thư mục con đó, không xoá cả thư mục của app.</p>
 <p>Adobe để bộ nhớ đệm ở nhiều chỗ (Media Cache, Camera Raw, Experimentation). Bài <a href="{HOME}adobe-chiem-dung-luong-mac/">Adobe chiếm bao nhiêu GB trên Mac</a> chỉ rõ thư mục nào xoá được.</p>
 
 <h2 id="de-yen">Những thứ nên để yên</h2>
@@ -1260,7 +1280,7 @@ dict(
 <li>Find the folder named after the app or its ID, for example <code>com.spotify.client</code>. Right-click › <b>Get Info</b> to see its size.</li>
 <li>Drag that one folder to the Trash. Open the app to check it works, then empty the Trash.</li>
 </ol>
-<p>Some apps keep cache in <code>~/Library/Application Support</code> instead, in subfolders named <code>Cache</code>, <code>Code Cache</code> or <code>GPUCache</code> (Chrome, Slack, Notion, VS Code). Remove only those subfolders, never the app's whole folder.</p>
+<p>Some apps keep cache in <code>~/Library/Application Support</code> instead, in subfolders named <code>Cache</code>, <code>Code Cache</code> or <code>GPUCache</code> (Chrome, Slack, Notion, VS Code; for VS Code see <a href="{HOME}clear-vscode-cache-mac/">how to clear VS Code cache on Mac</a>). Remove only those subfolders, never the app's whole folder.</p>
 <p>Adobe spreads its caches over several folders (Media Cache, Camera Raw, Experimentation). The guide <a href="{HOME}adobe-storage-mac/">how much space Adobe takes on a Mac</a> shows which ones can go.</p>
 
 <h2 id="leave">What to leave alone</h2>
@@ -1486,7 +1506,7 @@ docker system df</pre>
 
 <h2 id="ai">Local AI models</h2>
 <ul>
-<li><b>Ollama</b> keeps models in <code>~/.ollama/models</code>. Run <code>ollama list</code>, then <code>ollama rm model-name</code> for the ones you don't use.</li>
+<li><b>Ollama</b> keeps models in <code>~/.ollama/models</code>. Run <code>ollama list</code>, then <code>ollama rm model-name</code> for the ones you don't use. LM Studio and Hugging Face are in our guide to <a href="{HOME}delete-local-ai-models-mac/">deleting local AI models on Mac</a>.</li>
 <li><b>Hugging Face</b> downloads go to <code>~/.cache/huggingface</code>.</li>
 </ul>
 <p>A single model can be several gigabytes, so on an AI workstation this is often the biggest single win.</p>
@@ -1587,7 +1607,7 @@ docker system df</pre>
 
 <h2 id="ai">Mô hình AI chạy trên máy</h2>
 <ul>
-<li><b>Ollama</b> lưu mô hình ở <code>~/.ollama/models</code>. Chạy <code>ollama list</code>, rồi <code>ollama rm tên-mô-hình</code> với mô hình không dùng.</li>
+<li><b>Ollama</b> lưu mô hình ở <code>~/.ollama/models</code>. Chạy <code>ollama list</code>, rồi <code>ollama rm tên-mô-hình</code> với mô hình không dùng. LM Studio và Hugging Face có trong bài <a href="{HOME}xoa-mo-hinh-ai-tren-mac/">xoá mô hình AI chạy tại máy trên Mac</a>.</li>
 <li><b>Hugging Face</b> tải về <code>~/.cache/huggingface</code>.</li>
 </ul>
 <p>Một mô hình có thể nặng vài GB, nên trên máy làm AI đây thường là chỗ giải phóng được nhiều nhất.</p>
@@ -3182,7 +3202,7 @@ GUIDES.extend([{'lang': 'en',
   'date': '2026-12-18',
   'read': '5 min read',
   'layout': 'A',
-  'title': 'How to Copy and Paste on Mac: Every Way (2026) | Tidymint',
+  'title': 'How to Copy, Cut and Paste on Mac: Every Way | Tidymint',
   'desc': 'How to copy and paste on Mac: keyboard shortcuts, the Edit menu, right-click, moving files, pasting between devices and getting back older copies.',
   'crumb': 'Copy and paste on Mac',
   'h1': 'How to Copy and Paste on Mac',
@@ -3191,7 +3211,7 @@ GUIDES.extend([{'lang': 'en',
   'tldr': '',
   'toc': [('shortcuts', 'Copy and paste with the keyboard'),
           ('menus', 'Use the Edit menu or a right-click'),
-          ('files', 'Move files instead of copying them'),
+          ('files', 'Cut and paste files in Finder'),
           ('devices', 'Paste on your iPhone or iPad'),
           ('history', 'Get back something you copied earlier'),
           ('faq', 'FAQ')],
@@ -3229,7 +3249,7 @@ GUIDES.extend([{'lang': 'en',
           '</ul>\n'
           "<p>When a command is dimmed, the app doesn't allow it there. Each app decides what can be cut, copied or pasted.</p>\n"
           '\n'
-          '<h2 id="files">Move files instead of copying them</h2>\n'
+          '<h2 id="files">Cut and paste files in Finder</h2>\n'
           '<p>Finder has no Cut for files and folders. To move one:</p>\n'
           '<ol>\n'
           '<li>Select the file in Finder and press <kbd>⌘</kbd> <kbd>C</kbd>.</li>\n'
@@ -6842,7 +6862,9 @@ GUIDES.append(dict(
   more=[("How Mintdrop works", "{HOME}mintdrop-drop-shelf-mac/", "Turn it on, open the shelf, move or copy, privacy."),
         ("Mintclip tips", "{HOME}mintclip-tips/", "Short clips of the clipboard history: search, paste, pin."),
         ("Drop shelf apps compared", "{HOME}drop-shelf-apps-mac/", "Mintdrop, Dropover and Yoink side by side."),
-        ("Drag and drop not working on Mac", "{HOME}drag-and-drop-not-working-mac/", "What to check when dragging files fails.")],
+        ("Drag and drop not working on Mac", "{HOME}drag-and-drop-not-working-mac/", "What to check when dragging files fails."),
+        ("Convert HEIC to JPG on Mac", "{HOME}convert-heic-to-jpg-mac/", "Preview, Photos, or one drop on the shelf."),
+        ("Combine PDF files on Mac", "{HOME}combine-pdf-mac/", "Preview, or one PDF from the shelf.")],
   alt="meo-mintdrop",
 ))
 
@@ -6897,7 +6919,9 @@ GUIDES.append(dict(
   more=[("Cách dùng Mintdrop", "{HOME}mintdrop-ke-tha-file-mac/", "Bật kệ, mở kệ, chuyển hay sao chép, quyền riêng tư."),
         ("Mẹo Mintclip", "{HOME}meo-mintclip/", "Clip ngắn về lịch sử copy: tìm, dán, ghim."),
         ("So sánh app kệ thả file", "{HOME}app-ke-tha-file-mac/", "Mintdrop, Dropover và Yoink đặt cạnh nhau."),
-        ("Kéo thả không được trên Mac", "{HOME}keo-tha-khong-duoc-mac/", "Kiểm tra gì khi kéo thả file không ăn.")],
+        ("Kéo thả không được trên Mac", "{HOME}keo-tha-khong-duoc-mac/", "Kiểm tra gì khi kéo thả file không ăn."),
+        ("Đổi HEIC sang JPG trên Mac", "{HOME}doi-heic-sang-jpg-mac/", "Xem trước, Ảnh, hoặc một lần thả lên kệ."),
+        ("Gộp file PDF trên Mac", "{HOME}gop-file-pdf-mac/", "Xem trước, hoặc gộp ngay trên kệ.")],
   alt="mintdrop-tips",
 ))
 
@@ -7166,7 +7190,9 @@ GUIDES.append(dict(
   box=("Mintangle is part of Tidymint", "The 11 basic actions and dragging to an edge are free. Plus has 24 actions, with thirds, other displays and saved layouts.", "See Mintangle Plus", "{HOME}plus/"),
   more=[("How to split screen on Mac", "{HOME}mintangle-window-tiling-mac/", "The built-in ways, then every Mintangle shortcut."),
         ("Window managers compared", "{HOME}window-manager-mac/", "Mintangle, Rectangle, Magnet and BetterSnapTool side by side."),
-        ("Move a window to another monitor", "{HOME}move-window-to-another-monitor-mac/", "Drag across, or send it with one key.")],
+        ("Move a window to another monitor", "{HOME}move-window-to-another-monitor-mac/", "Drag across, or send it with one key."),
+        ("Switch between windows on Mac", "{HOME}switch-between-windows-mac/", "Command-Tab, Mission Control, or windows side by side."),
+        ("Full screen on Mac", "{HOME}full-screen-mac/", "Full screen versus maximize, and the shortcuts.")],
   alt="meo-mintangle",
 ))
 
@@ -7215,6 +7241,2289 @@ GUIDES.append(dict(
   box=("Mintangle là một phần của Tidymint", "11 thao tác cơ bản và kéo vào mép là miễn phí. Plus có 24 thao tác, thêm chia ba, màn hình khác và bố cục đã lưu.", "Xem Mintangle Plus", "{HOME}plus/"),
   more=[("Cách chia đôi màn hình MacBook", "{HOME}mintangle-xep-cua-so-mac/", "Cách có sẵn, rồi đủ phím tắt của Mintangle."),
         ("So sánh app xếp cửa sổ", "{HOME}app-xep-cua-so-mac/", "Mintangle, Rectangle, Magnet và BetterSnapTool đặt cạnh nhau."),
-        ("Dời cửa sổ sang màn hình khác", "{HOME}doi-cua-so-sang-man-hinh-khac-mac/", "Kéo sang, hoặc dời bằng một phím.")],
+        ("Dời cửa sổ sang màn hình khác", "{HOME}doi-cua-so-sang-man-hinh-khac-mac/", "Kéo sang, hoặc dời bằng một phím."),
+        ("Chuyển qua lại giữa các cửa sổ trên Mac", "{HOME}chuyen-cua-so-mac/", "Command-Tab, Mission Control, hoặc xếp cạnh nhau."),
+        ("Toàn màn hình trên Mac", "{HOME}toan-man-hinh-mac/", "Toàn màn hình khác phóng to ra sao, và các phím tắt.")],
   alt="mintangle-tips",
 ))
+
+
+# --- Wave 5, part B, Mintdrop quick actions (items 30 to 35), 18/12/2026, layout A.
+GUIDES += [
+
+# 30. convert-heic-to-jpg-mac (EN)
+dict(
+  lang="en", slug="convert-heic-to-jpg-mac", topic="start", date="2026-12-18", read="5 min read", layout="A",
+  title="How to Convert HEIC to JPG on Mac: 4 Ways (2026) | Tidymint",
+  desc="Convert HEIC photos to JPG on Mac with Finder Quick Actions, Preview or Photos, all built in, or turn a whole batch into JPEG on the Mintdrop shelf.",
+  crumb="Convert HEIC to JPG",
+  h1="How to Convert HEIC to JPG on Mac",
+  dek="iPhone photos arrive as HEIC, and some apps and websites won't take them. Three built-in ways turn them into JPG, and one more handles a whole batch at once.",
+  side="Convert a batch of HEIC photos to JPEG right on the shelf.",
+  tldr="",
+  toc=[("finder", "Convert one photo in Finder"),
+       ("preview", "Convert in Preview"),
+       ("photos", "Export from Photos"),
+       ("tidymint", "Convert a batch with Mintdrop"),
+       ("faq", "FAQ")],
+  howto=("Convert HEIC to JPG on Mac",
+         ["In Finder, Control-click the HEIC photo, then choose Quick Actions.",
+          "Click More, then choose Convert Image.",
+          "Choose JPEG as the format, and a size."]),
+  body='''
+<p>You AirDrop a few iPhone photos to your Mac, try to upload them to a form, and the site turns the .heic files away. You need plain JPGs, and fast.</p>
+<p class="answer"><b>The short answer:</b> in Finder, Control-click the photo, choose <b>Quick Actions</b>, click <b>More</b>, then <b>Convert Image</b> and pick JPEG. For several photos, open them in <b>Preview</b>, select them in the sidebar and choose <b>File → Export</b>, or press <kbd>⌃</kbd> <kbd>⌥</kbd> <kbd>S</kbd> and convert them all on the Mintdrop shelf.</p>
+<div class="tbl"><table class="ways"><tr><th>Way</th><th>Works on</th><th>Note</th></tr>
+<tr><td>Finder: Quick Actions → Convert Image</td><td>A photo in Finder or on the desktop</td><td>Built into macOS, also picks a size</td></tr>
+<tr><td>Preview: File → Export</td><td>One or several open images</td><td>Built into macOS, sets the JPEG quality</td></tr>
+<tr><td>Photos: File → Export</td><td>Photos in your library</td><td>Built into macOS, sets size and quality</td></tr>
+<tr><td>Mintdrop: Quick actions → Convert image to</td><td>Every photo on the shelf</td><td>Tidymint Plus, also PNG and WebP</td></tr></table></div>
+
+<h2 id="finder">Convert one photo in Finder</h2>
+<p>Good for a single photo you can see in a Finder window or on the desktop. Nothing to open first.</p>
+<ol>
+<li>Control-click the HEIC photo, then choose <b>Quick Actions</b>.</li>
+<li>Click <b>More</b>, then choose <b>Convert Image</b>.</li>
+<li>Choose <b>JPEG</b> as the format, then a size.</li>
+</ol>
+<p>This is Apple's own example for Convert Image: a .heic photo from your iPhone turned into a .jpeg or .png. The actions in the menu depend on the type of file you click.</p>
+
+<h2 id="preview">Convert one or many in Preview</h2>
+<p>Good when you want to choose the JPEG quality, or convert several photos in one go.</p>
+<ol>
+<li>Open the photo in <b>Preview</b>, then choose <b>File → Export</b>.</li>
+<li>Click the <b>Format</b> pop-up menu and choose <b>JPEG</b>.</li>
+<li>Adjust the quality if you want smaller files.</li>
+<li>Type a name or choose a folder, then click <b>Save</b>.</li>
+</ol>
+<p>The converted copy is saved under the name and in the folder you chose.</p>
+<h3>Several photos at once</h3>
+<p>Open all the photos in one Preview window and select them in the sidebar. Then follow the same steps.</p>
+<h3>Other formats</h3>
+<p>The Format menu also offers HEIC, JPEG-2000, OpenEXR, PDF, PNG and TIFF. Hold <kbd>⌥</kbd> while you click it to see older or specialized formats.</p>
+
+<h2 id="photos">Export from Photos</h2>
+<p>Good when the photos live in your Photos library rather than in a folder.</p>
+<ol>
+<li>In <b>Photos</b>, select the photos.</li>
+<li>Choose <b>File → Export → Export [number] Photos</b>.</li>
+<li>In the <b>Photo Kind</b> pop-up menu, choose <b>JPEG</b>. Set the quality and size if you want.</li>
+<li>Click <b>Export</b>, choose a folder, then click <b>Export</b> again.</li>
+</ol>
+<p>Apple describes JPEG as small files that suit websites and other photo apps, and HEIC as the default image format on Apple devices. Need the HEIC file itself instead? <b>File → Export → Export Unmodified Original</b> exports it as it was imported.</p>
+<div class="ptip"><p><b>Pro tip:</b> in a Finder window, choose <b>View → Show Preview</b>. Quick Actions buttons then sit at the bottom of the Preview pane, one click from any photo you select.</p></div>
+
+<h2 id="tidymint">Convert a batch on the Mintdrop shelf</h2>
+<p>Mintdrop is the floating file shelf in Tidymint. Its Quick actions, part of Mintdrop Plus, convert every photo on the shelf in one step, whichever folders the photos came from. Turn it on under <b>TOOLS › Mintdrop</b>.</p>
+<ol>
+<li>Drop the HEIC photos on the shelf: shake the pointer while dragging, or press <kbd>⌃</kbd> <kbd>⌥</kbd> <kbd>S</kbd> first.</li>
+<li>Select the photos to convert, or select none to convert them all.</li>
+<li>Click <b>Quick actions</b> at the bottom of the shelf, or right-click a row.</li>
+<li>Choose <b>Convert image to → JPEG</b>.</li>
+</ol>
+<figure class="fig-app wide"><video src="../videos/mintdrop/convert-heic-jpeg-en.mp4" autoplay muted loop playsinline preload="metadata" width="1280" height="720" aria-label="Mintdrop converts HEIC photos to JPEG right on the shelf."></video><figcaption>Mintdrop converts HEIC photos to JPEG right on the shelf.</figcaption></figure>
+<p>Each JPEG is a new file next to its original, which stays as it was. The new files land on the shelf already selected, ready to drag into an email or an upload box. Undo moves them to the Trash. To collect every new file in one folder instead, choose it under <b>Save new files</b> on the Mintdrop page. PNG and WebP are in the same menu, and AVIF when your macOS can write it. More short clips: <a href="{HOME}mintdrop-tips/">Mintdrop tips</a>.</p>
+<p>Quick actions come with Mintdrop Plus, a one-time purchase: $3.99 per tool or $10.99 for all five. <a href="{HOME}plus/">See what Mintdrop Plus adds</a>.</p>
+''',
+  faq=[("Does converting HEIC to JPG lose quality?",
+        "JPEG uses image compression, and Apple calls HEIC the more efficient way to store images. Preview and Photos let you choose the JPEG quality when you export, so pick a high setting for photos you plan to print or edit."),
+       ("Can I convert many HEIC photos to JPG at once?",
+        "Yes. In Preview, open them in one window, select them all in the sidebar and choose File, Export. In Photos, select them and export as JPEG. Mintdrop converts every photo on its shelf in one step."),
+       ("Is the original HEIC file kept?",
+        "Preview and Photos export a new file where you choose. Mintdrop writes each JPEG next to the original and leaves the original as it was. Delete the HEIC files yourself once you've checked the JPEGs."),
+       ("Why does my iPhone save photos as HEIC?",
+        "Apple describes HEIC as the default image format for Apple devices: it stores images more efficiently without lowering their quality. Preview and Photos on your Mac open HEIC files, so convert only for apps or websites that need JPG.")],
+  sources=[("Apple: Perform quick actions in the Finder on Mac", "https://support.apple.com/guide/mac-help/mchl97ff9142/mac"),
+           ("Apple: Convert image file types using Preview on Mac", "https://support.apple.com/guide/preview/prvw1012/mac"),
+           ("Apple: Export photos, videos, slideshows, and memories on Mac", "https://support.apple.com/guide/photos/pht6e157c5f/mac")],
+  related=[],
+  more=[("Mintdrop tips, with short clips", "{HOME}mintdrop-tips/", "Shake to open the shelf, drag all out, convert images."),
+        ("How to resize an image on Mac", "{HOME}resize-image-mac/", "Preview, Finder, Photos, or a batch on the shelf."),
+        ("How to combine PDF files on Mac", "{HOME}combine-pdf-mac/", "Merge PDFs and photos into one file, in order."),
+        ("Gather files on one floating shelf", "{HOME}mintdrop-drop-shelf-mac/", "Drag files from several folders, then drop each where it goes.")],
+  alt="doi-heic-sang-jpg-mac"),
+
+# 30. doi-heic-sang-jpg-mac (VI)
+dict(
+  lang="vi", slug="doi-heic-sang-jpg-mac", topic="start", date="2026-12-18", read="5 phút đọc", layout="A",
+  title="Đổi đuôi HEIC sang JPG trên Mac: 4 cách (2026) | Tidymint",
+  desc="Đổi đuôi HEIC sang JPG trên Mac bằng Tác vụ nhanh của Finder, Xem trước hoặc Ảnh, đều có sẵn, hoặc đổi cả loạt ảnh sang JPEG ngay trên kệ Mintdrop.",
+  crumb="Đổi HEIC sang JPG",
+  h1="Cách đổi đuôi HEIC sang JPG trên Mac",
+  dek="Ảnh iPhone gửi sang Mac có đuôi HEIC, và vài app, trang web không nhận. Ba cách có sẵn của macOS đổi chúng sang JPG, thêm một cách đổi cả loạt một lần.",
+  side="Đổi cả loạt ảnh HEIC sang JPEG ngay trên kệ.",
+  tldr="",
+  toc=[("finder", "Đổi một ảnh trong Finder"),
+       ("xem-truoc", "Đổi bằng Xem trước"),
+       ("anh", "Xuất từ app Ảnh"),
+       ("tidymint", "Đổi cả loạt bằng Mintdrop"),
+       ("faq", "Câu hỏi thường gặp")],
+  howto=("Đổi HEIC sang JPG trên Mac",
+         ["Trong Finder, giữ Control khi bấm vào ảnh HEIC, chọn Tác vụ nhanh.",
+          "Bấm Thêm, rồi chọn Chuyển đổi hình ảnh.",
+          "Chọn định dạng JPEG và một kích cỡ."]),
+  body='''
+<p>Bạn AirDrop vài ảnh từ iPhone sang Mac, định tải lên một biểu mẫu thì trang web không nhận file .heic. Bạn cần ảnh JPG thường, và cần ngay.</p>
+<p class="answer"><b>Trả lời ngắn:</b> trong Finder, giữ Control khi bấm vào ảnh, chọn <b>Tác vụ nhanh</b>, bấm <b>Thêm</b>, chọn <b>Chuyển đổi hình ảnh</b> rồi chọn JPEG. Nhiều ảnh thì mở bằng <b>Xem trước</b>, chọn hết ở thanh bên rồi chọn <b>Tệp → Xuất</b>, hoặc nhấn <kbd>⌃</kbd> <kbd>⌥</kbd> <kbd>S</kbd> và đổi cả loạt trên kệ Mintdrop.</p>
+<div class="tbl"><table class="ways"><tr><th>Cách</th><th>Dùng cho</th><th>Ghi chú</th></tr>
+<tr><td>Finder: Tác vụ nhanh → Chuyển đổi hình ảnh</td><td>Một ảnh trong Finder hoặc trên màn hình nền</td><td>Có sẵn trong macOS, chọn được cả kích cỡ</td></tr>
+<tr><td>Xem trước: Tệp → Xuất</td><td>Một hoặc nhiều ảnh đang mở</td><td>Có sẵn trong macOS, chỉnh được chất lượng JPEG</td></tr>
+<tr><td>Ảnh: Tệp → Xuất</td><td>Ảnh trong thư viện Ảnh</td><td>Có sẵn trong macOS, chỉnh kích cỡ và chất lượng</td></tr>
+<tr><td>Mintdrop: Làm nhanh → Đổi định dạng ảnh</td><td>Mọi ảnh trên kệ</td><td>Tidymint Plus, có cả PNG và WebP</td></tr></table></div>
+
+<h2 id="finder">Đổi một ảnh trong Finder</h2>
+<p>Hợp khi chỉ cần đổi một ảnh đang thấy trong Finder hoặc trên màn hình nền. Không cần mở app nào.</p>
+<ol>
+<li>Giữ Control khi bấm vào ảnh HEIC, rồi chọn <b>Tác vụ nhanh</b>.</li>
+<li>Bấm <b>Thêm</b>, rồi chọn <b>Chuyển đổi hình ảnh</b>.</li>
+<li>Chọn định dạng <b>JPEG</b>, rồi chọn kích cỡ.</li>
+</ol>
+<p>Đây chính là ví dụ Apple đưa ra cho Chuyển đổi hình ảnh: ảnh .heic từ iPhone đổi sang .jpeg hoặc .png. Các tác vụ trong menu thay đổi tuỳ loại file bạn bấm vào.</p>
+
+<h2 id="xem-truoc">Đổi một hay nhiều ảnh bằng Xem trước</h2>
+<p>Hợp khi bạn muốn chọn chất lượng JPEG, hoặc đổi nhiều ảnh một lượt.</p>
+<ol>
+<li>Mở ảnh bằng <b>Xem trước</b>, rồi chọn <b>Tệp → Xuất</b>.</li>
+<li>Bấm menu bật lên <b>Định dạng</b>, chọn <b>JPEG</b>.</li>
+<li>Chỉnh chất lượng nếu muốn file nhẹ hơn.</li>
+<li>Đặt tên hoặc chọn thư mục, rồi bấm <b>Lưu</b>.</li>
+</ol>
+<p>Bản đã đổi được lưu với tên và ở thư mục bạn chọn.</p>
+<h3>Nhiều ảnh một lúc</h3>
+<p>Mở tất cả ảnh trong cùng một cửa sổ Xem trước, chọn chúng ở thanh bên. Sau đó làm đúng các bước trên.</p>
+<h3>Định dạng khác</h3>
+<p>Menu Định dạng còn có HEIC, JPEG-2000, OpenEXR, PDF, PNG và TIFF. Giữ <kbd>⌥</kbd> khi bấm vào menu để thấy các định dạng chuyên dụng hoặc cũ hơn.</p>
+
+<h2 id="anh">Xuất từ app Ảnh</h2>
+<p>Hợp khi ảnh nằm trong thư viện Ảnh chứ không nằm trong một thư mục.</p>
+<ol>
+<li>Trong app <b>Ảnh</b>, chọn các ảnh cần đổi.</li>
+<li>Chọn <b>Tệp → Xuất → Xuất [số] Ảnh</b>.</li>
+<li>Ở menu bật lên <b>Loại Ảnh</b>, chọn <b>JPEG</b>. Chỉnh chất lượng và kích cỡ nếu muốn.</li>
+<li>Bấm <b>Xuất</b>, chọn thư mục, rồi bấm <b>Xuất</b> lần nữa.</li>
+</ol>
+<p>Theo Apple, JPEG tạo file nhỏ, hợp với trang web và app ảnh khác; HEIC là định dạng ảnh mặc định của thiết bị Apple. Cần chính file HEIC? <b>Tệp → Xuất → Xuất Bản gốc Chưa sửa đổi</b> xuất ảnh đúng định dạng lúc nhập vào.</p>
+<div class="ptip"><p><b>Mẹo:</b> trong cửa sổ Finder, chọn <b>Xem → Hiển thị bản xem trước</b>. Các nút Tác vụ nhanh sẽ nằm ở cuối khung Xem trước, chọn ảnh nào là bấm được ngay.</p></div>
+
+<h2 id="tidymint">Đổi cả loạt ảnh trên kệ Mintdrop</h2>
+<p>Mintdrop là kệ thả file nổi của Tidymint. Làm nhanh, phần của Mintdrop Plus, đổi mọi ảnh trên kệ trong một bước, dù ảnh đến từ thư mục nào. Bật kệ ở <b>CÔNG CỤ › Mintdrop</b>.</p>
+<ol>
+<li>Thả các ảnh HEIC lên kệ: lắc chuột khi đang kéo, hoặc nhấn <kbd>⌃</kbd> <kbd>⌥</kbd> <kbd>S</kbd> trước.</li>
+<li>Chọn những ảnh cần đổi, hoặc không chọn gì để đổi hết.</li>
+<li>Bấm <b>Làm nhanh</b> ở cuối kệ, hoặc bấm chuột phải vào một dòng.</li>
+<li>Chọn <b>Đổi định dạng ảnh → JPEG</b>.</li>
+</ol>
+<figure class="fig-app wide"><video src="../../videos/mintdrop/convert-heic-jpeg-vi.mp4" autoplay muted loop playsinline preload="metadata" width="1280" height="720" aria-label="Mintdrop đổi ảnh HEIC sang JPEG ngay trên kệ."></video><figcaption>Mintdrop đổi ảnh HEIC sang JPEG ngay trên kệ.</figcaption></figure>
+<p>Mỗi ảnh JPEG là một file mới nằm cạnh file gốc, file gốc giữ nguyên. File mới hiện lên kệ, đã được chọn sẵn, kéo thẳng vào email hay ô tải lên là xong. Hoàn tác chuyển các file mới vào Thùng rác. Muốn gom mọi file mới vào một thư mục, chọn thư mục đó ở <b>Lưu file mới</b> trên trang Mintdrop. Cùng menu còn có PNG, WebP, và AVIF khi bản macOS của bạn ghi được. Xem thêm clip ngắn ở <a href="{HOME}meo-mintdrop/">Mẹo Mintdrop</a>.</p>
+<p>Làm nhanh có trong Mintdrop Plus, mua một lần: 3,99 USD mỗi công cụ hoặc 10,99 USD trọn gói. <a href="{HOME}plus/">Xem Mintdrop Plus có gì</a>.</p>
+''',
+  faq=[("Đổi HEIC sang JPG có làm ảnh xấu đi không?",
+        "JPEG có nén ảnh, còn Apple gọi HEIC là cách lưu ảnh hiệu quả hơn. Xem trước và Ảnh cho bạn chọn chất lượng JPEG lúc xuất, nên chọn mức cao cho ảnh định in hoặc chỉnh sửa tiếp."),
+       ("Đổi nhiều ảnh HEIC sang JPG một lúc được không?",
+        "Được. Trong Xem trước, mở các ảnh trong một cửa sổ, chọn hết ở thanh bên rồi chọn Tệp, Xuất. Trong Ảnh, chọn các ảnh rồi xuất dạng JPEG. Mintdrop đổi mọi ảnh trên kệ trong một bước."),
+       ("File HEIC gốc có còn không?",
+        "Xem trước và Ảnh xuất ra một file mới ở chỗ bạn chọn. Mintdrop ghi từng file JPEG cạnh file gốc và giữ nguyên file gốc. Kiểm tra ảnh JPEG xong thì bạn tự xoá file HEIC nếu không cần."),
+       ("Vì sao iPhone lưu ảnh dạng HEIC?",
+        "Apple ghi HEIC là định dạng ảnh mặc định của thiết bị Apple: lưu ảnh gọn hơn mà không giảm chất lượng. Xem trước và Ảnh trên Mac mở được file HEIC, nên chỉ cần đổi khi app hay trang web đòi JPG.")],
+  sources=[("Apple: Thực hiện các tác vụ nhanh trong Finder trên máy Mac", "https://support.apple.com/vi-vn/guide/mac-help/mchl97ff9142/mac"),
+           ("Apple: Chuyển đổi loại tệp hình ảnh bằng ứng dụng Xem trước", "https://support.apple.com/vi-vn/guide/preview/prvw1012/mac"),
+           ("Apple: Xuất ảnh, video, bản trình chiếu và kỷ niệm trên máy Mac", "https://support.apple.com/vi-vn/guide/photos/pht6e157c5f/mac")],
+  related=[],
+  more=[("Mẹo Mintdrop, có clip ngắn", "{HOME}meo-mintdrop/", "Lắc chuột mở kệ, kéo cả kệ, đổi định dạng ảnh."),
+        ("Cách đổi kích thước ảnh trên Mac", "{HOME}doi-kich-thuoc-anh-mac/", "Xem trước, Finder, Ảnh, hoặc cả loạt trên kệ."),
+        ("Cách gộp file PDF trên Mac", "{HOME}gop-file-pdf-mac/", "Gộp PDF và ảnh thành một file, đúng thứ tự."),
+        ("Gom file từ nhiều nơi lên một kệ", "{HOME}mintdrop-ke-tha-file-mac/", "Kéo file từ nhiều thư mục, rồi thả từng file đúng chỗ.")],
+  alt="convert-heic-to-jpg-mac"),
+
+# 31. combine-pdf-mac (EN)
+dict(
+  lang="en", slug="combine-pdf-mac", topic="start", date="2026-12-18", read="5 min read", layout="A",
+  title="How to Combine PDF Files on Mac, in Order (2026) | Tidymint",
+  desc="Combine PDF files on Mac: Create PDF in Finder, drag pages between PDFs in Preview, or merge PDFs and photos into one file on the Mintdrop shelf.",
+  crumb="Combine PDF files",
+  h1="How to Combine PDF Files on Mac",
+  dek="Merge several PDFs, or PDFs and photos, into one file you can send. Two ways are built into macOS, and one more merges straight from a shelf of files.",
+  side="Merge PDFs and photos into one PDF, in the order on the shelf.",
+  tldr="",
+  toc=[("finder", "Create one PDF in Finder"),
+       ("preview", "Merge pages in Preview"),
+       ("tidymint", "Merge on the Mintdrop shelf"),
+       ("faq", "FAQ")],
+  howto=("Combine PDF files on Mac",
+         ["In Finder, select the files in the order you want them.",
+          "Control-click the selected files.",
+          "Choose Quick Actions, then Create PDF."]),
+  body='''
+<p>A form asks for one PDF, and you have three: the signed page, a scan of your ID and an invoice. Uploading them one by one isn't an option.</p>
+<p class="answer"><b>The short answer:</b> in Finder, select the files in the order you want them, Control-click the selection and choose <b>Quick Actions → Create PDF</b>. To pick single pages, open the PDFs in <b>Preview</b>, choose <b>View → Thumbnails</b> and drag pages from one sidebar to the other. Select several files with <kbd>⌘</kbd>-click.</p>
+<div class="tbl"><table class="ways"><tr><th>Way</th><th>Works on</th><th>Note</th></tr>
+<tr><td>Finder: Quick Actions → Create PDF</td><td>Files you select in Finder</td><td>Built into macOS, order follows your selection</td></tr>
+<tr><td>Preview: drag thumbnails</td><td>Pages from two or more PDFs</td><td>Built into macOS, saves into the open PDF</td></tr>
+<tr><td>Mintdrop: Merge into one PDF</td><td>PDFs and photos on the shelf</td><td>Tidymint Plus, originals stay as they were</td></tr></table></div>
+
+<h2 id="finder">Create one PDF in Finder</h2>
+<p>Good when you want whole files in one PDF and don't need to pick pages.</p>
+<ol>
+<li>In Finder or on the desktop, select the files. Hold <kbd>⌘</kbd> and click each one, in the order you want them.</li>
+<li>Control-click the selected files.</li>
+<li>Choose <b>Quick Actions → Create PDF</b>.</li>
+</ol>
+<p>The files appear in the PDF in the order you selected them, and the new file gets a name like the first one. The <b>Create PDF</b> button at the bottom of the Preview pane in a Finder window does the same. Wrong order? Select the files again, one by one, in the order you want.</p>
+
+<h2 id="preview">Merge pages in Preview</h2>
+<p>Good when you need only some pages, or want to put them in a different order. Preview saves changes automatically, so choose <b>File → Duplicate</b> first if you want to keep the original PDFs.</p>
+<ol>
+<li>Open the PDFs you want to combine in <b>Preview</b>.</li>
+<li>In each one, choose <b>View → Thumbnails</b>.</li>
+<li>Drag the pages you want from the sidebar of one PDF to the sidebar of the other. <kbd>⌘</kbd>-click to pick pages that aren't next to each other.</li>
+<li>Drag thumbnails up or down to change the order.</li>
+</ol>
+<p>You can drop pages at the end of the document or between two pages.</p>
+<h3>Add a whole PDF at once</h3>
+<p>Drag the PDF's icon from Finder onto the sidebar of the open document. All its pages come in together.</p>
+<h3>Take pages out</h3>
+<p>Select the pages in the sidebar and press <kbd>Delete</kbd>, or choose <b>Edit → Delete</b>. Annotations on those pages are removed too. To start a new PDF from a few pages, drag their thumbnails to the desktop.</p>
+<div class="ptip"><p><b>Pro tip:</b> combined PDF too big to email? In Preview, choose <b>File → Export</b>, then <b>Reduce File Size</b> in the Quartz Filter pop-up menu. Apple notes the result may look less sharp than the original.</p></div>
+
+<h2 id="tidymint">Merge PDFs and photos on the Mintdrop shelf</h2>
+<p>Mintdrop is the floating file shelf in Tidymint. Its Quick actions, part of Mintdrop Plus, merge PDFs and photos from any folder into one PDF, without opening them. Turn it on under <b>TOOLS › Mintdrop</b>.</p>
+<ol>
+<li>Drop the PDFs and photos on the shelf, in the order you want the pages.</li>
+<li>Select the ones to merge, or select none to merge them all.</li>
+<li>Click <b>Quick actions</b> at the bottom of the shelf, or right-click a row.</li>
+<li>Choose <b>Merge into one PDF</b>.</li>
+</ol>
+<figure class="fig-app wide"><img src="../mintdrop-merge-pdf.jpg" alt="The Mintdrop shelf with two PDFs and a photo: Quick actions → Merge into one PDF." width="1600" height="1386" loading="lazy"><figcaption>The Mintdrop shelf with two PDFs and a photo: Quick actions → Merge into one PDF.</figcaption></figure>
+<p>Pages follow the order of the files on the shelf. PDFs keep their own page size, and each photo becomes an A4 page, portrait or landscape like the photo. The new file, named after the first one with "(merged)", goes next to it, and the originals stay as they were. A PDF locked with a password is left out, and the shelf says which. Undo moves the new PDF to the Trash. With a single photo selected, the same line reads <b>Make a PDF</b>.</p>
+<p>Too big to send? <b>Compress PDF → For email: under 20 MB</b> in the same menu shrinks it. More clips: <a href="{HOME}mintdrop-tips/">Mintdrop tips</a>.</p>
+<p>Quick actions come with Mintdrop Plus, a one-time purchase: $3.99 per tool or $10.99 for all five. <a href="{HOME}plus/">See what Mintdrop Plus adds</a>.</p>
+''',
+  faq=[("How do I put the pages in the right order?",
+        "In Finder, select the files in the order you want: Create PDF follows that order. In Preview, drag thumbnails up or down in the sidebar. On the Mintdrop shelf, pages follow the order of the files on the shelf."),
+       ("Can I combine JPG photos and PDFs into one PDF?",
+        "Yes. Finder's Create PDF combines the files you select into one PDF. Mintdrop's Merge into one PDF takes PDFs and photos together and turns each photo into an A4 page, portrait or landscape like the photo."),
+       ("Does combining PDFs change the original files?",
+        "In Preview it can: changes are saved automatically, so Apple suggests File, Duplicate before you combine. Finder's Create PDF and Mintdrop both make a new file and leave the original files as they were."),
+       ("How do I make a combined PDF smaller?",
+        "In Preview, choose File, Export and pick Reduce File Size in the Quartz Filter menu; quality may drop. Mintdrop's Compress PDF has a level for email that aims under 20 MB and a sharper level for scans.")],
+  sources=[("Apple: Combine files into a PDF on Mac", "https://support.apple.com/guide/mac-help/mchl21ac2368/mac"),
+           ("Apple: Combine PDFs in Preview on Mac", "https://support.apple.com/guide/preview/prvw43696/mac"),
+           ("Apple: Add, delete, or move PDF pages in Preview on Mac", "https://support.apple.com/guide/preview/prvw11793/mac"),
+           ("Apple: Reduce the size of a PDF in Preview on Mac", "https://support.apple.com/guide/preview/prvw1509/mac"),
+           ("Apple: Perform quick actions in the Finder on Mac", "https://support.apple.com/guide/mac-help/mchl97ff9142/mac")],
+  related=[],
+  more=[("How to select multiple files on Mac", "{HOME}select-multiple-files-mac/", "Command-click, Shift-click, drag a box, Command-A."),
+        ("How to convert HEIC to JPG on Mac", "{HOME}convert-heic-to-jpg-mac/", "Turn iPhone photos into JPGs, one or a batch."),
+        ("How to zip files on Mac", "{HOME}zip-files-mac/", "Send many files as one, and open a .zip you get."),
+        ("Mintdrop tips, with short clips", "{HOME}mintdrop-tips/", "Shake to open the shelf, drag all out, convert images.")],
+  alt="gop-file-pdf-mac"),
+
+# 31. gop-file-pdf-mac (VI)
+dict(
+  lang="vi", slug="gop-file-pdf-mac", topic="start", date="2026-12-18", read="5 phút đọc", layout="A",
+  title="Cách gộp file PDF trên Mac, đúng thứ tự (2026) | Tidymint",
+  desc="Gộp file PDF trên Mac: Tạo PDF trong Finder, kéo trang giữa các PDF trong Xem trước, hoặc gộp cả PDF lẫn ảnh thành một file ngay trên kệ Mintdrop.",
+  crumb="Gộp file PDF",
+  h1="Cách gộp file PDF trên Mac",
+  dek="Gộp nhiều PDF, hoặc cả PDF lẫn ảnh, thành một file để gửi đi. macOS có sẵn hai cách, thêm một cách gộp thẳng từ kệ file.",
+  side="Gộp PDF và ảnh thành một PDF, theo thứ tự trên kệ.",
+  tldr="",
+  toc=[("finder", "Tạo một PDF trong Finder"),
+       ("xem-truoc", "Ghép trang bằng Xem trước"),
+       ("tidymint", "Gộp trên kệ Mintdrop"),
+       ("faq", "Câu hỏi thường gặp")],
+  howto=("Gộp file PDF trên Mac",
+         ["Trong Finder, chọn các file theo đúng thứ tự muốn gộp.",
+          "Giữ Control khi bấm vào các file đã chọn.",
+          "Chọn Tác vụ nhanh, rồi Tạo PDF."]),
+  body='''
+<p>Biểu mẫu đòi đúng một file PDF, mà bạn có ba: trang đã ký, ảnh chụp căn cước và một hoá đơn. Tải lên từng file thì không được.</p>
+<p class="answer"><b>Trả lời ngắn:</b> trong Finder, chọn các file theo đúng thứ tự, giữ Control khi bấm vào phần đã chọn rồi chọn <b>Tác vụ nhanh → Tạo PDF</b>. Muốn lấy từng trang, mở các PDF bằng <b>Xem trước</b>, chọn <b>Xem → Hình thu nhỏ</b> rồi kéo trang từ thanh bên này sang thanh bên kia. Chọn nhiều file bằng <kbd>⌘</kbd> + bấm.</p>
+<div class="tbl"><table class="ways"><tr><th>Cách</th><th>Dùng cho</th><th>Ghi chú</th></tr>
+<tr><td>Finder: Tác vụ nhanh → Tạo PDF</td><td>Các file chọn trong Finder</td><td>Có sẵn trong macOS, thứ tự theo lúc chọn</td></tr>
+<tr><td>Xem trước: kéo hình thu nhỏ</td><td>Trang từ hai PDF trở lên</td><td>Có sẵn trong macOS, lưu thẳng vào PDF đang mở</td></tr>
+<tr><td>Mintdrop: Gộp thành một PDF</td><td>PDF và ảnh trên kệ</td><td>Tidymint Plus, file gốc giữ nguyên</td></tr></table></div>
+
+<h2 id="finder">Tạo một PDF trong Finder</h2>
+<p>Hợp khi cần gộp nguyên các file, không cần chọn từng trang.</p>
+<ol>
+<li>Trong Finder hoặc trên màn hình nền, chọn các file. Giữ <kbd>⌘</kbd> rồi bấm từng file, theo đúng thứ tự muốn gộp.</li>
+<li>Giữ Control khi bấm vào các file đã chọn.</li>
+<li>Chọn <b>Tác vụ nhanh → Tạo PDF</b>.</li>
+</ol>
+<p>Các file vào PDF theo đúng thứ tự bạn chọn, file mới có tên giống file chọn đầu tiên. Nút <b>Tạo PDF</b> ở cuối khung Xem trước trong cửa sổ Finder cũng làm y như vậy. Sai thứ tự? Chọn lại từng file một, theo đúng thứ tự bạn muốn.</p>
+
+<h2 id="xem-truoc">Ghép trang bằng Xem trước</h2>
+<p>Hợp khi chỉ cần vài trang, hoặc muốn sắp lại thứ tự. Xem trước tự lưu mọi thay đổi, nên muốn giữ PDF gốc thì chọn <b>Tệp → Nhân bản</b> trước.</p>
+<ol>
+<li>Mở các PDF cần gộp bằng <b>Xem trước</b>.</li>
+<li>Trong từng file, chọn <b>Xem → Hình thu nhỏ</b>.</li>
+<li>Kéo các trang cần lấy từ thanh bên của PDF này sang thanh bên của PDF kia. Giữ <kbd>⌘</kbd> khi bấm để chọn các trang không nằm cạnh nhau.</li>
+<li>Kéo hình thu nhỏ lên xuống để đổi thứ tự.</li>
+</ol>
+<p>Bạn thả trang vào cuối tài liệu hoặc xen giữa hai trang đều được.</p>
+<h3>Thêm cả một PDF một lần</h3>
+<p>Kéo biểu tượng file PDF từ Finder thả vào thanh bên của tài liệu đang mở. Mọi trang của nó vào cùng lúc.</p>
+<h3>Bỏ bớt trang</h3>
+<p>Chọn các trang ở thanh bên rồi nhấn phím <kbd>Delete</kbd>, hoặc chọn <b>Sửa → Xóa</b>. Chú thích trên các trang đó cũng bị xoá theo. Muốn tạo một PDF mới từ vài trang, kéo hình thu nhỏ của chúng ra màn hình nền.</p>
+<div class="ptip"><p><b>Mẹo:</b> PDF gộp xong quá nặng để gửi email? Trong Xem trước, chọn <b>Tệp → Xuất</b>, rồi chọn <b>Giảm kích cỡ tệp</b> ở menu bật lên Bộ lọc Quartz. Apple lưu ý file nén có thể kém nét hơn bản gốc.</p></div>
+
+<h2 id="tidymint">Gộp PDF và ảnh trên kệ Mintdrop</h2>
+<p>Mintdrop là kệ thả file nổi của Tidymint. Làm nhanh, phần của Mintdrop Plus, gộp PDF và ảnh từ thư mục nào cũng được thành một PDF, không cần mở file. Bật kệ ở <b>CÔNG CỤ › Mintdrop</b>.</p>
+<ol>
+<li>Thả các PDF và ảnh lên kệ, theo đúng thứ tự trang muốn có.</li>
+<li>Chọn những file cần gộp, hoặc không chọn gì để gộp hết.</li>
+<li>Bấm <b>Làm nhanh</b> ở cuối kệ, hoặc bấm chuột phải vào một dòng.</li>
+<li>Chọn <b>Gộp thành một PDF</b>.</li>
+</ol>
+<figure class="fig-app wide"><img src="../mintdrop-merge-pdf.jpg" alt="Kệ Mintdrop có hai PDF và một ảnh: Làm nhanh → Gộp thành một PDF." width="1600" height="1386" loading="lazy"><figcaption>Kệ Mintdrop có hai PDF và một ảnh: Làm nhanh → Gộp thành một PDF.</figcaption></figure>
+<p>Trang xếp theo thứ tự file trên kệ. PDF giữ nguyên cỡ trang, còn mỗi ảnh thành một trang A4, dọc hay ngang theo ảnh. File mới mang tên file đầu kèm chữ "(gộp)", nằm cạnh file đó, các file gốc giữ nguyên. PDF có mật khẩu bị bỏ qua, và kệ báo rõ file nào. Hoàn tác chuyển PDF mới vào Thùng rác. Chỉ chọn một ảnh thì dòng đó thành <b>Tạo PDF</b>.</p>
+<p>Nặng quá không gửi được? Cùng menu có <b>Nén PDF → Gửi email: dưới 20 MB</b>. Xem thêm clip ở <a href="{HOME}meo-mintdrop/">Mẹo Mintdrop</a>.</p>
+<p>Làm nhanh có trong Mintdrop Plus, mua một lần: 3,99 USD mỗi công cụ hoặc 10,99 USD trọn gói. <a href="{HOME}plus/">Xem Mintdrop Plus có gì</a>.</p>
+''',
+  faq=[("Làm sao để các trang đúng thứ tự?",
+        "Trong Finder, chọn các file theo thứ tự bạn muốn: Tạo PDF làm theo đúng thứ tự đó. Trong Xem trước, kéo hình thu nhỏ lên xuống ở thanh bên. Trên kệ Mintdrop, trang xếp theo thứ tự file trên kệ."),
+       ("Gộp ảnh JPG và PDF thành một file PDF được không?",
+        "Được. Tạo PDF của Finder gộp các file bạn chọn thành một PDF. Gộp thành một PDF của Mintdrop nhận cả PDF lẫn ảnh, mỗi ảnh thành một trang A4, dọc hay ngang theo ảnh."),
+       ("Gộp PDF có làm thay đổi file gốc không?",
+        "Với Xem trước thì có thể: thay đổi được lưu tự động, nên Apple khuyên chọn Tệp, Nhân bản trước khi gộp. Tạo PDF của Finder và Mintdrop đều tạo file mới, file gốc giữ nguyên."),
+       ("Làm sao cho file PDF gộp nhẹ hơn?",
+        "Trong Xem trước, chọn Tệp, Xuất rồi chọn Giảm kích cỡ tệp ở menu Bộ lọc Quartz; chất lượng có thể giảm. Nén PDF của Mintdrop có mức gửi email dưới 20 MB và mức giữ nét cho bản scan.")],
+  sources=[("Apple: Kết hợp các tệp vào tài liệu PDF trên máy Mac", "https://support.apple.com/vi-vn/guide/mac-help/mchl21ac2368/mac"),
+           ("Apple: Kết hợp các tệp PDF trong Xem trước trên máy Mac", "https://support.apple.com/vi-vn/guide/preview/prvw43696/mac"),
+           ("Apple: Thêm, xóa hoặc di chuyển các trang PDF trong Xem trước", "https://support.apple.com/vi-vn/guide/preview/prvw11793/mac"),
+           ("Apple: Giảm kích cỡ tệp PDF trong Xem trước trên máy Mac", "https://support.apple.com/vi-vn/guide/preview/prvw1509/mac"),
+           ("Apple: Thực hiện các tác vụ nhanh trong Finder trên máy Mac", "https://support.apple.com/vi-vn/guide/mac-help/mchl97ff9142/mac")],
+  related=[],
+  more=[("Cách chọn nhiều file trên Mac", "{HOME}chon-nhieu-file-mac/", "Giữ ⌘ khi bấm, giữ Shift, kéo khung, ⌘A."),
+        ("Cách đổi đuôi HEIC sang JPG trên Mac", "{HOME}doi-heic-sang-jpg-mac/", "Đổi ảnh iPhone sang JPG, một ảnh hay cả loạt."),
+        ("Cách nén file trên MacBook", "{HOME}nen-file-mac/", "Gửi nhiều file thành một, và mở file .zip nhận được."),
+        ("Mẹo Mintdrop, có clip ngắn", "{HOME}meo-mintdrop/", "Lắc chuột mở kệ, kéo cả kệ, đổi định dạng ảnh.")],
+  alt="combine-pdf-mac"),
+
+# 32. select-multiple-files-mac (EN)
+dict(
+  lang="en", slug="select-multiple-files-mac", topic="start", date="2026-12-18", read="4 min read", layout="A",
+  title="How to Select Multiple Files on Mac (2026) | Tidymint",
+  desc="Select multiple files on Mac: Command-click to pick one by one, Shift-click for a range, drag a box, or Command-A for all. Then move, zip or merge them.",
+  crumb="Select multiple files",
+  h1="How to Select Multiple Files on Mac",
+  dek="Pick several files to move, copy, zip or send at once. Four ways in Finder, and how to gather files from different folders on one shelf.",
+  side="Gather files from several folders, then select them like in Finder.",
+  tldr="",
+  toc=[("command", "Pick files one by one"),
+       ("shift", "Select a range"),
+       ("drag", "Drag a box"),
+       ("all", "Select everything"),
+       ("next", "What to do with them"),
+       ("tidymint", "Gather files with Mintdrop"),
+       ("faq", "FAQ")],
+  howto=("Select multiple files on Mac",
+         ["Open the folder in a Finder window.",
+          "Hold Command and click each file you want.",
+          "Command-click a selected file again to deselect it."]),
+  body='''
+<p>You need twelve photos out of a folder of two hundred, and clicking one file drops the one you picked before. The fix is a key you hold while you click.</p>
+<p class="answer"><b>The short answer:</b> hold <kbd>⌘</kbd> and click each file to pick files anywhere in a window. Click the first file, then <kbd>⇧</kbd>-click the last to select everything in between. Press <kbd>⌘</kbd> <kbd>A</kbd> to select all. <kbd>⌘</kbd>-click a selected file again to drop just that one.</p>
+<div class="tbl"><table class="ways"><tr><th>Way</th><th>Selects</th><th>Note</th></tr>
+<tr><td><kbd>⌘</kbd>-click</td><td>Files anywhere in the window, one by one</td><td>They don't need to be next to each other</td></tr>
+<tr><td>Click, then <kbd>⇧</kbd>-click</td><td>The first file, the last, and all in between</td><td>Quick for a run of files</td></tr>
+<tr><td>Drag a box</td><td>Every file the box passes over</td><td>Handy in Icon view</td></tr>
+<tr><td><kbd>⌘</kbd> <kbd>A</kbd></td><td>Everything in the window</td><td>Click the window first</td></tr>
+<tr><td>Mintdrop shelf</td><td>Files gathered from several folders</td><td>Same keys, free for up to 5 files</td></tr></table></div>
+
+<h2 id="command">Pick files one by one with Command</h2>
+<p>Good when the files you want are scattered through the folder.</p>
+<ol>
+<li>Click the first file.</li>
+<li>Hold <kbd>⌘</kbd> and click each other file you want.</li>
+<li>Picked one by mistake? <kbd>⌘</kbd>-click it again. Only that file is deselected.</li>
+</ol>
+<p>The files don't need to be next to each other, and the rest of the selection stays as it is.</p>
+
+<h2 id="shift">Select a range with Shift</h2>
+<p>Good for a run of files in a row, such as photos from one afternoon in List view.</p>
+<ol>
+<li>Click the first file of the run.</li>
+<li>Hold <kbd>⇧</kbd> and click the last file.</li>
+</ol>
+<p>Every file in between is included. Add a few more with <kbd>⌘</kbd>-click afterwards if you need them.</p>
+
+<h2 id="drag">Drag a box over the files</h2>
+<p>Good in Icon view, where files sit in a grid.</p>
+<ol>
+<li>Click in an empty spot near the first file.</li>
+<li>Press and hold the trackpad or mouse button, then drag over the files.</li>
+</ol>
+<p>Every file the box passes over is selected when you let go.</p>
+
+<h2 id="all">Select everything in a folder</h2>
+<p>Click the Finder window to make it active, then press <kbd>⌘</kbd> <kbd>A</kbd>. Every item in the window is selected. To keep all but a few, <kbd>⌘</kbd>-click the ones to leave out.</p>
+<h3>Selecting text instead</h3>
+<p>The same idea works in documents: drag over the text, double-click to select a word, or triple-click to select a paragraph.</p>
+<div class="ptip"><p><b>Pro tip:</b> the keys combine. Select a range with <kbd>⇧</kbd>-click, then <kbd>⌘</kbd>-click to add a file further down or take one out of the middle.</p></div>
+
+<h2 id="next">What to do with the selected files</h2>
+<ul>
+<li><b>Move them:</b> drag the selection to another folder. Hold <kbd>⌥</kbd> while you drag to copy instead of move.</li>
+<li><b>Zip them:</b> Control-click the selection and choose Compress. See <a href="{HOME}zip-files-mac/">how to zip files on Mac</a>.</li>
+<li><b>Make one PDF:</b> Control-click and choose Quick Actions → Create PDF, in the order you selected. See <a href="{HOME}combine-pdf-mac/">how to combine PDF files</a>.</li>
+<li><b>Attach them:</b> drag them into an email. Apple lists adding an image to an email as one of the things drag and drop is for.</li>
+</ul>
+
+<h2 id="tidymint">Gather files from several folders with Mintdrop</h2>
+<p>Mintdrop is the floating file shelf in Tidymint. Drop files from any folder on it, then select them there exactly as in Finder. Turn it on under <b>TOOLS › Mintdrop</b>.</p>
+<ol>
+<li>Drag files onto the shelf from each folder. Shake the pointer while dragging, or press <kbd>⌃</kbd> <kbd>⌥</kbd> <kbd>S</kbd>, to open it.</li>
+<li>Select rows: click, <kbd>⌘</kbd>-click, <kbd>⇧</kbd>-click, drag a box on the empty part of the list, or press <kbd>⌘</kbd> <kbd>A</kbd>.</li>
+<li>Drag the files where they go. <kbd>Esc</kbd> clears the selection.</li>
+</ol>
+<figure class="fig-app wide"><img src="../mintdrop-select.jpg" alt="Three of five files selected on the Mintdrop shelf with ⌘-click." width="1244" height="860" loading="lazy"><figcaption>Three of five files selected on the Mintdrop shelf with ⌘-click.</figcaption></figure>
+<p>The free shelf holds up to 5 files, and you drag them out one at a time. Press <kbd>Space</kbd> to preview a selected file. <kbd>⌘</kbd> <kbd>⌫</kbd> takes the selected rows off the shelf; the files themselves are not deleted. Mintdrop Plus removes the limit, drags the whole selection out in one move, and runs Quick actions such as zip or merge on it. With nothing selected, Quick actions work on every file on the shelf. More clips: <a href="{HOME}mintdrop-tips/">Mintdrop tips</a>.</p>
+<p>The shelf is free for up to 5 files. Mintdrop Plus is a one-time purchase: $3.99 per tool or $10.99 for all five. <a href="{HOME}plus/">See what Mintdrop Plus adds</a>.</p>
+''',
+  faq=[("How do I select multiple files on a Mac trackpad?",
+        "Hold Command and click each file with the trackpad, the same as with a mouse. Or click near the first file, press and hold the trackpad, and drag over the others to draw a selection box."),
+       ("How do I select all files in a folder on Mac?",
+        "Click the Finder window to make it active, then press Command-A. Every item in that window is selected. Command-click any file you want to leave out of the selection."),
+       ("How do I deselect one file without losing the rest?",
+        "Hold Command and click the file you want to drop. Only that file is deselected; the others stay selected. A plain click would select just the file you clicked."),
+       ("Can I select files from different folders at once?",
+        "The simplest way is to gather them first. Drop files from each folder on the Mintdrop shelf, free for up to 5 files, then select them there with the same keys as Finder and drag them where they go.")],
+  sources=[("Apple: Select items on your Mac screen", "https://support.apple.com/guide/mac-help/mchlp1378/mac"),
+           ("Apple: Drag and drop items on Mac", "https://support.apple.com/guide/mac-help/mh35852/mac"),
+           ("Apple: Zip and unzip files and folders on Mac", "https://support.apple.com/guide/mac-help/mchlp2528/mac"),
+           ("Apple: Combine files into a PDF on Mac", "https://support.apple.com/guide/mac-help/mchl21ac2368/mac")],
+  related=[],
+  more=[("Gather files on one floating shelf", "{HOME}mintdrop-drop-shelf-mac/", "Drag files from several folders, then drop each where it goes."),
+        ("How to zip files on Mac", "{HOME}zip-files-mac/", "Send many files as one, and open a .zip you get."),
+        ("Drag and drop not working on Mac", "{HOME}drag-and-drop-not-working-mac/", "What to check when dragging files fails."),
+        ("How to copy and paste on Mac", "{HOME}how-to-copy-and-paste-on-mac/", "Text, files and screenshots, with the keys for each.")],
+  alt="chon-nhieu-file-mac"),
+
+# 32. chon-nhieu-file-mac (VI)
+dict(
+  lang="vi", slug="chon-nhieu-file-mac", topic="start", date="2026-12-18", read="4 phút đọc", layout="A",
+  title="Cách chọn nhiều file trên Mac, MacBook (2026) | Tidymint",
+  desc="Chọn nhiều file trên Mac: giữ Command bấm từng file, giữ Shift chọn cả dải, kéo khung, hoặc Command-A chọn hết. Rồi chuyển, nén hay gộp chúng một lần.",
+  crumb="Chọn nhiều file",
+  h1="Cách chọn nhiều file trên Mac",
+  dek="Chọn nhiều file để chuyển, sao chép, nén hay gửi một lần. Bốn cách trong Finder, và cách gom file từ nhiều thư mục lên một kệ.",
+  side="Gom file từ nhiều thư mục, rồi chọn như trong Finder.",
+  tldr="",
+  toc=[("command", "Chọn từng file"),
+       ("shift", "Chọn cả dải"),
+       ("keo", "Kéo khung chọn"),
+       ("tat-ca", "Chọn hết"),
+       ("tiep", "Chọn xong làm gì"),
+       ("tidymint", "Gom file bằng Mintdrop"),
+       ("faq", "Câu hỏi thường gặp")],
+  howto=("Chọn nhiều file trên Mac",
+         ["Mở thư mục trong cửa sổ Finder.",
+          "Giữ Command rồi bấm từng file cần chọn.",
+          "Giữ Command bấm lại file đã chọn để bỏ chọn file đó."]),
+  body='''
+<p>Bạn cần 12 tấm ảnh trong thư mục 200 tấm, mà bấm file này thì file vừa chọn lại mất. Cách chữa là một phím giữ trong lúc bấm.</p>
+<p class="answer"><b>Trả lời ngắn:</b> giữ <kbd>⌘</kbd> rồi bấm từng file để chọn file ở bất kỳ đâu trong cửa sổ. Bấm file đầu, giữ <kbd>⇧</kbd> bấm file cuối để chọn mọi file ở giữa. Nhấn <kbd>⌘</kbd> <kbd>A</kbd> để chọn hết. Giữ <kbd>⌘</kbd> bấm lại một file đã chọn để bỏ riêng file đó.</p>
+<div class="tbl"><table class="ways"><tr><th>Cách</th><th>Chọn được</th><th>Ghi chú</th></tr>
+<tr><td><kbd>⌘</kbd> + bấm</td><td>Từng file ở bất kỳ đâu trong cửa sổ</td><td>Không cần nằm cạnh nhau</td></tr>
+<tr><td>Bấm, rồi <kbd>⇧</kbd> + bấm</td><td>File đầu, file cuối và mọi file ở giữa</td><td>Nhanh cho một dãy file liền nhau</td></tr>
+<tr><td>Kéo khung</td><td>Mọi file khung kéo qua</td><td>Tiện ở chế độ xem Biểu tượng</td></tr>
+<tr><td><kbd>⌘</kbd> <kbd>A</kbd></td><td>Mọi thứ trong cửa sổ</td><td>Bấm vào cửa sổ trước</td></tr>
+<tr><td>Kệ Mintdrop</td><td>File gom từ nhiều thư mục</td><td>Cùng phím, miễn phí tới 5 file</td></tr></table></div>
+
+<h2 id="command">Chọn từng file bằng Command</h2>
+<p>Hợp khi các file cần chọn nằm rải rác trong thư mục.</p>
+<ol>
+<li>Bấm vào file đầu tiên.</li>
+<li>Giữ <kbd>⌘</kbd> rồi bấm từng file khác cần chọn.</li>
+<li>Lỡ chọn nhầm? Giữ <kbd>⌘</kbd> bấm lại file đó. Chỉ riêng file đó bị bỏ chọn.</li>
+</ol>
+<p>Các file không cần nằm cạnh nhau, và phần đã chọn còn lại vẫn giữ nguyên.</p>
+
+<h2 id="shift">Chọn cả dải bằng Shift</h2>
+<p>Hợp với một dãy file liền nhau, như ảnh chụp trong một buổi chiều ở chế độ xem Danh sách.</p>
+<ol>
+<li>Bấm vào file đầu của dãy.</li>
+<li>Giữ <kbd>⇧</kbd> rồi bấm file cuối.</li>
+</ol>
+<p>Mọi file ở giữa đều được chọn. Cần thêm vài file khác thì giữ <kbd>⌘</kbd> bấm tiếp.</p>
+
+<h2 id="keo">Kéo khung qua các file</h2>
+<p>Hợp ở chế độ xem Biểu tượng, nơi file xếp thành lưới.</p>
+<ol>
+<li>Bấm vào chỗ trống gần file đầu tiên.</li>
+<li>Nhấn giữ bàn di chuột hoặc nút chuột, rồi kéo qua các file.</li>
+</ol>
+<p>Thả tay ra là mọi file khung kéo qua đều được chọn.</p>
+
+<h2 id="tat-ca">Chọn hết file trong thư mục</h2>
+<p>Bấm vào cửa sổ Finder cho nó thành cửa sổ đang dùng, rồi nhấn <kbd>⌘</kbd> <kbd>A</kbd>. Mọi mục trong cửa sổ được chọn. Muốn bỏ ra vài file, giữ <kbd>⌘</kbd> bấm vào chúng.</p>
+<h3>Chọn chữ thì sao</h3>
+<p>Trong tài liệu cũng tương tự: kéo qua đoạn chữ, bấm hai lần để chọn một từ, bấm ba lần để chọn một đoạn.</p>
+<div class="ptip"><p><b>Mẹo:</b> các phím dùng chung được. Chọn một dải bằng <kbd>⇧</kbd> + bấm, rồi giữ <kbd>⌘</kbd> bấm để thêm một file ở xa hay bỏ một file ở giữa.</p></div>
+
+<h2 id="tiep">Chọn xong làm gì</h2>
+<ul>
+<li><b>Chuyển đi:</b> kéo phần đã chọn sang thư mục khác. Giữ <kbd>⌥</kbd> khi kéo để sao chép thay vì chuyển.</li>
+<li><b>Nén lại:</b> giữ Control khi bấm vào phần đã chọn, chọn Nén. Xem <a href="{HOME}nen-file-mac/">cách nén file trên MacBook</a>.</li>
+<li><b>Gộp thành một PDF:</b> giữ Control khi bấm, chọn Tác vụ nhanh → Tạo PDF, theo thứ tự bạn đã chọn. Xem <a href="{HOME}gop-file-pdf-mac/">cách gộp file PDF</a>.</li>
+<li><b>Đính kèm:</b> kéo chúng thả vào email. Apple kể thêm ảnh vào email là một trong những việc kéo thả dùng được.</li>
+</ul>
+
+<h2 id="tidymint">Gom file từ nhiều thư mục bằng Mintdrop</h2>
+<p>Mintdrop là kệ thả file nổi của Tidymint. Thả file từ thư mục nào cũng được lên kệ, rồi chọn ngay trên kệ y như trong Finder. Bật kệ ở <b>CÔNG CỤ › Mintdrop</b>.</p>
+<ol>
+<li>Kéo file từ từng thư mục lên kệ. Lắc chuột khi đang kéo, hoặc nhấn <kbd>⌃</kbd> <kbd>⌥</kbd> <kbd>S</kbd>, để mở kệ.</li>
+<li>Chọn dòng: bấm, <kbd>⌘</kbd> + bấm, <kbd>⇧</kbd> + bấm, kéo khung trên phần trống của danh sách, hoặc nhấn <kbd>⌘</kbd> <kbd>A</kbd>.</li>
+<li>Kéo file tới chỗ cần đặt. <kbd>Esc</kbd> để bỏ chọn.</li>
+</ol>
+<figure class="fig-app wide"><img src="../mintdrop-select.jpg" alt="Chọn 3 trong 5 file trên kệ Mintdrop bằng ⌘ + bấm." width="1244" height="860" loading="lazy"><figcaption>Chọn 3 trong 5 file trên kệ Mintdrop bằng ⌘ + bấm.</figcaption></figure>
+<p>Kệ miễn phí giữ tối đa 5 file, kéo ra từng file một. Nhấn <kbd>Space</kbd> để xem nhanh file đang chọn. <kbd>⌘</kbd> <kbd>⌫</kbd> bỏ các dòng đã chọn khỏi kệ; file vẫn còn nguyên, không bị xoá. Mintdrop Plus bỏ giới hạn, kéo cả nhóm đã chọn đi một lần, và chạy Làm nhanh như nén hay gộp PDF trên nhóm đó. Không chọn dòng nào thì Làm nhanh áp cho mọi file trên kệ. Xem thêm clip ở <a href="{HOME}meo-mintdrop/">Mẹo Mintdrop</a>.</p>
+<p>Kệ miễn phí tới 5 file. Mintdrop Plus mua một lần: 3,99 USD mỗi công cụ hoặc 10,99 USD trọn gói. <a href="{HOME}plus/">Xem Mintdrop Plus có gì</a>.</p>
+''',
+  faq=[("Chọn nhiều file trên MacBook bằng bàn di chuột thế nào?",
+        "Giữ Command rồi bấm từng file bằng bàn di chuột, giống hệt khi dùng chuột. Hoặc bấm gần file đầu, nhấn giữ bàn di chuột rồi kéo qua các file khác để khoanh vùng chọn."),
+       ("Chọn tất cả file trong thư mục trên Mac thế nào?",
+        "Bấm vào cửa sổ Finder cho nó thành cửa sổ đang dùng, rồi nhấn Command-A. Mọi mục trong cửa sổ đó được chọn. Giữ Command bấm vào file nào muốn bỏ ra khỏi phần đã chọn."),
+       ("Bỏ chọn một file mà không mất các file khác thế nào?",
+        "Giữ Command rồi bấm vào file muốn bỏ. Chỉ file đó bị bỏ chọn, các file khác vẫn được chọn. Bấm thường không giữ phím sẽ chỉ chọn mỗi file vừa bấm."),
+       ("Chọn file ở nhiều thư mục khác nhau cùng lúc được không?",
+        "Cách dễ nhất là gom chúng lại trước. Thả file từ từng thư mục lên kệ Mintdrop, miễn phí tới 5 file, rồi chọn trên kệ bằng đúng các phím của Finder và kéo tới chỗ cần.")],
+  sources=[("Apple: Chọn các mục trên màn hình máy Mac của bạn", "https://support.apple.com/vi-vn/guide/mac-help/mchlp1378/mac"),
+           ("Apple: Kéo và thả các mục trên máy Mac", "https://support.apple.com/vi-vn/guide/mac-help/mh35852/mac"),
+           ("Apple: Nén và giải nén các tệp và thư mục trên máy Mac", "https://support.apple.com/vi-vn/guide/mac-help/mchlp2528/mac"),
+           ("Apple: Kết hợp các tệp vào tài liệu PDF trên máy Mac", "https://support.apple.com/vi-vn/guide/mac-help/mchl21ac2368/mac")],
+  related=[],
+  more=[("Gom file từ nhiều nơi lên một kệ", "{HOME}mintdrop-ke-tha-file-mac/", "Kéo file từ nhiều thư mục, rồi thả từng file đúng chỗ."),
+        ("Cách nén file trên MacBook", "{HOME}nen-file-mac/", "Gửi nhiều file thành một, và mở file .zip nhận được."),
+        ("Kéo thả không được trên Mac", "{HOME}keo-tha-khong-duoc-mac/", "Kiểm tra gì khi kéo thả file không ăn."),
+        ("Cách copy paste trên MacBook", "{HOME}cach-copy-paste-tren-macbook/", "Chữ, file và ảnh chụp màn hình, phím tắt cho từng loại.")],
+  alt="select-multiple-files-mac"),
+
+# 33. resize-image-mac (EN)
+dict(
+  lang="en", slug="resize-image-mac", topic="start", date="2026-12-18", read="5 min read", layout="A",
+  title="How to Resize an Image on Mac, One or Many (2026) | Tidymint",
+  desc="Resize an image on Mac with Preview's Adjust Size, Finder Quick Actions or a Photos export, or resize a whole batch to 1920 px on the Mintdrop shelf.",
+  crumb="Resize an image",
+  h1="How to Resize an Image on Mac",
+  dek="Make a photo smaller for email, a website or a form. Three ways are built into macOS, and one more resizes a whole batch without opening anything.",
+  side="Resize a batch of photos to 1920 px right on the shelf.",
+  tldr="",
+  toc=[("preview", "Resize in Preview"),
+       ("finder", "Resize from Finder"),
+       ("photos", "Export a smaller copy from Photos"),
+       ("tidymint", "Resize a batch with Mintdrop"),
+       ("faq", "FAQ")],
+  howto=("Resize an image on Mac",
+         ["Open the image in Preview, then choose Tools, Adjust Size.",
+          "Enter a new width and height, or choose a size from the Fit into menu.",
+          "Keep Scale proportionally selected so the image keeps its shape."]),
+  body='''
+<p>A job portal wants a profile photo under a set size, and the one from your camera is far too large. You need the same picture, smaller.</p>
+<p class="answer"><b>The short answer:</b> open the image in <b>Preview</b>, choose <b>Tools → Adjust Size</b>, and enter a new width or pick a size from <b>Fit into</b>, with <b>Scale proportionally</b> on. Preview saves the change into the file, so choose <b>File → Duplicate</b> first to keep the original.</p>
+<div class="tbl"><table class="ways"><tr><th>Way</th><th>Works on</th><th>Note</th></tr>
+<tr><td>Preview: Tools → Adjust Size</td><td>One or several open images</td><td>Built into macOS, exact pixels or percent</td></tr>
+<tr><td>Finder: Quick Actions → Convert Image</td><td>A photo in Finder or on the desktop</td><td>Built into macOS, picks a smaller size</td></tr>
+<tr><td>Photos: File → Export</td><td>Photos in your library</td><td>Built into macOS, exports a resized copy</td></tr>
+<tr><td>Mintdrop: Quick actions → Resize image</td><td>Every photo on the shelf</td><td>Tidymint Plus, a new file next to each</td></tr></table></div>
+
+<h2 id="preview">Resize an image in Preview</h2>
+<p>Good when you need an exact width and height, or a percentage. Preview saves changes automatically, so choose <b>File → Duplicate</b> first if you want to keep the original.</p>
+<ol>
+<li>Open the image in <b>Preview</b>.</li>
+<li>Choose <b>Tools → Adjust Size</b>.</li>
+<li>Enter a new width and height, or choose a size from the <b>Fit into</b> pop-up menu. To scale by a percentage, choose <b>percent</b> next to the fields.</li>
+<li>Keep <b>Scale proportionally</b> selected: change one value and the other follows.</li>
+</ol>
+<p>With a size from Fit into, one side may come out smaller than the size you chose, so the image keeps its proportions.</p>
+<h3>Make the file smaller, not just the picture</h3>
+<p>In the same window, select <b>Resample image</b> and enter a smaller value in <b>Resolution</b>. The new size shows at the bottom.</p>
+<h3>Several images at once</h3>
+<p>Open the images in one Preview window, select them all in the sidebar, then choose <b>Tools → Adjust Size</b>.</p>
+
+<h2 id="finder">Resize from Finder with a Quick Action</h2>
+<p>Good for one photo when you don't want to open an app.</p>
+<ol>
+<li>Control-click the image, then choose <b>Quick Actions</b>.</li>
+<li>Click <b>More</b>, then choose <b>Convert Image</b>.</li>
+<li>Choose a format and a smaller size.</li>
+</ol>
+<p>Apple lists this action for turning an image into another format or a smaller size, so it works for both at once. The same Quick Actions also sit as buttons at the bottom of the Preview pane in a Finder window.</p>
+
+<h2 id="photos">Export a smaller copy from Photos</h2>
+<p>Good when the photo lives in your Photos library.</p>
+<ol>
+<li>In <b>Photos</b>, select the photos.</li>
+<li>Choose <b>File → Export → Export [number] Photos</b>.</li>
+<li>Choose a <b>Photo Kind</b> such as JPEG, then a size in the <b>Size</b> pop-up menu.</li>
+<li>Click <b>Export</b>, choose a folder, then click <b>Export</b> again.</li>
+</ol>
+<div class="ptip"><p><b>Pro tip:</b> in Preview, deselect <b>Resample image</b> before you change the width or height. Apple says the dimensions then get smaller without losing any detail.</p></div>
+
+<h2 id="tidymint">Resize a batch on the Mintdrop shelf</h2>
+<p>Mintdrop is the floating file shelf in Tidymint. Its Quick actions, part of Mintdrop Plus, resize every photo on the shelf by its long side, whatever folder each came from. Turn it on under <b>TOOLS › Mintdrop</b>.</p>
+<ol>
+<li>Drop the photos on the shelf: shake the pointer while dragging, or press <kbd>⌃</kbd> <kbd>⌥</kbd> <kbd>S</kbd> first.</li>
+<li>Select the ones to resize, or select none to resize them all.</li>
+<li>Click <b>Quick actions</b> at the bottom of the shelf, or right-click a row.</li>
+<li>Choose <b>Resize image</b>, then <b>Long side 1920 px</b>, another preset, <b>50%</b> or <b>Other size…</b>.</li>
+</ol>
+<figure class="fig-app wide"><img src="../mintdrop-resize.jpg" alt="Four photos on the Mintdrop shelf: Quick actions → Resize image, long side from 3840 to 640 px." width="1600" height="1362" loading="lazy"><figcaption>Four photos on the Mintdrop shelf: Quick actions → Resize image, long side from 3840 to 640 px.</figcaption></figure>
+<p>Each result is a new file next to the original, named like "photo (1920px).jpg", in the same format when your Mac can write it. The originals stay as they were. Photos already smaller than the size you chose are left alone, and the shelf says how many. <b>Other size…</b> asks for the long side in pixels, and <b>Save new files</b> on the Mintdrop page can send every result to one folder. Undo moves the new files to the Trash. More clips: <a href="{HOME}mintdrop-tips/">Mintdrop tips</a>.</p>
+<p>Quick actions come with Mintdrop Plus, a one-time purchase: $3.99 per tool or $10.99 for all five. <a href="{HOME}plus/">See what Mintdrop Plus adds</a>.</p>
+''',
+  faq=[("How do I resize an image on Mac without losing quality?",
+        "In Preview, choose Tools, Adjust Size and deselect Resample image before you change the width or height. Apple says the dimensions then shrink without losing any detail. Keep a duplicate of the original either way."),
+       ("How do I resize many images at once on Mac?",
+        "Open them in one Preview window, select them all in the sidebar and choose Tools, Adjust Size. In Photos, select them and export at a smaller size. Mintdrop resizes every photo on its shelf in one step."),
+       ("Does resizing in Preview change the original file?",
+        "Yes. Preview saves changes automatically, so choose File, Duplicate first if you want to keep the original. Photos exports a separate copy, and Mintdrop writes a new file next to the original."),
+       ("How do I reduce an image's file size on Mac?",
+        "In Preview, choose Tools, Adjust Size, select Resample image and enter a smaller Resolution; the new size shows at the bottom. A smaller width and height in pixels also gives a smaller file.")],
+  sources=[("Apple: Crop, resize, or rotate an image in Preview on Mac", "https://support.apple.com/guide/preview/prvw2015/mac"),
+           ("Apple: Combine PDFs in Preview on Mac (changes are saved automatically)", "https://support.apple.com/guide/preview/prvw43696/mac"),
+           ("Apple: Perform quick actions in the Finder on Mac", "https://support.apple.com/guide/mac-help/mchl97ff9142/mac"),
+           ("Apple: Export photos, videos, slideshows, and memories on Mac", "https://support.apple.com/guide/photos/pht6e157c5f/mac")],
+  related=[],
+  more=[("How to convert HEIC to JPG on Mac", "{HOME}convert-heic-to-jpg-mac/", "Turn iPhone photos into JPGs, one or a batch."),
+        ("How to compress a video on Mac", "{HOME}compress-video-mac/", "Make a clip small enough to send, as MP4."),
+        ("Mintdrop tips, with short clips", "{HOME}mintdrop-tips/", "Shake to open the shelf, drag all out, convert images."),
+        ("How to free up space on Mac: 10 safe ways", "{HOME}free-up-space-mac/", "Caches, downloads, large and duplicate files, old apps.")],
+  alt="doi-kich-thuoc-anh-mac"),
+
+# 33. doi-kich-thuoc-anh-mac (VI)
+dict(
+  lang="vi", slug="doi-kich-thuoc-anh-mac", topic="start", date="2026-12-18", read="5 phút đọc", layout="A",
+  title="Cách đổi kích thước, giảm dung lượng ảnh trên Mac | Tidymint",
+  desc="Đổi kích thước, giảm dung lượng ảnh trên Mac bằng Xem trước, Tác vụ nhanh của Finder hay xuất từ Ảnh, hoặc thu nhỏ cả loạt ảnh về 1920 px trên kệ Mintdrop.",
+  crumb="Đổi kích thước ảnh",
+  h1="Cách đổi kích thước và giảm dung lượng ảnh trên Mac",
+  dek="Thu nhỏ ảnh để gửi email, đăng web hay nộp biểu mẫu. macOS có sẵn ba cách, thêm một cách đổi cỡ cả loạt mà không cần mở file nào.",
+  side="Đổi cỡ cả loạt ảnh về 1920 px ngay trên kệ.",
+  tldr="",
+  toc=[("xem-truoc", "Đổi cỡ bằng Xem trước"),
+       ("finder", "Đổi cỡ từ Finder"),
+       ("anh", "Xuất bản nhỏ hơn từ Ảnh"),
+       ("tidymint", "Đổi cỡ cả loạt bằng Mintdrop"),
+       ("faq", "Câu hỏi thường gặp")],
+  howto=("Đổi kích thước ảnh trên Mac",
+         ["Mở ảnh bằng Xem trước, rồi chọn Công cụ, Điều chỉnh kích cỡ.",
+          "Nhập chiều rộng, chiều cao mới, hoặc chọn một kích cỡ ở menu Vừa trong.",
+          "Giữ Chia tỷ lệ cân xứng để ảnh không bị méo."]),
+  body='''
+<p>Trang tuyển dụng đòi ảnh đại diện dưới một kích thước nhất định, mà ảnh từ máy chụp thì to quá. Bạn cần đúng tấm ảnh đó, chỉ nhỏ lại.</p>
+<p class="answer"><b>Trả lời ngắn:</b> mở ảnh bằng <b>Xem trước</b>, chọn <b>Công cụ → Điều chỉnh kích cỡ</b>, nhập chiều rộng mới hoặc chọn một cỡ ở <b>Vừa trong</b>, để bật <b>Chia tỷ lệ cân xứng</b>. Xem trước lưu thẳng vào file, nên chọn <b>Tệp → Nhân bản</b> trước để giữ bản gốc.</p>
+<div class="tbl"><table class="ways"><tr><th>Cách</th><th>Dùng cho</th><th>Ghi chú</th></tr>
+<tr><td>Xem trước: Công cụ → Điều chỉnh kích cỡ</td><td>Một hoặc nhiều ảnh đang mở</td><td>Có sẵn trong macOS, đúng từng px hoặc theo phần trăm</td></tr>
+<tr><td>Finder: Tác vụ nhanh → Chuyển đổi hình ảnh</td><td>Một ảnh trong Finder hoặc trên màn hình nền</td><td>Có sẵn trong macOS, chọn cỡ nhỏ hơn</td></tr>
+<tr><td>Ảnh: Tệp → Xuất</td><td>Ảnh trong thư viện Ảnh</td><td>Có sẵn trong macOS, xuất ra bản đã đổi cỡ</td></tr>
+<tr><td>Mintdrop: Làm nhanh → Đổi cỡ ảnh</td><td>Mọi ảnh trên kệ</td><td>Tidymint Plus, file mới nằm cạnh file gốc</td></tr></table></div>
+
+<h2 id="xem-truoc">Đổi kích thước ảnh bằng Xem trước</h2>
+<p>Hợp khi cần đúng chiều rộng, chiều cao, hoặc theo phần trăm. Xem trước tự lưu mọi thay đổi, nên muốn giữ bản gốc thì chọn <b>Tệp → Nhân bản</b> trước.</p>
+<ol>
+<li>Mở ảnh bằng <b>Xem trước</b>.</li>
+<li>Chọn <b>Công cụ → Điều chỉnh kích cỡ</b>.</li>
+<li>Nhập chiều rộng, chiều cao mới, hoặc chọn một cỡ ở menu bật lên <b>Vừa trong</b>. Muốn đổi theo phần trăm, chọn <b>phần trăm</b> cạnh các ô nhập.</li>
+<li>Giữ <b>Chia tỷ lệ cân xứng</b>: đổi một số, số kia tự đổi theo.</li>
+</ol>
+<p>Chọn cỡ ở Vừa trong thì một cạnh có thể nhỏ hơn cỡ đã chọn, để ảnh giữ đúng tỷ lệ.</p>
+<h3>Làm file nhẹ hơn, không chỉ ảnh nhỏ hơn</h3>
+<p>Cũng trong cửa sổ đó, chọn <b>Lấy mẫu lại hình ảnh</b> rồi nhập số nhỏ hơn ở <b>Độ phân giải</b>. Kích cỡ mới hiện ở dưới.</p>
+<h3>Nhiều ảnh một lúc</h3>
+<p>Mở các ảnh trong cùng một cửa sổ Xem trước, chọn hết ở thanh bên, rồi chọn <b>Công cụ → Điều chỉnh kích cỡ</b>.</p>
+
+<h2 id="finder">Đổi cỡ từ Finder bằng Tác vụ nhanh</h2>
+<p>Hợp với một ảnh khi bạn không muốn mở app nào.</p>
+<ol>
+<li>Giữ Control khi bấm vào ảnh, rồi chọn <b>Tác vụ nhanh</b>.</li>
+<li>Bấm <b>Thêm</b>, rồi chọn <b>Chuyển đổi hình ảnh</b>.</li>
+<li>Chọn định dạng và một kích cỡ nhỏ hơn.</li>
+</ol>
+<p>Apple ghi tác vụ này dùng để đổi ảnh sang định dạng khác hoặc kích cỡ nhỏ hơn, nên làm cả hai việc trong một lần được. Các Tác vụ nhanh này cũng nằm thành nút ở cuối khung Xem trước trong cửa sổ Finder.</p>
+
+<h2 id="anh">Xuất bản nhỏ hơn từ app Ảnh</h2>
+<p>Hợp khi ảnh nằm trong thư viện Ảnh.</p>
+<ol>
+<li>Trong app <b>Ảnh</b>, chọn các ảnh.</li>
+<li>Chọn <b>Tệp → Xuất → Xuất [số] Ảnh</b>.</li>
+<li>Chọn <b>Loại Ảnh</b>, ví dụ JPEG, rồi chọn cỡ ở menu bật lên <b>Kích cỡ</b>.</li>
+<li>Bấm <b>Xuất</b>, chọn thư mục, rồi bấm <b>Xuất</b> lần nữa.</li>
+</ol>
+<div class="ptip"><p><b>Mẹo:</b> trong Xem trước, bỏ chọn <b>Lấy mẫu lại hình ảnh</b> trước khi đổi chiều rộng, chiều cao. Theo Apple, kích thước sẽ nhỏ đi mà không mất chi tiết nào.</p></div>
+
+<h2 id="tidymint">Đổi cỡ cả loạt ảnh trên kệ Mintdrop</h2>
+<p>Mintdrop là kệ thả file nổi của Tidymint. Làm nhanh, phần của Mintdrop Plus, đổi cỡ mọi ảnh trên kệ theo cạnh dài, dù ảnh đến từ thư mục nào. Bật kệ ở <b>CÔNG CỤ › Mintdrop</b>.</p>
+<ol>
+<li>Thả ảnh lên kệ: lắc chuột khi đang kéo, hoặc nhấn <kbd>⌃</kbd> <kbd>⌥</kbd> <kbd>S</kbd> trước.</li>
+<li>Chọn những ảnh cần đổi, hoặc không chọn gì để đổi hết.</li>
+<li>Bấm <b>Làm nhanh</b> ở cuối kệ, hoặc bấm chuột phải vào một dòng.</li>
+<li>Chọn <b>Đổi cỡ ảnh</b>, rồi <b>Cạnh dài 1920 px</b>, một cỡ khác, <b>50%</b> hoặc <b>Tự nhập…</b>.</li>
+</ol>
+<figure class="fig-app wide"><img src="../mintdrop-resize.jpg" alt="Bốn ảnh trên kệ Mintdrop: Làm nhanh → Đổi cỡ ảnh, cạnh dài từ 3840 tới 640 px." width="1600" height="1362" loading="lazy"><figcaption>Bốn ảnh trên kệ Mintdrop: Làm nhanh → Đổi cỡ ảnh, cạnh dài từ 3840 tới 640 px.</figcaption></figure>
+<p>Mỗi kết quả là một file mới cạnh file gốc, tên kiểu "anh (1920px).jpg", cùng định dạng nếu máy ghi được. File gốc giữ nguyên. Ảnh vốn nhỏ hơn cỡ đã chọn thì để nguyên, kệ báo có mấy ảnh như vậy. <b>Tự nhập…</b> hỏi cạnh dài bao nhiêu px, còn <b>Lưu file mới</b> trên trang Mintdrop gom mọi kết quả vào một thư mục. Hoàn tác chuyển các file mới vào Thùng rác. Xem thêm clip ở <a href="{HOME}meo-mintdrop/">Mẹo Mintdrop</a>.</p>
+<p>Làm nhanh có trong Mintdrop Plus, mua một lần: 3,99 USD mỗi công cụ hoặc 10,99 USD trọn gói. <a href="{HOME}plus/">Xem Mintdrop Plus có gì</a>.</p>
+''',
+  faq=[("Đổi kích thước ảnh trên Mac mà không giảm chất lượng được không?",
+        "Trong Xem trước, chọn Công cụ, Điều chỉnh kích cỡ và bỏ chọn Lấy mẫu lại hình ảnh trước khi đổi chiều rộng, chiều cao. Theo Apple, kích thước nhỏ đi mà không mất chi tiết. Dù sao vẫn nên giữ một bản gốc."),
+       ("Đổi cỡ nhiều ảnh cùng lúc trên Mac thế nào?",
+        "Mở các ảnh trong một cửa sổ Xem trước, chọn hết ở thanh bên rồi chọn Công cụ, Điều chỉnh kích cỡ. Trong Ảnh, chọn các ảnh rồi xuất với cỡ nhỏ hơn. Mintdrop đổi cỡ mọi ảnh trên kệ trong một bước."),
+       ("Đổi cỡ bằng Xem trước có làm đổi file gốc không?",
+        "Có. Xem trước tự lưu thay đổi, nên muốn giữ bản gốc thì chọn Tệp, Nhân bản trước. App Ảnh xuất ra một bản riêng, còn Mintdrop ghi file mới cạnh file gốc."),
+       ("Giảm dung lượng ảnh trên Mac thế nào?",
+        "Trong Xem trước, chọn Công cụ, Điều chỉnh kích cỡ, chọn Lấy mẫu lại hình ảnh rồi nhập Độ phân giải nhỏ hơn; dung lượng mới hiện ở dưới. Thu nhỏ chiều rộng, chiều cao tính bằng px cũng làm file nhẹ đi.")],
+  sources=[("Apple: Cắt xén, định cỡ lại hoặc xoay hình ảnh trong Xem trước", "https://support.apple.com/vi-vn/guide/preview/prvw2015/mac"),
+           ("Apple: Kết hợp các tệp PDF trong Xem trước (thay đổi được lưu tự động)", "https://support.apple.com/vi-vn/guide/preview/prvw43696/mac"),
+           ("Apple: Thực hiện các tác vụ nhanh trong Finder trên máy Mac", "https://support.apple.com/vi-vn/guide/mac-help/mchl97ff9142/mac"),
+           ("Apple: Xuất ảnh, video, bản trình chiếu và kỷ niệm trên máy Mac", "https://support.apple.com/vi-vn/guide/photos/pht6e157c5f/mac")],
+  related=[],
+  more=[("Cách đổi đuôi HEIC sang JPG trên Mac", "{HOME}doi-heic-sang-jpg-mac/", "Đổi ảnh iPhone sang JPG, một ảnh hay cả loạt."),
+        ("Cách nén video trên Mac", "{HOME}nen-video-mac/", "Làm clip đủ nhẹ để gửi, dạng MP4."),
+        ("Mẹo Mintdrop, có clip ngắn", "{HOME}meo-mintdrop/", "Lắc chuột mở kệ, kéo cả kệ, đổi định dạng ảnh."),
+        ("10 cách giải phóng dung lượng MacBook", "{HOME}giai-phong-dung-luong-macbook/", "Bộ nhớ đệm, file tải về, file lớn, file trùng, app cũ.")],
+  alt="resize-image-mac"),
+
+# 34. zip-files-mac (EN)
+dict(
+  lang="en", slug="zip-files-mac", topic="start", date="2026-12-18", read="4 min read", layout="A",
+  title="How to Zip Files on Mac, and Unzip Them (2026) | Tidymint",
+  desc="Zip files on Mac: Control-click and choose Compress, for one file or many. Unzip with a double-click, or zip files from different folders on Mintdrop.",
+  crumb="Zip files",
+  h1="How to Zip Files on Mac",
+  dek="Turn a pile of files into one .zip that's easy to send, and open the ones you receive. Finder does both, and Mintdrop zips files from different folders.",
+  side="Zip files from different folders into one .zip on the shelf.",
+  tldr="",
+  toc=[("one", "Zip a file or folder"),
+       ("many", "Zip several files into one"),
+       ("unzip", "Unzip a .zip file"),
+       ("other", "Other ways to send many files"),
+       ("tidymint", "Zip files from several folders"),
+       ("faq", "FAQ")],
+  howto=("Zip files on Mac",
+         ["In Finder, select the files or folders.",
+          "Control-click the selection.",
+          "Choose Compress."]),
+  body='''
+<p>You need to email twenty photos and a few documents, and attaching them one at a time is slow. One .zip file carries them all.</p>
+<p class="answer"><b>The short answer:</b> in Finder, select the files, Control-click them and choose <b>Compress</b>. One item becomes "name.zip"; several become "Archive.zip". To open a .zip you received, double-click it. Select several files first with <kbd>⌘</kbd>-click or <kbd>⌘</kbd> <kbd>A</kbd>.</p>
+<div class="tbl"><table class="ways"><tr><th>Way</th><th>Works on</th><th>Note</th></tr>
+<tr><td>Finder: Control-click → Compress</td><td>Files and folders you select</td><td>Built into macOS</td></tr>
+<tr><td>Finder: double-click the .zip</td><td>Any .zip you receive</td><td>Built into macOS, unzips next to it</td></tr>
+<tr><td>Mintdrop: Quick actions → Compress into .zip</td><td>Files on the shelf, from any folders</td><td>Tidymint Plus, asks where to save</td></tr></table></div>
+
+<h2 id="one">Zip a file or folder</h2>
+<p>Good for one big folder you want to send or keep as a backup copy.</p>
+<ol>
+<li>In a Finder window or on the desktop, Control-click the file or folder.</li>
+<li>Choose <b>Compress</b>.</li>
+</ol>
+<p>The .zip takes the name of the original item, and a zipped folder carries everything inside it. Apple notes compressed files take up less disk space, which helps for backups and for sending over the internet.</p>
+
+<h2 id="many">Zip several files into one</h2>
+<p>Good when files sit in the same folder and you want them in one attachment.</p>
+<ol>
+<li>Select the files: <kbd>⌘</kbd>-click each one, or <kbd>⌘</kbd> <kbd>A</kbd> for the whole window. More ways in <a href="{HOME}select-multiple-files-mac/">how to select multiple files</a>.</li>
+<li>Control-click the selection.</li>
+<li>Choose <b>Compress</b>.</li>
+</ol>
+<p>The result is called <b>Archive.zip</b>. Rename it before you send it, so the person on the other end knows what's inside.</p>
+<h3>Only some files from a folder</h3>
+<p>Click the first file and <kbd>⇧</kbd>-click the last to take a run of files, then <kbd>⌘</kbd>-click to add or drop single ones. Compress works on whatever is selected.</p>
+
+<h2 id="unzip">Unzip a .zip file</h2>
+<p>Double-click the .zip file. The unzipped item appears in the same folder as the .zip, which you can delete afterwards if you like.</p>
+<div class="ptip"><p><b>Pro tip:</b> a .zip that won't open? Check that your Mac has enough free space for the unzipped files. If someone sent it, the file itself may be damaged: ask them to zip it again and resend it.</p></div>
+
+<h2 id="other">Other ways to send many files as one</h2>
+<ul>
+<li><b>One PDF:</b> for documents and photos, Control-click the selection and choose Quick Actions → Create PDF. See <a href="{HOME}combine-pdf-mac/">how to combine PDF files</a>.</li>
+<li><b>Smaller photos first:</b> big photos make a big .zip. See <a href="{HOME}resize-image-mac/">how to resize an image on Mac</a>.</li>
+<li><b>Just moving them?</b> No .zip needed: drag the files to the other folder, and hold <kbd>⌥</kbd> to copy instead. See <a href="{HOME}select-multiple-files-mac/">how to select multiple files</a>.</li>
+</ul>
+
+<h2 id="tidymint">Zip files from several folders on the Mintdrop shelf</h2>
+<p>Mintdrop is the floating file shelf in Tidymint. Gather files from different folders on it, then zip them in one step with Quick actions, part of Mintdrop Plus. Turn it on under <b>TOOLS › Mintdrop</b>.</p>
+<ol>
+<li>Drop the files on the shelf from each folder: shake the pointer while dragging, or press <kbd>⌃</kbd> <kbd>⌥</kbd> <kbd>S</kbd> first.</li>
+<li>Select the ones to zip, or select none to zip everything on the shelf.</li>
+<li>Click <b>Quick actions</b> at the bottom of the shelf, or right-click a row.</li>
+<li>Choose <b>Compress into .zip</b> (for several items, <b>Compress … items into one .zip</b>).</li>
+</ol>
+<figure class="fig-app wide"><img src="../mintdrop-zip.jpg" alt="Four files from different folders on the shelf: Quick actions → Compress 4 items into one .zip." width="1600" height="1386" loading="lazy"><figcaption>Four files from different folders on the shelf: Quick actions → Compress 4 items into one .zip.</figcaption></figure>
+<p>When the files come from different folders, Mintdrop asks where to save the .zip and suggests Downloads. Files from one folder are zipped right there. Names follow Finder: one item becomes "name.zip", several become "Archive.zip". Folders go in with everything inside them. Each item keeps its own name inside the archive, and the .zip is checked before it's put in place. A file with the same name is never overwritten: Mintdrop picks a new name, or the save panel asks first. It lands on the shelf, ready to drag into an email; Undo moves it to the Trash. More clips: <a href="{HOME}mintdrop-tips/">Mintdrop tips</a>.</p>
+<p>Quick actions come with Mintdrop Plus, a one-time purchase: $3.99 per tool or $10.99 for all five. <a href="{HOME}plus/">See what Mintdrop Plus adds</a>.</p>
+''',
+  faq=[("How do I zip multiple files on a Mac?",
+        "Select the files in Finder with Command-click or Command-A, Control-click the selection and choose Compress. macOS makes one file called Archive.zip. Rename it before you send it so the name says what's inside."),
+       ("How do I unzip a file on Mac?",
+        "Double-click the .zip file. The unzipped item appears in the same folder as the .zip, and you can delete the .zip afterwards if you like. If it won't open, first check that your Mac has enough free space."),
+       ("Why won't my .zip file open?",
+        "Make sure your Mac has enough free space for the unzipped item. If you received the file from someone else, it may be damaged on the way: ask them to zip it again and resend it."),
+       ("Can I zip files from different folders into one .zip?",
+        "Yes, with the Mintdrop shelf in Tidymint. Drop files from each folder on the shelf, then choose Quick actions, Compress into .zip. Mintdrop asks where to save it, and each file keeps its name inside.")],
+  sources=[("Apple: Zip and unzip files and folders on Mac", "https://support.apple.com/guide/mac-help/mchlp2528/mac"),
+           ("Apple: Select items on your Mac screen", "https://support.apple.com/guide/mac-help/mchlp1378/mac")],
+  related=[],
+  more=[("How to select multiple files on Mac", "{HOME}select-multiple-files-mac/", "Command-click, Shift-click, drag a box, Command-A."),
+        ("How to combine PDF files on Mac", "{HOME}combine-pdf-mac/", "Merge PDFs and photos into one file, in order."),
+        ("How to compress a video on Mac", "{HOME}compress-video-mac/", "Make a clip small enough to send, as MP4."),
+        ("Gather files on one floating shelf", "{HOME}mintdrop-drop-shelf-mac/", "Drag files from several folders, then drop each where it goes.")],
+  alt="nen-file-mac"),
+
+# 34. nen-file-mac (VI)
+dict(
+  lang="vi", slug="nen-file-mac", topic="start", date="2026-12-18", read="4 phút đọc", layout="A",
+  title="Cách nén file trên MacBook thành .zip và giải nén | Tidymint",
+  desc="Nén file trên MacBook: giữ Control khi bấm rồi chọn Nén, cho một file hay nhiều file. Giải nén bằng bấm hai lần, hoặc nén file ở nhiều thư mục bằng Mintdrop.",
+  crumb="Nén file",
+  h1="Cách nén file trên MacBook",
+  dek="Gom cả đống file thành một file .zip để gửi cho dễ, và mở file .zip bạn nhận được. Finder làm được cả hai, còn Mintdrop nén file từ nhiều thư mục.",
+  side="Nén file từ nhiều thư mục thành một .zip ngay trên kệ.",
+  tldr="",
+  toc=[("mot", "Nén một file hay thư mục"),
+       ("nhieu", "Nén nhiều file thành một"),
+       ("giai-nen", "Giải nén file .zip"),
+       ("khac", "Cách khác để gửi nhiều file"),
+       ("tidymint", "Nén file từ nhiều thư mục"),
+       ("faq", "Câu hỏi thường gặp")],
+  howto=("Nén file trên MacBook",
+         ["Trong Finder, chọn các file hoặc thư mục.",
+          "Giữ Control khi bấm vào phần đã chọn.",
+          "Chọn Nén."]),
+  body='''
+<p>Bạn cần gửi email 20 tấm ảnh và vài tài liệu, đính kèm từng file thì lâu. Một file .zip chở hết.</p>
+<p class="answer"><b>Trả lời ngắn:</b> trong Finder, chọn các file, giữ Control khi bấm vào chúng rồi chọn <b>Nén</b>. Một mục thành "tên.zip"; nhiều mục thành "Archive.zip". Mở file .zip nhận được thì bấm hai lần vào nó. Chọn nhiều file trước bằng <kbd>⌘</kbd> + bấm hoặc <kbd>⌘</kbd> <kbd>A</kbd>.</p>
+<div class="tbl"><table class="ways"><tr><th>Cách</th><th>Dùng cho</th><th>Ghi chú</th></tr>
+<tr><td>Finder: giữ Control khi bấm → Nén</td><td>File và thư mục bạn chọn</td><td>Có sẵn trong macOS</td></tr>
+<tr><td>Finder: bấm hai lần vào file .zip</td><td>File .zip bạn nhận được</td><td>Có sẵn trong macOS, giải nén ngay cạnh file</td></tr>
+<tr><td>Mintdrop: Làm nhanh → Nén thành .zip</td><td>File trên kệ, từ nhiều thư mục</td><td>Tidymint Plus, hỏi chỗ lưu</td></tr></table></div>
+
+<h2 id="mot">Nén một file hay thư mục</h2>
+<p>Hợp với một thư mục lớn bạn muốn gửi đi hoặc giữ làm bản sao lưu.</p>
+<ol>
+<li>Trong cửa sổ Finder hoặc trên màn hình nền, giữ Control khi bấm vào file hay thư mục.</li>
+<li>Chọn <b>Nén</b>.</li>
+</ol>
+<p>File .zip mang tên của mục gốc, nén thư mục thì mọi thứ bên trong đi theo. Theo Apple, file nén chiếm ít dung lượng hơn, tiện để sao lưu và gửi qua mạng.</p>
+
+<h2 id="nhieu">Nén nhiều file thành một</h2>
+<p>Hợp khi các file nằm chung một thư mục và bạn muốn gửi trong một file đính kèm.</p>
+<ol>
+<li>Chọn các file: giữ <kbd>⌘</kbd> bấm từng file, hoặc <kbd>⌘</kbd> <kbd>A</kbd> để chọn cả cửa sổ. Thêm cách khác ở <a href="{HOME}chon-nhieu-file-mac/">cách chọn nhiều file trên Mac</a>.</li>
+<li>Giữ Control khi bấm vào phần đã chọn.</li>
+<li>Chọn <b>Nén</b>.</li>
+</ol>
+<p>File tạo ra có tên <b>Archive.zip</b>. Đổi tên trước khi gửi, để người nhận biết bên trong có gì.</p>
+<h3>Chỉ lấy vài file trong thư mục</h3>
+<p>Bấm file đầu, giữ <kbd>⇧</kbd> bấm file cuối để lấy một dãy file, rồi giữ <kbd>⌘</kbd> bấm để thêm hay bỏ từng file. Nén áp cho đúng những gì đang được chọn.</p>
+
+<h2 id="giai-nen">Giải nén file .zip</h2>
+<p>Bấm hai lần vào file .zip. Mục đã giải nén hiện ra trong cùng thư mục với file .zip; xong rồi muốn thì xoá file .zip đi.</p>
+<div class="ptip"><p><b>Mẹo:</b> file .zip không mở được? Kiểm tra máy còn đủ chỗ trống cho các file sau khi giải nén. Nếu file do người khác gửi, có thể file bị lỗi: nhờ họ nén lại và gửi lần nữa.</p></div>
+
+<h2 id="khac">Cách khác để gửi nhiều file thành một</h2>
+<ul>
+<li><b>Một file PDF:</b> với tài liệu và ảnh, giữ Control khi bấm vào phần đã chọn, chọn Tác vụ nhanh → Tạo PDF. Xem <a href="{HOME}gop-file-pdf-mac/">cách gộp file PDF</a>.</li>
+<li><b>Thu nhỏ ảnh trước:</b> ảnh lớn thì file .zip cũng lớn. Xem <a href="{HOME}doi-kich-thuoc-anh-mac/">cách đổi kích thước ảnh trên Mac</a>.</li>
+<li><b>Chỉ cần chuyển chỗ?</b> Không cần .zip: kéo file sang thư mục kia, giữ <kbd>⌥</kbd> để sao chép. Xem <a href="{HOME}chon-nhieu-file-mac/">cách chọn nhiều file</a>.</li>
+</ul>
+
+<h2 id="tidymint">Nén file từ nhiều thư mục trên kệ Mintdrop</h2>
+<p>Mintdrop là kệ thả file nổi của Tidymint. Gom file từ nhiều thư mục lên kệ, rồi nén một lần bằng Làm nhanh, phần của Mintdrop Plus. Bật kệ ở <b>CÔNG CỤ › Mintdrop</b>.</p>
+<ol>
+<li>Thả file từ từng thư mục lên kệ: lắc chuột khi đang kéo, hoặc nhấn <kbd>⌃</kbd> <kbd>⌥</kbd> <kbd>S</kbd> trước.</li>
+<li>Chọn những file cần nén, hoặc không chọn gì để nén mọi thứ trên kệ.</li>
+<li>Bấm <b>Làm nhanh</b> ở cuối kệ, hoặc bấm chuột phải vào một dòng.</li>
+<li>Chọn <b>Nén thành .zip</b> (nhiều mục thì là <b>Nén … mục thành một .zip</b>).</li>
+</ol>
+<figure class="fig-app wide"><img src="../mintdrop-zip.jpg" alt="Bốn file từ nhiều thư mục trên kệ: Làm nhanh → Nén 4 mục thành một .zip." width="1600" height="1386" loading="lazy"><figcaption>Bốn file từ nhiều thư mục trên kệ: Làm nhanh → Nén 4 mục thành một .zip.</figcaption></figure>
+<p>File đến từ nhiều thư mục thì Mintdrop hỏi lưu .zip ở đâu, gợi ý thư mục Downloads. File cùng một thư mục thì nén ngay tại đó. Một mục thành "tên.zip", nhiều mục thành "Lưu trữ.zip". Thư mục được nén cùng mọi thứ bên trong. Mỗi mục giữ đúng tên của nó trong file nén, và file .zip được kiểm tra trước khi đặt vào chỗ. File trùng tên không bao giờ bị ghi đè: Mintdrop đặt tên mới, hoặc hộp lưu hỏi bạn trước. File .zip hiện lên kệ, kéo thẳng vào email được; Hoàn tác chuyển nó vào Thùng rác. Xem thêm clip ở <a href="{HOME}meo-mintdrop/">Mẹo Mintdrop</a>.</p>
+<p>Làm nhanh có trong Mintdrop Plus, mua một lần: 3,99 USD mỗi công cụ hoặc 10,99 USD trọn gói. <a href="{HOME}plus/">Xem Mintdrop Plus có gì</a>.</p>
+''',
+  faq=[("Nén nhiều file trên MacBook thế nào?",
+        "Chọn các file trong Finder bằng Command + bấm hoặc Command-A, giữ Control khi bấm vào phần đã chọn rồi chọn Nén. macOS tạo một file tên Archive.zip. Đổi tên trước khi gửi để tên nói rõ bên trong có gì."),
+       ("Giải nén file trên Mac thế nào?",
+        "Bấm hai lần vào file .zip. Mục đã giải nén hiện ra trong cùng thư mục với file .zip, xong rồi muốn thì xoá file .zip đi. Nếu không mở được, trước hết kiểm tra máy còn đủ chỗ trống."),
+       ("Vì sao file .zip không mở được?",
+        "Kiểm tra máy còn đủ chỗ trống cho mục sau khi giải nén. Nếu file do người khác gửi, có thể file bị lỗi trên đường đi: nhờ họ nén lại và gửi lần nữa."),
+       ("Nén file ở nhiều thư mục khác nhau vào một .zip được không?",
+        "Được, bằng kệ Mintdrop trong Tidymint. Thả file từ từng thư mục lên kệ, rồi chọn Làm nhanh, Nén thành .zip. Mintdrop hỏi lưu ở đâu, và mỗi file giữ đúng tên của nó bên trong.")],
+  sources=[("Apple: Nén và giải nén các tệp và thư mục trên máy Mac", "https://support.apple.com/vi-vn/guide/mac-help/mchlp2528/mac"),
+           ("Apple: Chọn các mục trên màn hình máy Mac của bạn", "https://support.apple.com/vi-vn/guide/mac-help/mchlp1378/mac")],
+  related=[],
+  more=[("Cách chọn nhiều file trên Mac", "{HOME}chon-nhieu-file-mac/", "Giữ ⌘ khi bấm, giữ Shift, kéo khung, ⌘A."),
+        ("Cách gộp file PDF trên Mac", "{HOME}gop-file-pdf-mac/", "Gộp PDF và ảnh thành một file, đúng thứ tự."),
+        ("Cách nén video trên Mac", "{HOME}nen-video-mac/", "Làm clip đủ nhẹ để gửi, dạng MP4."),
+        ("Gom file từ nhiều nơi lên một kệ", "{HOME}mintdrop-ke-tha-file-mac/", "Kéo file từ nhiều thư mục, rồi thả từng file đúng chỗ.")],
+  alt="zip-files-mac"),
+
+# 35. compress-video-mac (EN)
+dict(
+  lang="en", slug="compress-video-mac", topic="start", date="2026-12-18", read="5 min read", layout="A",
+  title="How to Compress Video on Mac, Even to MP4 (2026) | Tidymint",
+  desc="Compress a video on Mac with QuickTime Player, a Finder encode or a Photos export, or shrink it to an MP4 under 25 MB for email on the Mintdrop shelf.",
+  crumb="Compress a video",
+  h1="How to Compress a Video on Mac",
+  dek="Make a video small enough to email, message or upload. Three ways are built into macOS, and one more turns it into an MP4 under a size you pick.",
+  side="Shrink a video to an MP4 under 25 MB, right on the shelf.",
+  tldr="",
+  toc=[("quicktime", "Export a smaller copy in QuickTime"),
+       ("finder", "Encode from Finder"),
+       ("photos", "Export from Photos"),
+       ("tidymint", "Compress to MP4 with Mintdrop"),
+       ("faq", "FAQ")],
+  howto=("Compress a video on Mac",
+         ["Open the video in QuickTime Player.",
+          "Choose File, Export As, then a smaller resolution such as 720p.",
+          "Enter a name, choose where to save it, then click Save."]),
+  body='''
+<p>A two-minute clip from your phone is several hundred megabytes, and the email or chat app says it's too large. You need the same video, a lot lighter.</p>
+<p class="answer"><b>The short answer:</b> open the video in <b>QuickTime Player</b>, choose <b>File → Export As</b> and pick a smaller resolution such as <b>720p</b> or <b>480p</b>. QuickTime saves a .mov copy and doesn't export MP4. For an MP4 under a set size, use <b>Compress video (MP4)</b> on the Mintdrop shelf (<kbd>⌃</kbd> <kbd>⌥</kbd> <kbd>S</kbd>).</p>
+<div class="tbl"><table class="ways"><tr><th>Way</th><th>Works on</th><th>Note</th></tr>
+<tr><td>QuickTime Player: File → Export As</td><td>One open video</td><td>Built into macOS, saves a .mov copy</td></tr>
+<tr><td>Finder: Encode Selected Video Files</td><td>Videos you select in Finder</td><td>Built into macOS, lower resolution</td></tr>
+<tr><td>Photos: File → Export</td><td>Videos in your library</td><td>Built into macOS, 480p to 4K</td></tr>
+<tr><td>Mintdrop: Quick actions → Compress video (MP4)</td><td>Videos on the shelf</td><td>Tidymint Plus, MP4 under 25 MB</td></tr></table></div>
+
+<h2 id="quicktime">Export a smaller copy in QuickTime Player</h2>
+<p>Good for one video when a .mov file is fine. Exporting saves a copy, so the original stays as it is.</p>
+<ol>
+<li>Open the video in <b>QuickTime Player</b>.</li>
+<li>Choose <b>File → Export As</b>, then <b>1080p</b>, <b>720p</b> or <b>480p</b>.</li>
+<li>For 4K or 1080p, choose <b>Smaller File Size</b> in the Format pop-up menu.</li>
+<li>Enter a name, choose where to save it, then click <b>Save</b>.</li>
+</ol>
+<p>To watch the progress, choose <b>Window → Show Export Progress</b>. Resolutions larger than your video are dimmed. Apple says 480p suits videos you plan to post online, and that QuickTime Player doesn't export movies as MP4 videos.</p>
+
+<h2 id="finder">Encode from Finder</h2>
+<p>Good when you don't want to open the video first.</p>
+<ol>
+<li>Control-click the video in Finder.</li>
+<li>Choose <b>Encode Selected Video Files</b>.</li>
+<li>Pick a lower resolution, then choose between higher quality and working on more devices.</li>
+</ol>
+<p>Select several videos first to encode them together. The same action can also pull just the audio out of a video.</p>
+
+<h2 id="photos">Export from Photos</h2>
+<p>Good when the video lives in your Photos library.</p>
+<ol>
+<li>In <b>Photos</b>, select the videos.</li>
+<li>Choose <b>File → Export → Export [number] Videos</b>.</li>
+<li>In <b>Movie Quality</b>, choose <b>720p</b> or <b>480p</b> for a smaller file. Apple suggests 480p for standard-definition TV, 720p or 1080p for HD screens.</li>
+<li>Click <b>Export</b>, choose a folder, then click <b>Export</b> again.</li>
+</ol>
+<p>Apple's guides for these three ways offer resolutions and quality, not a target file size. Check the size in Finder after exporting, and go one step lower if it's still too big.</p>
+<div class="ptip"><p><b>Pro tip:</b> exporting at 4K or 1080p from QuickTime? <b>Smaller File Size</b> saves as HEVC, while <b>Greater Compatibility</b> saves as H.264 for older devices. Not sure what the other person uses? Pick Greater Compatibility.</p></div>
+
+<h2 id="tidymint">Compress to MP4 on the Mintdrop shelf</h2>
+<p>Mintdrop is the floating file shelf in Tidymint. Its Quick actions, part of Mintdrop Plus, compress videos to MP4 by the size you need, not by a resolution you have to guess. Turn it on under <b>TOOLS › Mintdrop</b>.</p>
+<ol>
+<li>Drop the video on the shelf: shake the pointer while dragging, or press <kbd>⌃</kbd> <kbd>⌥</kbd> <kbd>S</kbd> first.</li>
+<li>Click <b>Quick actions</b> at the bottom of the shelf, or right-click the row.</li>
+<li>Choose <b>Compress video (MP4)</b>.</li>
+<li>Pick <b>For messages and email (under 25 MB)</b>, <b>For online stores (under 30 MB)</b> or <b>Smaller, still sharp (720p)</b>.</li>
+</ol>
+<figure class="fig-app wide"><img src="../mintdrop-compress-video.jpg" alt="A 180 MB video on the shelf: Quick actions → Compress video (MP4), three size levels." width="1600" height="1362" loading="lazy"><figcaption>A 180 MB video on the shelf: Quick actions → Compress video (MP4), three size levels.</figcaption></figure>
+<p>The result is an H.264 MP4 with its sound, and a phone video stays upright. The shelf shows progress and time left, and you can cancel. By default the smaller file takes the original's place and the original goes to the Trash; Undo puts it back. To keep both, turn on <b>Keep originals when compressing</b> on the Mintdrop page. A video already under the size is left as it is. Select several videos and each one is compressed in turn. Levels of your own, with a size limit or a maximum picture size, can be added under Quick actions on the Mintdrop page. More clips: <a href="{HOME}mintdrop-tips/">Mintdrop tips</a>.</p>
+<p>Quick actions come with Mintdrop Plus, a one-time purchase: $3.99 per tool or $10.99 for all five. <a href="{HOME}plus/">See what Mintdrop Plus adds</a>.</p>
+''',
+  faq=[("Can QuickTime Player export a video as MP4?",
+        "No. Apple says QuickTime Player exports movies as QuickTime .mov files using H.264 or HEVC, and doesn't export MP4. For an MP4, use Mintdrop's Compress video (MP4) or another app that writes MP4."),
+       ("How do I compress a video for email on Mac?",
+        "Export a 720p or 480p copy from QuickTime Player or Photos, then check the file size. With Mintdrop, choose Compress video (MP4), For messages and email, which aims for a file under 25 MB."),
+       ("Does compressing a video replace the original?",
+        "QuickTime Player and Photos save a separate copy. Mintdrop replaces the original by default and moves it to the Trash, where Undo can bring it back; turn on Keep originals when compressing to keep both."),
+       ("Why are some resolutions greyed out in QuickTime?",
+        "Apple says the Export menu dims resolutions larger than your movie, and shows sizes based on common video sizes. Choose one that is still available, such as 720p or 480p, for a smaller copy.")],
+  sources=[("Apple: Export movies to other file formats and resolutions using QuickTime Player on Mac", "https://support.apple.com/guide/quicktime-player/qtp20e395859/mac"),
+           ("Apple: Automation tips in QuickTime Player on Mac (Encode Selected Video Files)", "https://support.apple.com/guide/quicktime-player/qtp797f6599f/mac"),
+           ("Apple: Export photos, videos, slideshows, and memories on Mac", "https://support.apple.com/guide/photos/pht6e157c5f/mac")],
+  related=[],
+  more=[("How to resize an image on Mac", "{HOME}resize-image-mac/", "Preview, Finder, Photos, or a batch on the shelf."),
+        ("How to zip files on Mac", "{HOME}zip-files-mac/", "Send many files as one, and open a .zip you get."),
+        ("Mintdrop tips, with short clips", "{HOME}mintdrop-tips/", "Shake to open the shelf, drag all out, convert images."),
+        ("How to find large files on Mac", "{HOME}find-large-files-mac/", "See which files and folders take the most space.")],
+  alt="nen-video-mac"),
+
+# 35. nen-video-mac (VI)
+dict(
+  lang="vi", slug="nen-video-mac", topic="start", date="2026-12-18", read="5 phút đọc", layout="A",
+  title="Cách nén video trên Mac, ra cả file MP4 (2026) | Tidymint",
+  desc="Nén video trên Mac bằng QuickTime Player, Mã hóa trong Finder hay xuất từ Ảnh, hoặc thu video về MP4 dưới 25 MB để gửi Zalo, email ngay trên kệ Mintdrop.",
+  crumb="Nén video",
+  h1="Cách nén video trên Mac",
+  dek="Làm video đủ nhẹ để gửi email, nhắn tin hay tải lên. macOS có sẵn ba cách, thêm một cách đổi sang MP4 dưới đúng dung lượng bạn chọn.",
+  side="Thu video về MP4 dưới 25 MB ngay trên kệ.",
+  tldr="",
+  toc=[("quicktime", "Xuất bản nhẹ hơn bằng QuickTime"),
+       ("finder", "Mã hóa từ Finder"),
+       ("anh", "Xuất từ app Ảnh"),
+       ("tidymint", "Nén sang MP4 bằng Mintdrop"),
+       ("faq", "Câu hỏi thường gặp")],
+  howto=("Nén video trên Mac",
+         ["Mở video bằng QuickTime Player.",
+          "Chọn Tệp, Xuất thành, rồi chọn độ phân giải nhỏ hơn như 720p.",
+          "Đặt tên, chọn nơi lưu, rồi bấm Lưu."]),
+  body='''
+<p>Đoạn clip hai phút quay bằng điện thoại nặng vài trăm MB, và email hay app nhắn tin báo file quá lớn. Bạn cần đúng video đó, nhẹ đi nhiều.</p>
+<p class="answer"><b>Trả lời ngắn:</b> mở video bằng <b>QuickTime Player</b>, chọn <b>Tệp → Xuất thành</b> rồi chọn độ phân giải nhỏ hơn như <b>720p</b> hoặc <b>480p</b>. QuickTime lưu bản sao dạng .mov, không xuất MP4. Cần MP4 dưới một dung lượng cố định thì dùng <b>Nén video (MP4)</b> trên kệ Mintdrop (<kbd>⌃</kbd> <kbd>⌥</kbd> <kbd>S</kbd>).</p>
+<div class="tbl"><table class="ways"><tr><th>Cách</th><th>Dùng cho</th><th>Ghi chú</th></tr>
+<tr><td>QuickTime Player: Tệp → Xuất thành</td><td>Một video đang mở</td><td>Có sẵn trong macOS, lưu bản sao .mov</td></tr>
+<tr><td>Finder: Mã hóa Tệp Video Đã chọn</td><td>Video chọn trong Finder</td><td>Có sẵn trong macOS, hạ độ phân giải</td></tr>
+<tr><td>Ảnh: Tệp → Xuất</td><td>Video trong thư viện Ảnh</td><td>Có sẵn trong macOS, từ 480p tới 4K</td></tr>
+<tr><td>Mintdrop: Làm nhanh → Nén video (MP4)</td><td>Video trên kệ</td><td>Tidymint Plus, MP4 dưới 25 MB</td></tr></table></div>
+
+<h2 id="quicktime">Xuất bản nhẹ hơn bằng QuickTime Player</h2>
+<p>Hợp với một video khi file .mov là được. Xuất là lưu một bản sao, video gốc giữ nguyên.</p>
+<ol>
+<li>Mở video bằng <b>QuickTime Player</b>.</li>
+<li>Chọn <b>Tệp → Xuất thành</b>, rồi chọn <b>1080p</b>, <b>720p</b> hoặc <b>480p</b>.</li>
+<li>Với 4K hay 1080p, chọn <b>Kích cỡ tệp nhỏ hơn</b> ở menu bật lên Định dạng.</li>
+<li>Đặt tên, chọn nơi lưu, rồi bấm <b>Lưu</b>.</li>
+</ol>
+<p>Muốn xem tiến trình, chọn <b>Cửa sổ → Hiển thị Tiến trình Xuất</b>. Độ phân giải lớn hơn video gốc sẽ bị làm mờ. Apple ghi 480p hợp với video định đăng lên mạng, và QuickTime Player không xuất phim dưới dạng video MP4.</p>
+
+<h2 id="finder">Mã hóa từ Finder</h2>
+<p>Hợp khi bạn không muốn mở video ra trước.</p>
+<ol>
+<li>Giữ Control khi bấm vào video trong Finder.</li>
+<li>Chọn <b>Mã hóa Tệp Video Đã chọn</b>.</li>
+<li>Chọn độ phân giải thấp hơn, rồi chọn ưu tiên chất lượng cao hơn hay tương thích với nhiều thiết bị hơn.</li>
+</ol>
+<p>Chọn nhiều video trước để mã hóa cùng lúc. Tác vụ này cũng tách riêng được phần âm thanh của video.</p>
+
+<h2 id="anh">Xuất từ app Ảnh</h2>
+<p>Hợp khi video nằm trong thư viện Ảnh.</p>
+<ol>
+<li>Trong app <b>Ảnh</b>, chọn các video.</li>
+<li>Chọn <b>Tệp → Xuất → Xuất [số] Video</b>.</li>
+<li>Ở <b>Chất lượng Phim</b>, chọn <b>720p</b> hoặc <b>480p</b> để file nhẹ hơn. Apple gợi ý 480p cho TV độ nét chuẩn, 720p hay 1080p cho màn hình độ nét cao.</li>
+<li>Bấm <b>Xuất</b>, chọn thư mục, rồi bấm <b>Xuất</b> lần nữa.</li>
+</ol>
+<p>Hướng dẫn của Apple cho cả ba cách này chỉ cho chọn độ phân giải và chất lượng, không cho đặt dung lượng file. Xuất xong xem dung lượng trong Finder, còn nặng thì hạ thêm một mức.</p>
+<div class="ptip"><p><b>Mẹo:</b> xuất 4K hay 1080p trong QuickTime? <b>Kích cỡ tệp nhỏ hơn</b> lưu dạng HEVC, còn <b>Độ tương thích cao hơn</b> lưu dạng H.264 cho máy cũ. Không rõ người nhận dùng máy gì thì chọn Độ tương thích cao hơn.</p></div>
+
+<h2 id="tidymint">Nén sang MP4 trên kệ Mintdrop</h2>
+<p>Mintdrop là kệ thả file nổi của Tidymint. Làm nhanh, phần của Mintdrop Plus, nén video sang MP4 theo dung lượng bạn cần, không phải đoán độ phân giải. Bật kệ ở <b>CÔNG CỤ › Mintdrop</b>.</p>
+<ol>
+<li>Thả video lên kệ: lắc chuột khi đang kéo, hoặc nhấn <kbd>⌃</kbd> <kbd>⌥</kbd> <kbd>S</kbd> trước.</li>
+<li>Bấm <b>Làm nhanh</b> ở cuối kệ, hoặc bấm chuột phải vào dòng đó.</li>
+<li>Chọn <b>Nén video (MP4)</b>.</li>
+<li>Chọn <b>Gửi tin nhắn, email (dưới 25 MB)</b>, <b>Đăng bán hàng online (dưới 30 MB)</b> hoặc <b>Gọn mà vẫn nét (720p)</b>.</li>
+</ol>
+<figure class="fig-app wide"><img src="../mintdrop-compress-video.jpg" alt="Video 180 MB trên kệ: Làm nhanh → Nén video (MP4), ba mức dung lượng." width="1600" height="1362" loading="lazy"><figcaption>Video 180 MB trên kệ: Làm nhanh → Nén video (MP4), ba mức dung lượng.</figcaption></figure>
+<p>Kết quả là file MP4 H.264 còn nguyên tiếng, video quay dọc vẫn đứng đúng chiều. Kệ hiện phần trăm và thời gian còn lại, bạn huỷ giữa chừng được. Mặc định file nhẹ hơn thế chỗ file gốc, file gốc vào Thùng rác; Hoàn tác trả lại. Muốn giữ cả hai, bật <b>Giữ file gốc khi nén</b> trên trang Mintdrop. Video vốn đã dưới mức thì để nguyên. Chọn nhiều video thì kệ nén lần lượt từng cái. Muốn có mức riêng, với giới hạn dung lượng hay cỡ khung tối đa, thêm ở mục Làm nhanh trên trang Mintdrop. Xem thêm clip ở <a href="{HOME}meo-mintdrop/">Mẹo Mintdrop</a>.</p>
+<p>Làm nhanh có trong Mintdrop Plus, mua một lần: 3,99 USD mỗi công cụ hoặc 10,99 USD trọn gói. <a href="{HOME}plus/">Xem Mintdrop Plus có gì</a>.</p>
+''',
+  faq=[("QuickTime Player xuất video MP4 được không?",
+        "Không. Apple ghi QuickTime Player xuất phim dạng .mov của QuickTime bằng H.264 hoặc HEVC, không xuất MP4. Cần MP4 thì dùng Nén video (MP4) của Mintdrop hoặc một app khác ghi được MP4."),
+       ("Nén video để gửi email trên Mac thế nào?",
+        "Xuất bản 720p hoặc 480p từ QuickTime Player hay app Ảnh, rồi xem dung lượng file. Với Mintdrop, chọn Nén video (MP4), mức Gửi tin nhắn, email, nhắm file dưới 25 MB."),
+       ("Nén video có thay file gốc không?",
+        "QuickTime Player và Ảnh lưu một bản riêng. Mintdrop mặc định thay file gốc và chuyển file gốc vào Thùng rác, Hoàn tác lấy lại được; bật Giữ file gốc khi nén để giữ cả hai."),
+       ("Vì sao có độ phân giải bị làm mờ trong QuickTime?",
+        "Theo Apple, menu Xuất làm mờ các độ phân giải lớn hơn phim gốc, và chỉ hiện các cỡ video thường dùng. Chọn một mức còn bấm được, như 720p hay 480p, để có bản nhẹ hơn.")],
+  sources=[("Apple: Xuất phim thành các định dạng tệp và độ phân giải khác bằng QuickTime Player", "https://support.apple.com/vi-vn/guide/quicktime-player/qtp20e395859/mac"),
+           ("Apple: Mẹo tự động hóa trong QuickTime Player (Mã hóa Tệp Video Đã chọn)", "https://support.apple.com/vi-vn/guide/quicktime-player/qtp797f6599f/mac"),
+           ("Apple: Xuất ảnh, video, bản trình chiếu và kỷ niệm trên máy Mac", "https://support.apple.com/vi-vn/guide/photos/pht6e157c5f/mac")],
+  related=[],
+  more=[("Cách đổi kích thước ảnh trên Mac", "{HOME}doi-kich-thuoc-anh-mac/", "Xem trước, Finder, Ảnh, hoặc cả loạt trên kệ."),
+        ("Cách nén file trên MacBook", "{HOME}nen-file-mac/", "Gửi nhiều file thành một, và mở file .zip nhận được."),
+        ("Mẹo Mintdrop, có clip ngắn", "{HOME}meo-mintdrop/", "Lắc chuột mở kệ, kéo cả kệ, đổi định dạng ảnh."),
+        ("Cách tìm file lớn trên Mac", "{HOME}tim-file-lon-tren-mac/", "Xem file và thư mục nào chiếm nhiều chỗ nhất.")],
+  alt="compress-video-mac"),
+
+]
+
+
+# --- Wave 5, part C, Trash and windows (items 36 to 38), 18/12/2026, layout A.
+GUIDES += [
+
+# 36. empty-trash-mac (EN)
+dict(
+  lang="en", slug="empty-trash-mac", topic="disk", date="2026-12-18", read="5 min read", layout="A",
+  title="How to Empty Trash on Mac: Shortcuts and Options | Tidymint",
+  desc="Empty the Trash on Mac from the Dock, the Finder menu or with Shift-Command-Delete, delete one item at once, empty it on a schedule, or put files back.",
+  crumb="Empty the Trash",
+  h1="How to Empty the Trash on Mac",
+  dek="Files in the Trash still take up space until you empty it. Here are the ways to do it, from the Dock, the Finder menu or the keyboard, plus how to empty it on a schedule.",
+  side="See how big the Trash is, then empty it. Free to clean.",
+  tldr="",
+  toc=[("dock", "Empty the Trash from the Dock"),
+       ("finder", "Empty it from the Finder menu"),
+       ("one", "Delete one item right away"),
+       ("auto", "Empty it after 30 days"),
+       ("back", "Put something back first"),
+       ("tidymint", "See and empty the Trash in Tidymint"),
+       ("rules", "Empty it on a schedule with Trash rules"),
+       ("faq", "FAQ")],
+  howto=("Empty the Trash on Mac",
+         ["Click the Trash icon in the Dock.",
+          "Check what is in the Trash window.",
+          "Click Empty in the top-right corner of the window.",
+          "Confirm in the warning."]),
+  body='''
+<p>You moved a pile of files to the Trash, yet your Mac still says the disk is almost full. Files in the Trash keep their space until the Trash is emptied, so that last step is the one that counts.</p>
+<p class="answer"><b>The short answer:</b> click the <b>Trash</b> in the Dock, then click <b>Empty</b> in the top-right corner of the window. Or choose <b>Finder → Empty Trash</b>, or press <kbd>⇧</kbd> <kbd>⌘</kbd> <kbd>⌫</kbd> in Finder. Finder asks you to confirm, unless you turned the warning off. Once the Trash is emptied, those items are deleted for good.</p>
+<div class="tbl"><table class="ways"><tr><th>Way</th><th>Where</th><th>Note</th></tr>
+<tr><td>Empty button</td><td>Trash window, opened from the Dock</td><td>Lets you look before you empty</td></tr>
+<tr><td>Empty Trash, <kbd>⇧</kbd> <kbd>⌘</kbd> <kbd>⌫</kbd></td><td>Finder menu</td><td>Add <kbd>⌥</kbd> to skip the warning</td></tr>
+<tr><td>Remove items after 30 days</td><td>Finder Settings → Advanced</td><td>Runs on its own, deletes for good</td></tr>
+<tr><td>Trash page in Tidymint</td><td>Tidymint sidebar</td><td>Size on your Mac and each drive; Trash rules empty by days or GB</td></tr></table></div>
+
+<h2 id="dock">Empty the Trash from the Dock</h2>
+<p>Good for you if you want to see what is in the Trash before it goes.</p>
+<ol>
+<li>Click the <b>Trash</b> icon in the Dock. A Finder window opens with everything in the Trash.</li>
+<li>Look through the list. To keep something, take it out first (see <a href="#back">Put something back first</a>).</li>
+<li>Click <b>Empty</b> in the top-right corner of the window.</li>
+<li>Confirm in the warning.</li>
+</ol>
+<p>The items are deleted for good, and their space is free again.</p>
+
+<h2 id="finder">Empty it from the Finder menu or the keyboard</h2>
+<p>Good for you if you already know nothing in the Trash needs saving.</p>
+<ol>
+<li>Click a Finder window so Finder is the app in front.</li>
+<li>Choose <b>Finder → Empty Trash</b>, or press <kbd>⇧</kbd> <kbd>⌘</kbd> <kbd>⌫</kbd>.</li>
+<li>Confirm in the warning.</li>
+</ol>
+<h3>Skip the warning</h3>
+<p>Press <kbd>⌥</kbd> <kbd>⇧</kbd> <kbd>⌘</kbd> <kbd>⌫</kbd> to empty the Trash with no confirmation dialog. You can also hold <kbd>⌥</kbd> while you click <b>Empty</b> or choose <b>Empty Trash</b>, for that one time.</p>
+<p>To turn the warning off for good, choose <b>Finder → Settings → Advanced</b> and deselect <b>Show warning before emptying the Trash</b>. It is there to stop you from deleting by accident, so think twice.</p>
+
+<h2 id="one">Delete one item right away</h2>
+<p>Good for you if one large file sits in the Trash and you want to keep the rest for now.</p>
+<ol>
+<li>Click the <b>Trash</b> icon in the Dock.</li>
+<li>Control-click the item, then choose <b>Delete Immediately</b>.</li>
+<li>Click <b>Delete</b> in the warning.</li>
+</ol>
+<p>Only that item is gone, for good. Everything else stays in the Trash.</p>
+
+<h2 id="auto">Empty it after 30 days</h2>
+<p>Good for you if you rarely pull anything back out of the Trash.</p>
+<ol>
+<li>In Finder, choose <b>Finder → Settings</b>, or press <kbd>⌘</kbd> <kbd>,</kbd>.</li>
+<li>Click <b>Advanced</b>.</li>
+<li>Select <b>Remove items from the Trash after 30 days</b>.</li>
+</ol>
+<p>Items that have been in the Trash for 30 days are deleted for good. Items you move to the Trash from iCloud Drive are removed after 30 days whatever this setting says.</p>
+<div class="ptip"><p><b>Pro tip:</b> before you let anything empty the Trash on its own, keep a Time Machine backup or another copy of your files. That is how Apple suggests getting back something that was deleted from the Trash.</p></div>
+
+<h2 id="back">Put something back first</h2>
+<p>Until the Trash is emptied, nothing in it is lost.</p>
+<ol>
+<li>Click the <b>Trash</b> icon in the Dock.</li>
+<li>Drag the item out of the window, or select it and choose <b>File → Put Back</b>.</li>
+</ol>
+<p>After the Trash is emptied, the item can no longer come back from the Trash.</p>
+
+<h2 id="tidymint">See and empty the Trash in Tidymint</h2>
+<p>Good for you if you clean with Tidymint and want the Trash size in the same window. It's free to clean.</p>
+<ol>
+<li>In Tidymint, click <b>Trash</b> in the sidebar, or press <kbd>⌘</kbd> <kbd>4</kbd>.</li>
+<li>Read the size and number of items. A connected drive that holds Trash items gets its own line.</li>
+<li>Click <b>Empty Trash</b>. Tidymint asks first and shows the number of items and their size.</li>
+<li>Tidymint asks Finder to empty the Trash and updates the numbers.</li>
+</ol>
+<figure class="fig-app wide"><img src="../trash.jpg" alt="The Trash page in Tidymint: size, a line per drive, Empty Trash, and the last clean with Undo." width="1600" height="1079" loading="lazy"><figcaption>The Trash page in Tidymint: size, a line per drive, Empty Trash, and the last clean with Undo.</figcaption></figure>
+<p>If Finder leaves items behind, the page says how many are left, and names the app holding them open when it can tell. The count leaves out items Finder moved to the Trash from iCloud Drive, so Finder may show more. If Tidymint says it could not empty the Trash, allow it to control Finder in <b>System Settings → Privacy &amp; Security → Automation</b>.</p>
+<p>Everything Tidymint cleans goes to the Trash first. While those items are still there, the Trash page shows your last clean with an <b>Undo</b> button. Emptying cannot be undone.</p>
+
+<h2 id="rules">Empty it on a schedule with Trash rules</h2>
+<p>Good for you if you want a small Trash without thinking about it, with more choice than a fixed 30 days. Trash rules come with the full Plus set and are off until you turn them on.</p>
+<ol>
+<li>Open the <b>Trash</b> page in Tidymint and find <b>Empty itself</b>.</li>
+<li>Turn on <b>Delete items older than</b> and pick 3 to 90 days, or <b>Keep the Trash under</b> and pick 1 to 50 GB. You can use both.</li>
+<li>Tidymint counts what the rule would delete right now and asks. Click <b>Delete</b> to start, or <b>Cancel</b> to leave things as they were.</li>
+</ol>
+<p>Tidymint then checks the Trash a minute after it opens and every hour. Items are deleted for good, oldest first. A new item always stays at least a day, and items from your last clean stay while Undo can still bring them back.</p>
+''',
+  faq=[("Why is my Mac still full after I deleted files?",
+        "Moving a file to the Trash doesn't free its space. The space comes back only when you empty the Trash. Click the Trash in the Dock and then Empty, or press Shift-Command-Delete in Finder."),
+       ("Can I get files back after emptying the Trash?",
+        "Not from the Trash: Apple says items removed from the Trash are permanently deleted. If you keep a Time Machine backup or another copy, get the file from there. Before emptying, use File, Put Back instead."),
+       ("How do I empty the Trash without the warning?",
+        "Press Option-Shift-Command-Delete, or hold Option when you click Empty. To stop the warning for good, open Finder Settings, click Advanced and deselect Show warning before emptying the Trash. Keeping it on guards against mistakes."),
+       ("Does Tidymint empty the Trash on its own?",
+        "Only if you ask. The Empty Trash button asks first and shows what will go. Trash rules, in the full Plus set, delete old or large items every hour, but they are off until you turn them on.")],
+  sources=[("Apple: Delete files and folders on Mac", "https://support.apple.com/guide/mac-help/mchlp1093/mac"),
+           ("Apple: Change Finder settings on Mac", "https://support.apple.com/guide/mac-help/mchlp2803/mac"),
+           ("Apple: Mac keyboard shortcuts", "https://support.apple.com/102650"),
+           ("Apple: Free up storage space on your Mac", "https://support.apple.com/102624")],
+  related=[],
+  more=[("How to free up space on Mac: 10 safe ways", "{HOME}free-up-space-mac/", "Caches, downloads, large and duplicate files, old apps."),
+        ("How to Optimize Storage on Mac", "{HOME}optimize-storage-mac/", "What Store in iCloud, Optimize Storage and Empty Trash automatically do."),
+        ("How to uninstall apps on Mac completely", "{HOME}uninstall-apps-mac/", "Remove an app and the files it leaves in Library."),
+        ("Is Tidymint safe?", "{HOME}safety/", "The Trash, Undo, and how to check each promise yourself.")],
+  alt="do-thung-rac-mac"),
+
+# 36. do-thung-rac-mac (VI)
+dict(
+  lang="vi", slug="do-thung-rac-mac", topic="disk", date="2026-12-18", read="5 phút đọc", layout="A",
+  title="Cách đổ Thùng rác trên Mac, có phím tắt (2026) | Tidymint",
+  desc="Đổ Thùng rác trên Mac từ Dock, menu Finder hoặc phím Shift-Command-Delete, xoá ngay một mục, tự đổ theo lịch, và cách lấy file ra trước khi đổ.",
+  crumb="Đổ Thùng rác",
+  h1="Cách đổ Thùng rác trên Mac",
+  dek="File trong Thùng rác vẫn chiếm chỗ cho tới khi bạn đổ. Bài này gom các cách đổ từ Dock, menu Finder, bàn phím, và cách để Thùng rác tự đổ theo lịch.",
+  side="Xem Thùng rác đang chiếm bao nhiêu, rồi đổ. Dọn dẹp miễn phí.",
+  tldr="",
+  toc=[("dock", "Đổ Thùng rác từ Dock"),
+       ("finder", "Đổ từ menu Finder"),
+       ("mot-muc", "Xoá ngay một mục"),
+       ("tu-dong", "Tự đổ sau 30 ngày"),
+       ("lay-lai", "Lấy file ra trước khi đổ"),
+       ("tidymint", "Xem và đổ Thùng rác bằng Tidymint"),
+       ("quy-tac", "Tự đổ theo quy tắc"),
+       ("faq", "Câu hỏi thường gặp")],
+  howto=("Đổ Thùng rác trên Mac",
+         ["Bấm biểu tượng Thùng rác ở Dock.",
+          "Xem lại các mục trong cửa sổ Thùng rác.",
+          "Bấm Dọn sạch ở góc trên bên phải cửa sổ.",
+          "Xác nhận trong hộp cảnh báo."]),
+  body='''
+<p>Bạn đã kéo cả đống file vào Thùng rác, mà Mac vẫn báo ổ gần đầy. File trong Thùng rác vẫn giữ chỗ cho tới khi bạn đổ, nên bước cuối này mới là bước trả lại dung lượng.</p>
+<p class="answer"><b>Trả lời ngắn:</b> bấm <b>Thùng rác</b> ở Dock, rồi bấm <b>Dọn sạch</b> ở góc trên bên phải cửa sổ. Hoặc chọn <b>Finder → Dọn sạch Thùng rác</b>, hoặc nhấn <kbd>⇧</kbd> <kbd>⌘</kbd> <kbd>⌫</kbd> trong Finder. Finder hỏi lại trước, trừ khi bạn đã tắt cảnh báo. Đổ xong, các mục đó bị xoá vĩnh viễn.</p>
+<div class="tbl"><table class="ways"><tr><th>Cách</th><th>Ở đâu</th><th>Ghi chú</th></tr>
+<tr><td>Nút Dọn sạch</td><td>Cửa sổ Thùng rác, mở từ Dock</td><td>Xem được trước khi đổ</td></tr>
+<tr><td>Dọn sạch Thùng rác, <kbd>⇧</kbd> <kbd>⌘</kbd> <kbd>⌫</kbd></td><td>Menu Finder</td><td>Thêm <kbd>⌥</kbd> để bỏ qua cảnh báo</td></tr>
+<tr><td>Xoá mục sau 30 ngày</td><td>Finder → Cài đặt → Nâng cao</td><td>Tự chạy, xoá vĩnh viễn</td></tr>
+<tr><td>Trang Thùng rác của Tidymint</td><td>Thanh bên Tidymint</td><td>Dung lượng trên máy và từng ổ; Tự dọn theo ngày hoặc GB</td></tr></table></div>
+
+<h2 id="dock">Đổ Thùng rác từ Dock</h2>
+<p>Hợp với bạn nếu muốn xem trong Thùng rác có gì trước khi đổ.</p>
+<ol>
+<li>Bấm biểu tượng <b>Thùng rác</b> ở Dock. Một cửa sổ Finder mở ra với mọi thứ trong Thùng rác.</li>
+<li>Xem qua danh sách. Muốn giữ mục nào, lấy nó ra trước (xem <a href="#lay-lai">Lấy file ra trước khi đổ</a>).</li>
+<li>Bấm <b>Dọn sạch</b> ở góc trên bên phải cửa sổ.</li>
+<li>Xác nhận trong hộp cảnh báo.</li>
+</ol>
+<p>Các mục bị xoá vĩnh viễn, và chỗ trống trả lại cho ổ.</p>
+
+<h2 id="finder">Đổ từ menu Finder hoặc bàn phím</h2>
+<p>Hợp với bạn nếu đã chắc không còn gì cần giữ trong Thùng rác.</p>
+<ol>
+<li>Bấm vào một cửa sổ Finder để Finder là app phía trước.</li>
+<li>Chọn <b>Finder → Dọn sạch Thùng rác</b>, hoặc nhấn <kbd>⇧</kbd> <kbd>⌘</kbd> <kbd>⌫</kbd>.</li>
+<li>Xác nhận trong hộp cảnh báo.</li>
+</ol>
+<h3>Bỏ qua hộp cảnh báo</h3>
+<p>Nhấn <kbd>⌥</kbd> <kbd>⇧</kbd> <kbd>⌘</kbd> <kbd>⌫</kbd> để đổ Thùng rác mà không có hộp xác nhận. Bạn cũng có thể giữ <kbd>⌥</kbd> khi bấm <b>Dọn sạch</b> hoặc chọn <b>Dọn sạch Thùng rác</b>, chỉ cho lần đó.</p>
+<p>Muốn tắt hẳn cảnh báo, chọn <b>Finder → Cài đặt → Nâng cao</b>, bỏ chọn <b>Hiển thị cảnh báo trước khi dọn sạch Thùng rác</b>. Cảnh báo này giúp bạn không lỡ tay xoá, nên cân nhắc trước khi tắt.</p>
+
+<h2 id="mot-muc">Xoá ngay một mục</h2>
+<p>Hợp với bạn khi có một file lớn trong Thùng rác, còn các mục khác muốn giữ thêm ít lâu.</p>
+<ol>
+<li>Bấm biểu tượng <b>Thùng rác</b> ở Dock.</li>
+<li>Giữ Control khi bấm vào mục đó, chọn <b>Xóa ngay lập tức</b>.</li>
+<li>Bấm <b>Xóa</b> trong hộp cảnh báo.</li>
+</ol>
+<p>Chỉ mục đó bị xoá vĩnh viễn. Các mục khác vẫn nằm trong Thùng rác.</p>
+
+<h2 id="tu-dong">Tự đổ sau 30 ngày</h2>
+<p>Hợp với bạn nếu hiếm khi lấy gì ra khỏi Thùng rác.</p>
+<ol>
+<li>Trong Finder, chọn <b>Finder → Cài đặt</b>, hoặc nhấn <kbd>⌘</kbd> <kbd>,</kbd>.</li>
+<li>Bấm <b>Nâng cao</b>.</li>
+<li>Chọn <b>Xóa các mục khỏi Thùng rác sau 30 ngày</b>.</li>
+</ol>
+<p>Mục nằm trong Thùng rác đủ 30 ngày bị xoá vĩnh viễn. Mục bạn chuyển vào Thùng rác từ iCloud Drive luôn bị dọn sau 30 ngày, dù cài đặt này bật hay tắt.</p>
+<div class="ptip"><p><b>Mẹo:</b> trước khi để Thùng rác tự đổ, nên có bản sao lưu Time Machine hoặc một bản sao khác. Đó là cách Apple gợi ý để lấy lại thứ đã bị xoá khỏi Thùng rác.</p></div>
+
+<h2 id="lay-lai">Lấy file ra trước khi đổ</h2>
+<p>Chừng nào chưa đổ, mọi thứ trong Thùng rác vẫn còn nguyên.</p>
+<ol>
+<li>Bấm biểu tượng <b>Thùng rác</b> ở Dock.</li>
+<li>Kéo mục đó ra khỏi cửa sổ, hoặc chọn mục rồi chọn <b>Tệp → Đưa trở lại</b>.</li>
+</ol>
+<p>Đã đổ Thùng rác thì mục đó không lấy lại từ Thùng rác được nữa.</p>
+
+<h2 id="tidymint">Xem và đổ Thùng rác bằng Tidymint</h2>
+<p>Hợp với bạn nếu đang dọn máy bằng Tidymint và muốn thấy dung lượng Thùng rác ngay trong cùng cửa sổ. Dọn dẹp miễn phí.</p>
+<ol>
+<li>Trong Tidymint, bấm <b>Thùng rác</b> ở thanh bên, hoặc nhấn <kbd>⌘</kbd> <kbd>4</kbd>.</li>
+<li>Xem dung lượng và số mục. Ổ cắm ngoài có mục trong Thùng rác thì hiện một dòng riêng.</li>
+<li>Bấm <b>Đổ Thùng rác</b>. Tidymint hỏi lại trước, kèm số mục và dung lượng.</li>
+<li>Tidymint nhờ Finder đổ Thùng rác, rồi cập nhật con số.</li>
+</ol>
+<figure class="fig-app wide"><img src="../trash.jpg" alt="Trang Thùng rác của Tidymint: dung lượng, một dòng cho từng ổ, nút Đổ Thùng rác, và lần dọn vừa rồi kèm Hoàn tác." width="1600" height="1079" loading="lazy"><figcaption>Trang Thùng rác của Tidymint: dung lượng, một dòng cho từng ổ, nút Đổ Thùng rác, và lần dọn vừa rồi kèm Hoàn tác.</figcaption></figure>
+<p>Nếu Finder chưa đổ hết, trang báo còn bao nhiêu mục, và nêu tên app đang giữ file khi tìm ra. Con số không gồm các mục Finder chuyển vào Thùng rác từ iCloud Drive, nên Finder có thể hiện nhiều hơn. Nếu Tidymint báo chưa đổ được Thùng rác, hãy cho Tidymint điều khiển Finder trong <b>Cài đặt hệ thống → Quyền riêng tư &amp; Bảo mật → Tự động hoá</b>.</p>
+<p>Mọi thứ Tidymint dọn luôn vào Thùng rác trước. Khi các mục đó còn trong Thùng rác, trang Thùng rác hiện lần dọn vừa rồi kèm nút <b>Hoàn tác</b>. Đổ rồi thì không lấy lại được.</p>
+
+<h2 id="quy-tac">Tự đổ theo quy tắc với Tự dọn Thùng rác</h2>
+<p>Hợp với bạn nếu muốn Thùng rác luôn gọn mà không phải nhớ, và muốn chọn số ngày khác 30. Tự dọn Thùng rác có trong Plus trọn gói, tắt sẵn cho tới khi bạn bật.</p>
+<ol>
+<li>Mở trang <b>Thùng rác</b> trong Tidymint, tìm mục <b>Tự dọn</b>.</li>
+<li>Bật <b>Xoá món nằm lâu hơn</b> và chọn từ 3 tới 90 ngày, hoặc <b>Giữ Thùng rác dưới</b> và chọn từ 1 tới 50 GB. Bật cả hai cũng được.</li>
+<li>Tidymint đếm trước những gì quy tắc sẽ xoá ngay lúc đó và hỏi bạn. Bấm <b>Xoá</b> để bắt đầu, hoặc <b>Huỷ</b> để giữ nguyên.</li>
+</ol>
+<p>Sau đó Tidymint kiểm Thùng rác một phút sau khi mở app và mỗi giờ. Các mục bị xoá hẳn, mục cũ nhất trước. Mục mới vào luôn được giữ ít nhất một ngày, và mục của lần dọn vừa rồi được chừa lại khi còn Hoàn tác được.</p>
+''',
+  faq=[("Vì sao xoá file rồi mà Mac vẫn đầy?",
+        "Chuyển file vào Thùng rác chưa trả lại chỗ trống. Dung lượng chỉ trở lại khi bạn đổ Thùng rác. Bấm Thùng rác ở Dock rồi bấm Dọn sạch, hoặc nhấn Shift-Command-Delete trong Finder."),
+       ("Đổ Thùng rác rồi có lấy lại file được không?",
+        "Không lấy lại từ Thùng rác được: Apple ghi rõ mục bị xoá khỏi Thùng rác là xoá vĩnh viễn. Nếu có bản sao lưu Time Machine hoặc bản sao khác, lấy file từ đó. Trước khi đổ, dùng Tệp, Đưa trở lại."),
+       ("Làm sao đổ Thùng rác mà không hiện cảnh báo?",
+        "Nhấn Option-Shift-Command-Delete, hoặc giữ Option khi bấm Dọn sạch. Muốn tắt hẳn, mở Finder, Cài đặt, Nâng cao, bỏ chọn Hiển thị cảnh báo trước khi dọn sạch Thùng rác."),
+       ("Tidymint có tự đổ Thùng rác không?",
+        "Chỉ khi bạn bảo. Nút Đổ Thùng rác luôn hỏi trước và nói rõ sẽ xoá bao nhiêu. Tự dọn Thùng rác trong Plus trọn gói xoá mục cũ hoặc lớn mỗi giờ, nhưng tắt sẵn cho tới khi bạn bật.")],
+  sources=[("Apple: Xóa tệp và thư mục trên máy Mac", "https://support.apple.com/vi-vn/guide/mac-help/mchlp1093/mac"),
+           ("Apple: Thay đổi cài đặt Finder trên máy Mac", "https://support.apple.com/vi-vn/guide/mac-help/mchlp2803/mac"),
+           ("Apple: Phím tắt trên máy Mac", "https://support.apple.com/vi-vn/102650"),
+           ("Apple: Giải phóng dung lượng lưu trữ trên máy Mac", "https://support.apple.com/vi-vn/102624")],
+  related=[],
+  more=[("10 cách giải phóng dung lượng MacBook", "{HOME}giai-phong-dung-luong-macbook/", "Bộ nhớ đệm, file tải về, file lớn, file trùng, app cũ."),
+        ("Tối ưu hóa dung lượng trên Mac", "{HOME}toi-uu-dung-luong-mac/", "Lưu trữ vào iCloud, Tối ưu hóa Dung lượng, Tự động dọn sạch Thùng rác."),
+        ("Cách xoá ứng dụng trên MacBook sạch hoàn toàn", "{HOME}xoa-ung-dung-macbook/", "Gỡ app và phần nó để lại trong Library."),
+        ("Tidymint có an toàn không?", "{HOME}an-toan/", "Thùng rác, Hoàn tác, và cách tự kiểm từng lời hứa.")],
+  alt="empty-trash-mac"),
+
+# 37. switch-between-windows-mac (EN)
+dict(
+  lang="en", slug="switch-between-windows-mac", topic="start", date="2026-12-18", read="5 min read", layout="A",
+  title="How to Switch Between Windows on Mac (2026) | Tidymint",
+  desc="Switch between windows on Mac with Command-Tab and Command-`, see every window in Mission Control, show the desktop, and set up hot corners.",
+  crumb="Switch between windows",
+  h1="How to Switch Between Windows on Mac",
+  dek="Jump between apps, between windows of one app, or see every window at once. Plus the keys to show the desktop, how to set hot corners, and a way to stop switching back and forth.",
+  side="Two windows side by side with one key. No more switching back and forth.",
+  tldr="",
+  toc=[("apps", "Switch apps with Command-Tab"),
+       ("same", "Switch windows of the same app"),
+       ("mission", "See every window in Mission Control"),
+       ("desktop", "Show the desktop"),
+       ("corners", "Set up hot corners"),
+       ("hide", "Hide or minimize what's in the way"),
+       ("mintangle", "Put two windows side by side with Mintangle"),
+       ("faq", "FAQ")],
+  howto=("Switch between windows on Mac",
+         ["Press and hold Command, then press Tab to see your open apps.",
+          "Press Tab again, or an arrow key, to pick an app, then let go.",
+          "Press Command-Grave accent to move to the next window of the same app.",
+          "Press Control-Up Arrow to see every open window in Mission Control."]),
+  body='''
+<p>A browser, a document and a chat are open, and the window you need is always underneath. Clicking around the Dock works, but a few keys get you there faster.</p>
+<p class="answer"><b>The short answer:</b> press <kbd>⌘</kbd> <kbd>Tab</kbd> to switch apps, and <kbd>⌘</kbd> <kbd>`</kbd> to switch between windows of the same app. Press <kbd>⌃</kbd> <kbd>↑</kbd> to see every open window in Mission Control. To show the desktop, press <kbd>Fn</kbd> <kbd>H</kbd> or <kbd>Fn</kbd> <kbd>F11</kbd>.</p>
+<div class="tbl"><table class="ways"><tr><th>Way</th><th>Shows</th><th>Keys</th></tr>
+<tr><td>App switcher</td><td>Your open apps</td><td><kbd>⌘</kbd> <kbd>Tab</kbd></td></tr>
+<tr><td>Same-app windows</td><td>The next window of the app in front</td><td><kbd>⌘</kbd> <kbd>`</kbd></td></tr>
+<tr><td>Mission Control</td><td>Every open window; <kbd>⌃</kbd> <kbd>↓</kbd> for one app</td><td><kbd>⌃</kbd> <kbd>↑</kbd></td></tr>
+<tr><td>Show desktop</td><td>The desktop, windows moved aside</td><td><kbd>Fn</kbd> <kbd>H</kbd>, <kbd>Fn</kbd> <kbd>F11</kbd></td></tr></table></div>
+
+<h2 id="apps">Switch apps with Command-Tab</h2>
+<p>Good for you when the window you need belongs to a different app.</p>
+<ol>
+<li>Press and hold <kbd>⌘</kbd>, then press <kbd>Tab</kbd>. Your open apps show in a row.</li>
+<li>Keep holding <kbd>⌘</kbd>. Press <kbd>Tab</kbd> again, or <kbd>←</kbd> and <kbd>→</kbd>, to move to the app you want.</li>
+<li>Let go of <kbd>⌘</kbd>. That app comes to the front.</li>
+</ol>
+<p>Changed your mind? Press <kbd>Esc</kbd> or the Period key before you let go.</p>
+<div class="ptip"><p><b>Pro tip:</b> a quick <kbd>⌘</kbd> <kbd>Tab</kbd> jumps to the app you used just before. Press it again to jump back. It's the fastest way to go back and forth between two apps.</p></div>
+
+<h2 id="same">Switch windows of the same app</h2>
+<p>Good for you with two browser windows or two documents open in one app. Command-Tab only switches apps, so it won't help here.</p>
+<ol>
+<li>Click any window of the app.</li>
+<li>Press <kbd>⌘</kbd> <kbd>`</kbd> (the Grave accent key). Each press brings the next window of that app to the front.</li>
+</ol>
+
+<h2 id="mission">See every window in Mission Control</h2>
+<p>Good for you when you can't remember which app the window is in.</p>
+<ol>
+<li>Press the <b>Mission Control</b> key, or <kbd>⌃</kbd> <kbd>↑</kbd>. On a trackpad, swipe up with three or four fingers, depending on your Trackpad settings.</li>
+<li>Every open window on the desktop is laid out in a single layer. Full-screen apps and other desktops appear as thumbnails in the Spaces bar along the top.</li>
+<li>Click the window you want.</li>
+</ol>
+<h3>Only the windows of one app</h3>
+<p>Press <kbd>⌃</kbd> <kbd>↓</kbd> to show all open windows of the app in front.</p>
+
+<h2 id="desktop">Show the desktop</h2>
+<p>Good for you when you need a file on the desktop and every window is in the way.</p>
+<ul>
+<li><b>Keyboard:</b> press <kbd>⌘</kbd> and the Mission Control key, <kbd>Fn</kbd> <kbd>H</kbd>, or <kbd>Fn</kbd> <kbd>F11</kbd>. Open windows move aside.</li>
+<li><b>Trackpad:</b> spread your thumb and three fingers apart.</li>
+<li><b>Click the wallpaper:</b> in <b>System Settings → Desktop &amp; Dock</b>, set <b>Show Desktop</b> to <b>Always on Wallpaper Click</b>. The other choice, <b>Only in Stage Manager on Click</b>, does it only while Stage Manager is on.</li>
+</ul>
+
+<h2 id="corners">Set up hot corners</h2>
+<p>A hot corner runs an action when you move the pointer into a corner of the screen. Good for you if you prefer the mouse to the keyboard.</p>
+<ol>
+<li>Open <b>System Settings</b>, then click <b>Desktop &amp; Dock</b> in the sidebar. You may need to scroll down.</li>
+<li>Click <b>Hot Corners</b>.</li>
+<li>For each corner you want to use, open its pop-up menu and choose an action, such as <b>Notification Center</b>, <b>Apps</b> or <b>Lock Screen</b>.</li>
+<li>Click <b>Done</b>.</li>
+</ol>
+<h3>Stop corners from firing by accident</h3>
+<p>Hold <kbd>⌘</kbd>, <kbd>⇧</kbd>, <kbd>⌥</kbd> or <kbd>⌃</kbd> while you choose the action. The corner then works only while you hold that key.</p>
+
+<h2 id="hide">Hide or minimize what's in the way</h2>
+<ul>
+<li><kbd>⌘</kbd> <kbd>H</kbd> hides the windows of the app in front.</li>
+<li><kbd>⌥</kbd> <kbd>⌘</kbd> <kbd>H</kbd> keeps the app in front and hides all the others.</li>
+<li><kbd>⌘</kbd> <kbd>M</kbd> minimizes the front window to the Dock. <kbd>⌥</kbd> <kbd>⌘</kbd> <kbd>M</kbd> minimizes every window of that app.</li>
+</ul>
+
+<h2 id="mintangle">Put two windows side by side with Mintangle</h2>
+<p>Switching between the same two windows all day? Put them next to each other instead. Mintangle, the window tool in Tidymint, snaps the front window to half of the screen with one key.</p>
+<ol>
+<li>In Tidymint, choose <b>TOOLS › Mintangle</b> in the sidebar and click <b>Turn on and grant permission</b>. macOS asks you to switch Tidymint on in <b>Privacy &amp; Security › Accessibility</b>.</li>
+<li>Click the first window and press <kbd>⌃</kbd> <kbd>⌥</kbd> <kbd>←</kbd>. It takes the left half.</li>
+<li>Click the second window and press <kbd>⌃</kbd> <kbd>⌥</kbd> <kbd>→</kbd>. It takes the right half.</li>
+</ol>
+<figure class="fig-app fig-vid wide"><video src="../videos/mintangle/split-halves.mp4" autoplay loop muted playsinline preload="metadata" width="1280" height="720" aria-label="Two windows put side by side with Control-Option and the arrow keys"></video><figcaption>Two windows put side by side with Control-Option and the arrow keys.</figcaption></figure>
+<p>Both windows stay in view, so there is nothing to switch. On macOS 15 and later you can also press <kbd>Fn</kbd> <kbd>⌃</kbd> with an arrow key for a half; Mintangle adds keys for the four corners too. All the keys: <a href="{HOME}mintangle-window-tiling-mac/">how to split screen on Mac</a>. Each one in a short clip: <a href="{HOME}mintangle-tips/">Mintangle tips</a>.</p>
+''',
+  faq=[("How do I switch between windows of the same app on Mac?",
+        "Press Command-Grave accent (the ` key). Each press brings the next window of the app in front to the top. To see all of that app's windows at once, press Control-Down Arrow."),
+       ("What is the shortcut to show the desktop on Mac?",
+        "Press Command and the Mission Control key, Fn-H, or Fn-F11. On a trackpad, spread your thumb and three fingers apart. You can also show the desktop by clicking the wallpaper, set in Desktop & Dock settings."),
+       ("How do I turn on hot corners on a Mac?",
+        "Open System Settings, click Desktop & Dock, then click Hot Corners. Pick an action for each corner from its pop-up menu and click Done. Hold a key such as Command while choosing to avoid accidental triggers."),
+       ("Why doesn't Command-Tab show all my windows?",
+        "Command-Tab switches between apps, not windows. To move between windows of the same app, press Command-Grave accent. To see every open window at once, open Mission Control with Control-Up Arrow.")],
+  sources=[("Apple: Mac keyboard shortcuts", "https://support.apple.com/102650"),
+           ("Apple: Work with app windows on Mac", "https://support.apple.com/guide/mac-help/mchlp2469/mac"),
+           ("Apple: View open windows and spaces in Mission Control on Mac", "https://support.apple.com/guide/mac-help/mh35798/mac"),
+           ("Apple: Use hot corners on Mac", "https://support.apple.com/guide/mac-help/mchlp3000/mac"),
+           ("Apple: Change Desktop & Dock settings on Mac", "https://support.apple.com/guide/mac-help/mchlp1119/mac"),
+           ("Apple: Mac window tiling icons & keyboard shortcuts", "https://support.apple.com/guide/mac-help/mchl9674d0b0/mac")],
+  related=[],
+  more=[("How to Split Screen on Mac: Two Windows Side by Side", "{HOME}mintangle-window-tiling-mac/", "Halves and corners with one key, or drag to an edge."),
+        ("How to Go Full Screen on Mac", "{HOME}full-screen-mac/", "Enter and exit full screen, and fill the screen without it."),
+        ("How to Move a Window to Another Monitor on Mac", "{HOME}move-window-to-another-monitor-mac/", "Send a window to your second display."),
+        ("Mintangle tips", "{HOME}mintangle-tips/", "Every Mintangle shortcut in a short clip.")],
+  alt="chuyen-cua-so-mac"),
+
+# 37. chuyen-cua-so-mac (VI)
+dict(
+  lang="vi", slug="chuyen-cua-so-mac", topic="start", date="2026-12-18", read="5 phút đọc", layout="A",
+  title="Cách chuyển qua lại giữa các cửa sổ trên Mac | Tidymint",
+  desc="Chuyển cửa sổ trên Mac bằng Command-Tab và Command-`, xem mọi cửa sổ trong Mission Control, hiện màn hình nền, và cài góc nóng để dùng chuột cho nhanh.",
+  crumb="Chuyển cửa sổ",
+  h1="Cách chuyển qua lại giữa các cửa sổ trên Mac",
+  dek="Nhảy giữa các app, giữa các cửa sổ của cùng một app, hoặc xem mọi cửa sổ cùng lúc. Kèm phím hiện màn hình nền, cách cài góc nóng, và cách khỏi phải chuyển qua lại.",
+  side="Hai cửa sổ cạnh nhau bằng một phím. Khỏi phải chuyển qua lại.",
+  tldr="",
+  toc=[("app", "Chuyển app bằng Command-Tab"),
+       ("cung-app", "Chuyển cửa sổ trong cùng một app"),
+       ("mission", "Xem mọi cửa sổ trong Mission Control"),
+       ("man-hinh-nen", "Hiện màn hình nền"),
+       ("goc-nong", "Cài góc nóng"),
+       ("an", "Ẩn hoặc thu nhỏ cửa sổ vướng"),
+       ("mintangle", "Đặt hai cửa sổ cạnh nhau bằng Mintangle"),
+       ("faq", "Câu hỏi thường gặp")],
+  howto=("Chuyển qua lại giữa các cửa sổ trên Mac",
+         ["Nhấn giữ Command, rồi nhấn Tab để thấy các app đang mở.",
+          "Nhấn Tab lần nữa, hoặc phím mũi tên, để chọn app, rồi thả tay.",
+          "Nhấn Command-Dấu huyền để sang cửa sổ kế tiếp của cùng app.",
+          "Nhấn Control-Mũi tên lên để xem mọi cửa sổ trong Mission Control."]),
+  body='''
+<p>Trình duyệt, file Word và app chat cùng mở, và cửa sổ bạn cần lúc nào cũng nằm bên dưới. Bấm qua Dock vẫn được, nhưng vài phím tắt đưa bạn tới nhanh hơn.</p>
+<p class="answer"><b>Trả lời ngắn:</b> nhấn <kbd>⌘</kbd> <kbd>Tab</kbd> để chuyển app, và <kbd>⌘</kbd> <kbd>`</kbd> để chuyển giữa các cửa sổ của cùng một app. Nhấn <kbd>⌃</kbd> <kbd>↑</kbd> để xem mọi cửa sổ đang mở trong Mission Control. Muốn hiện màn hình nền, nhấn <kbd>Fn</kbd> <kbd>H</kbd> hoặc <kbd>Fn</kbd> <kbd>F11</kbd>.</p>
+<div class="tbl"><table class="ways"><tr><th>Cách</th><th>Hiện gì</th><th>Phím</th></tr>
+<tr><td>Chuyển app</td><td>Các app đang mở</td><td><kbd>⌘</kbd> <kbd>Tab</kbd></td></tr>
+<tr><td>Cửa sổ cùng app</td><td>Cửa sổ kế tiếp của app phía trước</td><td><kbd>⌘</kbd> <kbd>`</kbd></td></tr>
+<tr><td>Mission Control</td><td>Mọi cửa sổ đang mở; <kbd>⌃</kbd> <kbd>↓</kbd> cho một app</td><td><kbd>⌃</kbd> <kbd>↑</kbd></td></tr>
+<tr><td>Hiện màn hình nền</td><td>Màn hình nền, cửa sổ dạt sang bên</td><td><kbd>Fn</kbd> <kbd>H</kbd>, <kbd>Fn</kbd> <kbd>F11</kbd></td></tr></table></div>
+
+<h2 id="app">Chuyển app bằng Command-Tab</h2>
+<p>Hợp với bạn khi cửa sổ cần tìm thuộc một app khác.</p>
+<ol>
+<li>Nhấn và giữ <kbd>⌘</kbd>, rồi nhấn <kbd>Tab</kbd>. Các app đang mở hiện thành một hàng.</li>
+<li>Vẫn giữ <kbd>⌘</kbd>. Nhấn <kbd>Tab</kbd> lần nữa, hoặc <kbd>←</kbd> và <kbd>→</kbd>, để tới app bạn muốn.</li>
+<li>Thả <kbd>⌘</kbd>. App đó lên phía trước.</li>
+</ol>
+<p>Đổi ý thì nhấn <kbd>Esc</kbd> hoặc phím Dấu chấm trước khi thả tay.</p>
+<div class="ptip"><p><b>Mẹo:</b> nhấn nhanh <kbd>⌘</kbd> <kbd>Tab</kbd> một lần là về app bạn vừa dùng trước đó. Nhấn lần nữa để quay lại. Đây là cách nhanh nhất để qua lại giữa hai app.</p></div>
+
+<h2 id="cung-app">Chuyển cửa sổ trong cùng một app</h2>
+<p>Hợp với bạn khi mở hai cửa sổ trình duyệt hoặc hai tài liệu trong một app. Command-Tab chỉ chuyển app, nên không giúp được ở đây.</p>
+<ol>
+<li>Bấm vào một cửa sổ bất kỳ của app đó.</li>
+<li>Nhấn <kbd>⌘</kbd> <kbd>`</kbd> (phím Dấu huyền). Mỗi lần nhấn đưa cửa sổ kế tiếp của app lên phía trước.</li>
+</ol>
+
+<h2 id="mission">Xem mọi cửa sổ trong Mission Control</h2>
+<p>Hợp với bạn khi không nhớ cửa sổ đó nằm trong app nào.</p>
+<ol>
+<li>Nhấn phím <b>Mission Control</b>, hoặc <kbd>⌃</kbd> <kbd>↑</kbd>. Trên trackpad, vuốt lên bằng ba hoặc bốn ngón, tuỳ cài đặt Trackpad của máy.</li>
+<li>Mọi cửa sổ đang mở trên màn hình nền được bày ra trên một lớp. App toàn màn hình và các màn hình nền khác hiện thành hình nhỏ ở thanh Spaces phía trên.</li>
+<li>Bấm vào cửa sổ bạn cần.</li>
+</ol>
+<h3>Chỉ cửa sổ của một app</h3>
+<p>Nhấn <kbd>⌃</kbd> <kbd>↓</kbd> để hiện tất cả cửa sổ đang mở của app phía trước.</p>
+
+<h2 id="man-hinh-nen">Hiện màn hình nền</h2>
+<p>Hợp với bạn khi cần một file ngoài màn hình nền mà cửa sổ nào cũng che.</p>
+<ul>
+<li><b>Bàn phím:</b> nhấn <kbd>⌘</kbd> cùng phím Mission Control, <kbd>Fn</kbd> <kbd>H</kbd>, hoặc <kbd>Fn</kbd> <kbd>F11</kbd>. Các cửa sổ dạt sang bên.</li>
+<li><b>Trackpad:</b> dang ngón cái và ba ngón tay ra.</li>
+<li><b>Bấm vào hình nền:</b> trong <b>Cài đặt hệ thống → Màn hình nền &amp; Dock</b>, đặt <b>Hiển thị Màn hình nền</b> thành <b>Luôn bật khi bấm vào hình nền</b>. Lựa chọn còn lại, <b>Chỉ trong Quản lý màn hình khi bấm</b>, chỉ chạy khi đang bật Quản lý màn hình.</li>
+</ul>
+
+<h2 id="goc-nong">Cài góc nóng</h2>
+<p>Góc nóng chạy một tác vụ khi bạn đưa con trỏ vào một góc màn hình. Hợp với bạn nếu quen dùng chuột hơn bàn phím.</p>
+<ol>
+<li>Mở <b>Cài đặt hệ thống</b>, bấm <b>Màn hình nền &amp; Dock</b> ở thanh bên. Có thể bạn phải cuộn xuống.</li>
+<li>Bấm <b>Góc nóng</b>.</li>
+<li>Với từng góc muốn dùng, bấm menu bật lên và chọn một tác vụ, ví dụ <b>Trung tâm thông báo</b>, <b>Ứng dụng</b> hoặc <b>Màn hình khóa</b>.</li>
+<li>Bấm <b>Xong</b>.</li>
+</ol>
+<h3>Tránh lỡ tay chạm góc</h3>
+<p>Giữ <kbd>⌘</kbd>, <kbd>⇧</kbd>, <kbd>⌥</kbd> hoặc <kbd>⌃</kbd> khi chọn tác vụ. Góc đó chỉ chạy khi bạn giữ phím ấy.</p>
+
+<h2 id="an">Ẩn hoặc thu nhỏ cửa sổ vướng</h2>
+<ul>
+<li><kbd>⌘</kbd> <kbd>H</kbd> ẩn các cửa sổ của app phía trước.</li>
+<li><kbd>⌥</kbd> <kbd>⌘</kbd> <kbd>H</kbd> giữ app phía trước, ẩn mọi app khác.</li>
+<li><kbd>⌘</kbd> <kbd>M</kbd> thu nhỏ cửa sổ phía trước vào Dock. <kbd>⌥</kbd> <kbd>⌘</kbd> <kbd>M</kbd> thu nhỏ mọi cửa sổ của app đó.</li>
+</ul>
+
+<h2 id="mintangle">Đặt hai cửa sổ cạnh nhau bằng Mintangle</h2>
+<p>Cả ngày chuyển qua lại giữa đúng hai cửa sổ? Đặt chúng cạnh nhau là xong. Mintangle, công cụ xếp cửa sổ trong Tidymint, đưa cửa sổ phía trước vào nửa màn hình bằng một phím.</p>
+<ol>
+<li>Trong Tidymint, chọn <b>CÔNG CỤ › Mintangle</b> ở thanh bên, bấm <b>Bật và cấp quyền</b>. macOS nhắc bạn bật Tidymint trong <b>Quyền riêng tư &amp; Bảo mật › Trợ năng</b>.</li>
+<li>Bấm vào cửa sổ thứ nhất, nhấn <kbd>⌃</kbd> <kbd>⌥</kbd> <kbd>←</kbd>. Cửa sổ chiếm nửa trái.</li>
+<li>Bấm vào cửa sổ thứ hai, nhấn <kbd>⌃</kbd> <kbd>⌥</kbd> <kbd>→</kbd>. Cửa sổ chiếm nửa phải.</li>
+</ol>
+<figure class="fig-app fig-vid wide"><video src="../../videos/mintangle/split-halves.mp4" autoplay loop muted playsinline preload="metadata" width="1280" height="720" aria-label="Hai cửa sổ đặt cạnh nhau bằng Control-Option và phím mũi tên"></video><figcaption>Hai cửa sổ đặt cạnh nhau bằng Control-Option và phím mũi tên.</figcaption></figure>
+<p>Cả hai cửa sổ cùng hiện, nên không còn gì phải chuyển. Từ macOS 15, bạn cũng có thể nhấn <kbd>Fn</kbd> <kbd>⌃</kbd> cùng phím mũi tên cho nửa màn hình; Mintangle có thêm phím cho bốn góc. Đủ bảng phím: <a href="{HOME}mintangle-xep-cua-so-mac/">cách chia đôi màn hình MacBook</a>. Từng phím trong clip ngắn: <a href="{HOME}meo-mintangle/">Mẹo dùng Mintangle</a>.</p>
+''',
+  faq=[("Làm sao chuyển giữa các cửa sổ của cùng một app trên Mac?",
+        "Nhấn Command-Dấu huyền (phím `). Mỗi lần nhấn đưa cửa sổ kế tiếp của app phía trước lên. Muốn thấy mọi cửa sổ của app đó cùng lúc, nhấn Control-Mũi tên xuống."),
+       ("Phím tắt hiện màn hình nền trên Mac là gì?",
+        "Nhấn Command cùng phím Mission Control, Fn-H hoặc Fn-F11. Trên trackpad, dang ngón cái và ba ngón tay ra. Bạn cũng có thể bấm vào hình nền để hiện màn hình nền, cài trong Màn hình nền & Dock."),
+       ("Bật góc nóng trên Mac ở đâu?",
+        "Mở Cài đặt hệ thống, bấm Màn hình nền & Dock, rồi bấm Góc nóng. Chọn tác vụ cho từng góc trong menu bật lên, bấm Xong. Giữ một phím như Command khi chọn để tránh lỡ tay chạm góc."),
+       ("Vì sao Command-Tab không hiện đủ cửa sổ?",
+        "Command-Tab chuyển giữa các app, không phải giữa các cửa sổ. Muốn qua cửa sổ khác của cùng app, nhấn Command-Dấu huyền. Muốn thấy mọi cửa sổ cùng lúc, mở Mission Control bằng Control-Mũi tên lên.")],
+  sources=[("Apple: Phím tắt trên máy Mac", "https://support.apple.com/vi-vn/102650"),
+           ("Apple: Làm việc với cửa sổ ứng dụng trên máy Mac", "https://support.apple.com/vi-vn/guide/mac-help/mchlp2469/mac"),
+           ("Apple: Xem các cửa sổ và không gian đang mở trong Mission Control trên máy Mac", "https://support.apple.com/vi-vn/guide/mac-help/mh35798/mac"),
+           ("Apple: Sử dụng góc nóng trên máy Mac", "https://support.apple.com/vi-vn/guide/mac-help/mchlp3000/mac"),
+           ("Apple: Thay đổi cài đặt Màn hình nền & Dock trên máy Mac", "https://support.apple.com/vi-vn/guide/mac-help/mchlp1119/mac"),
+           ("Apple: Biểu tượng & phím tắt ghép cửa sổ trên máy Mac", "https://support.apple.com/vi-vn/guide/mac-help/mchl9674d0b0/mac")],
+  related=[],
+  more=[("Cách chia đôi màn hình MacBook: hai cửa sổ cạnh nhau", "{HOME}mintangle-xep-cua-so-mac/", "Nửa màn hình và góc bằng một phím, hoặc kéo vào mép."),
+        ("Cách mở toàn màn hình trên Mac", "{HOME}toan-man-hinh-mac/", "Vào, thoát toàn màn hình, và phóng to mà không cần toàn màn hình."),
+        ("Cách đổi cửa sổ sang màn hình khác trên Mac", "{HOME}doi-cua-so-sang-man-hinh-khac-mac/", "Đưa cửa sổ sang màn hình thứ hai."),
+        ("Mẹo dùng Mintangle", "{HOME}meo-mintangle/", "Từng phím tắt Mintangle trong một clip ngắn.")],
+  alt="switch-between-windows-mac"),
+
+# 38. full-screen-mac (EN)
+dict(
+  lang="en", slug="full-screen-mac", topic="start", date="2026-12-18", read="5 min read", layout="A",
+  title="Full Screen Shortcut on Mac: Enter, Exit (2026) | Tidymint",
+  desc="The full screen shortcut on Mac is Control-Command-F. Enter and exit full screen, show the menu bar, or fill the screen and keep the Dock in view.",
+  crumb="Full screen",
+  h1="How to Go Full Screen on Mac",
+  dek="Enter and exit full screen with one shortcut or the green button, bring back the menu bar while you're there, and make a window fill the screen without going full screen.",
+  side="Maximize a window and keep your Dock. One key to put it back.",
+  tldr="",
+  toc=[("enter", "Enter full screen"),
+       ("menu", "Show the menu bar in full screen"),
+       ("exit", "Exit full screen"),
+       ("fill", "Fill the screen without full screen"),
+       ("mintangle", "Maximize and restore with Mintangle"),
+       ("faq", "FAQ")],
+  howto=("Go full screen on Mac",
+         ["Click the window you want to make full screen.",
+          "Press Control-Command-F, or click the green button in the top-left corner of the window.",
+          "Move the pointer to the top of the screen to show the menu bar.",
+          "Press Control-Command-F again to exit full screen."]),
+  body='''
+<p>You want a video or a document to take up the whole screen. Or a window went full screen by accident, the menu bar vanished, and you're not sure how to get out.</p>
+<p class="answer"><b>The short answer:</b> press <kbd>⌃</kbd> <kbd>⌘</kbd> <kbd>F</kbd> to enter full screen, and the same keys to leave, in apps that support it. Or click the green button in the top-left corner of the window. To make a window bigger but keep the menu bar and Dock, use Fill: <kbd>Fn</kbd> <kbd>⌃</kbd> <kbd>F</kbd>.</p>
+<div class="tbl"><table class="ways"><tr><th>Way</th><th>What you get</th><th>Keys</th></tr>
+<tr><td>Full screen</td><td>The app takes the whole screen, menu bar and Dock hidden</td><td><kbd>⌃</kbd> <kbd>⌘</kbd> <kbd>F</kbd> or the green button</td></tr>
+<tr><td>Fill</td><td>The window fills the desktop, menu bar and Dock stay</td><td><kbd>Fn</kbd> <kbd>⌃</kbd> <kbd>F</kbd></td></tr>
+<tr><td>Double-click the title bar</td><td>Fill, Zoom or Minimize, as you set it</td><td>Desktop &amp; Dock settings</td></tr>
+<tr><td>Maximize in Mintangle</td><td>The window fills the screen, menu bar and Dock stay; one key puts it back</td><td><kbd>⌃</kbd> <kbd>⌥</kbd> <kbd>Return</kbd></td></tr></table></div>
+
+<h2 id="enter">Enter full screen</h2>
+<p>Good for you when you want one app and nothing else: a video, a slide deck, a long read.</p>
+<ol>
+<li>Click the window you want to make full screen.</li>
+<li>Press <kbd>⌃</kbd> <kbd>⌘</kbd> <kbd>F</kbd>. It works in apps that support full screen.</li>
+<li>Or click the green button in the top-left corner of the window. You can also hold the pointer over it and choose <b>Full Screen → Entire Screen</b>.</li>
+</ol>
+<p>The app takes the whole screen, and the menu bar and Dock hide. In Mission Control, a full-screen app shows as its own thumbnail in the Spaces bar.</p>
+
+<h2 id="menu">Show the menu bar in full screen</h2>
+<p>Move the pointer to the top of the screen and the menu bar slides in. Move it away and the menu bar hides again. The Dock works the same way at its edge of the screen.</p>
+<p>Want the menu bar to stay put? Open <b>System Settings → Menu Bar</b> and set <b>Automatically hide and show the menu bar</b> to <b>Never</b>.</p>
+
+<h2 id="exit">Exit full screen</h2>
+<ol>
+<li>Press <kbd>⌃</kbd> <kbd>⌘</kbd> <kbd>F</kbd> again.</li>
+<li>Or move the pointer to the top of the screen, hold it over the green button, and choose <b>Exit Full Screen</b>.</li>
+</ol>
+<p>The app leaves full screen and shows the menu bar and Dock again.</p>
+
+<h2 id="fill">Fill the screen without full screen</h2>
+<p>Good for you when you want a big window but still need the menu bar, the Dock and your other windows a click away.</p>
+<ol>
+<li>Click the window.</li>
+<li>Press <kbd>Fn</kbd> <kbd>⌃</kbd> <kbd>F</kbd>, or hold the pointer over the green button and choose <b>Fill</b>.</li>
+</ol>
+<p>The window expands to fill the desktop, and the menu bar and Dock stay in view. To go back to the earlier size, hold <kbd>⌥</kbd> and click the green button again.</p>
+<h3>Double-click the title bar</h3>
+<p>In <b>System Settings → Desktop &amp; Dock</b>, choose what <b>Window title bar double-click action</b> does: <b>Fill</b>, <b>Zoom</b>, <b>Minimize</b> or <b>No Action</b>.</p>
+<div class="ptip"><p><b>Pro tip:</b> <kbd>⌃</kbd> <kbd>⌘</kbd> <kbd>F</kbd> only works in apps that support full screen. If nothing happens, try Fill with <kbd>Fn</kbd> <kbd>⌃</kbd> <kbd>F</kbd> instead.</p></div>
+
+<h2 id="mintangle">Maximize and restore with Mintangle</h2>
+<p>Full screen and maximize are not the same thing. Apple puts it simply: a maximized window still shows the menu bar and the Dock, while full screen hides both. Mintangle, the window tool in Tidymint, maximizes the front window with one key and puts it back with another. Handy if you already use Mintangle for halves and corners.</p>
+<ol>
+<li>In Tidymint, choose <b>TOOLS › Mintangle</b> in the sidebar and click <b>Turn on and grant permission</b>, then switch Tidymint on in <b>Privacy &amp; Security › Accessibility</b>.</li>
+<li>Click the window and press <kbd>⌃</kbd> <kbd>⌥</kbd> <kbd>Return</kbd>. It grows to the size of the screen, leaving room for the menu bar and Dock.</li>
+<li>Press <kbd>⌃</kbd> <kbd>⌥</kbd> <kbd>Delete</kbd> to bring back the size it had before.</li>
+</ol>
+<figure class="fig-app fig-vid wide"><video src="../videos/mintangle/maximize-restore.mp4" autoplay loop muted playsinline preload="metadata" width="1280" height="720" aria-label="Maximize a window with Control-Option-Return, then restore it with Control-Option-Delete"></video><figcaption>Maximize a window with Control-Option-Return, then restore it with Control-Option-Delete.</figcaption></figure>
+<p>The window stays on your desktop next to your other windows. Restore brings back the size a window had before Mintangle moved it. More keys: <a href="{HOME}mintangle-window-tiling-mac/">how to split screen on Mac</a> and <a href="{HOME}mintangle-tips/">Mintangle tips</a>.</p>
+''',
+  faq=[("What is the full screen shortcut on Mac?",
+        "Press Control-Command-F. It enters full screen in apps that support it, and the same keys exit. You can also click the green button in the top-left corner of the window."),
+       ("How do I exit full screen on Mac?",
+        "Press Control-Command-F again. Or move the pointer to the top of the screen, hold it over the green button, and choose Exit Full Screen. The menu bar and Dock show again."),
+       ("What's the difference between full screen and maximize on Mac?",
+        "Full screen hides the menu bar and the Dock, and the app shows as its own thumbnail in the Spaces bar of Mission Control. A maximized window, such as with Fill, keeps the menu bar and the Dock in view."),
+       ("Why can't I see the menu bar in full screen?",
+        "In full screen the menu bar hides until you move the pointer to the top of the screen. To keep it showing, set Automatically hide and show the menu bar to Never in Menu Bar settings.")],
+  sources=[("Apple: Use apps in full screen on Mac", "https://support.apple.com/guide/mac-help/mchl9c21d2be/mac"),
+           ("Apple: Mac keyboard shortcuts", "https://support.apple.com/102650"),
+           ("Apple: Mac window tiling icons & keyboard shortcuts", "https://support.apple.com/guide/mac-help/mchl9674d0b0/mac"),
+           ("Apple: Change Desktop & Dock settings on Mac", "https://support.apple.com/guide/mac-help/mchlp1119/mac"),
+           ("Apple: Work with app windows on Mac", "https://support.apple.com/guide/mac-help/mchlp2469/mac"),
+           ("Apple: Change Menu Bar settings on Mac", "https://support.apple.com/guide/mac-help/mchlad96d366/mac")],
+  related=[],
+  more=[("How to Switch Between Windows on Mac", "{HOME}switch-between-windows-mac/", "Command-Tab, Mission Control, show desktop, hot corners."),
+        ("How to Split Screen on Mac: Two Windows Side by Side", "{HOME}mintangle-window-tiling-mac/", "Halves and corners with one key, or drag to an edge."),
+        ("How to Move a Window to Another Monitor on Mac", "{HOME}move-window-to-another-monitor-mac/", "Send a window to your second display."),
+        ("Mintangle tips", "{HOME}mintangle-tips/", "Every Mintangle shortcut in a short clip.")],
+  alt="toan-man-hinh-mac"),
+
+# 38. toan-man-hinh-mac (VI)
+dict(
+  lang="vi", slug="toan-man-hinh-mac", topic="start", date="2026-12-18", read="5 phút đọc", layout="A",
+  title="Phím tắt toàn màn hình Mac: vào và thoát (2026) | Tidymint",
+  desc="Phím tắt toàn màn hình trên Mac là Control-Command-F. Cách vào, thoát toàn màn hình, hiện lại thanh menu, và phóng to cửa sổ mà vẫn giữ Dock.",
+  crumb="Toàn màn hình",
+  h1="Cách mở toàn màn hình trên Mac",
+  dek="Vào và thoát toàn màn hình bằng một phím tắt hoặc nút màu lục, hiện lại menu bar khi đang toàn màn hình, và phóng to cửa sổ mà không cần toàn màn hình.",
+  side="Phóng to cửa sổ mà vẫn thấy Dock. Một phím để trả về cỡ cũ.",
+  tldr="",
+  toc=[("vao", "Vào toàn màn hình"),
+       ("menu", "Hiện menu bar khi toàn màn hình"),
+       ("thoat", "Thoát toàn màn hình"),
+       ("lap-day", "Lấp đầy màn hình, không cần toàn màn hình"),
+       ("mintangle", "Phóng to và trả về bằng Mintangle"),
+       ("faq", "Câu hỏi thường gặp")],
+  howto=("Mở toàn màn hình trên Mac",
+         ["Bấm vào cửa sổ muốn mở toàn màn hình.",
+          "Nhấn Control-Command-F, hoặc bấm nút màu lục ở góc trên bên trái cửa sổ.",
+          "Đưa con trỏ lên mép trên màn hình để hiện menu bar.",
+          "Nhấn Control-Command-F lần nữa để thoát toàn màn hình."]),
+  body='''
+<p>Bạn muốn video hay tài liệu chiếm trọn màn hình. Hoặc một cửa sổ lỡ vào toàn màn hình, menu bar (thanh menu) biến mất, và bạn chưa biết thoát ra sao.</p>
+<p class="answer"><b>Trả lời ngắn:</b> nhấn <kbd>⌃</kbd> <kbd>⌘</kbd> <kbd>F</kbd> để vào toàn màn hình, nhấn lại để thoát, với app có hỗ trợ. Hoặc bấm nút màu lục ở góc trên bên trái cửa sổ. Muốn cửa sổ to ra mà vẫn giữ menu bar và Dock, dùng Lấp đầy: <kbd>Fn</kbd> <kbd>⌃</kbd> <kbd>F</kbd>.</p>
+<div class="tbl"><table class="ways"><tr><th>Cách</th><th>Kết quả</th><th>Phím</th></tr>
+<tr><td>Toàn màn hình</td><td>App chiếm trọn màn hình, menu bar và Dock ẩn</td><td><kbd>⌃</kbd> <kbd>⌘</kbd> <kbd>F</kbd> hoặc nút màu lục</td></tr>
+<tr><td>Lấp đầy</td><td>Cửa sổ đầy màn hình nền, menu bar và Dock vẫn hiện</td><td><kbd>Fn</kbd> <kbd>⌃</kbd> <kbd>F</kbd></td></tr>
+<tr><td>Bấm hai lần thanh tiêu đề</td><td>Lấp đầy, Thu phóng hoặc Thu nhỏ, tuỳ bạn cài</td><td>Cài đặt Màn hình nền &amp; Dock</td></tr>
+<tr><td>Phóng to hết bằng Mintangle</td><td>Cửa sổ đầy màn hình, menu bar và Dock vẫn hiện; một phím trả về cỡ cũ</td><td><kbd>⌃</kbd> <kbd>⌥</kbd> <kbd>Return</kbd></td></tr></table></div>
+
+<h2 id="vao">Vào toàn màn hình</h2>
+<p>Hợp với bạn khi chỉ muốn nhìn một app: xem video, trình chiếu, đọc tài liệu dài.</p>
+<ol>
+<li>Bấm vào cửa sổ muốn mở toàn màn hình.</li>
+<li>Nhấn <kbd>⌃</kbd> <kbd>⌘</kbd> <kbd>F</kbd>. Phím này chạy với app có hỗ trợ toàn màn hình.</li>
+<li>Hoặc bấm nút màu lục ở góc trên bên trái cửa sổ. Bạn cũng có thể giữ con trỏ trên nút đó rồi chọn <b>Toàn màn hình → Toàn bộ màn hình</b>.</li>
+</ol>
+<p>App chiếm trọn màn hình, menu bar và Dock ẩn đi. Trong Mission Control, app toàn màn hình hiện thành một hình nhỏ riêng ở thanh Spaces.</p>
+
+<h2 id="menu">Hiện menu bar khi toàn màn hình</h2>
+<p>Đưa con trỏ lên mép trên màn hình, menu bar hiện ra. Đưa con trỏ đi chỗ khác, menu bar lại ẩn. Dock cũng vậy ở mép màn hình của nó.</p>
+<p>Muốn menu bar luôn hiện? Mở <b>Cài đặt hệ thống → Thanh menu</b>, đặt <b>Tự động ẩn và hiển thị thanh menu</b> thành <b>Không</b>.</p>
+
+<h2 id="thoat">Thoát toàn màn hình</h2>
+<ol>
+<li>Nhấn <kbd>⌃</kbd> <kbd>⌘</kbd> <kbd>F</kbd> lần nữa.</li>
+<li>Hoặc đưa con trỏ lên mép trên màn hình, giữ con trỏ trên nút màu lục, chọn <b>Thoát toàn màn hình</b>.</li>
+</ol>
+<p>App ra khỏi toàn màn hình, menu bar và Dock hiện lại.</p>
+
+<h2 id="lap-day">Lấp đầy màn hình, không cần toàn màn hình</h2>
+<p>Hợp với bạn khi cần cửa sổ thật to mà vẫn muốn menu bar, Dock và các cửa sổ khác ngay trong tầm tay.</p>
+<ol>
+<li>Bấm vào cửa sổ.</li>
+<li>Nhấn <kbd>Fn</kbd> <kbd>⌃</kbd> <kbd>F</kbd>, hoặc giữ con trỏ trên nút màu lục rồi chọn <b>Lấp đầy</b>.</li>
+</ol>
+<p>Cửa sổ mở rộng đầy màn hình nền, menu bar và Dock vẫn hiện. Muốn về cỡ cũ, giữ <kbd>⌥</kbd> và bấm nút màu lục lần nữa.</p>
+<h3>Bấm hai lần vào thanh tiêu đề</h3>
+<p>Trong <b>Cài đặt hệ thống → Màn hình nền &amp; Dock</b>, chọn việc cho <b>Tác vụ bấm hai lần vào thanh tiêu đề cửa sổ</b>: <b>Lấp đầy</b>, <b>Thu phóng</b>, <b>Thu nhỏ</b> hoặc <b>Không có tác vụ</b>.</p>
+<div class="ptip"><p><b>Mẹo:</b> <kbd>⌃</kbd> <kbd>⌘</kbd> <kbd>F</kbd> chỉ chạy với app có hỗ trợ toàn màn hình. Nhấn mà không thấy gì, thử Lấp đầy bằng <kbd>Fn</kbd> <kbd>⌃</kbd> <kbd>F</kbd>.</p></div>
+
+<h2 id="mintangle">Phóng to và trả về bằng Mintangle</h2>
+<p>Toàn màn hình và phóng to là hai việc khác nhau. Apple nói gọn: cửa sổ phóng to vẫn hiện menu bar và Dock, còn toàn màn hình ẩn cả hai. Mintangle, công cụ xếp cửa sổ trong Tidymint, phóng to cửa sổ phía trước bằng một phím và trả về bằng một phím khác. Tiện nếu bạn đã dùng Mintangle cho nửa màn hình và góc.</p>
+<ol>
+<li>Trong Tidymint, chọn <b>CÔNG CỤ › Mintangle</b> ở thanh bên, bấm <b>Bật và cấp quyền</b>, rồi bật Tidymint trong <b>Quyền riêng tư &amp; Bảo mật › Trợ năng</b>.</li>
+<li>Bấm vào cửa sổ, nhấn <kbd>⌃</kbd> <kbd>⌥</kbd> <kbd>Return</kbd>. Cửa sổ to bằng màn hình, chừa chỗ cho menu bar và Dock.</li>
+<li>Nhấn <kbd>⌃</kbd> <kbd>⌥</kbd> <kbd>Delete</kbd> để trả cửa sổ về cỡ cũ.</li>
+</ol>
+<figure class="fig-app fig-vid wide"><video src="../../videos/mintangle/maximize-restore.mp4" autoplay loop muted playsinline preload="metadata" width="1280" height="720" aria-label="Phóng to cửa sổ bằng Control-Option-Return, rồi trả về bằng Control-Option-Delete"></video><figcaption>Phóng to cửa sổ bằng Control-Option-Return, rồi trả về bằng Control-Option-Delete.</figcaption></figure>
+<p>Cửa sổ vẫn nằm trên màn hình nền, cạnh các cửa sổ khác. Trả về cỡ cũ đưa cửa sổ về đúng cỡ trước khi Mintangle di chuyển nó. Thêm phím: <a href="{HOME}mintangle-xep-cua-so-mac/">cách chia đôi màn hình MacBook</a> và <a href="{HOME}meo-mintangle/">Mẹo dùng Mintangle</a>.</p>
+''',
+  faq=[("Phím tắt toàn màn hình trên Mac là gì?",
+        "Nhấn Control-Command-F. Phím này vào toàn màn hình với app có hỗ trợ, nhấn lại để thoát. Bạn cũng có thể bấm nút màu lục ở góc trên bên trái cửa sổ."),
+       ("Làm sao thoát toàn màn hình trên Mac?",
+        "Nhấn Control-Command-F lần nữa. Hoặc đưa con trỏ lên mép trên màn hình, giữ con trỏ trên nút màu lục, chọn Thoát toàn màn hình. Menu bar và Dock hiện lại."),
+       ("Toàn màn hình và phóng to trên Mac khác nhau thế nào?",
+        "Toàn màn hình ẩn menu bar và Dock, app hiện thành một hình nhỏ riêng ở thanh Spaces của Mission Control. Cửa sổ phóng to, như khi dùng Lấp đầy, vẫn giữ menu bar và Dock trong tầm nhìn."),
+       ("Vì sao không thấy menu bar khi toàn màn hình?",
+        "Khi toàn màn hình, menu bar ẩn cho tới khi bạn đưa con trỏ lên mép trên. Muốn luôn hiện, vào cài đặt Thanh menu, đặt Tự động ẩn và hiển thị thanh menu thành Không.")],
+  sources=[("Apple: Sử dụng ứng dụng ở toàn màn hình trên máy Mac", "https://support.apple.com/vi-vn/guide/mac-help/mchl9c21d2be/mac"),
+           ("Apple: Phím tắt trên máy Mac", "https://support.apple.com/vi-vn/102650"),
+           ("Apple: Biểu tượng & phím tắt ghép cửa sổ trên máy Mac", "https://support.apple.com/vi-vn/guide/mac-help/mchl9674d0b0/mac"),
+           ("Apple: Thay đổi cài đặt Màn hình nền & Dock trên máy Mac", "https://support.apple.com/vi-vn/guide/mac-help/mchlp1119/mac"),
+           ("Apple: Làm việc với cửa sổ ứng dụng trên máy Mac", "https://support.apple.com/vi-vn/guide/mac-help/mchlp2469/mac"),
+           ("Apple: Thay đổi cài đặt Thanh menu trên máy Mac", "https://support.apple.com/vi-vn/guide/mac-help/mchlad96d366/mac")],
+  related=[],
+  more=[("Cách chuyển qua lại giữa các cửa sổ trên Mac", "{HOME}chuyen-cua-so-mac/", "Command-Tab, Mission Control, hiện màn hình nền, góc nóng."),
+        ("Cách chia đôi màn hình MacBook: hai cửa sổ cạnh nhau", "{HOME}mintangle-xep-cua-so-mac/", "Nửa màn hình và góc bằng một phím, hoặc kéo vào mép."),
+        ("Cách đổi cửa sổ sang màn hình khác trên Mac", "{HOME}doi-cua-so-sang-man-hinh-khac-mac/", "Đưa cửa sổ sang màn hình thứ hai."),
+        ("Mẹo dùng Mintangle", "{HOME}meo-mintangle/", "Từng phím tắt Mintangle trong một clip ngắn.")],
+  alt="full-screen-mac"),
+
+]
+
+
+# --- Wave 5, part D, clean by app (items 39 to 41), 18/12/2026, layout A.
+GUIDES += [
+
+# 39. clear-outlook-cache-mac (EN)
+dict(
+  lang="en", slug="clear-outlook-cache-mac", topic="apps", date="2026-12-18", read="6 min read", layout="A",
+  title="How to Clear Outlook Cache on Mac (2026) | Tidymint",
+  desc="Clear Outlook cache on Mac: empty a folder's cache in Outlook, clear the add-in cache, and see which folders are safe to clear and which hold your mail.",
+  crumb="Clear Outlook cache",
+  h1="How to Clear Outlook Cache on Mac",
+  dek="Outlook keeps a copy of your mail on your Mac, along with caches, logs and add-in files. Here are three ways to clear the cache, and the one folder to leave alone.",
+  side="Clear Outlook's cache and logs. Your mailbox stays locked.",
+  tldr="",
+  toc=[("where", "Where Outlook keeps its data"),
+       ("empty", "Empty a folder's cache in Outlook"),
+       ("tidymint", "Clear Outlook cache with Tidymint"),
+       ("addins", "Clear the add-in cache"),
+       ("faq", "FAQ")],
+  howto=("Clear Outlook cache on Mac",
+         ["Make sure Outlook is connected to your Exchange server.",
+          "Control-click the Exchange folder in the navigation pane and choose Properties.",
+          "On the General tab, click Empty Cache.",
+          "Wait while Outlook downloads the folder's items again from the server."]),
+  body='''
+<p>Outlook shows old messages in a folder, or a folder won't sync, and you've read that clearing the cache helps. Or Outlook simply takes more space on your Mac than you expected.</p>
+<p class="answer"><b>The short answer:</b> in Outlook, Control-click an Exchange folder, choose <b>Properties</b>, then click <b>Empty Cache</b> on the <b>General</b> tab. Outlook downloads the folder again from the server. Anything not yet synced is lost, so back up first. To clear Outlook's caches and logs without touching mail, quit Outlook with <kbd>⌘</kbd><kbd>Q</kbd> and use Tidymint.</p>
+<div class="tbl"><table class="ways"><tr><th>Way</th><th>Works in</th><th>Note</th></tr>
+<tr><td>Empty Cache in Outlook</td><td>One Exchange folder, legacy Outlook</td><td>Unsynced items are lost</td></tr>
+<tr><td>Tidymint Clean by App</td><td>Outlook's caches, logs and add-in packages</td><td>Mail and accounts stay locked</td></tr>
+<tr><td>Clear the add-in cache</td><td>Office add-ins in Outlook</td><td>Removes add-ins you sideloaded</td></tr></table></div>
+
+<h2 id="where">Where Outlook keeps its data</h2>
+<p>Microsoft describes Outlook for Mac as a locally cached mail client: it keeps a copy of your mail in a profile in your home folder. That profile lives here:</p>
+<p><code>~/Library/Group Containers/UBF8T346G9.Office/Outlook/Outlook 15 Profiles</code></p>
+<p>This is your mailbox on this Mac, not a cache. Don't delete it, and don't move it: Microsoft doesn't recommend putting the profile on an external disk or a network drive. Outlook's own caches and logs sit apart, inside <code>~/Library/Containers/com.microsoft.Outlook</code>.</p>
+<p>Caches on a Mac hold data an app can create again. Apple's developer guide even lets macOS delete Caches folders when it needs space, so apps must be ready to rebuild them. Your mail gets no such treatment: it lives only in the profile, and on the server for Exchange and Microsoft 365 accounts.</p>
+
+<h2 id="empty">Empty a folder's cache in Outlook</h2>
+<p>Good for you if one Exchange folder shows the wrong items or stops syncing. Microsoft's steps are written for legacy Outlook with an Exchange account. It works on one folder at a time, so the rest of your mailbox stays as it is.</p>
+<ol>
+<li>Make sure your Mac is online and Outlook is connected to the Exchange server.</li>
+<li>In the navigation pane, Control-click or right-click the folder, then choose <b>Properties</b>.</li>
+<li>On the <b>General</b> tab, click <b>Empty Cache</b>.</li>
+</ol>
+<p>Once the folder is empty, Outlook downloads its items again from the Exchange server.</p>
+<div class="ptip"><p><b>Pro tip:</b> Microsoft warns that Empty Cache deletes anything not synced with the server, including your contacts' mail certificates. Back up your Outlook data first, and empty one folder at a time.</p></div>
+
+<h2 id="tidymint">Clear Outlook cache with Tidymint</h2>
+<p>Good for you if you want the caches and logs gone without going near your mail. Tidymint knows which Outlook folders are which and labels each group.</p>
+<ol>
+<li>Quit Outlook. In Tidymint, click <b>Clean by App</b>, then <b>Microsoft Outlook</b>.</li>
+<li>Check the groups. <b>Cache and logs</b> is marked <b>Safe</b> and ticked. <b>Add-in packages</b> waits for you to choose. <b>Mail, attachments and accounts</b> is <b>Locked</b>.</li>
+<li>Click <b>Move to Trash</b>, then confirm.</li>
+</ol>
+<figure class="fig-app wide"><img src="../byapp.jpg" alt="Clean by App in Tidymint: each app shows what can be cleaned and what stays locked" width="1600" height="1079" loading="lazy"><figcaption>Clean by App in Tidymint: each app shows what can be cleaned and what stays locked.</figcaption></figure>
+<p>Add-in packages are Office add-ins Outlook downloaded; they download again the next time you use an add-in. If Outlook is still open, Tidymint asks you to quit it first, since it may be writing to these files. Folders with a database inside are always left out. Everything goes to the Trash, and Undo puts it back while it's still there.</p>
+
+<h2 id="addins">Clear the add-in cache</h2>
+<p>Good for you if an Office add-in in Outlook loads an old version or won't load. Office keeps this cache so add-ins don't download their files every time. Microsoft's add-in guide says Outlook on Mac has no button to clear it, so you clear two folders by hand.</p>
+<ol>
+<li>Quit Outlook.</li>
+<li>In Finder, choose <b>Go → Go to Folder</b>, or press <kbd>⇧</kbd><kbd>⌘</kbd><kbd>G</kbd>.</li>
+<li>Open <code>~/Library/Containers/com.Microsoft.OsfWebHost/Data/</code> and move everything inside to the Trash.</li>
+<li>Do the same inside <code>~/Library/Containers/com.microsoft.Outlook/Data/Documents/wef</code>.</li>
+</ol>
+<p>Clear each folder completely: Microsoft warns that deleting single manifest files can stop all add-ins from loading. Emptying <code>wef</code> also removes any add-in you sideloaded, so note those first. For other caches across your Mac, see <a href="{HOME}clear-cache-mac/">how to clear cache on Mac</a>.</p>
+''',
+  faq=[("Is it safe to clear Outlook cache on Mac?",
+        "Caches and logs, yes: they sit apart from your mail, and Tidymint marks them Safe. Empty Cache on a folder is different. Microsoft says it deletes anything not synced with the Exchange server, so back up first."),
+       ("Will clearing Outlook cache delete my emails?",
+        "Not from the server. Empty Cache removes a folder's local copy, then Outlook downloads the items again from Exchange. Items not yet synced are lost. Tidymint never touches your mailbox: the Outlook 15 Profiles folder is locked."),
+       ("Where is the Outlook cache on Mac?",
+        "Outlook's caches and logs are in the Caches and Logs folders of ~/Library/Containers/com.microsoft.Outlook/Data/Library. Your mail is somewhere else: the Outlook 15 Profiles folder inside ~/Library/Group Containers/UBF8T346G9.Office/Outlook. Leave that folder where it is, and don't delete it."),
+       ("Why does Outlook take up so much space on my Mac?",
+        "Outlook for Mac keeps a local copy of your mail in its profile folder, so a large mailbox means a large folder. Clearing caches won't shrink it. Clean by App in Tidymint shows the mailbox size but keeps it locked.")],
+  sources=[("Microsoft Learn: Outlook for Mac is a locally cached email client", "https://learn.microsoft.com/en-us/troubleshoot/outlook/installation/outlook-for-mac-is-a-locally-cached-email-client"),
+           ("Microsoft Support: Not receiving email in your Exchange account in Outlook for Mac (Empty Cache)", "https://support.microsoft.com/en-us/outlook/i-m-not-receiving-email-or-other-items-in-my-exchange-account-in-outlook-for-mac"),
+           ("Microsoft Learn: Clear the Office cache (add-ins)", "https://learn.microsoft.com/en-us/office/dev/add-ins/testing/clear-cache"),
+           ("Apple Developer: File System Basics (Caches)", "https://developer.apple.com/library/archive/documentation/FileManagement/Conceptual/FileSystemProgrammingGuide/FileSystemOverview/FileSystemOverview.html")],
+  related=[],
+  more=[("How to clear cache on Mac", "{HOME}clear-cache-mac/", "What is safe to delete in your caches, and what to leave alone."),
+        ("How to clear VS Code cache on Mac", "{HOME}clear-vscode-cache-mac/", "Clear caches and logs, keep your settings and extensions."),
+        ("How to uninstall apps on Mac completely", "{HOME}uninstall-apps-mac/", "Delete an app and the settings and caches it leaves behind."),
+        ("How to free up space on Mac: 10 safe ways", "{HOME}free-up-space-mac/", "Caches, downloads, large and duplicate files, old apps.")],
+  alt="xoa-cache-outlook-mac"),
+
+# 39. xoa-cache-outlook-mac (VI)
+dict(
+  lang="vi", slug="xoa-cache-outlook-mac", topic="apps", date="2026-12-18", read="6 phút đọc", layout="A",
+  title="Cách xoá cache Outlook trên Mac, giữ thư (2026) | Tidymint",
+  desc="Xoá cache Outlook trên Mac: làm trống bộ nhớ đệm một thư mục trong Outlook, dọn bộ nhớ đệm tiện ích, và biết thư mục nào dọn được, thư mục nào là hộp thư.",
+  crumb="Xoá cache Outlook",
+  h1="Cách xoá cache Outlook trên Mac",
+  dek="Outlook giữ một bản thư trên Mac, cùng bộ nhớ đệm, nhật ký và file tiện ích bổ sung. Bài này chỉ ba cách xoá cache, và thư mục duy nhất không được đụng vào.",
+  side="Dọn bộ nhớ đệm và nhật ký Outlook. Hộp thư luôn được khoá.",
+  tldr="",
+  toc=[("noi-luu", "Outlook lưu dữ liệu ở đâu"),
+       ("lam-trong", "Làm trống bộ nhớ đệm một thư mục"),
+       ("tidymint", "Xoá cache Outlook bằng Tidymint"),
+       ("tien-ich", "Dọn bộ nhớ đệm tiện ích bổ sung"),
+       ("faq", "Câu hỏi thường gặp")],
+  howto=("Xoá cache Outlook trên Mac",
+         ["Kiểm tra Outlook đang kết nối với máy chủ Exchange.",
+          "Giữ Control và bấm thư mục Exchange ở ngăn điều hướng, chọn Properties.",
+          "Ở thẻ General, bấm Empty Cache.",
+          "Đợi Outlook tải lại các mục của thư mục từ máy chủ."]),
+  body='''
+<p>Một thư mục trong Outlook hiện thư cũ hoặc không đồng bộ, và bạn nghe nói xoá cache sẽ hết. Hoặc Outlook chiếm trên Mac nhiều chỗ hơn bạn nghĩ.</p>
+<p class="answer"><b>Trả lời ngắn:</b> trong Outlook, giữ Control và bấm một thư mục Exchange, chọn <b>Properties</b>, rồi bấm <b>Empty Cache</b> ở thẻ <b>General</b>. Outlook sẽ tải lại thư mục đó từ máy chủ. Thứ gì chưa đồng bộ sẽ mất, nên sao lưu trước. Muốn dọn bộ nhớ đệm và nhật ký mà không đụng tới thư, thoát Outlook bằng <kbd>⌘</kbd><kbd>Q</kbd> rồi dùng Tidymint.</p>
+<div class="tbl"><table class="ways"><tr><th>Cách</th><th>Dùng được ở</th><th>Ghi chú</th></tr>
+<tr><td>Empty Cache trong Outlook</td><td>Một thư mục Exchange, Outlook bản cũ</td><td>Mục chưa đồng bộ sẽ mất</td></tr>
+<tr><td>Dọn theo ứng dụng của Tidymint</td><td>Bộ nhớ đệm, nhật ký, gói tiện ích của Outlook</td><td>Thư và tài khoản luôn được khoá</td></tr>
+<tr><td>Dọn bộ nhớ đệm tiện ích</td><td>Tiện ích bổ sung Office trong Outlook</td><td>Gỡ luôn tiện ích bạn tự nạp</td></tr></table></div>
+
+<h2 id="noi-luu">Outlook lưu dữ liệu ở đâu</h2>
+<p>Microsoft gọi Outlook cho Mac là app thư lưu trên máy: nó giữ một bản thư trong hồ sơ ở thư mục người dùng. Hồ sơ đó nằm ở đây:</p>
+<p><code>~/Library/Group Containers/UBF8T346G9.Office/Outlook/Outlook 15 Profiles</code></p>
+<p>Đây là hộp thư của bạn trên máy này, không phải cache. Đừng xoá, cũng đừng dời đi: Microsoft không khuyên đặt hồ sơ trên ổ ngoài hay ổ mạng. Bộ nhớ đệm và nhật ký của Outlook nằm riêng, trong <code>~/Library/Containers/com.microsoft.Outlook</code>.</p>
+<p>Bộ nhớ đệm trên Mac là dữ liệu app tạo lại được. Hướng dẫn cho nhà phát triển của Apple còn cho phép macOS xoá thư mục Caches khi cần chỗ, nên app phải tự dựng lại được. Thư của bạn thì khác: nó chỉ nằm trong hồ sơ, và trên máy chủ nếu là tài khoản Exchange hay Microsoft 365.</p>
+
+<h2 id="lam-trong">Làm trống bộ nhớ đệm một thư mục trong Outlook</h2>
+<p>Hợp khi một thư mục Exchange hiện sai thư hoặc ngừng đồng bộ. Các bước dưới đây Microsoft viết cho Outlook bản cũ (legacy) với tài khoản Exchange. Mỗi lần chỉ làm một thư mục, phần còn lại của hộp thư giữ nguyên.</p>
+<ol>
+<li>Kiểm tra Mac đang có mạng và Outlook đang kết nối với máy chủ Exchange.</li>
+<li>Ở ngăn điều hướng, giữ Control và bấm (hoặc bấm chuột phải) vào thư mục, chọn <b>Properties</b>.</li>
+<li>Ở thẻ <b>General</b>, bấm <b>Empty Cache</b>.</li>
+</ol>
+<p>Khi thư mục đã trống, Outlook tự tải lại các mục từ máy chủ Exchange.</p>
+<div class="ptip"><p><b>Mẹo:</b> Microsoft cảnh báo Empty Cache xoá mọi thứ chưa đồng bộ với máy chủ, kể cả chứng chỉ thư của danh bạ. Sao lưu dữ liệu Outlook trước, và làm trống từng thư mục một.</p></div>
+
+<h2 id="tidymint">Xoá cache Outlook bằng Tidymint</h2>
+<p>Hợp khi bạn muốn dọn bộ nhớ đệm và nhật ký mà không đụng tới thư. Tidymint biết thư mục nào của Outlook là gì và gắn nhãn cho từng nhóm.</p>
+<ol>
+<li>Thoát Outlook. Trong Tidymint, bấm <b>Dọn theo ứng dụng</b>, rồi <b>Microsoft Outlook</b>.</li>
+<li>Xem các nhóm. <b>Bộ nhớ đệm và nhật ký</b> có nhãn <b>An toàn</b> và được chọn sẵn. <b>Gói tiện ích bổ sung</b> để bạn tự chọn. <b>Thư, tệp đính kèm, tài khoản</b> luôn <b>Khoá</b>.</li>
+<li>Bấm <b>Chuyển vào Thùng rác</b>, rồi xác nhận.</li>
+</ol>
+<figure class="fig-app wide"><img src="../byapp.jpg" alt="Dọn theo ứng dụng trong Tidymint: mỗi app ghi rõ phần dọn được và phần luôn được khoá" width="1600" height="1079" loading="lazy"><figcaption>Dọn theo ứng dụng trong Tidymint: mỗi app ghi rõ phần dọn được và phần luôn được khoá.</figcaption></figure>
+<p>Gói tiện ích bổ sung là các tiện ích Office mà Outlook đã tải về; lần sau dùng tiện ích, chúng tải lại. Nếu Outlook còn mở, Tidymint nhắc bạn tắt trước, vì app có thể đang ghi vào các file này. Thư mục có database bên trong luôn được bỏ qua. Mọi thứ luôn vào Thùng rác trước, và Hoàn tác trả lại khi chúng còn trong Thùng rác.</p>
+
+<h2 id="tien-ich">Dọn bộ nhớ đệm tiện ích bổ sung</h2>
+<p>Hợp khi một tiện ích Office trong Outlook nạp bản cũ hoặc không nạp được. Office giữ bộ nhớ đệm này để tiện ích khỏi tải lại file mỗi lần dùng. Hướng dẫn tiện ích của Microsoft ghi Outlook trên Mac không có nút để dọn nó, nên bạn dọn tay hai thư mục.</p>
+<ol>
+<li>Thoát Outlook.</li>
+<li>Trong Finder, chọn <b>Đi → Đi tới thư mục</b>, hoặc nhấn <kbd>⇧</kbd><kbd>⌘</kbd><kbd>G</kbd>.</li>
+<li>Mở <code>~/Library/Containers/com.Microsoft.OsfWebHost/Data/</code> và chuyển mọi thứ bên trong vào Thùng rác.</li>
+<li>Làm tương tự trong <code>~/Library/Containers/com.microsoft.Outlook/Data/Documents/wef</code>.</li>
+</ol>
+<p>Dọn trọn mỗi thư mục: Microsoft cảnh báo xoá lẻ từng file manifest có thể làm mọi tiện ích không nạp được nữa. Làm trống <code>wef</code> cũng gỡ các tiện ích bạn tự nạp, nên ghi lại chúng trước. Bộ nhớ đệm ở các chỗ khác trên Mac: xem <a href="{HOME}xoa-bo-nho-dem-macbook/">cách xoá bộ nhớ đệm trên MacBook</a>.</p>
+''',
+  faq=[("Xoá cache Outlook trên Mac có an toàn không?",
+        "Bộ nhớ đệm và nhật ký thì có: chúng nằm riêng với thư, Tidymint gắn nhãn An toàn. Empty Cache trên một thư mục thì khác. Microsoft nói thao tác này xoá mọi thứ chưa đồng bộ với máy chủ Exchange, nên sao lưu trước."),
+       ("Xoá cache Outlook có mất email không?",
+        "Không mất trên máy chủ. Empty Cache xoá bản trên máy của một thư mục, rồi Outlook tải lại từ Exchange. Mục chưa đồng bộ thì mất. Tidymint không bao giờ đụng vào hộp thư: thư mục Outlook 15 Profiles luôn được khoá."),
+       ("Cache Outlook trên Mac nằm ở đâu?",
+        "Bộ nhớ đệm và nhật ký của Outlook ở ~/Library/Containers/com.microsoft.Outlook/Data/Library. Thư của bạn ở chỗ khác, trong thư mục Outlook 15 Profiles bên trong ~/Library/Group Containers/UBF8T346G9.Office/Outlook. Để nguyên thư mục đó."),
+       ("Vì sao Outlook chiếm nhiều dung lượng trên Mac?",
+        "Outlook cho Mac giữ một bản thư trên máy trong thư mục hồ sơ, nên hộp thư lớn thì thư mục cũng lớn. Xoá cache không làm nó nhỏ đi. Dọn theo ứng dụng của Tidymint cho thấy cỡ hộp thư nhưng luôn khoá.")],
+  sources=[("Microsoft Learn: Outlook for Mac is a locally cached email client", "https://learn.microsoft.com/en-us/troubleshoot/outlook/installation/outlook-for-mac-is-a-locally-cached-email-client"),
+           ("Microsoft Support: Không nhận được email trong tài khoản Exchange trên Outlook for Mac (Empty Cache)", "https://support.microsoft.com/en-us/outlook/i-m-not-receiving-email-or-other-items-in-my-exchange-account-in-outlook-for-mac"),
+           ("Microsoft Learn: Clear the Office cache (tiện ích bổ sung)", "https://learn.microsoft.com/en-us/office/dev/add-ins/testing/clear-cache"),
+           ("Apple Developer: File System Basics (thư mục Caches)", "https://developer.apple.com/library/archive/documentation/FileManagement/Conceptual/FileSystemProgrammingGuide/FileSystemOverview/FileSystemOverview.html")],
+  related=[],
+  more=[("Cách xoá bộ nhớ đệm trên MacBook", "{HOME}xoa-bo-nho-dem-macbook/", "Phần nào xoá được, phần nào nên để yên."),
+        ("Cách xoá cache VS Code trên Mac", "{HOME}xoa-cache-vscode-mac/", "Dọn bộ nhớ đệm, nhật ký, giữ cài đặt và tiện ích."),
+        ("Cách gỡ app trên MacBook sạch sẽ", "{HOME}xoa-ung-dung-macbook/", "Xoá app cùng cài đặt và bộ nhớ đệm nó để lại."),
+        ("10 cách giải phóng dung lượng MacBook", "{HOME}giai-phong-dung-luong-macbook/", "Bộ nhớ đệm, file tải về, file lớn, file trùng, app cũ.")],
+  alt="clear-outlook-cache-mac"),
+
+# 40. clear-vscode-cache-mac (EN)
+dict(
+  lang="en", slug="clear-vscode-cache-mac", topic="apps", date="2026-12-18", read="6 min read", layout="A",
+  title="How to Clear VS Code Cache on Mac (2026) | Tidymint",
+  desc="Clear VS Code cache on Mac: which folders in Application Support/Code are cache, how to remove unused extensions, and what to keep so settings stay intact.",
+  crumb="Clear VS Code cache",
+  h1="How to Clear VS Code Cache on Mac",
+  dek="VS Code keeps caches, logs, per-project state and your extensions in two folders. Here is how to clear the cache, trim extensions, and keep your settings.",
+  side="Clear VS Code's cache and logs. Settings and extensions stay locked.",
+  tldr="",
+  toc=[("where", "Where VS Code keeps its data"),
+       ("finder", "Clear the cache folders in Finder"),
+       ("tidymint", "Clear VS Code cache with Tidymint"),
+       ("extensions", "Remove extensions you don't use"),
+       ("reset", "Start fresh: the clean uninstall"),
+       ("faq", "FAQ")],
+  howto=("Clear VS Code cache on Mac",
+         ["Quit VS Code with Command-Q.",
+          "In Finder, press Shift-Command-G and go to ~/Library/Application Support/Code.",
+          "Move the cache folders, such as Cache, CachedData and logs, to the Trash.",
+          "Open VS Code again."]),
+  body='''
+<p>VS Code shows a blank window after an update, or its folder in your Library keeps growing. Clearing the cache is quick, as long as you know which folders hold your settings.</p>
+<p class="answer"><b>The short answer:</b> quit VS Code with <kbd>⌘</kbd><kbd>Q</kbd>. In Finder, press <kbd>⇧</kbd><kbd>⌘</kbd><kbd>G</kbd> and go to <code>~/Library/Application Support/Code</code>. Move cache folders such as <code>Cache</code>, <code>CachedData</code>, <code>CachedExtensionVSIXs</code> and <code>logs</code> to the Trash. Leave the <code>User</code> folder: your settings live there.</p>
+<div class="tbl"><table class="ways"><tr><th>Way</th><th>What it clears</th><th>Note</th></tr>
+<tr><td>Finder</td><td>Cache and log folders</td><td>Leave the User folder alone</td></tr>
+<tr><td>Tidymint Clean by App</td><td>Cache and logs; you choose the rest</td><td>Settings and extensions stay locked</td></tr>
+<tr><td>Extensions view</td><td>Extensions you no longer use</td><td>Often the largest folder</td></tr>
+<tr><td>Clean uninstall</td><td>Everything, settings included</td><td>Back to before you installed VS Code</td></tr></table></div>
+
+<h2 id="where">Where VS Code keeps its data</h2>
+<p>VS Code uses two folders on a Mac. Your user data, settings included, lives in <code>~/Library/Application Support/Code</code>. Your settings file is <code>Code/User/settings.json</code>. Extensions live apart, in <code>~/.vscode/extensions</code>.</p>
+<p>On our test Mac, the Code folder held 513 MB. The largest cache inside it, <code>CachedExtensionVSIXs</code>, took 361 MB. The extensions folder took 864 MB.</p>
+
+<h2 id="finder">Clear the cache folders in Finder</h2>
+<p>Good for you if VS Code misbehaves after an update, or you want the space back without any app. VS Code's FAQ suggests deleting <code>GPUCache</code> when the window turns blank after an update.</p>
+<ol>
+<li>Quit VS Code with <kbd>⌘</kbd><kbd>Q</kbd>.</li>
+<li>In Finder, choose <b>Go → Go to Folder</b>, or press <kbd>⇧</kbd><kbd>⌘</kbd><kbd>G</kbd>, and enter <code>~/Library/Application Support/Code</code>.</li>
+<li>Select <code>Cache</code>, <code>CachedData</code>, <code>CachedExtensionVSIXs</code>, <code>CachedProfilesData</code>, <code>Code Cache</code>, <code>GPUCache</code> and <code>logs</code>, then drag them to the Trash.</li>
+<li>Open VS Code again.</li>
+</ol>
+<p>Don't touch <code>User</code>: it holds your settings, and <code>User/globalStorage</code> holds what extensions save. VS Code docs don't list the cache folders one by one; Tidymint's rule, built on a real Mac, treats these as cache.</p>
+
+<h2 id="tidymint">Clear VS Code cache with Tidymint</h2>
+<p>Good for you if you'd rather see each group with its size and a label before anything moves.</p>
+<ol>
+<li>Quit VS Code. In Tidymint, click <b>Clean by App</b>, then <b>Visual Studio Code</b>.</li>
+<li><b>Cache and logs</b> is marked <b>Safe</b> and ticked. <b>AI agent SDK cache</b> and <b>Per-project state</b> wait for you to choose. <b>Settings and extensions</b> is <b>Locked</b>.</li>
+<li>Click <b>Move to Trash</b>, then confirm.</li>
+</ol>
+<figure class="fig-app wide"><img src="../byapp.jpg" alt="Clean by App in Tidymint: Visual Studio Code with cache and logs, AI agent SDK cache, per-project state and settings listed apart" width="1600" height="1079" loading="lazy"><figcaption>Clean by App in Tidymint: Visual Studio Code with cache and logs, AI agent SDK cache, per-project state and settings listed apart.</figcaption></figure>
+<p>The AI agent SDK cache is downloaded by VS Code's built-in AI agent features and comes back when needed. Per-project state holds open editors, unsaved-file history and extension state for each project; clearing it loses that memory, not your files. If VS Code is open, Tidymint asks you to quit it first, and folders with a database inside are always left out. Everything goes to the Trash, and Undo puts it back while it's still there.</p>
+
+<h2 id="extensions">Remove extensions you don't use</h2>
+<p>Extensions often take more space than the cache. On our test Mac they took 864 MB, about twice the cache folders together. Tidymint keeps them locked, so remove the ones you don't need inside VS Code.</p>
+<ol>
+<li>Open the <b>Extensions</b> view: click the Extensions icon in the Activity Bar.</li>
+<li>Click the <b>Manage</b> gear next to an extension and choose <b>Uninstall</b>.</li>
+<li>Click <b>Restart Extensions</b> when VS Code asks.</li>
+</ol>
+<p>Prefer Terminal? <code>code --list-extensions</code> lists them, and <code>code --uninstall-extension publisher.extension</code> removes one by its ID.</p>
+<div class="ptip"><p><b>Pro tip:</b> before you delete anything to fix a problem, start a separate copy with <code>code --user-data-dir ~/vscode-test</code>. It runs with its own settings and extensions, so you can see whether a fresh profile fixes it.</p></div>
+
+<h2 id="reset">Start fresh: the clean uninstall</h2>
+<p>To remove everything, VS Code's docs say to delete <code>~/Library/Application Support/Code</code>, <code>~/.vscode-shared</code> and <code>~/.vscode</code>. That returns your Mac to the state before you installed VS Code, settings and extensions included. Run <code>code --list-extensions</code> first and save the list, so you can install them again later. For Xcode, Docker and other developer files, see <a href="{HOME}clean-developer-files-mac/">how to free up space from developer files</a>.</p>
+''',
+  faq=[("Is it safe to delete the VS Code cache on Mac?",
+        "Yes for folders like Cache, CachedData and logs, with VS Code closed. Tidymint marks them Safe and notes that VS Code rebuilds them on next launch. Leave the User folder and ~/.vscode alone: they hold your settings and extensions."),
+       ("Where is the VS Code cache on Mac?",
+        "Most of it is in ~/Library/Application Support/Code, in folders such as Cache, CachedData, CachedExtensionVSIXs, Code Cache, GPUCache and logs. A small part sits in ~/Library/Caches/com.microsoft.VSCode. Extensions live apart in ~/.vscode/extensions."),
+       ("Will clearing VS Code cache delete my settings or extensions?",
+        "No, as long as you leave the User folder and ~/.vscode in place. Settings are in Code/User/settings.json and extensions in ~/.vscode/extensions. Tidymint keeps both locked. Only a clean uninstall removes them."),
+       ("What is workspaceStorage in VS Code?",
+        "It holds per-project state: open editors, unsaved-file history and what extensions remember for each project. Tidymint lists it under Per-project state, unticked. Clearing it loses that memory, not your files.")],
+  sources=[("VS Code docs: Uninstall Visual Studio Code", "https://code.visualstudio.com/docs/setup/uninstall"),
+           ("VS Code docs: User and workspace settings", "https://code.visualstudio.com/docs/configure/settings"),
+           ("VS Code docs: Extension Marketplace", "https://code.visualstudio.com/docs/configure/extensions/extension-marketplace"),
+           ("VS Code docs: Command Line Interface", "https://code.visualstudio.com/docs/configure/command-line"),
+           ("VS Code docs: FAQ (blank window, GPUCache)", "https://code.visualstudio.com/docs/supporting/faq")],
+  related=[],
+  more=[("Xcode, Docker, node_modules: free up space on Mac", "{HOME}clean-developer-files-mac/", "Build data, simulators, packages and local AI models."),
+        ("How to delete local AI models on Mac", "{HOME}delete-local-ai-models-mac/", "Ollama, LM Studio and Hugging Face, one model at a time."),
+        ("How to clear cache on Mac", "{HOME}clear-cache-mac/", "What is safe to delete in your caches, and what to leave alone."),
+        ("How to clear Outlook cache on Mac", "{HOME}clear-outlook-cache-mac/", "Clear caches and logs, keep your mailbox.")],
+  alt="xoa-cache-vscode-mac"),
+
+# 40. xoa-cache-vscode-mac (VI)
+dict(
+  lang="vi", slug="xoa-cache-vscode-mac", topic="apps", date="2026-12-18", read="6 phút đọc", layout="A",
+  title="Xoá cache VS Code trên Mac, giữ cài đặt (2026) | Tidymint",
+  desc="Xoá cache VS Code trên Mac: thư mục nào trong Application Support/Code là cache, cách gỡ tiện ích không dùng, và phần nào cần giữ để không mất cài đặt.",
+  crumb="Xoá cache VS Code",
+  h1="Cách xoá cache VS Code trên Mac",
+  dek="VS Code giữ bộ nhớ đệm, nhật ký, trạng thái từng dự án và tiện ích trong hai thư mục. Bài này chỉ cách xoá cache, bớt tiện ích, mà vẫn giữ cài đặt.",
+  side="Dọn bộ nhớ đệm và nhật ký VS Code. Cài đặt và tiện ích luôn được khoá.",
+  tldr="",
+  toc=[("noi-luu", "VS Code lưu dữ liệu ở đâu"),
+       ("finder", "Xoá thư mục cache bằng Finder"),
+       ("tidymint", "Xoá cache VS Code bằng Tidymint"),
+       ("tien-ich", "Gỡ tiện ích không dùng"),
+       ("go-sach", "Làm lại từ đầu: gỡ sạch"),
+       ("faq", "Câu hỏi thường gặp")],
+  howto=("Xoá cache VS Code trên Mac",
+         ["Thoát VS Code bằng Command-Q.",
+          "Trong Finder, nhấn Shift-Command-G, đi tới ~/Library/Application Support/Code.",
+          "Chuyển các thư mục cache như Cache, CachedData, logs vào Thùng rác.",
+          "Mở lại VS Code."]),
+  body='''
+<p>VS Code hiện cửa sổ trắng sau khi cập nhật, hoặc thư mục của nó trong Thư viện cứ phình ra. Xoá cache rất nhanh, miễn là bạn biết thư mục nào đang giữ cài đặt.</p>
+<p class="answer"><b>Trả lời ngắn:</b> thoát VS Code bằng <kbd>⌘</kbd><kbd>Q</kbd>. Trong Finder, nhấn <kbd>⇧</kbd><kbd>⌘</kbd><kbd>G</kbd> rồi đi tới <code>~/Library/Application Support/Code</code>. Chuyển các thư mục cache như <code>Cache</code>, <code>CachedData</code>, <code>CachedExtensionVSIXs</code>, <code>logs</code> vào Thùng rác. Để nguyên thư mục <code>User</code>: cài đặt của bạn nằm ở đó.</p>
+<div class="tbl"><table class="ways"><tr><th>Cách</th><th>Xoá được gì</th><th>Ghi chú</th></tr>
+<tr><td>Finder</td><td>Thư mục cache và nhật ký</td><td>Để yên thư mục User</td></tr>
+<tr><td>Dọn theo ứng dụng của Tidymint</td><td>Bộ nhớ đệm, nhật ký; phần còn lại bạn tự chọn</td><td>Cài đặt và tiện ích luôn được khoá</td></tr>
+<tr><td>Mục Tiện ích trong VS Code</td><td>Tiện ích không còn dùng</td><td>Thường là thư mục lớn nhất</td></tr>
+<tr><td>Gỡ sạch</td><td>Mọi thứ, kể cả cài đặt</td><td>Như lúc chưa cài VS Code</td></tr></table></div>
+
+<h2 id="noi-luu">VS Code lưu dữ liệu ở đâu</h2>
+<p>VS Code dùng hai thư mục trên Mac. Dữ liệu người dùng, gồm cả cài đặt, nằm trong <code>~/Library/Application Support/Code</code>. File cài đặt là <code>Code/User/settings.json</code>. Tiện ích mở rộng nằm riêng, trong <code>~/.vscode/extensions</code>.</p>
+<p>Trên máy thử của chúng tôi, thư mục Code chiếm 513 MB. Thư mục cache lớn nhất bên trong là <code>CachedExtensionVSIXs</code>, 361 MB. Thư mục tiện ích chiếm 864 MB.</p>
+
+<h2 id="finder">Xoá thư mục cache bằng Finder</h2>
+<p>Hợp khi VS Code lỗi sau cập nhật, hoặc bạn muốn lấy lại chỗ mà không cần app nào. Trang Hỏi đáp của VS Code gợi ý xoá <code>GPUCache</code> khi cửa sổ trắng sau cập nhật.</p>
+<ol>
+<li>Thoát VS Code bằng <kbd>⌘</kbd><kbd>Q</kbd>.</li>
+<li>Trong Finder, chọn <b>Đi → Đi tới thư mục</b>, hoặc nhấn <kbd>⇧</kbd><kbd>⌘</kbd><kbd>G</kbd>, rồi gõ <code>~/Library/Application Support/Code</code>.</li>
+<li>Chọn <code>Cache</code>, <code>CachedData</code>, <code>CachedExtensionVSIXs</code>, <code>CachedProfilesData</code>, <code>Code Cache</code>, <code>GPUCache</code>, <code>logs</code>, rồi kéo vào Thùng rác.</li>
+<li>Mở lại VS Code.</li>
+</ol>
+<p>Đừng đụng vào <code>User</code>: thư mục này giữ cài đặt, còn <code>User/globalStorage</code> giữ những gì tiện ích lưu lại. Tài liệu VS Code không liệt kê từng thư mục cache; luật của Tidymint, dựng trên máy Mac thật, xếp các thư mục này vào nhóm cache.</p>
+
+<h2 id="tidymint">Xoá cache VS Code bằng Tidymint</h2>
+<p>Hợp khi bạn muốn thấy từng nhóm kèm dung lượng và nhãn trước khi chuyển gì đi.</p>
+<ol>
+<li>Thoát VS Code. Trong Tidymint, bấm <b>Dọn theo ứng dụng</b>, rồi <b>Visual Studio Code</b>.</li>
+<li><b>Bộ nhớ đệm và nhật ký</b> có nhãn <b>An toàn</b> và được chọn sẵn. <b>Bộ nhớ đệm SDK trợ lý AI</b> và <b>Trạng thái từng dự án</b> để bạn tự chọn. <b>Cài đặt và tiện ích mở rộng</b> luôn <b>Khoá</b>.</li>
+<li>Bấm <b>Chuyển vào Thùng rác</b>, rồi xác nhận.</li>
+</ol>
+<figure class="fig-app wide"><img src="../byapp.jpg" alt="Dọn theo ứng dụng trong Tidymint: Visual Studio Code với bộ nhớ đệm và nhật ký, bộ nhớ đệm SDK trợ lý AI, trạng thái từng dự án và cài đặt tách riêng" width="1600" height="1079" loading="lazy"><figcaption>Dọn theo ứng dụng trong Tidymint: Visual Studio Code với bộ nhớ đệm và nhật ký, bộ nhớ đệm SDK trợ lý AI, trạng thái từng dự án và cài đặt tách riêng.</figcaption></figure>
+<p>Bộ nhớ đệm SDK trợ lý AI do tính năng trợ lý AI có sẵn trong VS Code tải về, khi cần sẽ tải lại. Trạng thái từng dự án gồm tab đang mở, lịch sử file chưa lưu và trạng thái tiện ích của từng dự án; dọn là mất phần ghi nhớ này, không mất file. Nếu VS Code còn mở, Tidymint nhắc bạn tắt trước, và thư mục có database bên trong luôn được bỏ qua. Mọi thứ luôn vào Thùng rác trước, và Hoàn tác trả lại khi chúng còn trong Thùng rác.</p>
+
+<h2 id="tien-ich">Gỡ tiện ích không dùng</h2>
+<p>Tiện ích thường chiếm nhiều chỗ hơn cache. Trên máy thử của chúng tôi, chúng chiếm 864 MB, gần gấp đôi các thư mục cache cộng lại. Tidymint luôn khoá phần này, nên gỡ những cái không cần ngay trong VS Code.</p>
+<ol>
+<li>Mở mục <b>Extensions</b> (Tiện ích): bấm biểu tượng Extensions trên Activity Bar, cột icon bên trái.</li>
+<li>Bấm bánh răng <b>Manage</b> cạnh tiện ích, chọn <b>Uninstall</b>.</li>
+<li>Bấm <b>Restart Extensions</b> khi VS Code hỏi.</li>
+</ol>
+<p>Quen Terminal? <code>code --list-extensions</code> liệt kê tiện ích, còn <code>code --uninstall-extension publisher.extension</code> gỡ một tiện ích theo ID.</p>
+<div class="ptip"><p><b>Mẹo:</b> trước khi xoá gì để sửa lỗi, mở một bản riêng bằng <code>code --user-data-dir ~/vscode-test</code>. Bản này chạy với cài đặt và tiện ích riêng, nên bạn biết được hồ sơ mới có hết lỗi không.</p></div>
+
+<h2 id="go-sach">Làm lại từ đầu: gỡ sạch</h2>
+<p>Muốn xoá hết, tài liệu VS Code hướng dẫn xoá <code>~/Library/Application Support/Code</code>, <code>~/.vscode-shared</code> và <code>~/.vscode</code>. Mac sẽ trở lại như trước khi cài VS Code, mất cả cài đặt và tiện ích. Chạy <code>code --list-extensions</code> trước và lưu danh sách lại, để sau này cài lại cho nhanh. Dọn Xcode, Docker và dữ liệu lập trình khác: xem <a href="{HOME}don-du-lieu-lap-trinh-mac/">cách dọn dữ liệu lập trình trên Mac</a>.</p>
+''',
+  faq=[("Xoá cache VS Code trên Mac có an toàn không?",
+        "Có, với các thư mục như Cache, CachedData, logs, khi VS Code đã thoát. Tidymint gắn nhãn An toàn và ghi VS Code tự tạo lại khi mở. Để yên thư mục User và ~/.vscode: chúng giữ cài đặt và tiện ích của bạn."),
+       ("Cache VS Code trên Mac nằm ở đâu?",
+        "Phần lớn nằm trong ~/Library/Application Support/Code, ở các thư mục Cache, CachedData, CachedExtensionVSIXs, Code Cache, GPUCache và logs. Một phần nhỏ nằm ở ~/Library/Caches/com.microsoft.VSCode. Tiện ích mở rộng thì nằm riêng trong ~/.vscode/extensions."),
+       ("Xoá cache VS Code có mất cài đặt hay tiện ích không?",
+        "Không, miễn là bạn để nguyên thư mục User và ~/.vscode. Cài đặt nằm trong Code/User/settings.json, tiện ích trong ~/.vscode/extensions. Tidymint luôn khoá cả hai. Chỉ khi gỡ sạch thì chúng mới mất."),
+       ("workspaceStorage trong VS Code là gì?",
+        "Là trạng thái từng dự án: tab đang mở, lịch sử file chưa lưu, những gì tiện ích ghi nhớ cho từng dự án. Tidymint xếp nó vào Trạng thái từng dự án, không chọn sẵn. Dọn là mất phần ghi nhớ, không mất file.")],
+  sources=[("Tài liệu VS Code: Uninstall Visual Studio Code", "https://code.visualstudio.com/docs/setup/uninstall"),
+           ("Tài liệu VS Code: User and workspace settings", "https://code.visualstudio.com/docs/configure/settings"),
+           ("Tài liệu VS Code: Extension Marketplace", "https://code.visualstudio.com/docs/configure/extensions/extension-marketplace"),
+           ("Tài liệu VS Code: Command Line Interface", "https://code.visualstudio.com/docs/configure/command-line"),
+           ("Tài liệu VS Code: FAQ (cửa sổ trắng, GPUCache)", "https://code.visualstudio.com/docs/supporting/faq")],
+  related=[],
+  more=[("Xcode, Docker, node_modules ngốn ổ Mac: dọn sao", "{HOME}don-du-lieu-lap-trinh-mac/", "Dữ liệu build, máy ảo, gói thư viện, mô hình AI."),
+        ("Cách xoá mô hình AI trên Mac", "{HOME}xoa-mo-hinh-ai-tren-mac/", "Ollama, LM Studio, Hugging Face, từng mô hình một."),
+        ("Cách xoá bộ nhớ đệm trên MacBook", "{HOME}xoa-bo-nho-dem-macbook/", "Phần nào xoá được, phần nào nên để yên."),
+        ("Cách xoá cache Outlook trên Mac", "{HOME}xoa-cache-outlook-mac/", "Dọn bộ nhớ đệm, nhật ký, giữ hộp thư.")],
+  alt="clear-vscode-cache-mac"),
+
+# 41. delete-local-ai-models-mac (EN)
+dict(
+  lang="en", slug="delete-local-ai-models-mac", topic="apps", date="2026-12-18", read="7 min read", layout="A",
+  title="How to Delete Local AI Models on Mac (2026) | Tidymint",
+  desc="Delete local AI models on Mac: remove Ollama models with ollama rm, clear the Hugging Face cache with hf cache rm, and free LM Studio models and old engines.",
+  crumb="Delete local AI models",
+  h1="How to Delete Local AI Models on Mac",
+  dek="Ollama, LM Studio and Hugging Face each keep models in their own folder, often several GB per model. Here is how to see them and delete the ones you don't use.",
+  side="See every local AI model by name and size. Nothing is ticked for you.",
+  tldr="",
+  toc=[("ollama", "Delete Ollama models"),
+       ("huggingface", "Clear the Hugging Face cache"),
+       ("lmstudio", "Delete LM Studio models and old engines"),
+       ("tidymint", "Delete AI models with Tidymint"),
+       ("faq", "FAQ")],
+  howto=("Delete an Ollama model on Mac",
+         ["Open Terminal.",
+          "Run ollama ls to list your models.",
+          "Run ollama rm followed by the model name.",
+          "Run ollama ls again to check it is gone."]),
+  body='''
+<p>You tried a few models in Ollama or LM Studio, and now your disk is short by tens of gigabytes. The models are still there, and each tool keeps them somewhere different.</p>
+<p class="answer"><b>The short answer:</b> for Ollama, run <code>ollama ls</code>, then <code>ollama rm</code> and the model name. For Hugging Face, run <code>hf cache ls</code>, then <code>hf cache rm</code> and the repo, such as <code>model/bert-base-cased</code>. For LM Studio, quit the app and move the model's folder out of <code>~/.lmstudio/models</code>. Tidymint lists all three by model name.</p>
+<div class="tbl"><table class="ways"><tr><th>Tool</th><th>Where models live</th><th>How to delete</th></tr>
+<tr><td>Ollama</td><td><code>~/.ollama/models</code></td><td><code>ollama rm</code></td></tr>
+<tr><td>Hugging Face</td><td><code>~/.cache/huggingface/hub</code></td><td><code>hf cache rm</code> (permanent)</td></tr>
+<tr><td>LM Studio</td><td><code>~/.lmstudio/models</code></td><td>Move the model folder to the Trash</td></tr>
+<tr><td>Tidymint</td><td>All three, one row per model</td><td>To the Trash, with Undo</td></tr></table></div>
+
+<h2 id="ollama">Delete Ollama models</h2>
+<p>Ollama keeps models in <code>~/.ollama/models</code>, unless you moved them with the <code>OLLAMA_MODELS</code> variable. Models share files, so use Ollama's own command rather than deleting files by hand.</p>
+<ol>
+<li>Open Terminal.</li>
+<li>Run <code>ollama ls</code> to see your models and their sizes.</li>
+<li>Run <code>ollama rm gemma4</code>, with your model's name in place of <code>gemma4</code>.</li>
+<li>Run <code>ollama ls</code> again to check it's gone.</li>
+</ol>
+<p>Need it later? <code>ollama pull gemma4</code> downloads it again. Don't delete the whole <code>~/.ollama</code> folder just to remove models: it also holds the key Ollama uses to sign in to ollama.com.</p>
+
+<h2 id="huggingface">Clear the Hugging Face cache</h2>
+<p>Hugging Face tools download models to <code>~/.cache/huggingface/hub</code>, unless you set <code>HF_HOME</code> or <code>HF_HUB_CACHE</code>. Its <code>hf</code> command shows and deletes them.</p>
+<ol>
+<li>Run <code>hf cache ls</code> to see what is stored and how big it is.</li>
+<li>Run <code>hf cache rm model/bert-base-cased</code>, with your repo in its place, and confirm.</li>
+<li>Run <code>hf cache prune</code> to remove leftovers: old revisions, unfinished downloads and shared files no repo uses.</li>
+</ol>
+<p><code>hf cache rm</code> deletes for good; it doesn't use the Trash. Large files can be shared between repos, so delete with <code>hf</code> rather than by hand: Hugging Face warns that other tools may delete a shared file another repo still uses.</p>
+<div class="ptip"><p><b>Pro tip:</b> add <code>--dry-run</code> to <code>hf cache rm</code> to see what would be deleted and how much space it frees, before anything goes.</p></div>
+
+<h2 id="lmstudio">Delete LM Studio models and old engines</h2>
+<p>LM Studio keeps models in <code>~/.lmstudio/models</code>, one folder per publisher, then one per model. You can change that folder in the <b>My Models</b> tab, so check there first.</p>
+<ol>
+<li>Quit LM Studio.</li>
+<li>In Finder, press <kbd>⇧</kbd><kbd>⌘</kbd><kbd>G</kbd> and go to <code>~/.lmstudio/models</code>.</li>
+<li>Open the publisher's folder and drag the model's folder to the Trash.</li>
+</ol>
+<p>Careful with models you added using <code>lms import</code>: by default it moves the file in, so the copy in LM Studio may be the only one. LM Studio's engines take space too. On our test Mac, two versions of both the llama.cpp and MLX engines sat side by side after updates. <code>lms runtime ls</code> lists them and <code>lms runtime remove</code> uninstalls one.</p>
+
+<h2 id="tidymint">Delete AI models with Tidymint</h2>
+<p>Good for you if you'd rather see every model by name and size first. Tidymint finds Ollama, Hugging Face and LM Studio, also when you moved their folders with <code>launchctl setenv</code> or in LM Studio's My Models tab.</p>
+<ol>
+<li>Quit Ollama and LM Studio. In Tidymint, click <b>Clean by App</b>, then <b>Ollama</b>, <b>Hugging Face</b> or <b>LM Studio</b>.</li>
+<li>Tick the models you no longer use. Nothing is ticked for you. In LM Studio, <b>Old engine versions</b> is listed too; the versions in use stay, so your models still run.</li>
+<li>Click <b>Move to Trash</b>, then confirm.</li>
+</ol>
+<figure class="fig-app wide"><img src="../byapp.jpg" alt="Clean by App in Tidymint: each app shows what can be cleaned and what stays locked" width="1600" height="1079" loading="lazy"><figcaption>Clean by App in Tidymint: each app shows what can be cleaned and what stays locked.</figcaption></figure>
+<p>Files that several Ollama models share get their own line, and go only when every model using them is ticked. A shared Hugging Face file goes with a model only when no other model uses it. Ollama's sign-in key, your Hugging Face token and the LM Studio engines in use are locked. Tidymint reads the list again just before cleaning; if anything changed, nothing moves. Everything goes to the Trash, and Undo puts it back while it's still there.</p>
+''',
+  faq=[("Where are Ollama models stored on Mac?",
+        "In ~/.ollama/models. If you set the OLLAMA_MODELS variable, they are in that folder instead. For the Ollama app on a Mac, Ollama says to set variables with launchctl setenv, then restart the app."),
+       ("Can I delete the .ollama folder?",
+        "Not just to remove models. It holds your models and the key Ollama uses to sign in to ollama.com. Remove models with ollama rm. Ollama's uninstall steps delete ~/.ollama only when you remove Ollama completely."),
+       ("How do I clear the Hugging Face cache on Mac?",
+        "Run hf cache ls to see what is stored, then hf cache rm with the repo name to delete it, and hf cache prune for leftovers. The cache is in ~/.cache/huggingface/hub unless you set HF_HOME or HF_HUB_CACHE."),
+       ("Can I get a deleted model back?",
+        "Usually yes: ollama pull downloads an Ollama model again, and Hugging Face downloads a model the next time a tool needs it. A model you added with lms import may exist nowhere else. With Tidymint, Undo puts it back from the Trash.")],
+  sources=[("Ollama docs: FAQ (where models are stored, environment variables on Mac)", "https://docs.ollama.com/faq"),
+           ("Ollama docs: CLI reference", "https://docs.ollama.com/cli"),
+           ("Ollama docs: macOS (files and uninstall)", "https://docs.ollama.com/macos"),
+           ("Hugging Face docs: Manage the huggingface_hub cache", "https://huggingface.co/docs/huggingface_hub/guides/manage-cache"),
+           ("Hugging Face docs: Environment variables", "https://huggingface.co/docs/huggingface_hub/package_reference/environment_variables"),
+           ("LM Studio docs: Download a model (change the models folder)", "https://lmstudio.ai/docs/app/basics/download-model"),
+           ("LM Studio docs: Import models (folder structure)", "https://lmstudio.ai/docs/app/advanced/import-model"),
+           ("LM Studio docs: lms import", "https://lmstudio.ai/docs/cli/local-models/import"),
+           ("LM Studio docs: lms runtime", "https://lmstudio.ai/docs/cli/runtime/runtime")],
+  related=[],
+  more=[("Xcode, Docker, node_modules: free up space on Mac", "{HOME}clean-developer-files-mac/", "Build data, simulators, packages and local AI models."),
+        ("How to clear VS Code cache on Mac", "{HOME}clear-vscode-cache-mac/", "Clear caches and logs, keep your settings and extensions."),
+        ("How to find large files on Mac", "{HOME}find-large-files-mac/", "See which files and folders take the most space."),
+        ("Why your Mac keeps filling up on its own", "{HOME}mac-storage-keeps-filling-up/", "Six things that quietly eat space, and how to stop each one.")],
+  alt="xoa-mo-hinh-ai-tren-mac"),
+
+# 41. xoa-mo-hinh-ai-tren-mac (VI)
+dict(
+  lang="vi", slug="xoa-mo-hinh-ai-tren-mac", topic="apps", date="2026-12-18", read="7 phút đọc", layout="A",
+  title="Xoá mô hình AI trên Mac: Ollama, LM Studio (2026) | Tidymint",
+  desc="Xoá mô hình AI trên Mac: gỡ model Ollama bằng ollama rm, dọn cache Hugging Face bằng hf cache rm, xoá model LM Studio và bộ máy bản cũ để lấy lại ổ.",
+  crumb="Xoá mô hình AI",
+  h1="Cách xoá mô hình AI trên Mac",
+  dek="Ollama, LM Studio và Hugging Face mỗi bên giữ mô hình ở một thư mục riêng, thường vài GB mỗi mô hình. Bài này chỉ cách xem chúng và xoá cái bạn không dùng.",
+  side="Xem từng mô hình AI theo tên và dung lượng. Không chọn sẵn cái nào.",
+  tldr="",
+  toc=[("ollama", "Xoá mô hình Ollama"),
+       ("huggingface", "Dọn cache Hugging Face"),
+       ("lmstudio", "Xoá mô hình và bộ máy cũ của LM Studio"),
+       ("tidymint", "Xoá mô hình AI bằng Tidymint"),
+       ("faq", "Câu hỏi thường gặp")],
+  howto=("Xoá mô hình Ollama trên Mac",
+         ["Mở Terminal.",
+          "Chạy ollama ls để xem danh sách mô hình.",
+          "Chạy ollama rm kèm tên mô hình.",
+          "Chạy lại ollama ls để chắc mô hình đã mất."]),
+  body='''
+<p>Bạn thử vài mô hình trong Ollama hay LM Studio, giờ ổ hụt mất mấy chục GB. Các mô hình vẫn nằm đó, và mỗi công cụ cất chúng một nơi.</p>
+<p class="answer"><b>Trả lời ngắn:</b> với Ollama, chạy <code>ollama ls</code>, rồi <code>ollama rm</code> kèm tên mô hình. Với Hugging Face, chạy <code>hf cache ls</code>, rồi <code>hf cache rm</code> kèm tên repo, ví dụ <code>model/bert-base-cased</code>. Với LM Studio, thoát app rồi chuyển thư mục mô hình ra khỏi <code>~/.lmstudio/models</code>. Tidymint liệt kê cả ba theo tên mô hình.</p>
+<div class="tbl"><table class="ways"><tr><th>Công cụ</th><th>Mô hình nằm ở</th><th>Cách xoá</th></tr>
+<tr><td>Ollama</td><td><code>~/.ollama/models</code></td><td><code>ollama rm</code></td></tr>
+<tr><td>Hugging Face</td><td><code>~/.cache/huggingface/hub</code></td><td><code>hf cache rm</code> (xoá hẳn)</td></tr>
+<tr><td>LM Studio</td><td><code>~/.lmstudio/models</code></td><td>Chuyển thư mục mô hình vào Thùng rác</td></tr>
+<tr><td>Tidymint</td><td>Cả ba, mỗi mô hình một dòng</td><td>Vào Thùng rác, hoàn tác được</td></tr></table></div>
+
+<h2 id="ollama">Xoá mô hình Ollama</h2>
+<p>Ollama cất mô hình ở <code>~/.ollama/models</code>, trừ khi bạn đã dời đi bằng biến <code>OLLAMA_MODELS</code>. Các mô hình dùng chung file với nhau, nên dùng lệnh của Ollama thay vì xoá file bằng tay.</p>
+<ol>
+<li>Mở Terminal.</li>
+<li>Chạy <code>ollama ls</code> để xem các mô hình và dung lượng.</li>
+<li>Chạy <code>ollama rm gemma4</code>, thay <code>gemma4</code> bằng tên mô hình của bạn.</li>
+<li>Chạy lại <code>ollama ls</code> để chắc mô hình đã mất.</li>
+</ol>
+<p>Sau này cần lại? <code>ollama pull gemma4</code> tải về lần nữa. Đừng xoá cả thư mục <code>~/.ollama</code> chỉ để bỏ mô hình: trong đó còn có khoá Ollama dùng để đăng nhập ollama.com.</p>
+
+<h2 id="huggingface">Dọn cache Hugging Face</h2>
+<p>Các công cụ Hugging Face tải mô hình về <code>~/.cache/huggingface/hub</code>, trừ khi bạn đặt <code>HF_HOME</code> hay <code>HF_HUB_CACHE</code>. Lệnh <code>hf</code> giúp xem và xoá chúng.</p>
+<ol>
+<li>Chạy <code>hf cache ls</code> để xem đang lưu gì, chiếm bao nhiêu.</li>
+<li>Chạy <code>hf cache rm model/bert-base-cased</code>, thay bằng repo của bạn, rồi xác nhận.</li>
+<li>Chạy <code>hf cache prune</code> để dọn phần thừa: bản cũ, bản tải dở, file dùng chung không còn repo nào dùng.</li>
+</ol>
+<p><code>hf cache rm</code> xoá hẳn, không qua Thùng rác. File lớn có thể dùng chung giữa nhiều repo, nên xoá bằng <code>hf</code> thay vì bằng tay: Hugging Face cảnh báo công cụ khác có thể xoá nhầm file chung mà repo khác còn dùng.</p>
+<div class="ptip"><p><b>Mẹo:</b> thêm <code>--dry-run</code> vào <code>hf cache rm</code> để xem sẽ xoá gì, lấy lại bao nhiêu chỗ, trước khi xoá thật.</p></div>
+
+<h2 id="lmstudio">Xoá mô hình và bộ máy cũ của LM Studio</h2>
+<p>LM Studio cất mô hình ở <code>~/.lmstudio/models</code>, mỗi nhà phát hành một thư mục, trong đó mỗi mô hình một thư mục. Thư mục này đổi được ở thẻ <b>My Models</b>, nên xem ở đó trước.</p>
+<ol>
+<li>Thoát LM Studio.</li>
+<li>Trong Finder, nhấn <kbd>⇧</kbd><kbd>⌘</kbd><kbd>G</kbd> rồi đi tới <code>~/.lmstudio/models</code>.</li>
+<li>Mở thư mục nhà phát hành, kéo thư mục mô hình vào Thùng rác.</li>
+</ol>
+<p>Cẩn thận với mô hình thêm bằng <code>lms import</code>: lệnh này mặc định chuyển file vào, nên bản trong LM Studio có thể là bản duy nhất. Bộ máy chạy mô hình của LM Studio cũng chiếm chỗ. Trên máy thử của chúng tôi, mỗi bộ máy llama.cpp và MLX có hai bản nằm cạnh nhau sau các lần cập nhật. <code>lms runtime ls</code> liệt kê chúng, <code>lms runtime remove</code> gỡ một bản.</p>
+
+<h2 id="tidymint">Xoá mô hình AI bằng Tidymint</h2>
+<p>Hợp khi bạn muốn thấy từng mô hình theo tên và dung lượng trước. Tidymint tìm được Ollama, Hugging Face và LM Studio, kể cả khi bạn đã dời thư mục bằng <code>launchctl setenv</code> hay ở thẻ My Models của LM Studio.</p>
+<ol>
+<li>Thoát Ollama và LM Studio. Trong Tidymint, bấm <b>Dọn theo ứng dụng</b>, rồi <b>Ollama</b>, <b>Hugging Face</b> hoặc <b>LM Studio</b>.</li>
+<li>Tick các mô hình không còn dùng. Không có gì được chọn sẵn. Ở LM Studio còn có <b>Bộ máy bản cũ</b>; bản đang dùng được giữ nguyên nên mô hình vẫn chạy.</li>
+<li>Bấm <b>Chuyển vào Thùng rác</b>, rồi xác nhận.</li>
+</ol>
+<figure class="fig-app wide"><img src="../byapp.jpg" alt="Dọn theo ứng dụng trong Tidymint: mỗi app ghi rõ phần dọn được và phần luôn được khoá" width="1600" height="1079" loading="lazy"><figcaption>Dọn theo ứng dụng trong Tidymint: mỗi app ghi rõ phần dọn được và phần luôn được khoá.</figcaption></figure>
+<p>File mà nhiều mô hình Ollama dùng chung có dòng riêng, và chỉ đi khi mọi mô hình dùng nó đều được tick. File chung của Hugging Face chỉ đi theo một mô hình khi không mô hình nào khác dùng. Khoá đăng nhập Ollama, mã đăng nhập Hugging Face và bộ máy LM Studio đang dùng luôn được khoá. Ngay trước khi dọn, Tidymint đọc lại danh sách; có gì thay đổi thì không chuyển gì cả. Mọi thứ luôn vào Thùng rác trước, và Hoàn tác trả lại khi chúng còn trong Thùng rác.</p>
+''',
+  faq=[("Mô hình Ollama trên Mac nằm ở đâu?",
+        "Ở ~/.ollama/models. Nếu bạn đặt biến OLLAMA_MODELS thì mô hình nằm ở thư mục đó. Với app Ollama trên Mac, Ollama hướng dẫn đặt biến bằng launchctl setenv, rồi mở lại app."),
+       ("Có xoá được thư mục .ollama không?",
+        "Đừng xoá chỉ để bỏ mô hình. Thư mục này giữ mô hình và khoá Ollama dùng để đăng nhập ollama.com. Gỡ mô hình bằng ollama rm. Hướng dẫn của Ollama chỉ xoá ~/.ollama khi bạn gỡ hẳn Ollama khỏi máy."),
+       ("Dọn cache Hugging Face trên Mac thế nào?",
+        "Chạy hf cache ls để xem đang lưu gì, rồi hf cache rm kèm tên repo để xoá, và hf cache prune để dọn phần thừa. Cache nằm ở ~/.cache/huggingface/hub, trừ khi bạn đặt HF_HOME hay HF_HUB_CACHE."),
+       ("Xoá rồi có lấy lại mô hình được không?",
+        "Thường là được: ollama pull tải lại mô hình Ollama, Hugging Face tải lại khi công cụ cần tới. Mô hình thêm bằng lms import có thể không còn bản nào khác. Dọn bằng Tidymint thì Hoàn tác trả lại từ Thùng rác.")],
+  sources=[("Tài liệu Ollama: FAQ (nơi lưu mô hình, biến môi trường trên Mac)", "https://docs.ollama.com/faq"),
+           ("Tài liệu Ollama: các lệnh CLI", "https://docs.ollama.com/cli"),
+           ("Tài liệu Ollama: macOS (file và cách gỡ)", "https://docs.ollama.com/macos"),
+           ("Tài liệu Hugging Face: Manage the huggingface_hub cache", "https://huggingface.co/docs/huggingface_hub/guides/manage-cache"),
+           ("Tài liệu Hugging Face: Environment variables", "https://huggingface.co/docs/huggingface_hub/package_reference/environment_variables"),
+           ("Tài liệu LM Studio: Download a model (đổi thư mục mô hình)", "https://lmstudio.ai/docs/app/basics/download-model"),
+           ("Tài liệu LM Studio: Import models (cấu trúc thư mục)", "https://lmstudio.ai/docs/app/advanced/import-model"),
+           ("Tài liệu LM Studio: lms import", "https://lmstudio.ai/docs/cli/local-models/import"),
+           ("Tài liệu LM Studio: lms runtime", "https://lmstudio.ai/docs/cli/runtime/runtime")],
+  related=[],
+  more=[("Xcode, Docker, node_modules ngốn ổ Mac: dọn sao", "{HOME}don-du-lieu-lap-trinh-mac/", "Dữ liệu build, máy ảo, gói thư viện, mô hình AI."),
+        ("Cách xoá cache VS Code trên Mac", "{HOME}xoa-cache-vscode-mac/", "Dọn bộ nhớ đệm, nhật ký, giữ cài đặt và tiện ích."),
+        ("Cách tìm file lớn trên Mac", "{HOME}tim-file-lon-tren-mac/", "Xem file và thư mục nào chiếm nhiều chỗ nhất."),
+        ("Vì sao Mac tự đầy ổ", "{HOME}mac-tu-day-o/", "Sáu thứ âm thầm chiếm chỗ.")],
+  alt="delete-local-ai-models-mac"),
+]

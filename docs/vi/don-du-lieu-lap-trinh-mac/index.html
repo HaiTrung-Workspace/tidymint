@@ -421,6 +421,8 @@ html[data-theme=light]{--body:#0A0A0A;--bad:#9F1239;--warn-bg:#FEFCE8;--warn-edg
 .art .tcard details:not(.faq details){margin:auto 0 0;padding:6px 0 0;border:0;background:none;box-shadow:none;border-radius:0}
 .art .tcard details:not(.faq details)>summary{padding:0;font-weight:400;color:var(--sub)}
 .art .tcard details:not(.faq details)>summary:after{content:none}
+/* Video inside an article figure (wave 5 guides): fit the column like screenshots */
+.art figure video{display:block;width:100%;height:auto;border-radius:12px;border:1px solid var(--line)}
 </style>
 </head>
 <body id="top">
@@ -480,7 +482,7 @@ docker system df</pre>
 
 <h2 id="ai">Mô hình AI chạy trên máy</h2>
 <ul>
-<li><b>Ollama</b> lưu mô hình ở <code>~/.ollama/models</code>. Chạy <code>ollama list</code>, rồi <code>ollama rm tên-mô-hình</code> với mô hình không dùng.</li>
+<li><b>Ollama</b> lưu mô hình ở <code>~/.ollama/models</code>. Chạy <code>ollama list</code>, rồi <code>ollama rm tên-mô-hình</code> với mô hình không dùng. LM Studio và Hugging Face có trong bài <a href="../xoa-mo-hinh-ai-tren-mac/">xoá mô hình AI chạy tại máy trên Mac</a>.</li>
 <li><b>Hugging Face</b> tải về <code>~/.cache/huggingface</code>.</li>
 </ul>
 <p>Một mô hình có thể nặng vài GB, nên trên máy làm AI đây thường là chỗ giải phóng được nhiều nhất.</p>

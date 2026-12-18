@@ -13,7 +13,7 @@ var ms=document.querySelectorAll('.mesh i'),k=[.05,.08,.04,.05,.04,.07],tk=0;
 if(ms.length&&!matchMedia('(prefers-reduced-motion: reduce)').matches)addEventListener('scroll',function(){if(tk)return;tk=requestAnimationFrame(function(){tk=0;var y=Math.min(scrollY,3000);for(var i=0;i<ms.length;i++)ms[i].style.setProperty('--y',-Math.round(y*k[i])+'px')})},{passive:true});document.querySelectorAll('.thm button').forEach(function(b){b.addEventListener('click',function(){var m=b.getAttribute('data-m'),o=['system','light','dark'];
 if(matchMedia('(max-width:1100px)').matches)m=o[(o.indexOf(get())+1)%3];
 try{if(m==='system')localStorage.removeItem('tm-theme');else localStorage.setItem('tm-theme',m)}catch(e){}apply(m)})})})})();</script>
-<title>How to Copy and Paste on Mac: Every Way (2026) | Tidymint</title>
+<title>How to Copy, Cut and Paste on Mac: Every Way | Tidymint</title>
 <meta name="description" content="How to copy and paste on Mac: keyboard shortcuts, the Edit menu, right-click, moving files, pasting between devices and getting back older copies.">
 <link rel="canonical" href="https://tidymint.app/how-to-copy-and-paste-on-mac/">
 <link rel="alternate" hreflang="en" href="https://tidymint.app/how-to-copy-and-paste-on-mac/"><link rel="alternate" hreflang="vi" href="https://tidymint.app/vi/cach-copy-paste-tren-macbook/">
@@ -23,7 +23,7 @@ try{if(m==='system')localStorage.removeItem('tm-theme');else localStorage.setIte
 <link rel="manifest" href="../site.webmanifest">
 <meta name="theme-color" content="#030c09">
 <meta property="og:type" content="article">
-<meta property="og:title" content="How to Copy and Paste on Mac: Every Way (2026) | Tidymint">
+<meta property="og:title" content="How to Copy, Cut and Paste on Mac: Every Way | Tidymint">
 <meta property="og:description" content="How to copy and paste on Mac: keyboard shortcuts, the Edit menu, right-click, moving files, pasting between devices and getting back older copies.">
 <meta property="og:image" content="https://tidymint.app/og.jpg">
 <meta property="og:image:width" content="1200">
@@ -421,6 +421,8 @@ html[data-theme=light]{--body:#0A0A0A;--bad:#9F1239;--warn-bg:#FEFCE8;--warn-edg
 .art .tcard details:not(.faq details){margin:auto 0 0;padding:6px 0 0;border:0;background:none;box-shadow:none;border-radius:0}
 .art .tcard details:not(.faq details)>summary{padding:0;font-weight:400;color:var(--sub)}
 .art .tcard details:not(.faq details)>summary:after{content:none}
+/* Video inside an article figure (wave 5 guides): fit the column like screenshots */
+.art figure video{display:block;width:100%;height:auto;border-radius:12px;border:1px solid var(--line)}
 </style>
 </head>
 <body id="top">
@@ -430,7 +432,7 @@ html[data-theme=light]{--body:#0A0A0A;--bad:#9F1239;--warn-bg:#FEFCE8;--warn-edg
   <div class="navr"><div class="links"><a href="../#features">Features</a><a href="../guides/">Guides</a><a href="../plus/">Plus</a><a href="../#faq">FAQ</a><a href="https://github.com/HaiTrung-Workspace/tidymint">GitHub</a></div><a class="btn primary navcta" href="https://github.com/HaiTrung-Workspace/tidymint/releases/latest/download/Tidymint.zip">Download</a><div class="thm" role="group" aria-label="Theme"><button type="button" data-m="light" aria-label="Light" title="Light"><svg width="15" height="15" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="12" cy="12" r="4"/><path d="M12 2v2M12 20v2M4.9 4.9l1.4 1.4M17.7 17.7l1.4 1.4M2 12h2M20 12h2M4.9 19.1l1.4-1.4M17.7 6.3l1.4-1.4"/></svg></button><button type="button" data-m="dark" aria-label="Dark" title="Dark"><svg width="15" height="15" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M20 14.5A8 8 0 0 1 9.5 4a8 8 0 1 0 10.5 10.5z"/></svg></button><button type="button" data-m="system" aria-label="System" title="System"><svg width="15" height="15" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="3" y="4" width="18" height="12" rx="2"/><path d="M8 20h8M12 16v4"/></svg></button></div><div class="lang" role="group" aria-label="Language"><a href="../vi/cach-copy-paste-tren-macbook/" data-l="vi">VI</a><a class="on" href="./" data-l="en">EN</a></div><button class="mbtn" id="mbtn" type="button" aria-label="Menu" aria-expanded="false">☰</button></div>
 </nav></div></div>
 <div class="wrap">
-<div class="lay-a"><aside class="side" aria-label="On this page"><b>On this page</b><ol><li><a href="#shortcuts">Copy and paste with the keyboard</a></li><li><a href="#menus">Use the Edit menu or a right-click</a></li><li><a href="#files">Move files instead of copying them</a></li><li><a href="#devices">Paste on your iPhone or iPad</a></li><li><a href="#history">Get back something you copied earlier</a></li><li><a href="#faq">FAQ</a></li></ol><div class="scard"><img src="../icon.png?v=7b8e8ec1" alt="" width="40" height="40"><p>Keep everything you copy, and paste it back with one click.</p><a class="btn primary" href="https://github.com/HaiTrung-Workspace/tidymint/releases/latest/download/Tidymint.zip">Download Tidymint</a></div></aside><article class="art a">
+<div class="lay-a"><aside class="side" aria-label="On this page"><b>On this page</b><ol><li><a href="#shortcuts">Copy and paste with the keyboard</a></li><li><a href="#menus">Use the Edit menu or a right-click</a></li><li><a href="#files">Cut and paste files in Finder</a></li><li><a href="#devices">Paste on your iPhone or iPad</a></li><li><a href="#history">Get back something you copied earlier</a></li><li><a href="#faq">FAQ</a></li></ol><div class="scard"><img src="../icon.png?v=7b8e8ec1" alt="" width="40" height="40"><p>Keep everything you copy, and paste it back with one click.</p><a class="btn primary" href="https://github.com/HaiTrung-Workspace/tidymint/releases/latest/download/Tidymint.zip">Download Tidymint</a></div></aside><article class="art a">
   <p class="crumb"><a href="../">Home</a> › Copy and paste on Mac</p>
   <h1>How to Copy and Paste on Mac</h1>
   <p class="dek">Copy, cut and paste text, images and files on a Mac. The shortcuts, the menus, moving files in Finder, pasting to your iPhone, and getting back something you copied earlier.</p><p class="meta">Updated December 18, 2026</p>
@@ -464,7 +466,7 @@ html[data-theme=light]{--body:#0A0A0A;--bad:#9F1239;--warn-bg:#FEFCE8;--warn-edg
 </ul>
 <p>When a command is dimmed, the app doesn't allow it there. Each app decides what can be cut, copied or pasted.</p>
 
-<h2 id="files">Move files instead of copying them</h2>
+<h2 id="files">Cut and paste files in Finder</h2>
 <p>Finder has no Cut for files and folders. To move one:</p>
 <ol>
 <li>Select the file in Finder and press <kbd>⌘</kbd> <kbd>C</kbd>.</li>

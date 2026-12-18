@@ -176,3 +176,5 @@ html[data-theme=light]{--body:#0A0A0A;--bad:#9F1239;--warn-bg:#FEFCE8;--warn-edg
 .art .tcard details:not(.faq details){margin:auto 0 0;padding:6px 0 0;border:0;background:none;box-shadow:none;border-radius:0}
 .art .tcard details:not(.faq details)>summary{padding:0;font-weight:400;color:var(--sub)}
 .art .tcard details:not(.faq details)>summary:after{content:none}
+/* Video inside an article figure (wave 5 guides): fit the column like screenshots */
+.art figure video{display:block;width:100%;height:auto;border-radius:12px;border:1px solid var(--line)}
