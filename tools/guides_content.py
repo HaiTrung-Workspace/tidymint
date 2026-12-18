@@ -2368,7 +2368,7 @@ GUIDES.append(dict(
        ("Phím ⌃⌥S không chạy?", "Một app khác có thể đang giữ tổ hợp này, trang Mintdrop sẽ báo. Khi đó bạn mở kệ bằng cách lắc chuột, hoặc tắt phím đó ở app kia.")],
   sources=[("Apple: Kéo và thả mục trên Mac (giữ Option để chép)", "https://support.apple.com/guide/mac-help/mh35852/mac"),
            ("Chính sách quyền riêng tư của Tidymint (PRIVACY.md)", "https://github.com/HaiTrung-Workspace/tidymint/blob/main/PRIVACY.md")],
-  related=[("Cách chia đôi màn hình MacBook", "{HOME}mintangle-xep-cua-so-mac/"), ("Tidymint có an toàn không?", "{HOME}an-toan/"), ("Trang chủ Tidymint", "{HOME}")],
+  related=[('So sánh app kệ thả file', '{HOME}app-ke-tha-file-mac/'), ("Cách chia đôi màn hình MacBook", "{HOME}mintangle-xep-cua-so-mac/"), ("Tidymint có an toàn không?", "{HOME}an-toan/"), ("Trang chủ Tidymint", "{HOME}")],
   alt="mintdrop-drop-shelf-mac",
 ))
 
@@ -2419,7 +2419,7 @@ GUIDES.append(dict(
        ("⌃⌥S does nothing?", "Another app may hold that shortcut; the Mintdrop page says so. Open the shelf by shaking, or free the shortcut in the other app.")],
   sources=[("Apple: Drag and drop items on Mac (hold Option to copy)", "https://support.apple.com/guide/mac-help/mh35852/mac"),
            ("Tidymint privacy policy (PRIVACY.md)", "https://github.com/HaiTrung-Workspace/tidymint/blob/main/PRIVACY.md")],
-  related=[("How to split screen on Mac", "{HOME}mintangle-window-tiling-mac/"), ("Is Tidymint safe?", "{HOME}safety/"), ("Tidymint home", "{HOME}")],
+  related=[('Drop shelf apps compared', '{HOME}drop-shelf-apps-mac/'), ("How to split screen on Mac", "{HOME}mintangle-window-tiling-mac/"), ("Is Tidymint safe?", "{HOME}safety/"), ("Tidymint home", "{HOME}")],
   alt="mintdrop-ke-tha-file-mac",
 ))
 
@@ -2498,7 +2498,7 @@ GUIDES.append(dict(
            ("Apple: NSPasteboard accessBehavior (macOS 15.4 hỏi quyền đọc clipboard)", "https://developer.apple.com/documentation/appkit/nspasteboard/accessbehavior-86972"),
            ("nspasteboard.org: quy ước đánh dấu nội dung bí mật và tạm", "http://nspasteboard.org/"),
            ("Chính sách quyền riêng tư của Tidymint (PRIVACY.md)", "https://github.com/HaiTrung-Workspace/tidymint/blob/main/PRIVACY.md")],
-  related=[("Mintdrop: kệ thả file", "{HOME}mintdrop-ke-tha-file-mac/"), ("Tidymint có gửi dữ liệu đi không?", "{HOME}quyen-rieng-tu-tidymint/"), ("Trang chủ Tidymint", "{HOME}")],
+  related=[('So sánh app lịch sử clipboard', '{HOME}app-lich-su-clipboard-mac/'), ("Mintdrop: kệ thả file", "{HOME}mintdrop-ke-tha-file-mac/"), ("Tidymint có gửi dữ liệu đi không?", "{HOME}quyen-rieng-tu-tidymint/"), ("Trang chủ Tidymint", "{HOME}")],
   alt="mintclip-clipboard-history-mac",
 ))
 
@@ -2574,7 +2574,7 @@ GUIDES.append(dict(
            ("Apple: NSPasteboard accessBehavior (macOS 15.4 asks before reading the clipboard)", "https://developer.apple.com/documentation/appkit/nspasteboard/accessbehavior-86972"),
            ("nspasteboard.org: marking secret and temporary content", "http://nspasteboard.org/"),
            ("Tidymint privacy policy (PRIVACY.md)", "https://github.com/HaiTrung-Workspace/tidymint/blob/main/PRIVACY.md")],
-  related=[("Mintdrop: a drop shelf", "{HOME}mintdrop-drop-shelf-mac/"), ("Does Tidymint send your data anywhere?", "{HOME}tidymint-privacy/"), ("Tidymint home", "{HOME}")],
+  related=[('Clipboard managers for Mac compared', '{HOME}clipboard-managers-mac/'), ("Mintdrop: a drop shelf", "{HOME}mintdrop-drop-shelf-mac/"), ("Does Tidymint send your data anywhere?", "{HOME}tidymint-privacy/"), ("Tidymint home", "{HOME}")],
   alt="mintclip-lich-su-clipboard-mac",
 ))
 
@@ -2626,7 +2626,7 @@ GUIDES.append(dict(
            ("Apple: Xếp cửa sổ trên Mac", "https://support.apple.com/guide/mac-help/mchlef287e5d/mac"),
            ("Apple: Phím tắt xếp cửa sổ", "https://support.apple.com/guide/mac-help/mchl9674d0b0/mac"),
            ("Apple: Cài đặt Màn hình nền & Dock", "https://support.apple.com/guide/mac-help/mchlp1119/mac")],
-  related=[("Mintdrop: kệ thả file", "{HOME}mintdrop-ke-tha-file-mac/"), ("Tidymint có gửi dữ liệu đi không?", "{HOME}quyen-rieng-tu-tidymint/"), ("Trang chủ Tidymint", "{HOME}")],
+  related=[('So sánh app xếp cửa sổ Mac', '{HOME}app-xep-cua-so-mac/'), ("Mintdrop: kệ thả file", "{HOME}mintdrop-ke-tha-file-mac/"), ("Tidymint có gửi dữ liệu đi không?", "{HOME}quyen-rieng-tu-tidymint/"), ("Trang chủ Tidymint", "{HOME}")],
   alt="mintangle-window-tiling-mac",
 ))
 
@@ -2671,7 +2671,7 @@ GUIDES.append(dict(
            ("Apple: Tile windows on Mac", "https://support.apple.com/guide/mac-help/mchlef287e5d/mac"),
            ("Apple: Window tiling keyboard shortcuts", "https://support.apple.com/guide/mac-help/mchl9674d0b0/mac"),
            ("Apple: Desktop & Dock settings", "https://support.apple.com/guide/mac-help/mchlp1119/mac")],
-  related=[("Mintdrop: a drop shelf", "{HOME}mintdrop-drop-shelf-mac/"), ("Does Tidymint send your data anywhere?", "{HOME}tidymint-privacy/"), ("Tidymint home", "{HOME}")],
+  related=[('Window managers for Mac compared', '{HOME}window-manager-mac/'), ("Mintdrop: a drop shelf", "{HOME}mintdrop-drop-shelf-mac/"), ("Does Tidymint send your data anywhere?", "{HOME}tidymint-privacy/"), ("Tidymint home", "{HOME}")],
   alt="mintangle-xep-cua-so-mac",
 ))
 
@@ -2733,7 +2733,7 @@ GUIDES.append(dict(
            ("Apple: Cho phép app trợ năng truy cập máy Mac", "https://support.apple.com/guide/mac-help/mh43185/mac"),
            ("Apple: Kiểm soát quyền ghi màn hình và âm thanh hệ thống trên Mac", "https://support.apple.com/guide/mac-help/mchld6aa7d23/mac"),
            ("Chính sách quyền riêng tư của Tidymint (PRIVACY.md)", "https://github.com/HaiTrung-Workspace/tidymint/blob/main/PRIVACY.md")],
-  related=[("Cách chia đôi màn hình MacBook", "{HOME}mintangle-xep-cua-so-mac/"), ("Mintdrop: kệ thả file", "{HOME}mintdrop-ke-tha-file-mac/"), ("Tidymint có an toàn không?", "{HOME}an-toan/")],
+  related=[('So sánh app gọn thanh menu', '{HOME}app-gon-thanh-menu-mac/'), ("Cách chia đôi màn hình MacBook", "{HOME}mintangle-xep-cua-so-mac/"), ("Mintdrop: kệ thả file", "{HOME}mintdrop-ke-tha-file-mac/"), ("Tidymint có an toàn không?", "{HOME}an-toan/")],
   alt="mintbar-tidy-menu-bar-mac",
 ))
 
@@ -2793,7 +2793,7 @@ GUIDES.append(dict(
            ("Apple: Allow accessibility apps to access your Mac", "https://support.apple.com/guide/mac-help/mh43185/mac"),
            ("Apple: Control access to screen and system audio recording on Mac", "https://support.apple.com/guide/mac-help/mchld6aa7d23/mac"),
            ("Tidymint privacy policy (PRIVACY.md)", "https://github.com/HaiTrung-Workspace/tidymint/blob/main/PRIVACY.md")],
-  related=[("How to split screen on Mac", "{HOME}mintangle-window-tiling-mac/"), ("Mintdrop: a drop shelf", "{HOME}mintdrop-drop-shelf-mac/"), ("Is Tidymint safe?", "{HOME}safety/")],
+  related=[('Menu bar apps compared', '{HOME}menu-bar-apps-mac/'), ("How to split screen on Mac", "{HOME}mintangle-window-tiling-mac/"), ("Mintdrop: a drop shelf", "{HOME}mintdrop-drop-shelf-mac/"), ("Is Tidymint safe?", "{HOME}safety/")],
   alt="mintbar-gon-thanh-menu-mac",
 ))
 
@@ -4444,3 +4444,890 @@ GUIDES.extend([{'lang': 'en',
            ('Copy, paste không được trên Mac', '{HOME}copy-paste-khong-duoc-mac/', 'Kiểm gì trước, khi ⌘C hay ⌘V không chạy.'),
            ('Cách dán không định dạng trên Mac', '{HOME}dan-khong-dinh-dang-mac/', 'Chữ dán vào theo kiểu của tài liệu, ở mọi app.')],
   'alt': 'where-is-the-clipboard-on-mac'}])
+
+# Wave 2: comparisons, layout B (Paste's comparison post) in the layout A shell, 18/12/2026
+GUIDES.extend([{'lang': 'en',
+  'slug': 'clipboard-managers-mac',
+  'topic': 'compare',
+  'date': '2026-12-18',
+  'read': '7 min read',
+  'layout': 'A',
+  'title': 'Clipboard Managers for Mac Compared (2026) | Tidymint',
+  'desc': "Clipboard managers for Mac compared: Spotlight's history, Maccy, CopyClip 2, Paste, Raycast and Mintclip. What each keeps, what it costs, what it runs on.",
+  'crumb': 'Clipboard managers compared',
+  'h1': 'Clipboard Managers for Mac, Compared',
+  'dek': 'A Mac remembers only the last thing you copied. These apps keep the rest. What each one keeps, what it costs, what it runs on, and how to choose.',
+  'side': 'Keep your last 100 copies, images included, on your Mac.',
+  'tldr': '',
+  'toc': [('matters', 'What matters in a clipboard manager'), ('apps', 'The apps worth considering'), ('glance', 'At a glance'), ('start', 'Getting started with Mintclip'), ('faq', 'FAQ')],
+  'body': '\n'
+          '<p>Copy a link, then copy a line of text, and the link is gone. A clipboard manager fixes that: it keeps a history of what you copy, so you can find it and paste it again.</p>\n'
+          '<p>The apps below all do that core job. They differ in what they keep (text only, or images and files too), how long they keep it, whether it follows you to your iPhone, and what they '
+          'cost.</p>\n'
+          '<p>A clipboard sees passwords and private notes, so trust matters as much as features. Mintclip, part of Tidymint, is ours; we say so where it appears. Prices and versions are as listed '
+          "on each app's site or the App Store on December 18, 2026. Check them before you buy.</p>\n"
+          '\n'
+          '<h2 id="matters">What matters in a clipboard manager</h2>\n'
+          '<ul>\n'
+          '<li><b>Privacy:</b> where your history is stored, and whether password managers are skipped.</li>\n'
+          '<li><b>What it keeps:</b> text only, or also images, links and files.</li>\n'
+          '<li><b>How long:</b> a few hours, a set number of items, or until you delete.</li>\n'
+          '<li><b>Finding things:</b> search, filters, and text inside images.</li>\n'
+          "<li><b>Pasting:</b> one click into the app you're using, and plain text when you need it.</li>\n"
+          '<li><b>Other devices:</b> whether the history reaches your iPhone or iPad.</li>\n'
+          '<li><b>Price:</b> free, pay once, or a subscription.</li>\n'
+          '<li><b>Upkeep:</b> when the app was last updated.</li>\n'
+          '</ul>\n'
+          '\n'
+          '<h2 id="apps">The apps worth considering</h2>\n'
+          '<h3>Spotlight clipboard history (built in)</h3>\n'
+          "<p>Start with what's already on your Mac. Since macOS 26 Tahoe, Spotlight keeps recent copies: press ⌘Space, then ⌘4. You select an item, press ⌘C, then paste. Apple says it covers text "
+          'and files you copied.</p>\n'
+          '<ul>\n'
+          '<li><b>Good for:</b> light use on macOS 26 or later.</li>\n'
+          '<li><b>Trade-offs:</b> pasting takes an extra step, and clearing removes the whole history. Not on macOS 15 or earlier.</li>\n'
+          '<li><b>Price:</b> free, built in.</li>\n'
+          '<li><b>Runs on:</b> macOS 26 and later.</li>\n'
+          '</ul>\n'
+          '<h3><a href="https://maccy.app" rel="nofollow">Maccy</a></h3>\n'
+          '<p>Maccy is a free, open-source clipboard manager (MIT licence) that does one job: keeping your copy history at hand. You open it with ⇧⌘C, type, and press Return. Its App Store listing '
+          'says password managers are not logged and data never leaves your Mac. Version 2.8.0 came out on October 26, 2026.</p>\n'
+          '<ul>\n'
+          '<li><b>Good for:</b> a fast, keyboard-first history on one Mac, for free.</li>\n'
+          '<li><b>Trade-offs:</b> deliberately minimal, with no sync to other devices.</li>\n'
+          '<li><b>Price:</b> free on GitHub or Homebrew; $9.99 on the Mac App Store, same features, to support the developer.</li>\n'
+          '<li><b>Runs on:</b> macOS 14 and later.</li>\n'
+          '</ul>\n'
+          '<h3><a href="https://fiplab.com/apps/copyclip-for-mac" rel="nofollow">CopyClip 2</a></h3>\n'
+          '<p>CopyClip 2 from FIPLAB is a menu bar history for text. Its App Store listing describes up to 9,999 text clippings, pasting as plain text, pinning, excluding apps and skipping password '
+          'fields. It was last updated on November 18, 2026.</p>\n'
+          '<ul>\n'
+          '<li><b>Good for:</b> a cheap, simple text history on one Mac.</li>\n'
+          "<li><b>Trade-offs:</b> text only: images and files aren't kept. No iPhone app.</li>\n"
+          '<li><b>Price:</b> $7.99, one-time, on the Mac App Store.</li>\n'
+          '<li><b>Runs on:</b> macOS 12 and later.</li>\n'
+          '</ul>\n'
+          '<h3><a href="https://pasteapp.io" rel="nofollow">Paste</a></h3>\n'
+          '<p>Paste keeps text, links, images and files, and syncs them through your private iCloud to your iPhone and iPad. It adds pinboards, editing and a keyboard for iPhone. The current App '
+          'Store version needs macOS 26.</p>\n'
+          '<ul>\n'
+          '<li><b>Good for:</b> people who copy on a Mac and paste on an iPhone or iPad.</li>\n'
+          '<li><b>Trade-offs:</b> a subscription unless you pay for the lifetime plan; the App Store version needs macOS 26.</li>\n'
+          '<li><b>Price:</b> free to try for 7 days, then $3.99 a month, $29.99 a year, or $89.99 once.</li>\n'
+          '<li><b>Runs on:</b> macOS 26 and later (App Store), iPhone, iPad.</li>\n'
+          '</ul>\n'
+          '<h3><a href="https://www.raycast.com" rel="nofollow">Raycast</a></h3>\n'
+          '<p>Raycast is an app launcher with a clipboard history built in. The free personal plan keeps three months of history; Raycast Pro keeps it without a limit and adds AI features.</p>\n'
+          '<ul>\n'
+          '<li><b>Good for:</b> people who already use Raycast as their launcher.</li>\n'
+          '<li><b>Trade-offs:</b> you take on a whole launcher to get the history; unlimited history is a Pro feature.</li>\n'
+          '<li><b>Price:</b> free; Pro is a subscription.</li>\n'
+          '<li><b>Runs on:</b> Mac.</li>\n'
+          '</ul>\n'
+          '<h3>Mintclip (in Tidymint)</h3>\n'
+          '<p>Mintclip is the clipboard history in Tidymint, the Mac app we make. It keeps your last 100 copies on your Mac: text, links, images and files. Press ⌃⌥V, type a word, even one inside an '
+          "image, and click to paste straight into the app you're using. It skips content password managers mark as secret, and apps you add to its list.</p>\n"
+          '<figure class="fig-app wide"><img src="../mintclip.jpg" alt="The Mintclip list floating over Tidymint\'s Mintclip page, holding text, links, an image and a colour code" width="1600" '
+          'height="1050" loading="lazy"><figcaption>Mintclip: your recent copies, newest at the top, with a preview below.</figcaption></figure>\n'
+          '<ul>\n'
+          "<li><b>Good for:</b> a private history with images on macOS 14 or later, alongside Tidymint's other tools.</li>\n"
+          '<li><b>Trade-offs:</b> Mac only. Plain-text paste, 500 items, pinboards and iCloud sync between Macs need Plus.</li>\n'
+          '<li><b>Price:</b> free for 100 items. Tidymint Plus is a one-time purchase: $3.99 per tool or $10.99 for all five.</li>\n'
+          '<li><b>Runs on:</b> macOS 14 and later.</li>\n'
+          '</ul>\n'
+          '\n'
+          '<h2 id="glance">At a glance</h2>\n'
+          '<div class="tbl"><table><tr><th>App</th><th>Keeps</th><th>Price</th><th>Runs on</th><th>iPhone, iPad</th></tr>\n'
+          '<tr><td>Spotlight</td><td>Text, files</td><td>Free</td><td>macOS 26+</td><td>No</td></tr>\n'
+          '<tr><td>Maccy</td><td>Copy history</td><td>Free (App Store $9.99)</td><td>macOS 14+</td><td>No</td></tr>\n'
+          '<tr><td>CopyClip 2</td><td>Text, up to 9,999</td><td>$7.99 once</td><td>macOS 12+</td><td>No</td></tr>\n'
+          '<tr><td>Paste</td><td>Text, links, images, files</td><td>From $29.99 a year, or $89.99 once</td><td>macOS 26+</td><td>Yes</td></tr>\n'
+          '<tr><td>Raycast</td><td>3 months free</td><td>Free, Pro paid</td><td>Mac</td><td>No</td></tr>\n'
+          '<tr><td>Mintclip</td><td>100 items, images too</td><td>Free; Plus paid once</td><td>macOS 14+</td><td>No</td></tr></table></div>\n'
+          '<div class="ptip"><p><b>Pro tip:</b> whichever app you pick, add your banking app and password manager to its ignore list on day one.</p></div>\n'
+          '\n'
+          '<h2 id="start">Getting started with Mintclip</h2>\n'
+          '<ol>\n'
+          '<li>Download Tidymint and open it.</li>\n'
+          '<li>Choose <b>Tools → Mintclip</b> and click <b>Turn on Mintclip</b>. Allow pasting from other apps when macOS asks.</li>\n'
+          '<li>Copy as usual, then press <kbd>⌃</kbd> <kbd>⌥</kbd> <kbd>V</kbd> to see your history.</li>\n'
+          '</ol>\n'
+          '<p>The full walk-through: <a href="{HOME}mintclip-clipboard-history-mac/">clipboard history on Mac</a>.</p>\n',
+  'faq': [('What is a clipboard manager?', 'An app that keeps a history of what you copy, so you can find an older copy and paste it again. A Mac on its own keeps only the last one.'),
+          ('Does macOS have a clipboard history?', 'Yes, since macOS 26 Tahoe: press Command-Space, then Command-4, to see recent copies in Spotlight. Older versions keep only the last copy.'),
+          ('Which clipboard managers are free?', "Spotlight's history (macOS 26+), Maccy from GitHub, Raycast's free plan with three months of history, and Mintclip for 100 items."),
+          ('Is a clipboard manager safe?',
+           'It sees everything you copy, so check where it stores the history and whether it skips password managers. Maccy, Mintclip and CopyClip 2 say they skip passwords; add sensitive apps to '
+           'the ignore list too.')],
+  'sources': [('Maccy (GitHub)', 'https://github.com/p0deje/Maccy'),
+              ('Maccy on the Mac App Store', 'https://apps.apple.com/app/id1527619437'),
+              ('CopyClip 2 on the Mac App Store', 'https://apps.apple.com/app/id1020812363'),
+              ('Paste pricing', 'https://pasteapp.io/pricing'),
+              ('Paste on the Mac App Store', 'https://apps.apple.com/app/id967805235'),
+              ('Raycast pricing', 'https://www.raycast.com/pricing'),
+              ('Apple: Search your Clipboard history on Mac', 'https://support.apple.com/guide/mac-help/search-your-clipboard-history-mchl40d5b86b/26/mac/26')],
+  'related': [],
+  'more': [('Clipboard history on Mac', '{HOME}mintclip-clipboard-history-mac/', 'Find and paste back things you copied days ago.'),
+           ('Where is the clipboard on Mac?', '{HOME}where-is-the-clipboard-on-mac/', 'See your last copy, and recent ones.'),
+           ('How to paste without formatting on Mac', '{HOME}paste-without-formatting-mac/', 'Make pasted text match the document, in any app.'),
+           ('Menu bar apps compared', '{HOME}menu-bar-apps-mac/', 'Bartender, Ice, Hidden Bar and Mintbar.')],
+  'alt': 'app-lich-su-clipboard-mac'},
+ {'lang': 'en',
+  'slug': 'menu-bar-apps-mac',
+  'topic': 'compare',
+  'date': '2026-12-18',
+  'read': '7 min read',
+  'layout': 'A',
+  'title': 'Bartender, Ice or Hidden Bar? Menu Bar Apps | Tidymint',
+  'desc': 'Menu bar apps for Mac compared: macOS settings, Bartender, Ice, Hidden Bar and Mintbar. How each hides icons, what it costs, and which macOS it supports.',
+  'crumb': 'Menu bar apps compared',
+  'h1': 'Bartender, Ice or Hidden Bar? Menu Bar Apps Compared',
+  'dek': 'Every app wants an icon at the top of your screen. These tools hide, group or tidy them. How each one works, what it costs, which macOS it supports, and how to choose.',
+  'side': 'Gather menu bar icons into groups, one click away.',
+  'tldr': '',
+  'toc': [('matters', 'What matters in a menu bar app'), ('apps', 'The apps worth considering'), ('glance', 'At a glance'), ('start', 'Getting started with Mintbar'), ('faq', 'FAQ')],
+  'body': '\n'
+          '<p>Wi-Fi, battery, a VPN, cloud sync, a chat app: the right side of the menu bar fills up, and on a MacBook with a notch some icons end up out of reach.</p>\n'
+          '<p>The tools below take two approaches. Most hide icons you rarely need behind an arrow or a second bar. Mintbar groups icons instead, so each one stays a click away. They also differ in '
+          'price and in which macOS they support, which matters more since macOS 27 changed how the menu bar works.</p>\n'
+          '<p>A menu bar tool needs permissions such as Accessibility, so trust matters. Mintbar, part of Tidymint, is ours; we say so where it appears. Prices and versions are as listed on each '
+          "app's site, GitHub or the App Store on December 18, 2026.</p>\n"
+          '\n'
+          '<h2 id="matters">What matters in a menu bar app</h2>\n'
+          '<ul>\n'
+          '<li><b>How it tidies:</b> hides icons behind an arrow, moves them to a second bar, or groups them.</li>\n'
+          '<li><b>Reaching hidden icons:</b> a click, a hover, a shortcut or a search.</li>\n'
+          '<li><b>Your macOS:</b> support for the version you run, macOS 27 included.</li>\n'
+          '<li><b>Permissions:</b> what it asks for, and why.</li>\n'
+          '<li><b>Price:</b> free, pay once, or a subscription.</li>\n'
+          '<li><b>Upkeep:</b> when it was last updated.</li>\n'
+          '</ul>\n'
+          '\n'
+          '<h2 id="apps">The apps worth considering</h2>\n'
+          '<h3>macOS Menu Bar settings (built in)</h3>\n'
+          '<p>In System Settings → Menu Bar you choose which system items and app icons appear, and hold ⌘ to drag icons into order or off the bar. You can also hide the whole menu bar until you '
+          'point at it.</p>\n'
+          '<ul>\n'
+          '<li><b>Good for:</b> a few icons you can switch off for good.</li>\n'
+          '<li><b>Trade-offs:</b> an icon you turn off is gone until you turn it back on; nothing is grouped.</li>\n'
+          '<li><b>Price:</b> free, built in.</li>\n'
+          '<li><b>Runs on:</b> every Mac.</li>\n'
+          '</ul>\n'
+          '<h3><a href="https://www.macbartender.com" rel="nofollow">Bartender</a></h3>\n'
+          '<p>Bartender is the long-standing paid menu bar manager. Its site sells Bartender 7 as a one-time purchase, Bartender Pro as a yearly plan with a 14-day free trial, and a lifetime option, '
+          'for macOS 26 Tahoe and macOS 27.</p>\n'
+          '<ul>\n'
+          '<li><b>Good for:</b> people who want the most settings and automation.</li>\n'
+          '<li><b>Trade-offs:</b> paid; prices load on the site and change with offers.</li>\n'
+          '<li><b>Price:</b> one-time, yearly or lifetime; see the Bartender site.</li>\n'
+          '<li><b>Runs on:</b> macOS 26 and 27.</li>\n'
+          '</ul>\n'
+          '<h3><a href="https://github.com/jordanbaird/Ice" rel="nofollow">Ice</a></h3>\n'
+          '<p>Ice is a free, open-source menu bar manager (GPL-3.0) that hides icons and can show them on hover. Its last stable release, 0.11.12, came out on October 29, 2024; test builds followed '
+          'in 2025.</p>\n'
+          '<ul>\n'
+          '<li><b>Good for:</b> a free, open-source tool on macOS 14 or later.</li>\n'
+          '<li><b>Trade-offs:</b> no stable release since October 2024, so check it works on your macOS.</li>\n'
+          '<li><b>Price:</b> free.</li>\n'
+          '<li><b>Runs on:</b> macOS 14 and later.</li>\n'
+          '</ul>\n'
+          '<h3><a href="https://github.com/dwarvesf/hidden" rel="nofollow">Hidden Bar</a></h3>\n'
+          '<p>Hidden Bar is a free, open-source app (MIT) that hides icons behind an arrow: click it to show or hide them. Its README notes that the App Store build cannot hide icons on macOS 27; '
+          'there, use the GitHub or Homebrew build. Version 1.14.0 came out on December 17, 2026.</p>\n'
+          '<ul>\n'
+          '<li><b>Good for:</b> a simple, free arrow to tuck icons away.</li>\n'
+          "<li><b>Trade-offs:</b> on macOS 27, the App Store version doesn't hide icons.</li>\n"
+          '<li><b>Price:</b> free.</li>\n'
+          '<li><b>Runs on:</b> macOS 13 Ventura and later.</li>\n'
+          '</ul>\n'
+          '<h3>Mintbar (in Tidymint)</h3>\n'
+          '<p>Mintbar is the menu bar tool in Tidymint, the Mac app we make. On macOS 27 it puts the icons of the apps you choose behind one group icon: click the group and its apps open right '
+          'below, click one to open its menu. No app is quit. On macOS 14 to 26 it uses an arrow and a divider instead.</p>\n'
+          '<figure class="fig-app wide"><img src="../mintbar.jpg" alt="The Mintbar page in Tidymint: the apps with a menu bar icon and two groups, AI and Connection" width="1600" height="1079" '
+          'loading="lazy"><figcaption>The Mintbar page: which group each app is in, and the two groups in use.</figcaption></figure>\n'
+          '<ul>\n'
+          '<li><b>Good for:</b> keeping every icon reachable in groups, on macOS 27.</li>\n'
+          '<li><b>Trade-offs:</b> on macOS 27 it needs Accessibility and Screen Recording. Free is 2 groups of 4 apps; more needs Plus.</li>\n'
+          '<li><b>Price:</b> free for 2 groups. Tidymint Plus is a one-time purchase: $3.99 per tool or $10.99 for all five.</li>\n'
+          '<li><b>Runs on:</b> macOS 14 and later; groups on macOS 27.</li>\n'
+          '</ul>\n'
+          '\n'
+          '<h2 id="glance">At a glance</h2>\n'
+          '<div class="tbl"><table><tr><th>App</th><th>How it tidies</th><th>Price</th><th>Runs on</th><th>Last update</th></tr>\n'
+          '<tr><td>Menu Bar settings</td><td>Turn icons off</td><td>Free</td><td>Every Mac</td><td>With macOS</td></tr>\n'
+          '<tr><td>Bartender</td><td>Hide, second bar</td><td>Paid</td><td>macOS 26, 27</td><td>Bartender 7</td></tr>\n'
+          '<tr><td>Ice</td><td>Hide, show on hover</td><td>Free</td><td>macOS 14+</td><td>Oct 2024 (stable)</td></tr>\n'
+          '<tr><td>Hidden Bar</td><td>Arrow</td><td>Free</td><td>macOS 13+</td><td>Dec 2026</td></tr>\n'
+          '<tr><td>Mintbar</td><td>Groups (macOS 27)</td><td>Free; Plus paid once</td><td>macOS 14+</td><td>Dec 2026</td></tr></table></div>\n'
+          '<div class="ptip"><p><b>Pro tip:</b> run only one menu bar manager at a time. Two tools moving the same icons fight each other.</p></div>\n'
+          '\n'
+          '<h2 id="start">Getting started with Mintbar</h2>\n'
+          '<ol>\n'
+          '<li>Download Tidymint, move it to Applications and open it.</li>\n'
+          '<li>Choose <b>Tools → Mintbar</b> and click <b>Turn on</b>. On macOS 27, allow Accessibility and Screen &amp; System Audio Recording.</li>\n'
+          '<li>Under <b>Groups</b>, click <b>New group</b> and tick the apps to gather.</li>\n'
+          '</ol>\n'
+          '<p>The full walk-through: <a href="{HOME}mintbar-tidy-menu-bar-mac/">tidy a crowded menu bar with Mintbar</a>.</p>\n',
+  'faq': [('Is there a free alternative to Bartender?',
+           "Ice and Hidden Bar are free and open source, and Mintbar is free for two groups. On macOS 27, use the GitHub build of Hidden Bar: its App Store build can't hide icons there."),
+          ('Can I hide menu bar icons without an app?',
+           'You can turn icons off in System Settings, Menu Bar, or hold Command and drag them off the bar. They are gone, not hidden, until you turn them back on.'),
+          ('Why do menu bar icons disappear behind the notch?',
+           'The notch takes the middle of the bar, and when app menus are long the icons at the left of the icon area run out of room. Users report icons hidden behind it.'),
+          ('Can I run two menu bar managers at once?', "It's not a good idea: both try to move the same icons. Pick one, and quit the other before you switch.")],
+  'sources': [('Bartender: purchase options', 'https://www.macbartender.com/purchase/'),
+              ('Ice (GitHub)', 'https://github.com/jordanbaird/Ice'),
+              ('Hidden Bar (GitHub)', 'https://github.com/dwarvesf/hidden'),
+              ('Hidden Bar on the Mac App Store', 'https://apps.apple.com/app/id1452453066'),
+              ('Apple: Change Menu Bar settings on Mac', 'https://support.apple.com/guide/mac-help/mchlad96d366/mac')],
+  'related': [],
+  'more': [('How to customize the menu bar on Mac', '{HOME}customize-menu-bar-mac/', 'The settings macOS already has.'),
+           ('Tidy a crowded menu bar with Mintbar', '{HOME}mintbar-tidy-menu-bar-mac/', 'Gather icons into groups, each one click away.'),
+           ('Window managers for Mac compared', '{HOME}window-manager-mac/', 'Rectangle, Magnet, BetterSnapTool and Mintangle.'),
+           ('Clipboard managers compared', '{HOME}clipboard-managers-mac/', 'Maccy, CopyClip, Paste, Raycast and Mintclip.')],
+  'alt': 'app-gon-thanh-menu-mac'},
+ {'lang': 'en',
+  'slug': 'window-manager-mac',
+  'topic': 'compare',
+  'date': '2026-12-18',
+  'read': '7 min read',
+  'layout': 'A',
+  'title': 'Rectangle vs Magnet: Window Managers for Mac | Tidymint',
+  'desc': 'Window managers for Mac compared: macOS tiling, Rectangle, Magnet, BetterSnapTool and Mintangle. Shortcuts, snap areas, price and the macOS each needs.',
+  'crumb': 'Window managers compared',
+  'h1': 'Rectangle vs Magnet: Window Managers for Mac, Compared',
+  'dek': 'Snap windows to halves and corners with a key or a drag. What macOS already does, what Rectangle, Magnet, BetterSnapTool and Mintangle add, what they cost, and how to choose.',
+  'side': 'Snap windows to halves and corners with one key.',
+  'tldr': '',
+  'toc': [('matters', 'What matters in a window manager'), ('apps', 'The apps worth considering'), ('glance', 'At a glance'), ('start', 'Getting started with Mintangle'), ('faq', 'FAQ')],
+  'body': '\n'
+          '<p>You want a document on the left and a browser on the right, and you end up dragging window edges by hand, again, every morning.</p>\n'
+          '<p>Since macOS 15, a Mac can tile windows on its own. The apps below add more positions (corners, thirds), more ways to trigger them (shortcuts, snap areas), and settings to make them '
+          'yours. They differ in price, in how many layouts they offer, and in the macOS they need.</p>\n'
+          '<p>A window manager needs the Accessibility permission to move windows, so trust matters. Mintangle, part of Tidymint, is ours; we say so where it appears. Prices and versions are as '
+          "listed on each app's site, GitHub or the App Store on December 18, 2026.</p>\n"
+          '\n'
+          '<h2 id="matters">What matters in a window manager</h2>\n'
+          '<ul>\n'
+          '<li><b>Positions:</b> halves only, or corners, thirds and centre too.</li>\n'
+          '<li><b>Triggers:</b> keyboard shortcuts, dragging to an edge, or a menu.</li>\n'
+          '<li><b>Shortcuts you remember:</b> a clear default set you can change.</li>\n'
+          '<li><b>Several displays:</b> moving a window to the next screen.</li>\n'
+          '<li><b>Price:</b> free, pay once, or paid upgrades.</li>\n'
+          "<li><b>Your macOS:</b> the version it needs, and how it lives with macOS's own tiling.</li>\n"
+          '</ul>\n'
+          '\n'
+          '<h2 id="apps">The apps worth considering</h2>\n'
+          '<h3>macOS tiling (built in)</h3>\n'
+          '<p>On macOS 15 and later, drag a window to the left or right edge, use the Window menu, or press Fn-Control with an arrow key. Split View also puts two apps side by side in full '
+          'screen.</p>\n'
+          '<ul>\n'
+          '<li><b>Good for:</b> halves on macOS 15 or later, with nothing to install.</li>\n'
+          '<li><b>Trade-offs:</b> no keys for the four corners; not on macOS 14.</li>\n'
+          '<li><b>Price:</b> free, built in.</li>\n'
+          '<li><b>Runs on:</b> macOS 15 and later (tiling).</li>\n'
+          '</ul>\n'
+          '<h3><a href="https://rectangleapp.com" rel="nofollow">Rectangle</a></h3>\n'
+          '<p>Rectangle is free and open source. It moves and resizes windows with keyboard shortcuts or snap areas when you drag. A paid Rectangle Pro adds more, with a 10-day free trial. Version '
+          '2.0.6 came out on December 16, 2026.</p>\n'
+          '<ul>\n'
+          '<li><b>Good for:</b> a free, full set of shortcuts and snap areas.</li>\n'
+          '<li><b>Trade-offs:</b> the extra features are in the separate paid Pro app.</li>\n'
+          '<li><b>Price:</b> free; Rectangle Pro is paid.</li>\n'
+          '<li><b>Runs on:</b> macOS 14 and later.</li>\n'
+          '</ul>\n'
+          '<h3><a href="https://magnet.crowdcafe.com" rel="nofollow">Magnet</a></h3>\n'
+          '<p>Magnet arranges windows with trigger areas, keyboard shortcuts or the green button, and lets you add custom commands. Its App Store listing says perpetual licence, no subscription, no '
+          'in-app purchases. The last update was April 12, 2025.</p>\n'
+          '<ul>\n'
+          '<li><b>Good for:</b> a one-time purchase from the App Store.</li>\n'
+          '<li><b>Trade-offs:</b> paid, and updated less often lately.</li>\n'
+          '<li><b>Price:</b> $4.99, one-time, on the Mac App Store.</li>\n'
+          '<li><b>Runs on:</b> macOS 13 and later.</li>\n'
+          '</ul>\n'
+          '<h3><a href="https://folivora.ai" rel="nofollow">BetterSnapTool</a></h3>\n'
+          '<p>BetterSnapTool snaps windows when you drag them to a corner or edge, and lets you draw your own snap areas and give them shortcuts. Version 1.10.2 came out on October 18, 2026.</p>\n'
+          '<ul>\n'
+          '<li><b>Good for:</b> custom snap areas for little money.</li>\n'
+          '<li><b>Trade-offs:</b> built around dragging; fewer ready-made shortcuts.</li>\n'
+          '<li><b>Price:</b> $1.99, one-time, on the Mac App Store.</li>\n'
+          '<li><b>Runs on:</b> macOS 12 and later.</li>\n'
+          '</ul>\n'
+          '<h3>Mintangle (in Tidymint)</h3>\n'
+          '<p>Mintangle is the window tool in Tidymint, the Mac app we make. One key puts the front window in a half, a corner, the centre or full size: <kbd>⌃</kbd> <kbd>⌥</kbd> with an arrow for '
+          "halves, <kbd>⌃</kbd> <kbd>⌥</kbd> U, I, J, K for corners. You can also drag a window to an edge. It's off until you turn it on.</p>\n"
+          '<figure class="fig-app wide"><img src="../mintangle.jpg" alt="The Mintangle page in Tidymint with its keyboard shortcuts" width="1600" height="1079" loading="lazy"><figcaption>The '
+          'Mintangle page: every shortcut, with a small picture of where the window goes.</figcaption></figure>\n'
+          '<ul>\n'
+          "<li><b>Good for:</b> halves and corners with one key, on macOS 14 or later, next to Tidymint's other tools.</li>\n"
+          '<li><b>Trade-offs:</b> thirds, moving to the next screen or desktop, and pressing a key again to change width need Plus.</li>\n'
+          '<li><b>Price:</b> free for the basic positions. Tidymint Plus is a one-time purchase: $3.99 per tool or $10.99 for all five.</li>\n'
+          '<li><b>Runs on:</b> macOS 14 and later.</li>\n'
+          '</ul>\n'
+          '\n'
+          '<h2 id="glance">At a glance</h2>\n'
+          '<div class="tbl"><table><tr><th>App</th><th>Triggers</th><th>Price</th><th>Runs on</th><th>Last update</th></tr>\n'
+          '<tr><td>macOS tiling</td><td>Drag, Window menu, Fn-Control</td><td>Free</td><td>macOS 15+</td><td>With macOS</td></tr>\n'
+          '<tr><td>Rectangle</td><td>Shortcuts, snap areas</td><td>Free (Pro paid)</td><td>macOS 14+</td><td>Dec 2026</td></tr>\n'
+          '<tr><td>Magnet</td><td>Trigger areas, shortcuts, green button</td><td>$4.99 once</td><td>macOS 13+</td><td>Apr 2025</td></tr>\n'
+          '<tr><td>BetterSnapTool</td><td>Drag, custom areas, shortcuts</td><td>$1.99 once</td><td>macOS 12+</td><td>Oct 2026</td></tr>\n'
+          '<tr><td>Mintangle</td><td>Shortcuts, drag to an edge</td><td>Free; Plus paid once</td><td>macOS 14+</td><td>Dec 2026</td></tr></table></div>\n'
+          '<div class="ptip"><p><b>Pro tip:</b> on macOS 15 and later, turn off macOS\'s own drag-to-tile if your window manager also snaps on drag, so the two don\'t both react.</p></div>\n'
+          '\n'
+          '<h2 id="start">Getting started with Mintangle</h2>\n'
+          '<ol>\n'
+          '<li>Download Tidymint and open it.</li>\n'
+          '<li>Choose <b>Tools → Mintangle</b> and click <b>Turn on and grant permission</b>. Switch Tidymint on under Accessibility.</li>\n'
+          '<li>Press <kbd>⌃</kbd> <kbd>⌥</kbd> <kbd>←</kbd> to put the front window on the left half.</li>\n'
+          '</ol>\n'
+          '<p>The full walk-through: <a href="{HOME}mintangle-window-tiling-mac/">how to split screen on Mac with one key</a>.</p>\n',
+  'faq': [('Is there a free window manager for Mac?',
+           'Yes. macOS 15 and later tile windows on their own, Rectangle is free and open source, and Mintangle is free for halves, corners, centre and full size.'),
+          ('What is the difference between Rectangle and Magnet?',
+           'Rectangle is free and open source, with a separate paid Pro app. Magnet is a $4.99 one-time purchase on the App Store. Both use shortcuts and dragging to snap windows.'),
+          ('Does macOS have window snapping?',
+           'Since macOS 15, yes: drag a window to the left or right edge, use the Window menu, or press Fn-Control with an arrow key. There are no keys for corners.'),
+          ('Why does a window manager need Accessibility permission?',
+           "macOS only lets an app move and resize other apps' windows when you allow it under Privacy & Security, Accessibility. Grant it only to apps you trust.")],
+  'sources': [('Rectangle', 'https://rectangleapp.com'),
+              ('Rectangle (GitHub)', 'https://github.com/rxhanson/Rectangle'),
+              ('Magnet on the Mac App Store', 'https://apps.apple.com/app/id441258766'),
+              ('BetterSnapTool on the Mac App Store', 'https://apps.apple.com/app/id417375580'),
+              ('Apple: Tile windows on Mac', 'https://support.apple.com/guide/mac-help/mchlef287e5d/mac'),
+              ('Apple: Allow accessibility apps to access your Mac', 'https://support.apple.com/guide/mac-help/mh43185/mac')],
+  'related': [],
+  'more': [('How to split screen on Mac', '{HOME}mintangle-window-tiling-mac/', 'Two windows side by side, with one key.'),
+           ('Menu bar apps compared', '{HOME}menu-bar-apps-mac/', 'Bartender, Ice, Hidden Bar and Mintbar.'),
+           ('Drop shelf apps compared', '{HOME}drop-shelf-apps-mac/', 'Dropover, Yoink and Mintdrop.'),
+           ('Clipboard managers compared', '{HOME}clipboard-managers-mac/', 'Maccy, CopyClip, Paste, Raycast and Mintclip.')],
+  'alt': 'app-xep-cua-so-mac'},
+ {'lang': 'en',
+  'slug': 'drop-shelf-apps-mac',
+  'topic': 'compare',
+  'date': '2026-12-18',
+  'read': '6 min read',
+  'layout': 'A',
+  'title': 'Dropover vs Yoink: Drop Shelf Apps for Mac (2026) | Tidymint',
+  'desc': 'Drop shelf apps for Mac compared: Dropover, Yoink and Mintdrop. How each opens its shelf, what it does with files, what it costs and the macOS it needs.',
+  'crumb': 'Drop shelf apps compared',
+  'h1': 'Dropover vs Yoink: Drop Shelf Apps for Mac, Compared',
+  'dek': 'A drop shelf holds files while you get to where they belong. How Dropover, Yoink and Mintdrop open their shelf, what else they do, what they cost, and how to choose.',
+  'side': 'Gather files on a shelf, then drop each where it belongs.',
+  'tldr': '',
+  'toc': [('matters', 'What matters in a drop shelf'), ('apps', 'The apps worth considering'), ('glance', 'At a glance'), ('start', 'Getting started with Mintdrop'), ('faq', 'FAQ')],
+  'body': '\n'
+          '<p>Photos in Downloads, a PDF on the Desktop, a logo buried in a project folder, and an email that needs all three. Dragging them one by one means juggling windows.</p>\n'
+          '<p>macOS has no shelf of its own. The apps below give you a small floating window: drop files on it from anywhere, then drag them out where they belong. They differ in how you open the '
+          'shelf, what else they do with files, and how they charge.</p>\n'
+          "<p>A shelf sees the files you drop, so it helps to know where they go. Mintdrop, part of Tidymint, is ours; we say so where it appears. Prices and versions are as listed on each app's "
+          'site or the App Store on December 18, 2026.</p>\n'
+          '\n'
+          '<h2 id="matters">What matters in a drop shelf</h2>\n'
+          '<ul>\n'
+          '<li><b>Opening the shelf:</b> a shake while dragging, a shortcut, the menu bar or the notch.</li>\n'
+          '<li><b>Several shelves:</b> one shelf, or many you can pin and name.</li>\n'
+          '<li><b>Actions on files:</b> share, upload, resize, convert, zip.</li>\n'
+          '<li><b>Undo:</b> putting a file back after a wrong drop.</li>\n'
+          '<li><b>Price:</b> free, a free version with limits, or pay once.</li>\n'
+          '<li><b>Your macOS:</b> the version it needs.</li>\n'
+          '</ul>\n'
+          '\n'
+          '<h2 id="apps">The apps worth considering</h2>\n'
+          '<h3><a href="https://dropoverapp.com" rel="nofollow">Dropover</a></h3>\n'
+          "<p>Dropover opens a shelf when you shake while dragging, from the menu bar, the notch, a shortcut or your clipboard. Shelves can be pinned, docked and named. It's free to download: every "
+          'feature works for 14 days, then it stays free with a 3-second wait before you can use a shelf, which the Pro upgrade removes. Version 5.4.1 came out on December 6, 2026.</p>\n'
+          '<ul>\n'
+          '<li><b>Good for:</b> many shelves and lots of ways to open them.</li>\n'
+          '<li><b>Trade-offs:</b> after 14 days, the free version waits 3 seconds per shelf.</li>\n'
+          '<li><b>Price:</b> free; Pro is a one-time $7.99 (US).</li>\n'
+          '<li><b>Runs on:</b> macOS 13 and later.</li>\n'
+          '</ul>\n'
+          '<h3><a href="https://eternalstorms.at/yoink/mac/" rel="nofollow">Yoink</a></h3>\n'
+          '<p>Yoink is a shelf at the edge of your screen that turns several items into stacks. With its separate iPhone and iPad app, it moves files between your devices. Version 3.7.7 came out on '
+          'December 9, 2026.</p>\n'
+          '<ul>\n'
+          '<li><b>Good for:</b> a long-standing shelf, and files between Mac and iPhone.</li>\n'
+          '<li><b>Trade-offs:</b> paid after the trial; the iPhone app is separate.</li>\n'
+          "<li><b>Price:</b> $8.99, one-time, on the Mac App Store or the developer's site, with a free trial.</li>\n"
+          '<li><b>Runs on:</b> macOS 12 and later.</li>\n'
+          '</ul>\n'
+          '<h3>Mintdrop (in Tidymint)</h3>\n'
+          '<p>Mintdrop is the drop shelf in Tidymint, the Mac app we make. Shake while dragging files, or press <kbd>⌃</kbd> <kbd>⌥</kbd> <kbd>S</kbd>, and the shelf appears. Drop files on it, then '
+          'drag each one to its folder or app. Undo puts a moved file back. It needs no macOS permission.</p>\n'
+          '<figure class="fig-app wide"><img src="../mintdrop.jpg" alt="The Mintdrop page in Tidymint with the floating shelf holding four files: a photo, an image, a PDF and a text file" '
+          'width="1600" height="891" loading="lazy"><figcaption>Mintdrop: files wait on the shelf until you drop each one where it goes.</figcaption></figure>\n'
+          '<ul>\n'
+          "<li><b>Good for:</b> a light shelf with Undo, next to Tidymint's other tools.</li>\n"
+          '<li><b>Trade-offs:</b> one shelf. Free holds 5 files; dragging all at once, Move to, and image actions (resize, convert, text, zip) need Plus.</li>\n'
+          '<li><b>Price:</b> free for 5 files. Tidymint Plus is a one-time purchase: $3.99 per tool or $10.99 for all five.</li>\n'
+          '<li><b>Runs on:</b> macOS 14 and later.</li>\n'
+          '</ul>\n'
+          '\n'
+          '<h2 id="glance">At a glance</h2>\n'
+          '<div class="tbl"><table><tr><th>App</th><th>Opens with</th><th>Price</th><th>Runs on</th><th>Last update</th></tr>\n'
+          '<tr><td>Dropover</td><td>Shake, menu bar, notch, shortcut</td><td>Free with a wait, Pro $7.99 once</td><td>macOS 13+</td><td>Dec 2026</td></tr>\n'
+          '<tr><td>Yoink</td><td>Screen edge</td><td>$8.99 once</td><td>macOS 12+</td><td>Dec 2026</td></tr>\n'
+          '<tr><td>Mintdrop</td><td>Shake, ⌃⌥S</td><td>Free for 5 files; Plus paid once</td><td>macOS 14+</td><td>Dec 2026</td></tr></table></div>\n'
+          '<div class="ptip"><p><b>Pro tip:</b> in Finder, a file dropped on a folder of the same disk moves; hold <kbd>⌥</kbd> as you drop to copy it instead. Shelves follow the same '
+          'rule.</p></div>\n'
+          '\n'
+          '<h2 id="start">Getting started with Mintdrop</h2>\n'
+          '<ol>\n'
+          '<li>Download Tidymint and open it.</li>\n'
+          '<li>Choose <b>Tools → Mintdrop</b> and click <b>Turn on</b>.</li>\n'
+          '<li>Drag a file and shake the pointer: the shelf appears under it.</li>\n'
+          '</ol>\n'
+          '<p>The full walk-through: <a href="{HOME}mintdrop-drop-shelf-mac/">gather files on one floating shelf</a>.</p>\n',
+  'faq': [('What is a drop shelf on Mac?',
+           'A small floating window that holds files while you get to where they belong. You drop files on it from several places, then drag each one out to a folder or an app.'),
+          ('Is Dropover free?',
+           "It's free to download. Every feature works for 14 days; after that it stays free with a 3-second wait before you can use a shelf. Dropover Pro, a one-time $7.99 in the US, removes the "
+           'wait.'),
+          ('Does macOS have a drop shelf?', 'No. You can park files on the Desktop or in a Finder window, but there is no floating shelf built in.'),
+          ('Does a shelf move or copy my files?', 'Where you drop decides, as in Finder: a folder on the same disk moves the file, another disk copies it, and an app such as Mail takes a copy.')],
+  'sources': [('Dropover: FAQ (pricing)', 'https://dropoverapp.com/faq'),
+              ('Dropover on the Mac App Store', 'https://apps.apple.com/app/id1355679052'),
+              ('Yoink for Mac', 'https://eternalstorms.at/yoink/mac/'),
+              ('Yoink on the Mac App Store', 'https://apps.apple.com/app/id457622435')],
+  'related': [],
+  'more': [('Gather files on one floating shelf', '{HOME}mintdrop-drop-shelf-mac/', 'Drag files from several folders, then drop each where it goes.'),
+           ('Drag and drop not working on Mac?', '{HOME}drag-and-drop-not-working-mac/', "What to check when files won't drag."),
+           ('Window managers for Mac compared', '{HOME}window-manager-mac/', 'Rectangle, Magnet, BetterSnapTool and Mintangle.'),
+           ('Clipboard managers compared', '{HOME}clipboard-managers-mac/', 'Maccy, CopyClip, Paste, Raycast and Mintclip.')],
+  'alt': 'app-ke-tha-file-mac'},
+ {'lang': 'vi',
+  'slug': 'app-lich-su-clipboard-mac',
+  'topic': 'compare',
+  'date': '2026-12-18',
+  'read': '7 phút đọc',
+  'layout': 'A',
+  'title': 'So sánh app lịch sử clipboard cho Mac (2026) | Tidymint',
+  'desc': 'So sánh app lịch sử clipboard cho Mac: lịch sử trong Spotlight, Maccy, CopyClip 2, Paste, Raycast và Mintclip. Mỗi app giữ gì, giá bao nhiêu, chạy trên đâu.',
+  'crumb': 'So sánh app clipboard',
+  'h1': 'So sánh app lịch sử clipboard cho Mac',
+  'dek': 'Mac chỉ nhớ thứ bạn copy lần cuối. Các app dưới đây giữ phần còn lại. Mỗi app giữ gì, giá bao nhiêu, chạy trên bản macOS nào, và chọn thế nào.',
+  'side': 'Giữ 100 lần copy gần nhất, cả ảnh, ngay trên máy bạn.',
+  'tldr': '',
+  'toc': [('tieu-chi', 'Nên xem gì ở app clipboard'), ('cac-app', 'Các app đáng cân nhắc'), ('tom-tat', 'Bảng tóm tắt'), ('bat-dau', 'Bắt đầu với Mintclip'), ('faq', 'Câu hỏi thường gặp')],
+  'body': '\n'
+          '<p>Copy một link, rồi copy một dòng chữ, là link mất. App lịch sử clipboard sửa chuyện đó: app giữ lại những gì bạn copy để bạn tìm và dán lại.</p>\n'
+          '<p>Các app dưới đây cùng làm việc chính đó. Chúng khác nhau ở thứ được giữ (chỉ chữ, hay cả ảnh và file), giữ bao lâu, có sang được iPhone không, và giá.</p>\n'
+          '<p>Clipboard thấy cả mật khẩu và ghi chú riêng, nên độ tin cậy quan trọng như tính năng. Mintclip, một phần của Tidymint, là app của chúng tôi; chúng tôi ghi rõ ở chỗ nhắc tới. Giá và '
+          'phiên bản lấy theo trang của từng app hoặc App Store ngày 18/12/2026. Hãy kiểm lại trước khi mua.</p>\n'
+          '\n'
+          '<h2 id="tieu-chi">Nên xem gì ở app clipboard</h2>\n'
+          '<ul>\n'
+          '<li><b>Riêng tư:</b> lịch sử lưu ở đâu, có bỏ qua trình quản lý mật khẩu không.</li>\n'
+          '<li><b>Giữ gì:</b> chỉ chữ, hay cả ảnh, link, file.</li>\n'
+          '<li><b>Giữ bao lâu:</b> vài giờ, một số mục nhất định, hay tới khi bạn xoá.</li>\n'
+          '<li><b>Tìm lại:</b> ô tìm, bộ lọc, chữ trong ảnh.</li>\n'
+          '<li><b>Dán:</b> một cú bấm vào app đang dùng, và dán chữ thường khi cần.</li>\n'
+          '<li><b>Thiết bị khác:</b> lịch sử có sang iPhone, iPad không.</li>\n'
+          '<li><b>Giá:</b> miễn phí, mua một lần hay thuê bao.</li>\n'
+          '<li><b>Bảo trì:</b> lần cập nhật gần nhất.</li>\n'
+          '</ul>\n'
+          '\n'
+          '<h2 id="cac-app">Các app đáng cân nhắc</h2>\n'
+          '<h3>Lịch sử clipboard trong Spotlight (có sẵn)</h3>\n'
+          '<p>Bắt đầu từ thứ có sẵn trên máy. Từ macOS 26 Tahoe, Spotlight giữ các lần copy gần đây: nhấn ⌘Space, rồi ⌘4. Bạn chọn một mục, nhấn ⌘C rồi mới dán. Apple ghi tính năng này giữ chữ và '
+          'file bạn đã copy.</p>\n'
+          '<ul>\n'
+          '<li><b>Hợp với:</b> dùng nhẹ trên macOS 26 trở lên.</li>\n'
+          '<li><b>Đổi lại:</b> dán cần thêm một bước, xoá là xoá cả lịch sử. Không có trên macOS 15 trở về trước.</li>\n'
+          '<li><b>Giá:</b> miễn phí, có sẵn.</li>\n'
+          '<li><b>Chạy trên:</b> macOS 26 trở lên.</li>\n'
+          '</ul>\n'
+          '<h3><a href="https://maccy.app" rel="nofollow">Maccy</a></h3>\n'
+          '<p>Maccy là app clipboard miễn phí, mã nguồn mở (giấy phép MIT), làm đúng một việc: giữ lịch sử copy trong tầm tay. Mở bằng ⇧⌘C, gõ, nhấn Return. Trang App Store của Maccy ghi app không '
+          'ghi lại trình quản lý mật khẩu và dữ liệu không rời máy. Bản 2.8.0 ra ngày 26/10/2026.</p>\n'
+          '<ul>\n'
+          '<li><b>Hợp với:</b> lịch sử nhanh, dùng bàn phím là chính, trên một máy, miễn phí.</li>\n'
+          '<li><b>Đổi lại:</b> cố ý tối giản, không đồng bộ sang thiết bị khác.</li>\n'
+          '<li><b>Giá:</b> miễn phí trên GitHub hoặc Homebrew; 9,99 USD trên Mac App Store, cùng tính năng, để ủng hộ người làm.</li>\n'
+          '<li><b>Chạy trên:</b> macOS 14 trở lên.</li>\n'
+          '</ul>\n'
+          '<h3><a href="https://fiplab.com/apps/copyclip-for-mac" rel="nofollow">CopyClip 2</a></h3>\n'
+          '<p>CopyClip 2 của FIPLAB là lịch sử chữ nằm trên menu bar. Trang App Store ghi giữ tối đa 9.999 đoạn chữ, dán chữ thường, ghim, loại trừ app, bỏ qua ô mật khẩu. Lần cập nhật gần nhất ngày '
+          '18/11/2026.</p>\n'
+          '<ul>\n'
+          '<li><b>Hợp với:</b> lịch sử chữ đơn giản, rẻ, trên một máy.</li>\n'
+          '<li><b>Đổi lại:</b> chỉ giữ chữ, không giữ ảnh và file. Không có app iPhone.</li>\n'
+          '<li><b>Giá:</b> 7,99 USD, mua một lần trên Mac App Store.</li>\n'
+          '<li><b>Chạy trên:</b> macOS 12 trở lên.</li>\n'
+          '</ul>\n'
+          '<h3><a href="https://pasteapp.io" rel="nofollow">Paste</a></h3>\n'
+          '<p>Paste giữ chữ, link, ảnh và file, đồng bộ qua iCloud riêng của bạn sang iPhone và iPad. Có thêm bảng ghim, sửa nội dung, bàn phím cho iPhone. Bản App Store hiện tại cần macOS 26.</p>\n'
+          '<ul>\n'
+          '<li><b>Hợp với:</b> người copy trên Mac rồi dán trên iPhone, iPad.</li>\n'
+          '<li><b>Đổi lại:</b> là thuê bao, trừ khi mua gói trọn đời; bản App Store cần macOS 26.</li>\n'
+          '<li><b>Giá:</b> dùng thử 7 ngày, sau đó 3,99 USD/tháng, 29,99 USD/năm, hoặc 89,99 USD một lần.</li>\n'
+          '<li><b>Chạy trên:</b> macOS 26 trở lên (App Store), iPhone, iPad.</li>\n'
+          '</ul>\n'
+          '<h3><a href="https://www.raycast.com" rel="nofollow">Raycast</a></h3>\n'
+          '<p>Raycast là app mở nhanh (launcher) có sẵn lịch sử clipboard. Gói cá nhân miễn phí giữ lịch sử 3 tháng; Raycast Pro giữ không giới hạn và thêm tính năng AI.</p>\n'
+          '<ul>\n'
+          '<li><b>Hợp với:</b> người đang dùng Raycast làm launcher.</li>\n'
+          '<li><b>Đổi lại:</b> phải dùng cả một launcher để có lịch sử; lịch sử không giới hạn là tính năng Pro.</li>\n'
+          '<li><b>Giá:</b> miễn phí; Pro là thuê bao.</li>\n'
+          '<li><b>Chạy trên:</b> Mac.</li>\n'
+          '</ul>\n'
+          '<h3>Mintclip (trong Tidymint)</h3>\n'
+          '<p>Mintclip là phần lịch sử clipboard của Tidymint, app Mac do chúng tôi làm. Mintclip giữ 100 lần copy gần nhất ngay trên máy: chữ, link, ảnh và file. Nhấn ⌃⌥V, gõ một chữ, kể cả chữ '
+          'trong ảnh, rồi bấm để dán thẳng vào app đang dùng. Mintclip bỏ qua nội dung trình quản lý mật khẩu đánh dấu bí mật, và các app bạn thêm vào danh sách.</p>\n'
+          '<figure class="fig-app wide"><img src="../mintclip.jpg" alt="Danh sách Mintclip nổi trên trang Mintclip của Tidymint, đang giữ chữ, link, một ảnh và một mã màu" width="1600" height="1050" '
+          'loading="lazy"><figcaption>Mintclip: các lần copy gần đây, mới nhất ở trên, xem trước ở dưới.</figcaption></figure>\n'
+          '<ul>\n'
+          '<li><b>Hợp với:</b> lịch sử riêng tư có cả ảnh, trên macOS 14 trở lên, đi cùng các công cụ khác của Tidymint.</li>\n'
+          '<li><b>Đổi lại:</b> chỉ có trên Mac. Dán chữ thường, 500 mục, bảng ghim và đồng bộ iCloud cần Plus.</li>\n'
+          '<li><b>Giá:</b> miễn phí 100 mục. Tidymint Plus mua một lần: 3,99 USD mỗi công cụ hoặc 10,99 USD trọn gói.</li>\n'
+          '<li><b>Chạy trên:</b> macOS 14 trở lên.</li>\n'
+          '</ul>\n'
+          '\n'
+          '<h2 id="tom-tat">Bảng tóm tắt</h2>\n'
+          '<div class="tbl"><table><tr><th>App</th><th>Giữ</th><th>Giá</th><th>Chạy trên</th><th>iPhone, iPad</th></tr>\n'
+          '<tr><td>Spotlight</td><td>Chữ, file</td><td>Miễn phí</td><td>macOS 26+</td><td>Không</td></tr>\n'
+          '<tr><td>Maccy</td><td>Lịch sử copy</td><td>Miễn phí (App Store 9,99 USD)</td><td>macOS 14+</td><td>Không</td></tr>\n'
+          '<tr><td>CopyClip 2</td><td>Chữ, tối đa 9.999</td><td>7,99 USD một lần</td><td>macOS 12+</td><td>Không</td></tr>\n'
+          '<tr><td>Paste</td><td>Chữ, link, ảnh, file</td><td>Từ 29,99 USD/năm, hoặc 89,99 USD một lần</td><td>macOS 26+</td><td>Có</td></tr>\n'
+          '<tr><td>Raycast</td><td>3 tháng miễn phí</td><td>Miễn phí, Pro trả phí</td><td>Mac</td><td>Không</td></tr>\n'
+          '<tr><td>Mintclip</td><td>100 mục, cả ảnh</td><td>Miễn phí; Plus mua một lần</td><td>macOS 14+</td><td>Không</td></tr></table></div>\n'
+          '<div class="ptip"><p><b>Mẹo:</b> chọn app nào cũng vậy, ngày đầu hãy thêm app ngân hàng và trình quản lý mật khẩu vào danh sách bỏ qua.</p></div>\n'
+          '\n'
+          '<h2 id="bat-dau">Bắt đầu với Mintclip</h2>\n'
+          '<ol>\n'
+          '<li>Tải Tidymint và mở app.</li>\n'
+          '<li>Chọn <b>Công cụ → Mintclip</b>, bấm <b>Bật Mintclip</b>. Khi macOS hỏi, cho phép dán từ app khác.</li>\n'
+          '<li>Copy như thường, rồi nhấn <kbd>⌃</kbd> <kbd>⌥</kbd> <kbd>V</kbd> để xem lịch sử.</li>\n'
+          '</ol>\n'
+          '<p>Hướng dẫn đủ: <a href="{HOME}mintclip-lich-su-clipboard-mac/">lịch sử clipboard trên Mac</a>.</p>\n',
+  'faq': [('App lịch sử clipboard là gì?', 'Là app giữ lại những gì bạn copy, để bạn tìm một lần copy cũ và dán lại. Riêng Mac chỉ nhớ lần copy cuối.'),
+          ('macOS có lịch sử clipboard không?', 'Có, từ macOS 26 Tahoe: nhấn Command-Space rồi Command-4 để xem các lần copy gần đây trong Spotlight. Bản cũ hơn chỉ giữ lần copy cuối.'),
+          ('App clipboard nào miễn phí?', 'Lịch sử trong Spotlight (macOS 26 trở lên), Maccy bản GitHub, gói miễn phí của Raycast với lịch sử 3 tháng, và Mintclip với 100 mục.'),
+          ('Dùng app clipboard có an toàn không?',
+           'App thấy mọi thứ bạn copy, nên xem lịch sử lưu ở đâu và có bỏ qua trình quản lý mật khẩu không. Maccy, Mintclip, CopyClip 2 đều ghi có bỏ qua mật khẩu; thêm app nhạy cảm vào danh sách bỏ '
+           'qua.')],
+  'sources': [('Maccy (GitHub)', 'https://github.com/p0deje/Maccy'),
+              ('Maccy trên Mac App Store', 'https://apps.apple.com/app/id1527619437'),
+              ('CopyClip 2 trên Mac App Store', 'https://apps.apple.com/app/id1020812363'),
+              ('Bảng giá Paste', 'https://pasteapp.io/pricing'),
+              ('Paste trên Mac App Store', 'https://apps.apple.com/app/id967805235'),
+              ('Bảng giá Raycast', 'https://www.raycast.com/pricing'),
+              ('Apple: Tìm kiếm lịch sử Bảng nhớ tạm trên Mac (tiếng Anh)', 'https://support.apple.com/guide/mac-help/search-your-clipboard-history-mchl40d5b86b/26/mac/26')],
+  'related': [],
+  'more': [('Lịch sử clipboard trên Mac', '{HOME}mintclip-lich-su-clipboard-mac/', 'Tìm và dán lại thứ đã copy từ mấy hôm trước.'),
+           ('Clipboard trên Mac ở đâu?', '{HOME}clipboard-o-dau-tren-mac/', 'Xem lần copy cuối, và các lần gần đây.'),
+           ('Cách dán không định dạng trên Mac', '{HOME}dan-khong-dinh-dang-mac/', 'Chữ dán vào theo kiểu của tài liệu, ở mọi app.'),
+           ('So sánh app gọn thanh menu', '{HOME}app-gon-thanh-menu-mac/', 'Bartender, Ice, Hidden Bar và Mintbar.')],
+  'alt': 'clipboard-managers-mac'},
+ {'lang': 'vi',
+  'slug': 'app-gon-thanh-menu-mac',
+  'topic': 'compare',
+  'date': '2026-12-18',
+  'read': '7 phút đọc',
+  'layout': 'A',
+  'title': 'App gọn thanh menu: Bartender, Ice, Hidden Bar | Tidymint',
+  'desc': 'So sánh app gọn thanh menu Mac: cài đặt sẵn của macOS, Bartender, Ice, Hidden Bar và Mintbar. Cách mỗi app giấu icon, giá, và bản macOS được hỗ trợ.',
+  'crumb': 'So sánh app gọn thanh menu',
+  'h1': 'So sánh app gọn menu bar (thanh menu): Bartender, Ice, Hidden Bar',
+  'dek': 'App nào cũng muốn một icon trên đầu màn hình. Các công cụ này giấu, gom nhóm hoặc dọn gọn chúng. Mỗi app làm thế nào, giá bao nhiêu, hỗ trợ macOS nào, và chọn ra sao.',
+  'side': 'Gom icon menu bar vào nhóm, bấm là mở.',
+  'tldr': '',
+  'toc': [('tieu-chi', 'Nên xem gì ở app menu bar'), ('cac-app', 'Các app đáng cân nhắc'), ('tom-tat', 'Bảng tóm tắt'), ('bat-dau', 'Bắt đầu với Mintbar'), ('faq', 'Câu hỏi thường gặp')],
+  'body': '\n'
+          '<p>Wi-Fi, pin, VPN, ổ đám mây, app chat: phía phải menu bar đầy dần, và trên MacBook có tai thỏ, vài icon không còn bấm tới được.</p>\n'
+          '<p>Các công cụ dưới đây đi theo hai hướng. Phần lớn giấu icon ít dùng sau một mũi tên hay một thanh phụ. Mintbar thì gom icon thành nhóm, để icon nào cũng chỉ một cú bấm. Chúng còn khác '
+          'nhau ở giá và ở bản macOS hỗ trợ, điều quan trọng hơn từ khi macOS 27 đổi cách menu bar hoạt động.</p>\n'
+          '<p>App menu bar cần các quyền như Trợ năng, nên độ tin cậy quan trọng. Mintbar, một phần của Tidymint, là app của chúng tôi; chúng tôi ghi rõ ở chỗ nhắc tới. Giá và phiên bản lấy theo '
+          'trang của từng app, GitHub hoặc App Store ngày 18/12/2026.</p>\n'
+          '\n'
+          '<h2 id="tieu-chi">Nên xem gì ở app menu bar</h2>\n'
+          '<ul>\n'
+          '<li><b>Cách dọn:</b> giấu icon sau mũi tên, chuyển sang thanh phụ, hay gom nhóm.</li>\n'
+          '<li><b>Mở icon đã giấu:</b> một cú bấm, rê chuột, phím tắt hay ô tìm.</li>\n'
+          '<li><b>Bản macOS của bạn:</b> có hỗ trợ bản bạn dùng, kể cả macOS 27 không.</li>\n'
+          '<li><b>Quyền:</b> app xin quyền gì, để làm gì.</li>\n'
+          '<li><b>Giá:</b> miễn phí, mua một lần hay thuê bao.</li>\n'
+          '<li><b>Bảo trì:</b> lần cập nhật gần nhất.</li>\n'
+          '</ul>\n'
+          '\n'
+          '<h2 id="cac-app">Các app đáng cân nhắc</h2>\n'
+          '<h3>Cài đặt Thanh menu của macOS (có sẵn)</h3>\n'
+          '<p>Ở Cài đặt hệ thống → Thanh menu, bạn chọn mục hệ thống và icon app nào được hiện, giữ ⌘ để kéo icon đổi chỗ hay ra khỏi thanh. Bạn cũng có thể ẩn cả thanh tới khi trỏ chuột lên.</p>\n'
+          '<ul>\n'
+          '<li><b>Hợp với:</b> vài icon bạn tắt hẳn được.</li>\n'
+          '<li><b>Đổi lại:</b> icon đã tắt là mất tới khi bật lại; không gom nhóm được.</li>\n'
+          '<li><b>Giá:</b> miễn phí, có sẵn.</li>\n'
+          '<li><b>Chạy trên:</b> mọi máy Mac.</li>\n'
+          '</ul>\n'
+          '<h3><a href="https://www.macbartender.com" rel="nofollow">Bartender</a></h3>\n'
+          '<p>Bartender là app quản lý menu bar trả phí lâu năm. Trang của hãng bán Bartender 7 mua một lần, Bartender Pro theo năm có dùng thử 14 ngày, và gói trọn đời, cho macOS 26 Tahoe và macOS '
+          '27.</p>\n'
+          '<ul>\n'
+          '<li><b>Hợp với:</b> người muốn nhiều cài đặt và tự động hoá nhất.</li>\n'
+          '<li><b>Đổi lại:</b> trả phí; giá tải động trên trang và đổi theo ưu đãi.</li>\n'
+          '<li><b>Giá:</b> mua một lần, theo năm hoặc trọn đời; xem trang Bartender.</li>\n'
+          '<li><b>Chạy trên:</b> macOS 26 và 27.</li>\n'
+          '</ul>\n'
+          '<h3><a href="https://github.com/jordanbaird/Ice" rel="nofollow">Ice</a></h3>\n'
+          '<p>Ice là app quản lý menu bar miễn phí, mã nguồn mở (GPL-3.0), giấu icon và hiện lại khi rê chuột. Bản ổn định gần nhất, 0.11.12, ra ngày 29/10/2024; các bản thử nghiệm có trong năm '
+          '2025.</p>\n'
+          '<ul>\n'
+          '<li><b>Hợp với:</b> công cụ miễn phí, mã nguồn mở trên macOS 14 trở lên.</li>\n'
+          '<li><b>Đổi lại:</b> chưa có bản ổn định mới từ 10/2024, nên kiểm xem có chạy trên bản macOS của bạn không.</li>\n'
+          '<li><b>Giá:</b> miễn phí.</li>\n'
+          '<li><b>Chạy trên:</b> macOS 14 trở lên.</li>\n'
+          '</ul>\n'
+          '<h3><a href="https://github.com/dwarvesf/hidden" rel="nofollow">Hidden Bar</a></h3>\n'
+          '<p>Hidden Bar là app miễn phí, mã nguồn mở (MIT), giấu icon sau một mũi tên: bấm để hiện hoặc ẩn. README của app ghi bản App Store không giấu được icon trên macOS 27; trên bản này hãy '
+          'dùng bản GitHub hoặc Homebrew. Bản 1.14.0 ra ngày 17/12/2026.</p>\n'
+          '<ul>\n'
+          '<li><b>Hợp với:</b> một mũi tên đơn giản, miễn phí để cất icon.</li>\n'
+          '<li><b>Đổi lại:</b> trên macOS 27, bản App Store không giấu được icon.</li>\n'
+          '<li><b>Giá:</b> miễn phí.</li>\n'
+          '<li><b>Chạy trên:</b> macOS 13 Ventura trở lên.</li>\n'
+          '</ul>\n'
+          '<h3>Mintbar (trong Tidymint)</h3>\n'
+          '<p>Mintbar là phần gom icon menu bar của Tidymint, app Mac do chúng tôi làm. Trên macOS 27, Mintbar đưa icon các app bạn chọn vào sau một icon nhóm: bấm nhóm là các app mở ra ngay bên '
+          'dưới, bấm một app để mở menu của nó. Không app nào bị tắt. Trên macOS 14 tới 26, Mintbar dùng một mũi tên và một vạch ngăn.</p>\n'
+          '<figure class="fig-app wide"><img src="../mintbar.jpg" alt="Trang Mintbar của Tidymint: danh sách app có icon trên menu bar và hai nhóm AI, Kết nối" width="1600" height="1079" '
+          'loading="lazy"><figcaption>Trang Mintbar: mỗi app nằm trong nhóm nào, và hai nhóm đang dùng.</figcaption></figure>\n'
+          '<ul>\n'
+          '<li><b>Hợp với:</b> giữ icon nào cũng bấm tới được theo nhóm, trên macOS 27.</li>\n'
+          '<li><b>Đổi lại:</b> trên macOS 27 cần quyền Trợ năng và Ghi màn hình. Miễn phí 2 nhóm, mỗi nhóm 4 app; nhiều hơn cần Plus.</li>\n'
+          '<li><b>Giá:</b> miễn phí 2 nhóm. Tidymint Plus mua một lần: 3,99 USD mỗi công cụ hoặc 10,99 USD trọn gói.</li>\n'
+          '<li><b>Chạy trên:</b> macOS 14 trở lên; nhóm có trên macOS 27.</li>\n'
+          '</ul>\n'
+          '\n'
+          '<h2 id="tom-tat">Bảng tóm tắt</h2>\n'
+          '<div class="tbl"><table><tr><th>App</th><th>Cách dọn</th><th>Giá</th><th>Chạy trên</th><th>Cập nhật gần nhất</th></tr>\n'
+          '<tr><td>Cài đặt Thanh menu</td><td>Tắt icon</td><td>Miễn phí</td><td>Mọi máy Mac</td><td>Theo macOS</td></tr>\n'
+          '<tr><td>Bartender</td><td>Giấu, thanh phụ</td><td>Trả phí</td><td>macOS 26, 27</td><td>Bartender 7</td></tr>\n'
+          '<tr><td>Ice</td><td>Giấu, hiện khi rê chuột</td><td>Miễn phí</td><td>macOS 14+</td><td>10/2024 (bản ổn định)</td></tr>\n'
+          '<tr><td>Hidden Bar</td><td>Mũi tên</td><td>Miễn phí</td><td>macOS 13+</td><td>12/2026</td></tr>\n'
+          '<tr><td>Mintbar</td><td>Nhóm (macOS 27)</td><td>Miễn phí; Plus mua một lần</td><td>macOS 14+</td><td>12/2026</td></tr></table></div>\n'
+          '<div class="ptip"><p><b>Mẹo:</b> chỉ chạy một app quản lý menu bar mỗi lúc. Hai app cùng dời icon sẽ giành nhau.</p></div>\n'
+          '\n'
+          '<h2 id="bat-dau">Bắt đầu với Mintbar</h2>\n'
+          '<ol>\n'
+          '<li>Tải Tidymint, chuyển vào thư mục Ứng dụng rồi mở app.</li>\n'
+          '<li>Chọn <b>Công cụ → Mintbar</b>, bấm <b>Bật Mintbar</b>. Trên macOS 27, cho phép Trợ năng và Ghi màn hình.</li>\n'
+          '<li>Ở mục <b>Nhóm</b>, bấm <b>Thêm nhóm</b>, tick các app muốn gom.</li>\n'
+          '</ol>\n'
+          '<p>Hướng dẫn đủ: <a href="{HOME}mintbar-gon-thanh-menu-mac/">gom icon thanh menu Mac bằng Mintbar</a>.</p>\n',
+  'faq': [('Có app miễn phí thay Bartender không?',
+           'Ice và Hidden Bar miễn phí, mã nguồn mở, Mintbar miễn phí 2 nhóm. Trên macOS 27, dùng Hidden Bar bản GitHub: bản App Store không giấu được icon ở đó.'),
+          ('Giấu icon thanh menu mà không cần app được không?',
+           'Bạn tắt icon được trong Cài đặt hệ thống, Thanh menu, hoặc giữ Command rồi kéo icon ra khỏi thanh. Icon khi đó mất hẳn, không phải bị giấu, tới khi bạn bật lại.'),
+          ('Vì sao icon thanh menu khuất sau tai thỏ?', 'Tai thỏ chiếm phần giữa thanh; khi menu của app dài, icon ở phía trái vùng icon hết chỗ. Người dùng báo có icon bị khuất sau tai thỏ.'),
+          ('Chạy hai app quản lý thanh menu cùng lúc được không?', 'Không nên: cả hai cùng cố dời những icon giống nhau. Chọn một app, và thoát app kia trước khi đổi.')],
+  'sources': [('Bartender: các gói mua', 'https://www.macbartender.com/purchase/'),
+              ('Ice (GitHub)', 'https://github.com/jordanbaird/Ice'),
+              ('Hidden Bar (GitHub)', 'https://github.com/dwarvesf/hidden'),
+              ('Hidden Bar trên Mac App Store', 'https://apps.apple.com/app/id1452453066'),
+              ('Apple: Thay đổi cài đặt Thanh menu trên máy Mac', 'https://support.apple.com/vi-vn/guide/mac-help/mchlad96d366/mac')],
+  'related': [],
+  'more': [('Cách tuỳ chỉnh thanh menu trên Mac', '{HOME}tuy-chinh-thanh-menu-mac/', 'Các cài đặt macOS có sẵn.'),
+           ('Gom icon thanh menu Mac bằng Mintbar', '{HOME}mintbar-gon-thanh-menu-mac/', 'Gom icon theo nhóm, bấm là mở.'),
+           ('So sánh app xếp cửa sổ Mac', '{HOME}app-xep-cua-so-mac/', 'Rectangle, Magnet, BetterSnapTool và Mintangle.'),
+           ('So sánh app lịch sử clipboard', '{HOME}app-lich-su-clipboard-mac/', 'Maccy, CopyClip, Paste, Raycast và Mintclip.')],
+  'alt': 'menu-bar-apps-mac'},
+ {'lang': 'vi',
+  'slug': 'app-xep-cua-so-mac',
+  'topic': 'compare',
+  'date': '2026-12-18',
+  'read': '7 phút đọc',
+  'layout': 'A',
+  'title': 'So sánh app xếp cửa sổ Mac: Rectangle, Magnet | Tidymint',
+  'desc': 'So sánh app xếp cửa sổ Mac: tính năng xếp sẵn của macOS, Rectangle, Magnet, BetterSnapTool và Mintangle. Phím tắt, vùng kéo, giá và bản macOS cần có.',
+  'crumb': 'So sánh app xếp cửa sổ',
+  'h1': 'So sánh app xếp cửa sổ Mac: Rectangle, Magnet',
+  'dek': 'Đưa cửa sổ về nửa màn hình hay một góc bằng một phím hoặc một cú kéo. macOS làm sẵn được gì, Rectangle, Magnet, BetterSnapTool và Mintangle thêm gì, giá bao nhiêu, chọn thế nào.',
+  'side': 'Đưa cửa sổ về nửa màn hình, một góc, chỉ một phím.',
+  'tldr': '',
+  'toc': [('tieu-chi', 'Nên xem gì ở app xếp cửa sổ'), ('cac-app', 'Các app đáng cân nhắc'), ('tom-tat', 'Bảng tóm tắt'), ('bat-dau', 'Bắt đầu với Mintangle'), ('faq', 'Câu hỏi thường gặp')],
+  'body': '\n'
+          '<p>Bạn muốn tài liệu bên trái, trình duyệt bên phải, và sáng nào cũng ngồi kéo mép cửa sổ bằng tay.</p>\n'
+          '<p>Từ macOS 15, Mac tự xếp cửa sổ được. Các app dưới đây thêm vị trí (góc, một phần ba), thêm cách gọi (phím tắt, vùng kéo) và cài đặt riêng. Chúng khác nhau ở giá, số kiểu bố cục và bản '
+          'macOS cần có.</p>\n'
+          '<p>App xếp cửa sổ cần quyền Trợ năng để dời cửa sổ, nên độ tin cậy quan trọng. Mintangle, một phần của Tidymint, là app của chúng tôi; chúng tôi ghi rõ ở chỗ nhắc tới. Giá và phiên bản '
+          'lấy theo trang của từng app, GitHub hoặc App Store ngày 18/12/2026.</p>\n'
+          '\n'
+          '<h2 id="tieu-chi">Nên xem gì ở app xếp cửa sổ</h2>\n'
+          '<ul>\n'
+          '<li><b>Vị trí:</b> chỉ nửa màn hình, hay cả góc, một phần ba, căn giữa.</li>\n'
+          '<li><b>Cách gọi:</b> phím tắt, kéo vào mép, hay menu.</li>\n'
+          '<li><b>Phím dễ nhớ:</b> bộ phím mặc định rõ ràng, đổi được.</li>\n'
+          '<li><b>Nhiều màn hình:</b> chuyển cửa sổ sang màn hình kế bên.</li>\n'
+          '<li><b>Giá:</b> miễn phí, mua một lần hay nâng cấp trả phí.</li>\n'
+          '<li><b>Bản macOS:</b> bản cần có, và cách sống chung với tính năng xếp của macOS.</li>\n'
+          '</ul>\n'
+          '\n'
+          '<h2 id="cac-app">Các app đáng cân nhắc</h2>\n'
+          '<h3>Xếp cửa sổ của macOS (có sẵn)</h3>\n'
+          '<p>Từ macOS 15, kéo cửa sổ vào mép trái hay phải, dùng menu Cửa sổ, hoặc nhấn Fn-Control kèm phím mũi tên. Split View cũng đặt hai app cạnh nhau ở chế độ toàn màn hình.</p>\n'
+          '<ul>\n'
+          '<li><b>Hợp với:</b> nửa màn hình trên macOS 15 trở lên, không cần cài gì.</li>\n'
+          '<li><b>Đổi lại:</b> không có phím cho bốn góc; không có trên macOS 14.</li>\n'
+          '<li><b>Giá:</b> miễn phí, có sẵn.</li>\n'
+          '<li><b>Chạy trên:</b> macOS 15 trở lên (xếp cửa sổ).</li>\n'
+          '</ul>\n'
+          '<h3><a href="https://rectangleapp.com" rel="nofollow">Rectangle</a></h3>\n'
+          '<p>Rectangle miễn phí, mã nguồn mở. App dời và đổi cỡ cửa sổ bằng phím tắt hoặc vùng kéo. Rectangle Pro trả phí có thêm tính năng, dùng thử 10 ngày. Bản 2.0.6 ra ngày 16/12/2026.</p>\n'
+          '<ul>\n'
+          '<li><b>Hợp với:</b> bộ phím tắt và vùng kéo đầy đủ, miễn phí.</li>\n'
+          '<li><b>Đổi lại:</b> tính năng thêm nằm trong app Pro trả phí riêng.</li>\n'
+          '<li><b>Giá:</b> miễn phí; Rectangle Pro trả phí.</li>\n'
+          '<li><b>Chạy trên:</b> macOS 14 trở lên.</li>\n'
+          '</ul>\n'
+          '<h3><a href="https://magnet.crowdcafe.com" rel="nofollow">Magnet</a></h3>\n'
+          '<p>Magnet xếp cửa sổ bằng vùng kéo, phím tắt hoặc nút xanh, và cho thêm lệnh tự tạo. Trang App Store ghi giấy phép vĩnh viễn, không thuê bao, không mua thêm trong app. Lần cập nhật gần '
+          'nhất ngày 12/04/2025.</p>\n'
+          '<ul>\n'
+          '<li><b>Hợp với:</b> mua một lần trên App Store.</li>\n'
+          '<li><b>Đổi lại:</b> trả phí, và gần đây ít cập nhật hơn.</li>\n'
+          '<li><b>Giá:</b> 4,99 USD, mua một lần trên Mac App Store.</li>\n'
+          '<li><b>Chạy trên:</b> macOS 13 trở lên.</li>\n'
+          '</ul>\n'
+          '<h3><a href="https://folivora.ai" rel="nofollow">BetterSnapTool</a></h3>\n'
+          '<p>BetterSnapTool xếp cửa sổ khi bạn kéo vào góc hay mép, và cho tự vẽ vùng xếp riêng, gán phím tắt. Bản 1.10.2 ra ngày 18/10/2026.</p>\n'
+          '<ul>\n'
+          '<li><b>Hợp với:</b> vùng xếp tự tạo với giá rẻ.</li>\n'
+          '<li><b>Đổi lại:</b> dựa vào thao tác kéo là chính; ít phím tắt dựng sẵn.</li>\n'
+          '<li><b>Giá:</b> 1,99 USD, mua một lần trên Mac App Store.</li>\n'
+          '<li><b>Chạy trên:</b> macOS 12 trở lên.</li>\n'
+          '</ul>\n'
+          '<h3>Mintangle (trong Tidymint)</h3>\n'
+          '<p>Mintangle là phần xếp cửa sổ của Tidymint, app Mac do chúng tôi làm. Một phím đưa cửa sổ đang dùng về nửa màn hình, một góc, giữa màn hình hay phóng to: <kbd>⌃</kbd> <kbd>⌥</kbd> kèm '
+          'mũi tên cho nửa màn hình, <kbd>⌃</kbd> <kbd>⌥</kbd> U, I, J, K cho bốn góc. Bạn cũng kéo cửa sổ vào mép được. Mintangle tắt sẵn tới khi bạn bật.</p>\n'
+          '<figure class="fig-app wide"><img src="../mintangle.jpg" alt="Trang Mintangle của Tidymint với bảng phím tắt" width="1600" height="1079" loading="lazy"><figcaption>Trang Mintangle: mỗi '
+          'phím tắt kèm hình nhỏ cho biết cửa sổ sẽ nằm ở đâu.</figcaption></figure>\n'
+          '<ul>\n'
+          '<li><b>Hợp với:</b> nửa màn hình và góc chỉ một phím, trên macOS 14 trở lên, đi cùng các công cụ khác của Tidymint.</li>\n'
+          '<li><b>Đổi lại:</b> một phần ba màn hình, chuyển sang màn hình hay Desktop khác, bấm lại phím để đổi độ rộng cần Plus.</li>\n'
+          '<li><b>Giá:</b> miễn phí cho các vị trí cơ bản. Tidymint Plus mua một lần: 3,99 USD mỗi công cụ hoặc 10,99 USD trọn gói.</li>\n'
+          '<li><b>Chạy trên:</b> macOS 14 trở lên.</li>\n'
+          '</ul>\n'
+          '\n'
+          '<h2 id="tom-tat">Bảng tóm tắt</h2>\n'
+          '<div class="tbl"><table><tr><th>App</th><th>Cách gọi</th><th>Giá</th><th>Chạy trên</th><th>Cập nhật gần nhất</th></tr>\n'
+          '<tr><td>macOS</td><td>Kéo, menu Cửa sổ, Fn-Control</td><td>Miễn phí</td><td>macOS 15+</td><td>Theo macOS</td></tr>\n'
+          '<tr><td>Rectangle</td><td>Phím tắt, vùng kéo</td><td>Miễn phí (Pro trả phí)</td><td>macOS 14+</td><td>12/2026</td></tr>\n'
+          '<tr><td>Magnet</td><td>Vùng kéo, phím tắt, nút xanh</td><td>4,99 USD một lần</td><td>macOS 13+</td><td>04/2025</td></tr>\n'
+          '<tr><td>BetterSnapTool</td><td>Kéo, vùng tự tạo, phím tắt</td><td>1,99 USD một lần</td><td>macOS 12+</td><td>10/2026</td></tr>\n'
+          '<tr><td>Mintangle</td><td>Phím tắt, kéo vào mép</td><td>Miễn phí; Plus mua một lần</td><td>macOS 14+</td><td>12/2026</td></tr></table></div>\n'
+          '<div class="ptip"><p><b>Mẹo:</b> từ macOS 15, nếu app xếp cửa sổ của bạn cũng xếp khi kéo, hãy tắt tính năng kéo để xếp của macOS, để hai bên không cùng phản ứng.</p></div>\n'
+          '\n'
+          '<h2 id="bat-dau">Bắt đầu với Mintangle</h2>\n'
+          '<ol>\n'
+          '<li>Tải Tidymint và mở app.</li>\n'
+          '<li>Chọn <b>Công cụ → Mintangle</b>, bấm <b>Bật và cấp quyền</b>. Bật Tidymint trong mục Trợ năng.</li>\n'
+          '<li>Nhấn <kbd>⌃</kbd> <kbd>⌥</kbd> <kbd>←</kbd> để đưa cửa sổ đang dùng về nửa trái.</li>\n'
+          '</ol>\n'
+          '<p>Hướng dẫn đủ: <a href="{HOME}mintangle-xep-cua-so-mac/">cách chia đôi màn hình MacBook bằng một phím</a>.</p>\n',
+  'faq': [('Có app xếp cửa sổ miễn phí cho Mac không?', 'Có. macOS 15 trở lên tự xếp cửa sổ, Rectangle miễn phí và mã nguồn mở, Mintangle miễn phí cho nửa màn hình, góc, giữa màn hình và phóng to.'),
+          ('Rectangle và Magnet khác nhau thế nào?',
+           'Rectangle miễn phí, mã nguồn mở, có app Pro trả phí riêng. Magnet là 4,99 USD mua một lần trên App Store. Cả hai dùng phím tắt và thao tác kéo để xếp cửa sổ.'),
+          ('macOS có tự xếp cửa sổ không?', 'Từ macOS 15 thì có: kéo cửa sổ vào mép trái hay phải, dùng menu Cửa sổ, hoặc nhấn Fn-Control kèm phím mũi tên. macOS chưa có phím cho bốn góc.'),
+          ('Vì sao app xếp cửa sổ cần quyền Trợ năng?', 'macOS chỉ cho một app dời và đổi cỡ cửa sổ của app khác khi bạn cho phép ở Quyền riêng tư & Bảo mật, Trợ năng. Chỉ cấp cho app bạn tin.')],
+  'sources': [('Rectangle', 'https://rectangleapp.com'),
+              ('Rectangle (GitHub)', 'https://github.com/rxhanson/Rectangle'),
+              ('Magnet trên Mac App Store', 'https://apps.apple.com/app/id441258766'),
+              ('BetterSnapTool trên Mac App Store', 'https://apps.apple.com/app/id417375580'),
+              ('Apple: Xếp cửa sổ trên Mac', 'https://support.apple.com/vi-vn/guide/mac-help/mchlef287e5d/mac'),
+              ('Apple: Cho phép ứng dụng trợ năng truy cập vào máy Mac', 'https://support.apple.com/vi-vn/guide/mac-help/mh43185/mac')],
+  'related': [],
+  'more': [('Cách chia đôi màn hình MacBook bằng một phím', '{HOME}mintangle-xep-cua-so-mac/', 'Hai cửa sổ cạnh nhau, chỉ một phím.'),
+           ('So sánh app gọn thanh menu', '{HOME}app-gon-thanh-menu-mac/', 'Bartender, Ice, Hidden Bar và Mintbar.'),
+           ('So sánh app kệ thả file', '{HOME}app-ke-tha-file-mac/', 'Dropover, Yoink và Mintdrop.'),
+           ('So sánh app lịch sử clipboard', '{HOME}app-lich-su-clipboard-mac/', 'Maccy, CopyClip, Paste, Raycast và Mintclip.')],
+  'alt': 'window-manager-mac'},
+ {'lang': 'vi',
+  'slug': 'app-ke-tha-file-mac',
+  'topic': 'compare',
+  'date': '2026-12-18',
+  'read': '6 phút đọc',
+  'layout': 'A',
+  'title': 'So sánh app kệ thả file Mac: Dropover, Yoink | Tidymint',
+  'desc': 'So sánh app kệ thả file cho Mac: Dropover, Yoink và Mintdrop. Cách mỗi app mở kệ, làm được gì với file, giá bao nhiêu và cần bản macOS nào nữa.',
+  'crumb': 'So sánh app kệ thả file',
+  'h1': 'So sánh app kệ thả file Mac: Dropover, Yoink',
+  'dek': 'Kệ thả file giữ file giúp bạn trong lúc đi tới chỗ cần đặt. Dropover, Yoink và Mintdrop mở kệ thế nào, làm thêm được gì, giá bao nhiêu, và chọn ra sao.',
+  'side': 'Gom file lên kệ, rồi thả từng file đúng chỗ.',
+  'tldr': '',
+  'toc': [('tieu-chi', 'Nên xem gì ở app kệ thả file'), ('cac-app', 'Các app đáng cân nhắc'), ('tom-tat', 'Bảng tóm tắt'), ('bat-dau', 'Bắt đầu với Mintdrop'), ('faq', 'Câu hỏi thường gặp')],
+  'body': '\n'
+          '<p>Ảnh trong Tải về, một PDF trên màn hình nền, logo nằm sâu trong thư mục dự án, và một email cần cả ba. Kéo từng file một là phải xoay xở giữa các cửa sổ.</p>\n'
+          '<p>macOS không có kệ riêng. Các app dưới đây cho bạn một cửa sổ nhỏ nổi trên màn hình: thả file vào từ bất cứ đâu, rồi kéo ra đúng chỗ. Chúng khác nhau ở cách mở kệ, việc làm thêm được '
+          'với file, và cách thu tiền.</p>\n'
+          '<p>Kệ thấy các file bạn thả vào, nên cần biết file đi đâu. Mintdrop, một phần của Tidymint, là app của chúng tôi; chúng tôi ghi rõ ở chỗ nhắc tới. Giá và phiên bản lấy theo trang của từng '
+          'app hoặc App Store ngày 18/12/2026.</p>\n'
+          '\n'
+          '<h2 id="tieu-chi">Nên xem gì ở app kệ thả file</h2>\n'
+          '<ul>\n'
+          '<li><b>Mở kệ:</b> lắc khi kéo, phím tắt, menu bar hay tai thỏ.</li>\n'
+          '<li><b>Nhiều kệ:</b> một kệ, hay nhiều kệ ghim và đặt tên được.</li>\n'
+          '<li><b>Thao tác với file:</b> chia sẻ, tải lên, đổi cỡ, đổi định dạng, nén.</li>\n'
+          '<li><b>Hoàn tác:</b> trả file về chỗ cũ khi thả nhầm.</li>\n'
+          '<li><b>Giá:</b> miễn phí, bản miễn phí có giới hạn, hay mua một lần.</li>\n'
+          '<li><b>Bản macOS:</b> bản cần có.</li>\n'
+          '</ul>\n'
+          '\n'
+          '<h2 id="cac-app">Các app đáng cân nhắc</h2>\n'
+          '<h3><a href="https://dropoverapp.com" rel="nofollow">Dropover</a></h3>\n'
+          '<p>Dropover mở kệ khi bạn lắc lúc đang kéo, từ menu bar, tai thỏ, phím tắt hoặc từ clipboard. Kệ ghim, gắn mép và đặt tên được. Tải miễn phí: 14 ngày đầu đủ tính năng, sau đó vẫn miễn phí '
+          'nhưng phải chờ 3 giây trước khi thao tác với kệ; bản Pro bỏ thời gian chờ này. Bản 5.4.1 ra ngày 06/12/2026.</p>\n'
+          '<ul>\n'
+          '<li><b>Hợp với:</b> nhiều kệ và nhiều cách mở kệ.</li>\n'
+          '<li><b>Đổi lại:</b> sau 14 ngày, bản miễn phí phải chờ 3 giây mỗi kệ.</li>\n'
+          '<li><b>Giá:</b> miễn phí; Pro mua một lần 7,99 USD (tại Mỹ).</li>\n'
+          '<li><b>Chạy trên:</b> macOS 13 trở lên.</li>\n'
+          '</ul>\n'
+          '<h3><a href="https://eternalstorms.at/yoink/mac/" rel="nofollow">Yoink</a></h3>\n'
+          '<p>Yoink là kệ nằm ở mép màn hình, gom nhiều mục thành chồng. Kèm app iPhone, iPad bán riêng, Yoink chuyển file qua lại giữa các thiết bị. Bản 3.7.7 ra ngày 09/12/2026.</p>\n'
+          '<ul>\n'
+          '<li><b>Hợp với:</b> kệ lâu năm, và chuyển file giữa Mac với iPhone.</li>\n'
+          '<li><b>Đổi lại:</b> trả phí sau thời gian dùng thử; app iPhone bán riêng.</li>\n'
+          '<li><b>Giá:</b> 8,99 USD mua một lần trên Mac App Store hoặc trang của người làm, có dùng thử.</li>\n'
+          '<li><b>Chạy trên:</b> macOS 12 trở lên.</li>\n'
+          '</ul>\n'
+          '<h3>Mintdrop (trong Tidymint)</h3>\n'
+          '<p>Mintdrop là kệ thả file của Tidymint, app Mac do chúng tôi làm. Lắc khi đang kéo file, hoặc nhấn <kbd>⌃</kbd> <kbd>⌥</kbd> <kbd>S</kbd>, là kệ hiện ra. Thả file lên kệ, rồi kéo từng '
+          'file vào thư mục hay app. Hoàn tác đưa file đã chuyển về chỗ cũ. Mintdrop không cần quyền nào của macOS.</p>\n'
+          '<figure class="fig-app wide"><img src="../mintdrop.jpg" alt="Trang Mintdrop của Tidymint với chiếc kệ nổi đang giữ bốn file: một ảnh chụp, một ảnh, một PDF và một file chữ" width="1600" '
+          'height="891" loading="lazy"><figcaption>Mintdrop: file nằm chờ trên kệ tới khi bạn thả từng file đúng chỗ.</figcaption></figure>\n'
+          '<ul>\n'
+          '<li><b>Hợp với:</b> một kệ nhẹ có Hoàn tác, đi cùng các công cụ khác của Tidymint.</li>\n'
+          '<li><b>Đổi lại:</b> một kệ. Miễn phí giữ 5 file; kéo cả nhóm, Chuyển tới, và thao tác ảnh (đổi cỡ, đổi định dạng, lấy chữ, nén) cần Plus.</li>\n'
+          '<li><b>Giá:</b> miễn phí 5 file. Tidymint Plus mua một lần: 3,99 USD mỗi công cụ hoặc 10,99 USD trọn gói.</li>\n'
+          '<li><b>Chạy trên:</b> macOS 14 trở lên.</li>\n'
+          '</ul>\n'
+          '\n'
+          '<h2 id="tom-tat">Bảng tóm tắt</h2>\n'
+          '<div class="tbl"><table><tr><th>App</th><th>Mở bằng</th><th>Giá</th><th>Chạy trên</th><th>Cập nhật gần nhất</th></tr>\n'
+          '<tr><td>Dropover</td><td>Lắc, menu bar, tai thỏ, phím tắt</td><td>Miễn phí có thời gian chờ, Pro 7,99 USD một lần</td><td>macOS 13+</td><td>12/2026</td></tr>\n'
+          '<tr><td>Yoink</td><td>Mép màn hình</td><td>8,99 USD một lần</td><td>macOS 12+</td><td>12/2026</td></tr>\n'
+          '<tr><td>Mintdrop</td><td>Lắc, ⌃⌥S</td><td>Miễn phí 5 file; Plus mua một lần</td><td>macOS 14+</td><td>12/2026</td></tr></table></div>\n'
+          '<div class="ptip"><p><b>Mẹo:</b> trong Finder, thả file vào thư mục cùng ổ là chuyển file; giữ <kbd>⌥</kbd> lúc thả để chép. Kệ cũng theo đúng luật này.</p></div>\n'
+          '\n'
+          '<h2 id="bat-dau">Bắt đầu với Mintdrop</h2>\n'
+          '<ol>\n'
+          '<li>Tải Tidymint và mở app.</li>\n'
+          '<li>Chọn <b>Công cụ → Mintdrop</b>, bấm <b>Bật Mintdrop</b>.</li>\n'
+          '<li>Kéo một file rồi lắc con trỏ: kệ hiện ngay bên dưới.</li>\n'
+          '</ol>\n'
+          '<p>Hướng dẫn đủ: <a href="{HOME}mintdrop-ke-tha-file-mac/">gom file từ nhiều nơi về một kệ nổi</a>.</p>\n',
+  'faq': [('Kệ thả file trên Mac là gì?', 'Là một cửa sổ nhỏ nổi trên màn hình, giữ file giúp bạn trong lúc đi tới chỗ cần đặt. Bạn thả file vào từ nhiều nơi, rồi kéo từng file ra thư mục hay app.'),
+          ('Dropover có miễn phí không?',
+           'Tải miễn phí. 14 ngày đầu đủ tính năng; sau đó vẫn miễn phí nhưng phải chờ 3 giây trước khi thao tác với kệ. Dropover Pro, mua một lần 7,99 USD tại Mỹ, bỏ thời gian chờ.'),
+          ('macOS có kệ thả file không?', 'Không. Bạn có thể để tạm file trên màn hình nền hay trong một cửa sổ Finder, nhưng macOS không có kệ nổi.'),
+          ('Kệ chuyển hay chép file của tôi?', 'Chỗ bạn thả quyết định, giống Finder: thư mục cùng ổ thì chuyển, ổ khác thì chép, còn app như Mail thì nhận một bản sao.')],
+  'sources': [('Dropover: hỏi đáp (giá)', 'https://dropoverapp.com/faq'),
+              ('Dropover trên Mac App Store', 'https://apps.apple.com/app/id1355679052'),
+              ('Yoink cho Mac', 'https://eternalstorms.at/yoink/mac/'),
+              ('Yoink trên Mac App Store', 'https://apps.apple.com/app/id457622435')],
+  'related': [],
+  'more': [('Gom file từ nhiều nơi về một kệ nổi', '{HOME}mintdrop-ke-tha-file-mac/', 'Kéo file từ nhiều thư mục, rồi thả từng file đúng chỗ.'),
+           ('Kéo thả không được trên Mac', '{HOME}keo-tha-khong-duoc-mac/', 'Kiểm gì khi file không kéo được.'),
+           ('So sánh app xếp cửa sổ Mac', '{HOME}app-xep-cua-so-mac/', 'Rectangle, Magnet, BetterSnapTool và Mintangle.'),
+           ('So sánh app lịch sử clipboard', '{HOME}app-lich-su-clipboard-mac/', 'Maccy, CopyClip, Paste, Raycast và Mintclip.')],
+  'alt': 'drop-shelf-apps-mac'}])

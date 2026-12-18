@@ -58,6 +58,10 @@
 - Drag and drop not working on Mac: how to fix it: https://tidymint.app/drag-and-drop-not-working-mac/
 - How to find large files on Mac: https://tidymint.app/find-large-files-mac/
 - Where is the clipboard on Mac: https://tidymint.app/where-is-the-clipboard-on-mac/
+- Clipboard managers for Mac compared: https://tidymint.app/clipboard-managers-mac/
+- Bartender, Ice or Hidden Bar? Menu bar apps compared: https://tidymint.app/menu-bar-apps-mac/
+- Rectangle vs Magnet: window managers for Mac compared: https://tidymint.app/window-manager-mac/
+- Dropover vs Yoink: drop shelf apps for Mac compared: https://tidymint.app/drop-shelf-apps-mac/
 - Xcode, Docker, node_modules: cleaning developer files on Mac: https://tidymint.app/clean-developer-files-mac/
 - (Vietnamese) Dọn dữ liệu lập trình trên Mac: https://tidymint.app/vi/don-du-lieu-lap-trinh-mac/
 - Remove duplicate files on Mac without breaking projects: https://tidymint.app/remove-duplicate-files-mac/
@@ -75,5 +79,9 @@
 - (Vietnamese) Kéo thả không được trên Mac: cách sửa: https://tidymint.app/vi/keo-tha-khong-duoc-mac/
 - (Vietnamese) Cách tìm file lớn trên Mac: https://tidymint.app/vi/tim-file-lon-tren-mac/
 - (Vietnamese) Clipboard trên Mac ở đâu: https://tidymint.app/vi/clipboard-o-dau-tren-mac/
+- (Vietnamese) So sánh app lịch sử clipboard cho Mac: https://tidymint.app/vi/app-lich-su-clipboard-mac/
+- (Vietnamese) So sánh app gọn thanh menu Mac: https://tidymint.app/vi/app-gon-thanh-menu-mac/
+- (Vietnamese) So sánh app xếp cửa sổ Mac: https://tidymint.app/vi/app-xep-cua-so-mac/
+- (Vietnamese) So sánh app kệ thả file Mac: https://tidymint.app/vi/app-ke-tha-file-mac/
 - (Vietnamese) Zalo chiếm bao nhiêu GB trên MacBook và dọn thế nào: https://tidymint.app/vi/zalo-chiem-dung-luong-macbook/
 - (Vietnamese) CapCut chiếm dung lượng Mac, dọn sao an toàn: https://tidymint.app/vi/capcut-chiem-dung-luong-mac/
