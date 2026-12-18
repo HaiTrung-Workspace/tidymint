@@ -37,6 +37,7 @@
 - Mintclip tips (short clips: ⌃⌥V, search, text inside images, click to paste, paste plain, ⌘1 to ⌘9, pin): https://tidymint.app/mintclip-tips/
 - How to split screen on Mac: built-in Split View and tiling, plus Mintangle (shortcuts for halves and corners; drag to edges; Accessibility permission explained): https://tidymint.app/mintangle-window-tiling-mac/
 - Mintbar tidy menu bar (group menu bar icons behind one icon, 2 groups of 4 apps free, no limit with Plus; Accessibility and Screen Recording on macOS 27 explained): https://tidymint.app/mintbar-tidy-menu-bar-mac/
+- Mintbar tips (short clips: open a group of menu bar icons, open an app from it, group shortcut, CPU, memory and network widgets): https://tidymint.app/mintbar-tips/
 - (Vietnamese) Tidymint có gửi dữ liệu đi không (quyền riêng tư, chạy trên máy): https://tidymint.app/vi/quyen-rieng-tu-tidymint/
 - (Vietnamese) Tidymint có an toàn không: bằng chứng, ai đã kiểm, quy trình phát hành, cách tự kiểm file tải về: https://tidymint.app/vi/an-toan/
 - How to clear System Data on Mac: https://tidymint.app/clear-system-data-mac/

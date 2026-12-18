@@ -2724,7 +2724,7 @@ GUIDES.append(dict(
 <ul><li><b>Bấm icon nhóm</b>: các app mở ra ngay bên dưới. Bấm lần nữa, hoặc nhấn Esc, để đóng.</li>
 <li><b>Bấm một app vừa mở ra</b>: menu hoặc cửa sổ nhỏ của app đó mở ra. App chưa chạy thì được mở lên.</li>
 <li><b>Giữ Option rồi bấm icon nhóm</b>: mở trang Mintbar.</li>
-<li><b>Đổi thứ tự icon</b>: giữ ⌘ rồi kéo icon tới chỗ mới. Các cài đặt khác của macOS: <a href="{HOME}tuy-chinh-thanh-menu-mac/">cách tuỳ chỉnh thanh menu trên Mac</a>.</li></ul>
+<li><b>Đổi thứ tự icon</b>: giữ ⌘ rồi kéo icon tới chỗ mới. Các cài đặt khác của macOS: <a href="{HOME}tuy-chinh-thanh-menu-mac/">cách tuỳ chỉnh thanh menu trên Mac</a>. Xem từng mẹo trong clip ngắn: <a href="{HOME}meo-mintbar/">Mẹo Mintbar</a>.</li></ul>
 <figure class="fig-app"><img src="../../mintbar-fan.jpg" alt="Bấm nhóm Tools, bốn app mở ra ngay dưới menu bar" width="900" height="250" loading="lazy"><figcaption>Bấm icon nhóm: app mở ra ngay bên dưới.</figcaption></figure>
 <h2 id="luu-y">Vài điều cần biết</h2>
 <ul><li><b>Đồng hồ và Trung tâm điều khiển luôn ở lại</b> trên menu bar, Mintbar không đưa hai mục này vào nhóm.</li>
@@ -2749,7 +2749,7 @@ GUIDES.append(dict(
            ("Apple: Cho phép app trợ năng truy cập máy Mac", "https://support.apple.com/guide/mac-help/mh43185/mac"),
            ("Apple: Kiểm soát quyền ghi màn hình và âm thanh hệ thống trên Mac", "https://support.apple.com/guide/mac-help/mchld6aa7d23/mac"),
            ("Chính sách quyền riêng tư của Tidymint (PRIVACY.md)", "https://github.com/HaiTrung-Workspace/tidymint/blob/main/PRIVACY.md")],
-  related=[('So sánh app gọn thanh menu', '{HOME}app-gon-thanh-menu-mac/'), ("Cách chia đôi màn hình MacBook", "{HOME}mintangle-xep-cua-so-mac/"), ("Mintdrop: kệ thả file", "{HOME}mintdrop-ke-tha-file-mac/"), ("Tidymint có an toàn không?", "{HOME}an-toan/")],
+  related=[("Mẹo Mintbar, có clip ngắn", "{HOME}meo-mintbar/"), ('So sánh app gọn thanh menu', '{HOME}app-gon-thanh-menu-mac/'), ("Cách chia đôi màn hình MacBook", "{HOME}mintangle-xep-cua-so-mac/"), ("Mintdrop: kệ thả file", "{HOME}mintdrop-ke-tha-file-mac/"), ("Tidymint có an toàn không?", "{HOME}an-toan/")],
   alt="mintbar-tidy-menu-bar-mac",
 ))
 
@@ -2784,7 +2784,7 @@ GUIDES.append(dict(
 <ul><li><b>Click the group icon</b>: its apps open right below. Click again, or press Esc, to close.</li>
 <li><b>Click one of those apps</b>: its menu or panel opens. An app that is not running is started.</li>
 <li><b>Option-click the group icon</b>: opens the Mintbar page.</li>
-<li><b>Reorder icons</b>: hold ⌘ and drag an icon to its new place. Other macOS settings: <a href="{HOME}customize-menu-bar-mac/">how to customize the menu bar on Mac</a>.</li></ul>
+<li><b>Reorder icons</b>: hold ⌘ and drag an icon to its new place. Other macOS settings: <a href="{HOME}customize-menu-bar-mac/">how to customize the menu bar on Mac</a>. Each trick in a short clip: <a href="{HOME}mintbar-tips/">Mintbar tips</a>.</li></ul>
 <figure class="fig-app"><img src="../mintbar-fan.jpg" alt="Clicking the Tools group opens its four apps right below the menu bar" width="900" height="250" loading="lazy"><figcaption>Click a group: its apps open right below.</figcaption></figure>
 <h2 id="notes">Good to know</h2>
 <ul><li><b>The clock and Control Center always stay</b> in the menu bar. Mintbar never offers them for a group.</li>
@@ -2809,7 +2809,7 @@ GUIDES.append(dict(
            ("Apple: Allow accessibility apps to access your Mac", "https://support.apple.com/guide/mac-help/mh43185/mac"),
            ("Apple: Control access to screen and system audio recording on Mac", "https://support.apple.com/guide/mac-help/mchld6aa7d23/mac"),
            ("Tidymint privacy policy (PRIVACY.md)", "https://github.com/HaiTrung-Workspace/tidymint/blob/main/PRIVACY.md")],
-  related=[('Menu bar apps compared', '{HOME}menu-bar-apps-mac/'), ("How to split screen on Mac", "{HOME}mintangle-window-tiling-mac/"), ("Mintdrop: a drop shelf", "{HOME}mintdrop-drop-shelf-mac/"), ("Is Tidymint safe?", "{HOME}safety/")],
+  related=[("Mintbar tips, with short clips", "{HOME}mintbar-tips/"), ('Menu bar apps compared', '{HOME}menu-bar-apps-mac/'), ("How to split screen on Mac", "{HOME}mintangle-window-tiling-mac/"), ("Mintdrop: a drop shelf", "{HOME}mintdrop-drop-shelf-mac/"), ("Is Tidymint safe?", "{HOME}safety/")],
   alt="mintbar-gon-thanh-menu-mac",
 ))
 
@@ -3825,7 +3825,7 @@ GUIDES.extend([{'lang': 'en',
           '</ol>\n'
           '<figure class="fig-app wide"><img src="../mintbar.jpg" alt="The Mintbar page in Tidymint: the apps with a menu bar icon and two groups, AI and Connection" width="1600" height="1079" '
           'loading="lazy"><figcaption>The Mintbar page: which group each app is in, and the two groups in use.</figcaption></figure>\n'
-          '<p>Two groups of 4 apps each are free; Plus has no limit. The full walk-through: <a href="{HOME}mintbar-tidy-menu-bar-mac/">tidy a crowded menu bar with Mintbar</a>.</p>\n',
+          '<p>Two groups of 4 apps each are free; Plus has no limit. The full walk-through: <a href="{HOME}mintbar-tidy-menu-bar-mac/">tidy a crowded menu bar with Mintbar</a>. Each trick in a short clip: <a href="{HOME}mintbar-tips/">Mintbar tips</a>.</p>\n',
   'faq': [('How do I remove icons from the menu bar on Mac?',
            'Hold Command and drag the icon off the menu bar. Or open System Settings, Menu Bar, and turn the item off under Menu Bar Controls or Allow in the Menu Bar.'),
           ('How do I rearrange menu bar icons on Mac?', 'Hold the Command key and drag an icon to a new spot in the menu bar, then let go.'),
@@ -3836,7 +3836,7 @@ GUIDES.extend([{'lang': 'en',
               ('Apple: Change Menu Bar settings on Mac', 'https://support.apple.com/guide/mac-help/mchlad96d366/mac'),
               ('Apple Community: menu bar items hidden by the notch (user reports)', 'https://discussions.apple.com/thread/255503848')],
   'related': [],
-  'more': [('Tidy a crowded menu bar with Mintbar', '{HOME}mintbar-tidy-menu-bar-mac/', 'Gather icons into groups, each one click away.'),
+  'more': [('Mintbar tips, with short clips', '{HOME}mintbar-tips/', 'Open a group, widgets, shortcuts, in short clips.'),            ('Tidy a crowded menu bar with Mintbar', '{HOME}mintbar-tidy-menu-bar-mac/', 'Gather icons into groups, each one click away.'),
            ('How to stop apps opening at startup', '{HOME}stop-apps-opening-at-startup-mac/', 'Fewer apps at login means fewer icons up top.'),
            ('How to split screen on Mac', '{HOME}mintangle-window-tiling-mac/', 'Two windows side by side, with one key.'),
            ('How to copy and paste on Mac', '{HOME}how-to-copy-and-paste-on-mac/', 'Every way to copy, cut and paste, including files.')],
@@ -4090,7 +4090,7 @@ GUIDES.extend([{'lang': 'en',
           '</ol>\n'
           '<figure class="fig-app wide"><img src="../mintbar.jpg" alt="Trang Mintbar của Tidymint: danh sách app có icon trên menu bar và hai nhóm AI, Kết nối" width="1600" height="1079" '
           'loading="lazy"><figcaption>Trang Mintbar: mỗi app nằm trong nhóm nào, và hai nhóm đang dùng.</figcaption></figure>\n'
-          '<p>2 nhóm, mỗi nhóm 4 app là miễn phí; Plus không giới hạn. Hướng dẫn đủ: <a href="{HOME}mintbar-gon-thanh-menu-mac/">gom icon thanh menu Mac bằng Mintbar</a>.</p>\n',
+          '<p>2 nhóm, mỗi nhóm 4 app là miễn phí; Plus không giới hạn. Hướng dẫn đủ: <a href="{HOME}mintbar-gon-thanh-menu-mac/">gom icon thanh menu Mac bằng Mintbar</a>. Xem từng mẹo trong clip ngắn: <a href="{HOME}meo-mintbar/">Mẹo Mintbar</a>.</p>\n',
   'faq': [('Làm sao bỏ icon trên thanh menu Mac?',
            'Giữ Command rồi kéo icon ra khỏi menu bar. Hoặc mở Cài đặt hệ thống, Thanh menu, tắt mục đó ở Điều khiển thanh menu hay Cho phép trong thanh menu.'),
           ('Đổi chỗ icon trên thanh menu Mac thế nào?', 'Giữ phím Command, kéo icon tới chỗ mới trên menu bar rồi thả ra.'),
@@ -4101,7 +4101,7 @@ GUIDES.extend([{'lang': 'en',
               ('Apple: Thay đổi cài đặt Thanh menu trên máy Mac', 'https://support.apple.com/vi-vn/guide/mac-help/mchlad96d366/mac'),
               ('Apple Community: icon bị tai thỏ che (người dùng báo, tiếng Anh)', 'https://discussions.apple.com/thread/255503848')],
   'related': [],
-  'more': [('Gom icon thanh menu Mac bằng Mintbar', '{HOME}mintbar-gon-thanh-menu-mac/', 'Gom icon theo nhóm, bấm là mở.'),
+  'more': [('Mẹo Mintbar, có clip ngắn', '{HOME}meo-mintbar/', 'Mở nhóm, tiện ích, phím tắt, trong clip ngắn.'),            ('Gom icon thanh menu Mac bằng Mintbar', '{HOME}mintbar-gon-thanh-menu-mac/', 'Gom icon theo nhóm, bấm là mở.'),
            ('Cách tắt app tự mở khi khởi động MacBook', '{HOME}tat-app-tu-mo-khi-khoi-dong-mac/', 'Ít app tự mở thì ít icon trên menu bar.'),
            ('Chia đôi màn hình MacBook bằng một phím', '{HOME}mintangle-xep-cua-so-mac/', 'Hai cửa sổ cạnh nhau, chỉ một phím.'),
            ('Cách copy, paste trên MacBook', '{HOME}cach-copy-paste-tren-macbook/', 'Đủ mọi cách chép, cắt, dán, cả với file.')],
@@ -4683,7 +4683,7 @@ GUIDES.extend([{'lang': 'en',
           '<li>Choose <b>Tools → Mintbar</b> and click <b>Turn on</b>. On macOS 27, allow Accessibility and Screen &amp; System Audio Recording.</li>\n'
           '<li>Under <b>Groups</b>, click <b>New group</b> and tick the apps to gather.</li>\n'
           '</ol>\n'
-          '<p>The full walk-through: <a href="{HOME}mintbar-tidy-menu-bar-mac/">tidy a crowded menu bar with Mintbar</a>.</p>\n',
+          '<p>The full walk-through: <a href="{HOME}mintbar-tidy-menu-bar-mac/">tidy a crowded menu bar with Mintbar</a>. Each trick in a short clip: <a href="{HOME}mintbar-tips/">Mintbar tips</a>.</p>\n',
   'faq': [('Is there a free alternative to Bartender?',
            "Ice and Hidden Bar are free and open source, and Mintbar is free for two groups. On macOS 27, use the GitHub build of Hidden Bar: its App Store build can't hide icons there."),
           ('Can I hide menu bar icons without an app?',
@@ -4698,7 +4698,7 @@ GUIDES.extend([{'lang': 'en',
               ('Apple: Change Menu Bar settings on Mac', 'https://support.apple.com/guide/mac-help/mchlad96d366/mac')],
   'related': [],
   'more': [('How to customize the menu bar on Mac', '{HOME}customize-menu-bar-mac/', 'The settings macOS already has.'),
-           ('Tidy a crowded menu bar with Mintbar', '{HOME}mintbar-tidy-menu-bar-mac/', 'Gather icons into groups, each one click away.'),
+           ('Mintbar tips, with short clips', '{HOME}mintbar-tips/', 'Open a group, widgets, shortcuts, in short clips.'),            ('Tidy a crowded menu bar with Mintbar', '{HOME}mintbar-tidy-menu-bar-mac/', 'Gather icons into groups, each one click away.'),
            ('Window managers for Mac compared', '{HOME}window-manager-mac/', 'Rectangle, Magnet, BetterSnapTool and Mintangle.'),
            ('Clipboard managers compared', '{HOME}clipboard-managers-mac/', 'Maccy, CopyClip, Paste, Raycast and Mintclip.')],
   'alt': 'app-gon-thanh-menu-mac'},
@@ -5129,7 +5129,7 @@ GUIDES.extend([{'lang': 'en',
           '<li>Chọn <b>Công cụ → Mintbar</b>, bấm <b>Bật Mintbar</b>. Trên macOS 27, cho phép Trợ năng và Ghi màn hình.</li>\n'
           '<li>Ở mục <b>Nhóm</b>, bấm <b>Thêm nhóm</b>, tick các app muốn gom.</li>\n'
           '</ol>\n'
-          '<p>Hướng dẫn đủ: <a href="{HOME}mintbar-gon-thanh-menu-mac/">gom icon thanh menu Mac bằng Mintbar</a>.</p>\n',
+          '<p>Hướng dẫn đủ: <a href="{HOME}mintbar-gon-thanh-menu-mac/">gom icon thanh menu Mac bằng Mintbar</a>. Xem từng mẹo trong clip ngắn: <a href="{HOME}meo-mintbar/">Mẹo Mintbar</a>.</p>\n',
   'faq': [('Có app miễn phí thay Bartender không?',
            'Ice và Hidden Bar miễn phí, mã nguồn mở, Mintbar miễn phí 2 nhóm. Trên macOS 27, dùng Hidden Bar bản GitHub: bản App Store không giấu được icon ở đó.'),
           ('Giấu icon thanh menu mà không cần app được không?',
@@ -5143,7 +5143,7 @@ GUIDES.extend([{'lang': 'en',
               ('Apple: Thay đổi cài đặt Thanh menu trên máy Mac', 'https://support.apple.com/vi-vn/guide/mac-help/mchlad96d366/mac')],
   'related': [],
   'more': [('Cách tuỳ chỉnh thanh menu trên Mac', '{HOME}tuy-chinh-thanh-menu-mac/', 'Các cài đặt macOS có sẵn.'),
-           ('Gom icon thanh menu Mac bằng Mintbar', '{HOME}mintbar-gon-thanh-menu-mac/', 'Gom icon theo nhóm, bấm là mở.'),
+           ('Mẹo Mintbar, có clip ngắn', '{HOME}meo-mintbar/', 'Mở nhóm, tiện ích, phím tắt, trong clip ngắn.'),            ('Gom icon thanh menu Mac bằng Mintbar', '{HOME}mintbar-gon-thanh-menu-mac/', 'Gom icon theo nhóm, bấm là mở.'),
            ('So sánh app xếp cửa sổ Mac', '{HOME}app-xep-cua-so-mac/', 'Rectangle, Magnet, BetterSnapTool và Mintangle.'),
            ('So sánh app lịch sử clipboard', '{HOME}app-lich-su-clipboard-mac/', 'Maccy, CopyClip, Paste, Raycast và Mintclip.')],
   'alt': 'menu-bar-apps-mac'},
@@ -6531,7 +6531,7 @@ GUIDES.extend([{'lang': 'en',
   'related': [],
   'more': [('Do RAM cleaners help a Mac?', '{HOME}free-up-ram-mac/', 'What memory pressure tells you, and what actually helps.'),
            ('How to customize the menu bar on Mac', '{HOME}customize-menu-bar-mac/', 'Choose, move and hide menu bar icons.'),
-           ('Tidy a crowded menu bar with Mintbar', '{HOME}mintbar-tidy-menu-bar-mac/', 'Gather icons into groups, each one click away.'),
+           ('Mintbar tips, with short clips', '{HOME}mintbar-tips/', 'Open a group, widgets, shortcuts, in short clips.'),            ('Tidy a crowded menu bar with Mintbar', '{HOME}mintbar-tidy-menu-bar-mac/', 'Gather icons into groups, each one click away.'),
            ('Bartender, Ice or Hidden Bar? Menu bar apps compared', '{HOME}menu-bar-apps-mac/', 'How the menu bar tidying apps compare.')],
   'alt': 'xem-cpu-ram-tren-thanh-menu-mac'},
  {'lang': 'vi',
@@ -6635,7 +6635,7 @@ GUIDES.extend([{'lang': 'en',
   'related': [],
   'more': [('App giải phóng RAM có giúp Mac không?', '{HOME}giai-phong-ram-mac/', 'Áp lực bộ nhớ nói gì, và cách nào giúp thật.'),
            ('Cách tuỳ chỉnh thanh menu trên Mac', '{HOME}tuy-chinh-thanh-menu-mac/', 'Chọn, đổi chỗ và ẩn icon menu bar.'),
-           ('Gom icon thanh menu Mac bằng Mintbar', '{HOME}mintbar-gon-thanh-menu-mac/', 'Gom icon theo nhóm, bấm là mở.'),
+           ('Mẹo Mintbar, có clip ngắn', '{HOME}meo-mintbar/', 'Mở nhóm, tiện ích, phím tắt, trong clip ngắn.'),            ('Gom icon thanh menu Mac bằng Mintbar', '{HOME}mintbar-gon-thanh-menu-mac/', 'Gom icon theo nhóm, bấm là mở.'),
            ('So sánh app gọn menu bar: Bartender, Ice, Hidden Bar', '{HOME}app-gon-thanh-menu-mac/', 'Các app gọn menu bar đặt cạnh nhau.')],
   'alt': 'show-cpu-memory-menu-bar-mac'},
  {'lang': 'en',
@@ -7012,4 +7012,107 @@ GUIDES.append(dict(
         ("So sánh app lịch sử clipboard", "{HOME}app-lich-su-clipboard-mac/", "Mintclip, Maccy, Paste và CopyClip đặt cạnh nhau."),
         ("Dán không định dạng trên Mac", "{HOME}dan-khong-dinh-dang-mac/", "Các cách có sẵn, theo từng app.")],
   alt="mintclip-tips",
+))
+
+# --- Mintbar tips, layout C. Clips recorded 18/12/2026 on the real menu bar over a plain #EDF3EF desktop (style guide §1f).
+GUIDES.append(dict(
+  lang="en", slug="mintbar-tips", topic="start", date="2026-12-18", layout="C", read="", tldr="", toc=[], faq=[], sources=[], body="",
+  title="Mintbar Tips: Get More Out of Your Menu Bar | Tidymint",
+  desc="Short clips of Mintbar on a real Mac: open a group of menu bar icons, open an app from it, use a shortcut, and see CPU, memory and network in a group.",
+  crumb="Mintbar tips",
+  h1="Get more out of Mintbar.",
+  dek="A closer look at the small details that keep a full menu bar tidy every day. Each clip shows the real app.",
+  groups=[
+   ("opening", "Opening a group.", "Click it, or press its shortcut.", [
+     ("Click a group", "Click a group icon and its apps open right below. Click again, or press <kbd>Esc</kbd>, to close.",
+      "<p>The row of small dots under a group icon shows one dot per app. Groups need macOS 27; on macOS 14 to 26 Mintbar hides icons behind an arrow instead.</p>",
+      "mintbar/open-group-en.mp4", False),
+     ("Open an app from a group", "Click one of those apps and its menu or panel opens. An app that is not running is started.",
+      "<p>Mintbar quits nothing: each app keeps running, only its icon moves behind the group icon.</p>",
+      "mintbar/open-app-in-group-en.mp4", False),
+     ("Shortcut for a group", "Give a group its own keys, then press them to open it from anywhere. Here it is <kbd>⌃</kbd><kbd>⌥</kbd><kbd>9</kbd>.",
+      "<p>Set the keys on the Mintbar page. Apps can have keys too, and you can pick an app in a group with the keyboard.</p>",
+      "mintbar/group-shortcut-en.mp4", True),
+     ("Open the Mintbar page", "Hold <kbd>⌥</kbd> and click a group icon to open the Mintbar page in Tidymint.",
+      "<p>That is where you add apps, rename a group or change its icon.</p>", None, False),
+   ]),
+   ("making-groups", "Making groups.", "Gather icons by job.", [
+     ("New group", "Under Groups, click New group, name it and pick an icon. Then click Add apps and tick the apps to gather.",
+      "<p>Their icons leave the menu bar and the group icon takes their place. 12 icons are free; Plus has every icon set and your own colors.</p>", None, False),
+     ("One app, several groups", "An app can sit in more than one group, for example in Work and in Connections.",
+      "<p>Turn Mintbar off and every icon is back in the menu bar at once.</p>", None, False),
+     ("Reorder apps in a group", "Drag apps to change their order in a group.",
+      "<p>To move the group icons themselves, hold <kbd>⌘</kbd> and drag them in the menu bar, as with any icon.</p>", None, True),
+   ]),
+   ("more-in-a-group", "More in a group.", "Widgets, Wi-Fi, labels and profiles.", [
+     ("CPU, memory and network", "Put the CPU, memory and network widgets in a group. Hover to see the numbers, click for the details.",
+      "<p>The details show how busy the processor is, how memory is used, and the download and upload speed.</p>",
+      "mintbar/widgets-en.mp4", True),
+     ("Wi-Fi and Bluetooth in a group", "Gather the Wi-Fi and Bluetooth icons with your VPN in one Connections group.", "<p>Click one in the group to open it.</p>", None, True),
+     ("Dividers and labels", "Add a divider, or a label with text or emoji, between groups.",
+      "<p>The line \u201cKeep your Mac in mint condition\u201d at the left of these clips is one.</p>", None, True),
+     ("Profiles", "Keep one set of groups for the laptop screen and another for a desk display, or for battery and power.",
+      "<p>Mintbar switches profile on its own when the display or the power source changes.</p>", None, True),
+   ]),
+   ("good-to-know", "Good to know.", "What always stays in place.", [
+     ("Clock and Control Center", "The clock and Control Center always stay in the menu bar. Mintbar never offers them for a group.",
+      "<p>On macOS 27, while Mintbar hides any icon, macOS puts Focus, Now Playing, AirDrop and the user menu away by itself. Add them to a group to reach them.</p>", None, False),
+   ]),
+  ],
+  box=("Mintbar is part of Tidymint", "Two groups of four apps are free. Plus has no limit and adds widgets, shortcuts, labels and profiles.", "See Mintbar Plus", "{HOME}plus/"),
+  more=[("How Mintbar works", "{HOME}mintbar-tidy-menu-bar-mac/", "Turn it on, make a group, what the two permissions are for."),
+        ("Menu bar apps compared", "{HOME}menu-bar-apps-mac/", "Mintbar, Bartender, Ice and Hidden Bar side by side."),
+        ("Show CPU and memory in the menu bar", "{HOME}show-cpu-memory-menu-bar-mac/", "The built-in ways, then Mintbar's widgets.")],
+  alt="meo-mintbar",
+))
+
+GUIDES.append(dict(
+  lang="vi", slug="meo-mintbar", topic="start", date="2026-12-18", layout="C", read="", tldr="", toc=[], faq=[], sources=[], body="",
+  title="Mẹo dùng Mintbar, menu bar gọn trên Mac | Tidymint",
+  desc="Clip ngắn quay Mintbar trên Mac thật: mở nhóm icon menu bar, mở app ngay trong nhóm, mở nhóm bằng phím tắt, xem CPU, bộ nhớ, mạng ngay trong một nhóm.",
+  crumb="Mẹo Mintbar",
+  h1="Dùng Mintbar thạo hơn.",
+  dek="Xem kỹ những chi tiết nhỏ giúp menu bar đông icon vẫn gọn mỗi ngày. Mỗi clip quay trên app thật.",
+  groups=[
+   ("mo-nhom", "Mở nhóm.", "Bấm vào, hoặc nhấn phím tắt.", [
+     ("Bấm icon nhóm", "Bấm icon nhóm, các app trong nhóm mở ra ngay bên dưới. Bấm lần nữa, hoặc nhấn <kbd>Esc</kbd>, để đóng.",
+      "<p>Hàng chấm nhỏ dưới icon nhóm cho biết nhóm có mấy app, mỗi chấm một app. Nhóm cần macOS 27; trên macOS 14 đến 26, Mintbar ẩn icon sau một mũi tên.</p>",
+      "mintbar/open-group-vi.mp4", False),
+     ("Mở app trong nhóm", "Bấm một app vừa mở ra, menu hoặc cửa sổ nhỏ của app đó mở. App chưa chạy thì được mở lên.",
+      "<p>Mintbar không tắt app nào: app vẫn chạy như cũ, chỉ icon dời vào sau icon nhóm.</p>",
+      "mintbar/open-app-in-group-vi.mp4", False),
+     ("Phím tắt cho nhóm", "Đặt phím riêng cho một nhóm, rồi nhấn để mở nhóm từ bất kỳ đâu. Trong clip là <kbd>⌃</kbd><kbd>⌥</kbd><kbd>9</kbd>.",
+      "<p>Đặt phím ở trang Mintbar. App cũng có thể có phím riêng, và bạn chọn được app trong nhóm bằng bàn phím.</p>",
+      "mintbar/group-shortcut-vi.mp4", True),
+     ("Mở trang Mintbar", "Giữ <kbd>⌥</kbd> rồi bấm icon nhóm để mở trang Mintbar trong Tidymint.",
+      "<p>Ở đó bạn thêm app, đổi tên nhóm hay đổi icon nhóm.</p>", None, False),
+   ]),
+   ("tao-nhom", "Tạo nhóm.", "Gom icon theo việc.", [
+     ("Thêm nhóm", "Ở mục Nhóm, bấm Thêm nhóm, đặt tên và chọn icon. Rồi bấm Thêm app và tick các app muốn gom.",
+      "<p>Icon các app đó rời menu bar, icon nhóm hiện ra thay chỗ. 12 icon miễn phí; Plus có mọi bộ icon và màu riêng.</p>", None, False),
+     ("Một app, nhiều nhóm", "Một app có thể nằm trong nhiều nhóm, ví dụ vừa ở nhóm Công việc vừa ở nhóm Kết nối.",
+      "<p>Tắt Mintbar là mọi icon trở lại menu bar ngay.</p>", None, False),
+     ("Đổi thứ tự app trong nhóm", "Kéo app để đổi thứ tự trong nhóm.",
+      "<p>Muốn dời chính các icon nhóm, giữ <kbd>⌘</kbd> rồi kéo trên menu bar như mọi icon khác.</p>", None, True),
+   ]),
+   ("them-trong-nhom", "Thêm vào nhóm.", "Tiện ích, Wi-Fi, nhãn và hồ sơ.", [
+     ("CPU, bộ nhớ và mạng", "Cho tiện ích CPU, bộ nhớ và mạng vào một nhóm. Rê chuột để xem số, bấm để xem chi tiết.",
+      "<p>Bảng chi tiết cho thấy bộ xử lý đang bận tới đâu, bộ nhớ dùng ra sao, và tốc độ tải xuống, tải lên.</p>",
+      "mintbar/widgets-vi.mp4", True),
+     ("Wi-Fi và Bluetooth trong nhóm", "Gom icon Wi-Fi, Bluetooth cùng VPN vào một nhóm Kết nối.", "<p>Bấm vào icon trong nhóm là mở.</p>", None, True),
+     ("Vạch ngăn và nhãn", "Thêm vạch ngăn, hoặc nhãn bằng chữ hay emoji, giữa các nhóm.",
+      "<p>Dòng \u201cKeep your Mac in mint condition\u201d ở bên trái các clip là một nhãn như vậy.</p>", None, True),
+     ("Hồ sơ", "Giữ một bộ nhóm cho màn hình laptop và một bộ cho màn hình rời, hoặc cho lúc chạy pin và lúc cắm sạc.",
+      "<p>Mintbar tự đổi hồ sơ khi bạn đổi màn hình hay nguồn điện.</p>", None, True),
+   ]),
+   ("can-biet", "Cần biết.", "Những gì luôn ở nguyên chỗ.", [
+     ("Đồng hồ và Trung tâm điều khiển", "Đồng hồ và Trung tâm điều khiển luôn ở lại trên menu bar, Mintbar không đưa hai mục này vào nhóm.",
+      "<p>Trên macOS 27, khi Mintbar đang giấu bất kỳ icon nào, macOS tự cất Tập trung, Đang phát, AirDrop và menu người dùng. Muốn bấm tới chúng, hãy cho vào một nhóm.</p>", None, False),
+   ]),
+  ],
+  box=("Mintbar là một phần của Tidymint", "Hai nhóm, mỗi nhóm 4 app là miễn phí. Plus không giới hạn, thêm tiện ích, phím tắt, nhãn và hồ sơ.", "Xem Mintbar Plus", "{HOME}plus/"),
+  more=[("Cách dùng Mintbar", "{HOME}mintbar-gon-thanh-menu-mac/", "Bật Mintbar, tạo nhóm, hai quyền dùng để làm gì."),
+        ("So sánh app gọn menu bar", "{HOME}app-gon-thanh-menu-mac/", "Mintbar, Bartender, Ice và Hidden Bar đặt cạnh nhau."),
+        ("Xem CPU, RAM trên thanh menu", "{HOME}xem-cpu-ram-tren-thanh-menu-mac/", "Cách có sẵn, rồi tiện ích của Mintbar.")],
+  alt="mintbar-tips",
 ))
