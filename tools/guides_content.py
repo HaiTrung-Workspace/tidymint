@@ -2631,6 +2631,7 @@ GUIDES.append(dict(
 <h2 id="tuy-chinh">Đổi phím tắt</h2>
 <ul><li><b>Đổi phím</b>: bấm vào một dòng, gõ tổ hợp mới. Tổ hợp phải có <b>Control hoặc Command</b>, vì từ macOS 15 Apple không nhận phím tắt toàn hệ thống chỉ có Option hay Shift. Phím trùng với phím tắt của macOS thì Mintangle báo và có nút mở cài đặt Bàn phím.</li>
 <li><b>Khôi phục mặc định</b> trả bộ phím về như bảng trên.</li></ul>
+<p>Xem từng phím trong clip ngắn ở <a href="{HOME}meo-mintangle/">Mẹo Mintangle</a>.</p>
 <h2 id="rieng-tu">Quyền Trợ năng dùng để làm gì</h2>
 <p>Theo Apple, quyền Trợ năng cho phép app điều khiển máy, và bạn chỉ nên cấp cho app mình tin. Tidymint dùng quyền này để đọc vị trí, kích thước cửa sổ và dời, đổi cỡ chúng: cửa sổ đang mở phía trước khi bạn bấm phím tắt, và cửa sổ dưới con trỏ khi bạn kéo. Tidymint không đọc nội dung cửa sổ, không ghi phím bạn gõ (phím tắt đăng ký với macOS, macOS chỉ báo khi đúng phím của Mintangle được bấm). Vị trí và cỡ cửa sổ không rời máy. Tắt Mintangle, hoặc tắt Tidymint trong Quyền riêng tư &amp; Bảo mật › Trợ năng, lúc nào cũng được. Chi tiết: <a href="{HOME}an-toan/">Tidymint có an toàn không</a>.</p>
 """,
@@ -2642,7 +2643,7 @@ GUIDES.append(dict(
            ("Apple: Xếp cửa sổ trên Mac", "https://support.apple.com/guide/mac-help/mchlef287e5d/mac"),
            ("Apple: Phím tắt xếp cửa sổ", "https://support.apple.com/guide/mac-help/mchl9674d0b0/mac"),
            ("Apple: Cài đặt Màn hình nền & Dock", "https://support.apple.com/guide/mac-help/mchlp1119/mac")],
-  related=[('So sánh app xếp cửa sổ Mac', '{HOME}app-xep-cua-so-mac/'), ("Mintdrop: kệ thả file", "{HOME}mintdrop-ke-tha-file-mac/"), ("Tidymint có gửi dữ liệu đi không?", "{HOME}quyen-rieng-tu-tidymint/"), ("Trang chủ Tidymint", "{HOME}")],
+  related=[("Mẹo Mintangle, có clip ngắn", "{HOME}meo-mintangle/"), ('So sánh app xếp cửa sổ Mac', '{HOME}app-xep-cua-so-mac/'), ("Mintdrop: kệ thả file", "{HOME}mintdrop-ke-tha-file-mac/"), ("Tidymint có gửi dữ liệu đi không?", "{HOME}quyen-rieng-tu-tidymint/"), ("Trang chủ Tidymint", "{HOME}")],
   alt="mintangle-window-tiling-mac",
 ))
 
@@ -2676,6 +2677,7 @@ GUIDES.append(dict(
 <h2 id="customize">Change shortcuts</h2>
 <ul><li><b>Change a key</b>: click a row and press the new combination. It must include <b>Control or Command</b>, because since macOS 15 Apple refuses system-wide shortcuts that use only Option or Shift. If a key matches a macOS shortcut, Mintangle warns you and offers to open Keyboard settings.</li>
 <li><b>Restore defaults</b> puts the keys back as in the table above.</li></ul>
+<p>Each shortcut in a short clip: <a href="{HOME}mintangle-tips/">Mintangle tips</a>.</p>
 <h2 id="privacy">What the Accessibility permission is for</h2>
 <p>Apple says Accessibility lets an app control your Mac, and that you should grant it only to apps you trust. Tidymint uses it to read the position and size of windows and to move or resize them: the front window when you press a shortcut, and the window under the pointer when you drag it. Tidymint does not read what is inside windows, does not record your keystrokes (shortcuts are registered with macOS, which tells Tidymint only when one of its own keys is pressed). Window positions and sizes never leave your Mac. Turn Mintangle off, or switch Tidymint off in Privacy &amp; Security › Accessibility, at any time. Details: <a href="{HOME}safety/">Is Tidymint safe?</a></p>
 """,
@@ -2687,7 +2689,7 @@ GUIDES.append(dict(
            ("Apple: Tile windows on Mac", "https://support.apple.com/guide/mac-help/mchlef287e5d/mac"),
            ("Apple: Window tiling keyboard shortcuts", "https://support.apple.com/guide/mac-help/mchl9674d0b0/mac"),
            ("Apple: Desktop & Dock settings", "https://support.apple.com/guide/mac-help/mchlp1119/mac")],
-  related=[('Window managers for Mac compared', '{HOME}window-manager-mac/'), ("Mintdrop: a drop shelf", "{HOME}mintdrop-drop-shelf-mac/"), ("Does Tidymint send your data anywhere?", "{HOME}tidymint-privacy/"), ("Tidymint home", "{HOME}")],
+  related=[("Mintangle tips, with short clips", "{HOME}mintangle-tips/"), ('Window managers for Mac compared', '{HOME}window-manager-mac/'), ("Mintdrop: a drop shelf", "{HOME}mintdrop-drop-shelf-mac/"), ("Does Tidymint send your data anywhere?", "{HOME}tidymint-privacy/"), ("Tidymint home", "{HOME}")],
   alt="mintangle-xep-cua-so-mac",
 ))
 
@@ -3838,7 +3840,7 @@ GUIDES.extend([{'lang': 'en',
   'related': [],
   'more': [('Mintbar tips, with short clips', '{HOME}mintbar-tips/', 'Open a group, widgets, shortcuts, in short clips.'),            ('Tidy a crowded menu bar with Mintbar', '{HOME}mintbar-tidy-menu-bar-mac/', 'Gather icons into groups, each one click away.'),
            ('How to stop apps opening at startup', '{HOME}stop-apps-opening-at-startup-mac/', 'Fewer apps at login means fewer icons up top.'),
-           ('How to split screen on Mac', '{HOME}mintangle-window-tiling-mac/', 'Two windows side by side, with one key.'),
+           ('How to split screen on Mac', '{HOME}mintangle-window-tiling-mac/', 'Two windows side by side, with one key.'),            ('Mintangle tips, with short clips', '{HOME}mintangle-tips/', 'Halves, corners, thirds, in short clips.'),
            ('How to copy and paste on Mac', '{HOME}how-to-copy-and-paste-on-mac/', 'Every way to copy, cut and paste, including files.')],
   'alt': 'tuy-chinh-thanh-menu-mac'},
  {'lang': 'en',
@@ -4796,7 +4798,7 @@ GUIDES.extend([{'lang': 'en',
           '<li>Choose <b>Tools → Mintangle</b> and click <b>Turn on and grant permission</b>. Switch Tidymint on under Accessibility.</li>\n'
           '<li>Press <kbd>⌃</kbd> <kbd>⌥</kbd> <kbd>←</kbd> to put the front window on the left half.</li>\n'
           '</ol>\n'
-          '<p>The full walk-through: <a href="{HOME}mintangle-window-tiling-mac/">how to split screen on Mac with one key</a>.</p>\n',
+          '<p>The full walk-through: <a href="{HOME}mintangle-window-tiling-mac/">how to split screen on Mac with one key</a>. Each shortcut in a short clip: <a href="{HOME}mintangle-tips/">Mintangle tips</a>.</p>\n',
   'faq': [('Is there a free window manager for Mac?',
            'Yes. macOS 15 and later tile windows on their own, Rectangle is free and open source, and Mintangle is free for halves, corners, centre and full size.'),
           ('What is the difference between Rectangle and Magnet?',
@@ -4812,7 +4814,7 @@ GUIDES.extend([{'lang': 'en',
               ('Apple: Tile windows on Mac', 'https://support.apple.com/guide/mac-help/mchlef287e5d/mac'),
               ('Apple: Allow accessibility apps to access your Mac', 'https://support.apple.com/guide/mac-help/mh43185/mac')],
   'related': [],
-  'more': [('How to split screen on Mac', '{HOME}mintangle-window-tiling-mac/', 'Two windows side by side, with one key.'),
+  'more': [('How to split screen on Mac', '{HOME}mintangle-window-tiling-mac/', 'Two windows side by side, with one key.'),            ('Mintangle tips, with short clips', '{HOME}mintangle-tips/', 'Halves, corners, thirds, in short clips.'),
            ('Menu bar apps compared', '{HOME}menu-bar-apps-mac/', 'Bartender, Ice, Hidden Bar and Mintbar.'),
            ('Drop shelf apps compared', '{HOME}drop-shelf-apps-mac/', 'Dropover, Yoink and Mintdrop.'),
            ('Clipboard managers compared', '{HOME}clipboard-managers-mac/', 'Maccy, CopyClip, Paste, Raycast and Mintclip.')],
@@ -5239,7 +5241,7 @@ GUIDES.extend([{'lang': 'en',
           '<li>Chọn <b>Công cụ → Mintangle</b>, bấm <b>Bật và cấp quyền</b>. Bật Tidymint trong mục Trợ năng.</li>\n'
           '<li>Nhấn <kbd>⌃</kbd> <kbd>⌥</kbd> <kbd>←</kbd> để đưa cửa sổ đang dùng về nửa trái.</li>\n'
           '</ol>\n'
-          '<p>Hướng dẫn đủ: <a href="{HOME}mintangle-xep-cua-so-mac/">cách chia đôi màn hình MacBook bằng một phím</a>.</p>\n',
+          '<p>Hướng dẫn đủ: <a href="{HOME}mintangle-xep-cua-so-mac/">cách chia đôi màn hình MacBook bằng một phím</a>. Xem từng phím trong clip ngắn: <a href="{HOME}meo-mintangle/">Mẹo Mintangle</a>.</p>\n',
   'faq': [('Có app xếp cửa sổ miễn phí cho Mac không?', 'Có. macOS 15 trở lên tự xếp cửa sổ, Rectangle miễn phí và mã nguồn mở, Mintangle miễn phí cho nửa màn hình, góc, giữa màn hình và phóng to.'),
           ('Rectangle và Magnet khác nhau thế nào?',
            'Rectangle miễn phí, mã nguồn mở, có app Pro trả phí riêng. Magnet là 4,99 USD mua một lần trên App Store. Cả hai dùng phím tắt và thao tác kéo để xếp cửa sổ.'),
@@ -5252,7 +5254,7 @@ GUIDES.extend([{'lang': 'en',
               ('Apple: Xếp cửa sổ trên Mac', 'https://support.apple.com/vi-vn/guide/mac-help/mchlef287e5d/mac'),
               ('Apple: Cho phép ứng dụng trợ năng truy cập vào máy Mac', 'https://support.apple.com/vi-vn/guide/mac-help/mh43185/mac')],
   'related': [],
-  'more': [('Cách chia đôi màn hình MacBook bằng một phím', '{HOME}mintangle-xep-cua-so-mac/', 'Hai cửa sổ cạnh nhau, chỉ một phím.'),
+  'more': [('Cách chia đôi màn hình MacBook bằng một phím', '{HOME}mintangle-xep-cua-so-mac/', 'Hai cửa sổ cạnh nhau, chỉ một phím.'),            ('Mẹo Mintangle, có clip ngắn', '{HOME}meo-mintangle/', 'Nửa màn hình, góc, chia ba, trong clip ngắn.'),
            ('So sánh app gọn thanh menu', '{HOME}app-gon-thanh-menu-mac/', 'Bartender, Ice, Hidden Bar và Mintbar.'),
            ('So sánh app kệ thả file', '{HOME}app-ke-tha-file-mac/', 'Dropover, Yoink và Mintdrop.'),
            ('So sánh app lịch sử clipboard', '{HOME}app-lich-su-clipboard-mac/', 'Maccy, CopyClip, Paste, Raycast và Mintclip.')],
@@ -6709,7 +6711,7 @@ GUIDES.extend([{'lang': 'en',
               ('Apple: Window tiling icons and keyboard shortcuts', 'https://support.apple.com/guide/mac-help/mchl9674d0b0/mac'),
               ('Apple: Allow accessibility apps to access your Mac', 'https://support.apple.com/guide/mac-help/mh43185/mac')],
   'related': [],
-  'more': [('How to split screen on Mac', '{HOME}mintangle-window-tiling-mac/', 'Two windows side by side, with one key.'),
+  'more': [('How to split screen on Mac', '{HOME}mintangle-window-tiling-mac/', 'Two windows side by side, with one key.'),            ('Mintangle tips, with short clips', '{HOME}mintangle-tips/', 'Halves, corners, thirds, in short clips.'),
            ('Rectangle vs Magnet: window managers compared', '{HOME}window-manager-mac/', 'Window apps for Mac, side by side.'),
            ('How to customize the menu bar on Mac', '{HOME}customize-menu-bar-mac/', 'Choose, move and hide menu bar icons.'),
            ('Drag and drop not working on Mac', '{HOME}drag-and-drop-not-working-mac/', 'What to check when dragging stops working.')],
@@ -6782,7 +6784,7 @@ GUIDES.extend([{'lang': 'en',
               ('Apple: Biểu tượng và phím tắt xếp cửa sổ trên máy Mac', 'https://support.apple.com/vi-vn/guide/mac-help/mchl9674d0b0/mac'),
               ('Apple: Cho phép ứng dụng trợ năng truy cập vào máy Mac', 'https://support.apple.com/vi-vn/guide/mac-help/mh43185/mac')],
   'related': [],
-  'more': [('Cách chia đôi màn hình MacBook bằng một phím', '{HOME}mintangle-xep-cua-so-mac/', 'Hai cửa sổ cạnh nhau, chỉ một phím.'),
+  'more': [('Cách chia đôi màn hình MacBook bằng một phím', '{HOME}mintangle-xep-cua-so-mac/', 'Hai cửa sổ cạnh nhau, chỉ một phím.'),            ('Mẹo Mintangle, có clip ngắn', '{HOME}meo-mintangle/', 'Nửa màn hình, góc, chia ba, trong clip ngắn.'),
            ('So sánh app xếp cửa sổ Mac: Rectangle, Magnet', '{HOME}app-xep-cua-so-mac/', 'Các app xếp cửa sổ đặt cạnh nhau.'),
            ('Cách tuỳ chỉnh thanh menu trên Mac', '{HOME}tuy-chinh-thanh-menu-mac/', 'Chọn, đổi chỗ và ẩn icon menu bar.'),
            ('Kéo thả không được trên Mac', '{HOME}keo-tha-khong-duoc-mac/', 'Kiểm tra gì khi kéo thả ngừng hoạt động.')],
@@ -7115,4 +7117,104 @@ GUIDES.append(dict(
         ("So sánh app gọn menu bar", "{HOME}app-gon-thanh-menu-mac/", "Mintbar, Bartender, Ice và Hidden Bar đặt cạnh nhau."),
         ("Xem CPU, RAM trên thanh menu", "{HOME}xem-cpu-ram-tren-thanh-menu-mac/", "Cách có sẵn, rồi tiện ích của Mintbar.")],
   alt="mintbar-tips",
+))
+
+# --- Mintangle tips, layout C. Clips recorded 18/12/2026 with sample photos in Preview over a plain #EDF3EF desktop;
+# no interface text in them, so both languages use the same files.
+GUIDES.append(dict(
+  lang="en", slug="mintangle-tips", topic="start", date="2026-12-18", layout="C", read="", tldr="", toc=[], faq=[], sources=[], body="",
+  title="Mintangle Tips: Get More Out of Window Tiling | Tidymint",
+  desc="Short clips of Mintangle on a real Mac: split the screen with ⌃⌥ arrows, send windows to the four corners, drag to an edge, maximize and restore, use thirds.",
+  crumb="Mintangle tips",
+  h1="Get more out of Mintangle.",
+  dek="A closer look at the small details that keep your windows in order every day. Each clip shows the real app.",
+  groups=[
+   ("keys", "Halves and corners.", "One key for each place.", [
+     ("Split the screen", "Press <kbd>⌃</kbd><kbd>⌥</kbd><kbd>←</kbd> or <kbd>⌃</kbd><kbd>⌥</kbd><kbd>→</kbd> to send the front window to the left or right half.",
+      "<p><kbd>⌃</kbd><kbd>⌥</kbd><kbd>↑</kbd> and <kbd>⌃</kbd><kbd>⌥</kbd><kbd>↓</kbd> give the top and bottom halves. Windows stay on your current desktop.</p>",
+      "mintangle/split-halves.mp4", False),
+     ("Four corners", "<kbd>⌃</kbd><kbd>⌥</kbd> with <kbd>U</kbd>, <kbd>I</kbd>, <kbd>J</kbd> or <kbd>K</kbd> puts the front window in the top left, top right, bottom left or bottom right quarter.",
+      "<p>Apple's own window shortcuts have no keys for the four corners.</p>",
+      "mintangle/corners.mp4", False),
+     ("Maximize and restore", "<kbd>⌃</kbd><kbd>⌥</kbd><kbd>↩</kbd> fills the screen, <kbd>⌃</kbd><kbd>⌥</kbd><kbd>⌫</kbd> puts the window back as it was.",
+      "<p><kbd>⌃</kbd><kbd>⌥</kbd><kbd>C</kbd> centers the window without changing its size.</p>",
+      "mintangle/maximize-restore.mp4", False),
+   ]),
+   ("drag", "Drag instead of keys.", "Let go where the window should land.", [
+     ("Drag to an edge", "Drag a window to the left or right edge for that half, to the top to maximize, to a corner for a quarter. A mint area shows where it will land.",
+      "<p>The bottom edge gives the bottom half. macOS 15 and later also tile when you drag to an edge; to keep the two from overlapping, turn off <b>Drag windows to left or right edge of screen to tile</b> in System Settings › Desktop &amp; Dock.</p>",
+      "mintangle/drag-to-edge.mp4", False),
+     ("Drag away to get the size back", "Drag a tiled window away and it returns to the size it had before.", "<p>Handy when you only wanted the window on one side for a moment.</p>", None, True),
+     ("A ring around the pointer", "Hold the keys and drag: a ring around the pointer lets you pick where the window goes.", "<p>Turn it on and choose the keys on the Mintangle page.</p>", None, True),
+   ]),
+   ("plus", "More places.", "Thirds, other displays and saved layouts.", [
+     ("Thirds", "<kbd>⌃</kbd><kbd>⌥</kbd> with <kbd>D</kbd>, <kbd>F</kbd> or <kbd>G</kbd> gives the left, center or right third; <kbd>E</kbd> and <kbd>T</kbd> give two thirds.",
+      "<p>On a wide display, three windows side by side often read better than two halves.</p>",
+      "mintangle/thirds.mp4", True),
+     ("Another display or desktop", "Send the front window to the next display, or to the next desktop (Space), with one key.",
+      "<p>Each action has its own shortcut on the Mintangle page. More on this: <a href=\"{HOME}move-window-to-another-monitor-mac/\">move a window to another monitor</a>.</p>", None, True),
+     ("Almost maximize, full height, larger, smaller", "Fill the screen but keep a margin, stretch to full height, or grow and shrink a step at a time.", "<p>Press the same key again to cycle through sizes.</p>", None, True),
+     ("Save a window layout", "Save the windows as they are and put them all back later with one click.", "<p>Useful for a work setup you return to every morning.</p>", None, True),
+   ]),
+   ("setup", "Setting it up.", "Your keys, and the one permission it needs.", [
+     ("Change a shortcut", "On the Mintangle page, click a row and press the new combination. It must include <kbd>⌃</kbd> or <kbd>⌘</kbd>.",
+      "<p>Since macOS 15, Apple refuses system-wide shortcuts that use only Option or Shift. If a key matches a macOS shortcut, Mintangle warns you.</p>", None, False),
+     ("Accessibility permission", "Mintangle needs Accessibility to move and resize windows. macOS asks only when you turn it on.",
+      "<p>It reads the position and size of windows, never what is inside them, and does not record your keystrokes.</p>", None, False),
+   ]),
+  ],
+  box=("Mintangle is part of Tidymint", "The 11 basic actions and dragging to an edge are free. Plus has 24 actions, with thirds, other displays and saved layouts.", "See Mintangle Plus", "{HOME}plus/"),
+  more=[("How to split screen on Mac", "{HOME}mintangle-window-tiling-mac/", "The built-in ways, then every Mintangle shortcut."),
+        ("Window managers compared", "{HOME}window-manager-mac/", "Mintangle, Rectangle, Magnet and BetterSnapTool side by side."),
+        ("Move a window to another monitor", "{HOME}move-window-to-another-monitor-mac/", "Drag across, or send it with one key.")],
+  alt="meo-mintangle",
+))
+
+GUIDES.append(dict(
+  lang="vi", slug="meo-mintangle", topic="start", date="2026-12-18", layout="C", read="", tldr="", toc=[], faq=[], sources=[], body="",
+  title="Mẹo dùng Mintangle, xếp cửa sổ trên Mac | Tidymint",
+  desc="Clip ngắn quay Mintangle trên Mac thật: chia đôi màn hình bằng ⌃⌥ và mũi tên, đưa cửa sổ vào bốn góc, kéo vào mép, phóng to rồi trả về, chia ba màn hình.",
+  crumb="Mẹo Mintangle",
+  h1="Dùng Mintangle thạo hơn.",
+  dek="Xem kỹ những chi tiết nhỏ giúp cửa sổ luôn ngăn nắp mỗi ngày. Mỗi clip quay trên app thật.",
+  groups=[
+   ("phim", "Nửa màn hình và bốn góc.", "Mỗi chỗ một phím.", [
+     ("Chia đôi màn hình", "Nhấn <kbd>⌃</kbd><kbd>⌥</kbd><kbd>←</kbd> hoặc <kbd>⌃</kbd><kbd>⌥</kbd><kbd>→</kbd> để đưa cửa sổ đang dùng sang nửa trái hay nửa phải.",
+      "<p><kbd>⌃</kbd><kbd>⌥</kbd><kbd>↑</kbd> và <kbd>⌃</kbd><kbd>⌥</kbd><kbd>↓</kbd> cho nửa trên và nửa dưới. Cửa sổ vẫn ở màn hình nền đang dùng.</p>",
+      "mintangle/split-halves.mp4", False),
+     ("Bốn góc", "<kbd>⌃</kbd><kbd>⌥</kbd> kèm <kbd>U</kbd>, <kbd>I</kbd>, <kbd>J</kbd> hoặc <kbd>K</kbd> đưa cửa sổ vào góc trên trái, trên phải, dưới trái hay dưới phải.",
+      "<p>Phím tắt xếp cửa sổ của Apple không có phím cho bốn góc.</p>",
+      "mintangle/corners.mp4", False),
+     ("Phóng to và trả về", "<kbd>⌃</kbd><kbd>⌥</kbd><kbd>↩</kbd> phóng to hết màn hình, <kbd>⌃</kbd><kbd>⌥</kbd><kbd>⌫</kbd> trả cửa sổ về như cũ.",
+      "<p><kbd>⌃</kbd><kbd>⌥</kbd><kbd>C</kbd> đưa cửa sổ ra giữa, giữ nguyên cỡ.</p>",
+      "mintangle/maximize-restore.mp4", False),
+   ]),
+   ("keo", "Kéo thay cho phím.", "Thả ra ở đâu, cửa sổ về đó.", [
+     ("Kéo vào mép", "Kéo cửa sổ vào mép trái hay phải để thành nửa đó, lên mép trên để phóng to, vào góc để thành một phần tư. Khung màu bạc hà hiện trước chỗ cửa sổ sẽ nằm.",
+      "<p>Mép dưới cho nửa dưới. Từ macOS 15, macOS cũng tự xếp khi kéo vào mép; để hai bên không chồng nhau, tắt mục <b>Drag windows to left or right edge of screen to tile</b> trong Cài đặt hệ thống › Màn hình nền &amp; Dock.</p>",
+      "mintangle/drag-to-edge.mp4", False),
+     ("Kéo ra là về cỡ cũ", "Kéo cửa sổ đã xếp ra khỏi chỗ, cửa sổ trở lại cỡ trước đó.", "<p>Tiện khi bạn chỉ cần cửa sổ nằm một bên trong chốc lát.</p>", None, True),
+     ("Vòng chọn quanh con trỏ", "Giữ phím rồi kéo: một vòng quanh con trỏ cho bạn chọn chỗ đặt cửa sổ.", "<p>Bật và chọn phím ở trang Mintangle.</p>", None, True),
+   ]),
+   ("plus", "Thêm chỗ đặt.", "Chia ba, màn hình khác và bố cục đã lưu.", [
+     ("Chia ba", "<kbd>⌃</kbd><kbd>⌥</kbd> kèm <kbd>D</kbd>, <kbd>F</kbd> hoặc <kbd>G</kbd> cho một phần ba trái, giữa hay phải; <kbd>E</kbd> và <kbd>T</kbd> cho hai phần ba.",
+      "<p>Màn hình rộng thì ba cửa sổ cạnh nhau thường dễ đọc hơn hai nửa.</p>",
+      "mintangle/thirds.mp4", True),
+     ("Màn hình khác hoặc màn hình nền khác", "Đưa cửa sổ sang màn hình kế, hay sang màn hình nền (Space) kế, bằng một phím.",
+      "<p>Mỗi thao tác có phím riêng trên trang Mintangle. Xem thêm: <a href=\"{HOME}doi-cua-so-sang-man-hinh-khac-mac/\">dời cửa sổ sang màn hình khác</a>.</p>", None, True),
+     ("Gần đầy, cao hết, to hơn, nhỏ hơn", "Phóng gần kín màn hình nhưng chừa lề, kéo cao hết màn hình, hoặc to lên nhỏ đi từng nấc.", "<p>Nhấn lại cùng phím để đổi qua các cỡ.</p>", None, True),
+     ("Lưu bố cục cửa sổ", "Lưu các cửa sổ như đang xếp, rồi bày lại tất cả chỉ bằng một cú bấm.", "<p>Tiện cho bàn làm việc bạn quay lại mỗi sáng.</p>", None, True),
+   ]),
+   ("cai-dat", "Cài đặt.", "Phím của bạn, và một quyền cần cấp.", [
+     ("Đổi phím tắt", "Ở trang Mintangle, bấm vào một dòng rồi nhấn tổ hợp mới. Tổ hợp phải có <kbd>⌃</kbd> hoặc <kbd>⌘</kbd>.",
+      "<p>Từ macOS 15, Apple không nhận phím tắt toàn máy chỉ dùng Option hay Shift. Nếu phím trùng phím tắt của macOS, Mintangle sẽ báo.</p>", None, False),
+     ("Quyền Trợ năng", "Mintangle cần quyền Trợ năng để dời và đổi cỡ cửa sổ. macOS chỉ hỏi khi bạn bật Mintangle.",
+      "<p>Mintangle đọc vị trí và cỡ cửa sổ, không đọc nội dung bên trong, không ghi phím bạn gõ.</p>", None, False),
+   ]),
+  ],
+  box=("Mintangle là một phần của Tidymint", "11 thao tác cơ bản và kéo vào mép là miễn phí. Plus có 24 thao tác, thêm chia ba, màn hình khác và bố cục đã lưu.", "Xem Mintangle Plus", "{HOME}plus/"),
+  more=[("Cách chia đôi màn hình MacBook", "{HOME}mintangle-xep-cua-so-mac/", "Cách có sẵn, rồi đủ phím tắt của Mintangle."),
+        ("So sánh app xếp cửa sổ", "{HOME}app-xep-cua-so-mac/", "Mintangle, Rectangle, Magnet và BetterSnapTool đặt cạnh nhau."),
+        ("Dời cửa sổ sang màn hình khác", "{HOME}doi-cua-so-sang-man-hinh-khac-mac/", "Kéo sang, hoặc dời bằng một phím.")],
+  alt="mintangle-tips",
 ))

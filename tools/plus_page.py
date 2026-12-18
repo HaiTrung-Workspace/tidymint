@@ -419,10 +419,12 @@ def buy_button(product, label, cls, aria=None):
 
 # Tips pages with short clips (layout C), linked from the tool's row so a visitor sees the tool at work.
 TIPS_LINK = {
-    "en": {"mintbar": ' <a class="tips" href="../mintbar-tips/">See it in short clips&nbsp;→</a>',
+    "en": {"mintangle": ' <a class="tips" href="../mintangle-tips/">See it in short clips&nbsp;→</a>',
+           "mintbar": ' <a class="tips" href="../mintbar-tips/">See it in short clips&nbsp;→</a>',
            "mintdrop": ' <a class="tips" href="../mintdrop-tips/">See it in short clips&nbsp;→</a>',
            "mintclip": ' <a class="tips" href="../mintclip-tips/">See it in short clips&nbsp;→</a>'},
-    "vi": {"mintbar": ' <a class="tips" href="../meo-mintbar/">Xem clip mẹo dùng&nbsp;→</a>',
+    "vi": {"mintangle": ' <a class="tips" href="../meo-mintangle/">Xem clip mẹo dùng&nbsp;→</a>',
+           "mintbar": ' <a class="tips" href="../meo-mintbar/">Xem clip mẹo dùng&nbsp;→</a>',
            "mintdrop": ' <a class="tips" href="../meo-mintdrop/">Xem clip mẹo dùng&nbsp;→</a>',
            "mintclip": ' <a class="tips" href="../meo-mintclip/">Xem clip mẹo dùng&nbsp;→</a>'},
 }
