@@ -2356,6 +2356,7 @@ GUIDES.append(dict(
 <li><b>Phím tắt ⌃⌥S</b> (Control, Option, S): mở hoặc ẩn kệ.</li>
 <li>Nút <b>Mở kệ</b> trong trang Mintdrop.</li></ul>
 <p>Ảnh, video và PDF hiện ảnh thu nhỏ. Nhấn <b>Space</b> để xem nhanh, bấm đúp để mở file. <b>⌘W</b> ẩn kệ, file vẫn còn trên kệ.</p>
+<p>Xem từng thao tác này trong clip ngắn ở <a href="{HOME}meo-mintdrop/">Mẹo Mintdrop</a>.</p>
 <h2 id="chon">Chọn nhiều file (giống Finder)</h2>
 <ul><li>Bấm một file: chọn file đó. Giữ <b>⌘</b> rồi bấm: thêm hoặc bớt từng file. Giữ <b>Shift</b> rồi bấm: chọn cả dải.</li>
 <li>Kéo chuột ở chỗ trống của danh sách: hiện khung chọn, chạm dòng nào chọn dòng đó.</li>
@@ -2382,7 +2383,7 @@ GUIDES.append(dict(
        ("Phím ⌃⌥S không chạy?", "Một app khác có thể đang giữ tổ hợp này, trang Mintdrop sẽ báo. Khi đó bạn mở kệ bằng cách lắc chuột, hoặc tắt phím đó ở app kia.")],
   sources=[("Apple: Kéo và thả mục trên Mac (giữ Option để chép)", "https://support.apple.com/guide/mac-help/mh35852/mac"),
            ("Chính sách quyền riêng tư của Tidymint (PRIVACY.md)", "https://github.com/HaiTrung-Workspace/tidymint/blob/main/PRIVACY.md")],
-  related=[('So sánh app kệ thả file', '{HOME}app-ke-tha-file-mac/'), ("Cách chia đôi màn hình MacBook", "{HOME}mintangle-xep-cua-so-mac/"), ("Tidymint có an toàn không?", "{HOME}an-toan/"), ("Trang chủ Tidymint", "{HOME}")],
+  related=[("Mẹo Mintdrop, có clip ngắn", "{HOME}meo-mintdrop/"), ('So sánh app kệ thả file', '{HOME}app-ke-tha-file-mac/'), ("Cách chia đôi màn hình MacBook", "{HOME}mintangle-xep-cua-so-mac/"), ("Tidymint có an toàn không?", "{HOME}an-toan/"), ("Trang chủ Tidymint", "{HOME}")],
   alt="mintdrop-drop-shelf-mac",
 ))
 
@@ -2407,6 +2408,7 @@ GUIDES.append(dict(
 <li><b>Shortcut ⌃⌥S</b> (Control, Option, S) shows or hides the shelf.</li>
 <li>The <b>Open shelf</b> button on the Mintdrop page.</li></ul>
 <p>Photos, videos and PDFs show a thumbnail. Press <b>Space</b> for Quick Look, double-click to open. <b>⌘W</b> hides the shelf and keeps its files.</p>
+<p>See each of these in a short clip on <a href="{HOME}mintdrop-tips/">Mintdrop tips</a>.</p>
 <h2 id="select">Select several files (like Finder)</h2>
 <ul><li>Click selects one file. <b>⌘</b>-click adds or removes one. <b>Shift</b>-click selects a range.</li>
 <li>Drag on the empty part of the list to draw a selection box.</li>
@@ -2433,7 +2435,7 @@ GUIDES.append(dict(
        ("⌃⌥S does nothing?", "Another app may hold that shortcut; the Mintdrop page says so. Open the shelf by shaking, or free the shortcut in the other app.")],
   sources=[("Apple: Drag and drop items on Mac (hold Option to copy)", "https://support.apple.com/guide/mac-help/mh35852/mac"),
            ("Tidymint privacy policy (PRIVACY.md)", "https://github.com/HaiTrung-Workspace/tidymint/blob/main/PRIVACY.md")],
-  related=[('Drop shelf apps compared', '{HOME}drop-shelf-apps-mac/'), ("How to split screen on Mac", "{HOME}mintangle-window-tiling-mac/"), ("Is Tidymint safe?", "{HOME}safety/"), ("Tidymint home", "{HOME}")],
+  related=[("Mintdrop tips, with short clips", "{HOME}mintdrop-tips/"), ('Drop shelf apps compared', '{HOME}drop-shelf-apps-mac/'), ("How to split screen on Mac", "{HOME}mintangle-window-tiling-mac/"), ("Is Tidymint safe?", "{HOME}safety/"), ("Tidymint home", "{HOME}")],
   alt="mintdrop-ke-tha-file-mac",
 ))
 
@@ -6785,3 +6787,112 @@ GUIDES.extend([{'lang': 'en',
            ('Cách tuỳ chỉnh thanh menu trên Mac', '{HOME}tuy-chinh-thanh-menu-mac/', 'Chọn, đổi chỗ và ẩn icon menu bar.'),
            ('Kéo thả không được trên Mac', '{HOME}keo-tha-khong-duoc-mac/', 'Kiểm tra gì khi kéo thả ngừng hoạt động.')],
   'alt': 'move-window-to-another-monitor-mac'}])
+
+# --- Mintdrop tips, layout C (after Dropover Tips, context/61 §4). Clips recorded on the real app 18/12/2026 (EN UI).
+GUIDES.append(dict(
+  lang="en", slug="mintdrop-tips", topic="start", date="2026-12-18", layout="C", read="", tldr="", toc=[], faq=[], sources=[], body="",
+  title="Mintdrop Tips: Get More Out of the Drop Shelf | Tidymint",
+  desc="Short clips of Mintdrop on a real Mac: shake to open the shelf, press ⌃⌥S, drag every file out at once, undo a wrong drop and convert HEIC to JPEG.",
+  crumb="Mintdrop tips",
+  h1="Get more out of Mintdrop.",
+  dek="A closer look at the small details that make the shelf quicker to use every day. Each clip shows the real app.",
+  groups=[
+   ("opening", "Opening the shelf.", "Shake while dragging, or press a shortcut.", [
+     ("Shake while dragging", "Drag files in Finder and shake the pointer. The shelf opens right under it, ready for the drop.",
+      "<p>Keep holding the files: shake a few times, wait for the shelf, then let go over it.</p><p>Shaking counts only while files are being dragged, so ordinary mouse moves never open it. To turn it off, use <b>Shake while dragging</b> on the Mintdrop page.</p>",
+      "mintdrop/shake-open-shelf-en.mp4", False),
+     ("Keyboard shortcut", "Press <kbd>⌃</kbd><kbd>⌥</kbd><kbd>S</kbd> to show or hide the shelf without dragging anything.",
+      "<p>To pick other keys, click the shortcut on the Mintdrop page and press the new keys. Esc cancels, Delete goes back to ⌃⌥S.</p><p>If another app already uses the keys, the Mintdrop page says so. Free them there, or open the shelf by shaking.</p>",
+      "mintdrop/shortcut-open-en.mp4", False),
+   ]),
+   ("dragging-out", "Dragging files out.", "Take one file, a few, or the whole shelf where it belongs.", [
+     ("Drag the whole shelf", "Drag the <b>Drag all</b> bar to a folder or an app to take every file in one move.",
+      "<p>On the free shelf you drag files out one at a time. Plus drags the whole group at once, for example into a new email.</p><p>Move or copy works as in Finder: a folder on the same disk moves the files, another disk copies them, and holding Option copies.</p>",
+      "mintdrop/drag-all-out-en.mp4", True),
+     ("Undo a wrong drop", "Dropped files in the wrong folder? Click <b>Undo</b> at the bottom of the shelf.",
+      "<p>The files go back where they were and back on the shelf. Click again to step further back.</p><p>The free version remembers until you quit Tidymint; Plus keeps it after that. Undo never overwrites a file that now has the same name.</p>",
+      "mintdrop/undo-en.mp4", False),
+     ("Select several files", "Select rows as in Finder: <kbd>⌘</kbd>-click adds one, <kbd>Shift</kbd>-click picks a range, <kbd>⌘</kbd><kbd>A</kbd> selects all.",
+      "<p>Drag on the empty part of the list to draw a selection box. <kbd>Esc</kbd> clears the selection.</p><p>Press <kbd>⌘</kbd><kbd>⌫</kbd> to take the selected rows off the shelf. The files are not deleted.</p>",
+      None, False),
+   ]),
+   ("quick-actions", "Quick actions.", "Fix files on the shelf before you send them.", [
+     ("Convert images", "Turn HEIC photos into JPEG, PNG, WebP or AVIF right on the shelf.",
+      "<p>Open <b>Quick actions › Convert image to</b> and pick a format. Tidymint writes the new files next to the originals and adds them to the shelf, with Undo.</p>",
+      "mintdrop/convert-heic-jpeg-en.mp4", True),
+     ("More quick actions", "Resize images, copy text from an image, remove location and camera details, merge into one PDF or compress into a .zip.",
+      "<p>PDFs can be compressed, and videos compressed to MP4. <b>My actions</b> runs a shortcut or a script of your own on the files of the shelf.</p>",
+      None, True),
+   ]),
+   ("tidying", "Tidying the shelf.", "Clear it, hide it, or look inside.", [
+     ("Clear the shelf", "Click <b>✕</b> to empty the shelf and close it. The files stay where they are.",
+      "<p>The shelf only remembers where files are, so clearing it never touches the files themselves.</p>",
+      "mintdrop/clear-shelf-en.mp4", False),
+     ("Take one file off", "Click the minus next to a row to take that file off the shelf. The file is not deleted.",
+      "<p>To take several at once, select them and press <kbd>⌘</kbd><kbd>⌫</kbd>.</p>", None, False),
+     ("Hide the shelf", "Press <kbd>⌘</kbd><kbd>W</kbd> to hide the shelf. Its files stay on it.",
+      "<p>Bring it back with <kbd>⌃</kbd><kbd>⌥</kbd><kbd>S</kbd> or by shaking while you drag.</p>", None, False),
+     ("Quick Look", "Select a file on the shelf and press <kbd>Space</kbd> to preview it. Double-click opens it.",
+      "<p>Photos, videos and PDFs also show a thumbnail on the shelf.</p>", None, False),
+   ]),
+  ],
+  box=("Mintdrop is part of Tidymint", "The shelf with up to 5 files is free. Plus removes the limit and adds dragging all at once and quick actions.", "See Mintdrop Plus", "{HOME}plus/"),
+  more=[("How Mintdrop works", "{HOME}mintdrop-drop-shelf-mac/", "Turn it on, open the shelf, move or copy, privacy."),
+        ("Drop shelf apps compared", "{HOME}drop-shelf-apps-mac/", "Mintdrop, Dropover and Yoink side by side."),
+        ("Drag and drop not working on Mac", "{HOME}drag-and-drop-not-working-mac/", "What to check when dragging files fails.")],
+  alt="meo-mintdrop",
+))
+
+GUIDES.append(dict(
+  lang="vi", slug="meo-mintdrop", topic="start", date="2026-12-18", layout="C", read="", tldr="", toc=[], faq=[], sources=[], body="",
+  title="Mẹo dùng Mintdrop, kệ thả file trên Mac | Tidymint",
+  desc="Clip ngắn quay Mintdrop trên Mac thật: lắc chuột để mở kệ, nhấn ⌃⌥S, kéo cả kệ ra một lần, hoàn tác khi thả nhầm và đổi ảnh HEIC sang JPEG ngay trên kệ.",
+  crumb="Mẹo Mintdrop",
+  h1="Dùng Mintdrop thạo hơn.",
+  dek="Xem kỹ những chi tiết nhỏ giúp chiếc kệ tiện hơn mỗi ngày. Mỗi clip quay trên app thật.",
+  groups=[
+   ("mo-ke", "Mở kệ.", "Lắc chuột khi kéo file, hoặc bấm phím tắt.", [
+     ("Lắc chuột khi kéo", "Kéo file trong Finder rồi lắc chuột. Kệ mở ngay dưới con trỏ, sẵn sàng nhận file.",
+      "<p>Giữ chuột suốt lúc kéo: lắc vài lần, chờ kệ hiện, rồi thả file lên kệ.</p><p>Chỉ tính là lắc khi đang kéo file, nên rê chuột bình thường không mở kệ. Muốn tắt, bỏ chọn <b>Lắc chuột khi kéo file</b> trên trang Mintdrop.</p>",
+      "mintdrop/shake-open-shelf-vi.mp4", False),
+     ("Phím tắt", "Nhấn <kbd>⌃</kbd><kbd>⌥</kbd><kbd>S</kbd> để hiện hoặc ẩn kệ, không cần kéo gì.",
+      "<p>Muốn đổi phím, bấm vào phím tắt trên trang Mintdrop rồi nhấn phím mới. Esc để huỷ, Delete để về ⌃⌥S.</p><p>Nếu app khác đang dùng tổ hợp này, trang Mintdrop sẽ báo. Bỏ phím đó ở app kia, hoặc mở kệ bằng cách lắc chuột.</p>",
+      "mintdrop/shortcut-open-vi.mp4", False),
+   ]),
+   ("keo-file-ra", "Kéo file ra.", "Một file, vài file hay cả kệ, kéo thẳng tới chỗ cần.", [
+     ("Kéo cả kệ", "Kéo thanh <b>Kéo cả … mục đi</b> vào một thư mục hay một app để mang hết file đi trong một lần.",
+      "<p>Kệ miễn phí kéo từng file một. Plus kéo cả nhóm một lần, ví dụ thả vào một email mới.</p><p>Chuyển hay sao chép giống hệt Finder: thả vào thư mục cùng ổ thì chuyển, sang ổ khác thì sao chép, giữ Option khi thả thì sao chép.</p>",
+      "mintdrop/drag-all-out-vi.mp4", True),
+     ("Hoàn tác khi thả nhầm", "Thả nhầm thư mục? Bấm <b>Hoàn tác</b> ở dòng cuối kệ.",
+      "<p>File về lại chỗ cũ và trở lại kệ. Bấm tiếp để lùi thêm một bước.</p><p>Bản miễn phí nhớ tới khi bạn thoát Tidymint, Plus nhớ cả sau đó. Hoàn tác không ghi đè file đang có cùng tên.</p>",
+      "mintdrop/undo-vi.mp4", False),
+     ("Chọn nhiều file", "Chọn như trong Finder: <kbd>⌘</kbd> + bấm để thêm một file, <kbd>Shift</kbd> + bấm để chọn một dải, <kbd>⌘</kbd><kbd>A</kbd> để chọn hết.",
+      "<p>Kéo trên phần trống của danh sách để khoanh vùng chọn. <kbd>Esc</kbd> bỏ chọn.</p><p>Nhấn <kbd>⌘</kbd><kbd>⌫</kbd> để bỏ các dòng đã chọn khỏi kệ. File không bị xoá.</p>",
+      None, False),
+   ]),
+   ("lam-nhanh", "Làm nhanh.", "Sửa file ngay trên kệ trước khi gửi đi.", [
+     ("Đổi định dạng ảnh", "Đổi ảnh HEIC sang JPEG, PNG, WebP hoặc AVIF ngay trên kệ.",
+      "<p>Mở <b>Làm nhanh › Đổi định dạng ảnh</b> rồi chọn định dạng. Tidymint ghi file mới cạnh file gốc và thêm vào kệ, có Hoàn tác.</p>",
+      "mintdrop/convert-heic-jpeg-vi.mp4", True),
+     ("Các việc làm nhanh khác", "Đổi cỡ ảnh, lấy chữ từ ảnh, xoá vị trí và thông tin máy chụp, gộp thành một PDF hoặc nén thành một .zip.",
+      "<p>Còn nén PDF và nén video sang MP4. <b>Hành động của tôi</b> chạy phím tắt hoặc script của riêng bạn với file trên kệ.</p>",
+      None, True),
+   ]),
+   ("don-ke", "Dọn kệ.", "Xoá hết, ẩn đi, hoặc xem nhanh bên trong.", [
+     ("Dọn sạch kệ", "Bấm <b>✕</b> để xoá hết khỏi kệ và đóng lại. File vẫn nằm nguyên chỗ cũ.",
+      "<p>Kệ chỉ nhớ file nằm ở đâu, nên dọn kệ không đụng tới file.</p>",
+      "mintdrop/clear-shelf-vi.mp4", False),
+     ("Bỏ một file", "Bấm dấu trừ cạnh một dòng để bỏ file đó khỏi kệ. File không bị xoá.",
+      "<p>Muốn bỏ nhiều file, chọn chúng rồi nhấn <kbd>⌘</kbd><kbd>⌫</kbd>.</p>", None, False),
+     ("Ẩn kệ", "Nhấn <kbd>⌘</kbd><kbd>W</kbd> để ẩn kệ. File vẫn còn trên kệ.",
+      "<p>Mở lại bằng <kbd>⌃</kbd><kbd>⌥</kbd><kbd>S</kbd> hoặc lắc chuột khi kéo file.</p>", None, False),
+     ("Xem nhanh", "Chọn một file trên kệ rồi nhấn <kbd>Space</kbd> để xem nhanh. Bấm đúp để mở file.",
+      "<p>Ảnh, video và PDF còn hiện ảnh thu nhỏ ngay trên kệ.</p>", None, False),
+   ]),
+  ],
+  box=("Mintdrop là một phần của Tidymint", "Kệ giữ tối đa 5 file là miễn phí. Plus bỏ giới hạn, thêm kéo cả kệ một lần và Làm nhanh.", "Xem Mintdrop Plus", "{HOME}plus/"),
+  more=[("Cách dùng Mintdrop", "{HOME}mintdrop-ke-tha-file-mac/", "Bật kệ, mở kệ, chuyển hay sao chép, quyền riêng tư."),
+        ("So sánh app kệ thả file", "{HOME}app-ke-tha-file-mac/", "Mintdrop, Dropover và Yoink đặt cạnh nhau."),
+        ("Kéo thả không được trên Mac", "{HOME}keo-tha-khong-duoc-mac/", "Kiểm tra gì khi kéo thả file không ăn.")],
+  alt="mintdrop-tips",
+))

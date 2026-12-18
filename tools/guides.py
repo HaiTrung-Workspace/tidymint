@@ -61,6 +61,26 @@ SALE_TEXT = [
 ]
 SALE_USED = set()
 
+# Clips play only while in view; with "reduce motion" they stay paused and get controls.
+TIPS_JS = ('<script>(function(){var v=document.querySelectorAll(".tcard video"),calm=matchMedia("(prefers-reduced-motion: reduce)").matches;'
+           'v.forEach(function(x){if(calm){x.autoplay=false;x.pause();x.controls=true}});'
+           'if(calm||!("IntersectionObserver" in window))return;var io=new IntersectionObserver(function(es){es.forEach(function(e){'
+           'if(e.isIntersecting){e.target.play().catch(function(){})}else{e.target.pause()}})},{threshold:.25});v.forEach(function(x){io.observe(x)})})();</script>')
+
+TC = {"vi": dict(more="Xem thêm", plus="Plus"), "en": dict(more="More", plus="Plus")}
+
+def tips_group(gr, root, k):
+    """One group of layout C: (id, bold part, grey part, tips). A tip: (name, one line, more HTML, clip or None, Plus?)."""
+    gid, bold, grey, tips = gr
+    cards = []
+    for name, line, more, clip, plus in tips:
+        med = ('<div class="tmed"><video src="%svideos/%s" autoplay loop muted playsinline preload="metadata" width="1280" height="720" '
+               'aria-label="%s"></video></div>' % (root, clip, html.escape(re.sub("<[^>]+>", "", name), quote=True))) if clip else ""
+        pill = ' <span class="tplus">%s</span>' % TC[k]["plus"] if plus else ""
+        cards.append('<div class="tcard">%s<div class="tin"><h3>%s%s</h3><p>%s</p><details><summary aria-label="%s"><span aria-hidden="true">+</span></summary>%s</details></div></div>'
+                     % (med, name, pill, line, TC[k]["more"], more))
+    return '<section class="tgrp"><h2 id="%s"><b>%s</b> <span class="g">%s</span></h2><div class="tcards">%s</div></section>' % (gid, bold, grey, "".join(cards))
+
 def guide(g):
     s = _guide(g)
     if S.SALE:
@@ -151,6 +171,21 @@ def _guide(g):
             name, steps = g["howto"]
             ld.append({"@context":"https://schema.org","@type":"HowTo","name":name,"inLanguage":k,
                        "step":[{"@type":"HowToStep","position":i + 1,"text":strip(s)} for i, s in enumerate(steps)]})
+    # Layout C (context/61 §4, copied from Dropover Tips, 18/12/2026): a line under the H1, tip groups with a two-part
+    # heading (bold, then grey), a row of cards per group (name, one line, a short muted looping clip, "+" for more),
+    # then the download card. No FAQ, no contents list, as on the model page.
+    if g.get("layout") == "C":
+        head_extra = '<p class="dek">%s</p><p class="meta">%s %s</p>' % (g["dek"], l["updated"], dstr)
+        body = "".join(tips_group(gr, root, k) for gr in g["groups"]) + TIPS_JS
+        ld = [x for x in ld if x["@type"] != "FAQPage"]
+        box = ('<div class="box"><img class="bico" src="%sicon.png" alt="" width="56" height="56"><h3>%s</h3><p>%s</p><div class="cta box-cta">'
+               '<a class="btn primary" href="%s">%s <span class="arr">↓</span></a><a class="btn ghost" href="%s">%s</a></div></div>'
+               % (root, g["box"][0], g["box"][1], S.DL, LA[k]["dl"], g["box"][3].replace("{HOME}", home), g["box"][2]))
+        tail = box
+        rel = "".join('<a href="%s"><span class="gt">%s</span><span class="gd">%s</span></a>' % (u.replace("{HOME}", home), n, dd)
+                      for n, u, dd in g.get("more", []))
+        l = dict(l, rel=LA[k]["more"])
+        art_open, art_close = '<article class="art c">', '</article>'
     return f'''<!doctype html>
 <html lang="{k}">
 <head>
