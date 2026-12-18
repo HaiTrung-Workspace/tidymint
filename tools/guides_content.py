@@ -2622,7 +2622,7 @@ def _mt_table(vi):
     return '<div class="tbl"><table>' + head + "".join("<tr><td>%s</td><td><code>%s</code></td></tr>" % (a if vi else b, k) for a, b, k in _MT_KEYS) + "</table></div>"
 
 GUIDES.append(dict(
-  lang="vi", slug="mintangle-xep-cua-so-mac", topic="start", date="2026-11-22", read="4 phút đọc",
+  lang="vi", slug="mintangle-xep-cua-so-mac", topic="start", date="2026-12-18", read="4 phút đọc",
   title="Cách chia đôi màn hình MacBook bằng một phím | Tidymint",
   desc="Cách chia đôi màn hình MacBook bằng Split View có sẵn, hoặc một phím tắt với Mintangle: nửa màn hình, một góc, kéo vào mép. Tắt sẵn, bật mới hỏi quyền.",
   crumb="Mintangle",
@@ -2658,6 +2658,7 @@ GUIDES.append(dict(
   faq=[("Phím tắt không chạy?", "Kiểm tra Tidymint đã được bật trong Quyền riêng tư & Bảo mật › Trợ năng. Nếu trang Mintangle báo phím bị app khác giữ, bấm vào dòng đó để chọn phím khác, hoặc thoát app kia (Rectangle, Magnet)."),
        ("Có cửa sổ không xếp được?", "Một số app đặt cỡ tối thiểu hoặc không cho đổi cỡ, khi đó cửa sổ chỉ được dời, không co lại vừa khung."),
        ("Đã cấp quyền mà vẫn không chạy?", "Vào Quyền riêng tư & Bảo mật › Trợ năng, tắt công tắc Tidymint rồi bật lại, sau đó mở lại Tidymint. macOS đôi khi giữ quyền cũ sau khi app được cập nhật."),
+       ("Bắt dính cửa sổ vào mép màn hình (snap) trên Mac thế nào?", "Từ macOS 15, kéo cửa sổ vào mép trái hoặc phải, dùng menu Cửa sổ, hoặc nhấn Fn-Control với phím mũi tên. Mintangle thêm một phím cho mỗi nửa và mỗi góc, chạy cả trên macOS 14."),
        ("Tắt Mintangle thì sao?", "Phím tắt và kéo xếp ngừng ngay. Quyền Trợ năng vẫn nằm trong Cài đặt cho tới khi bạn tự tắt, Tidymint không dùng tới nó.")],
   sources=[("Apple: Dùng app trong Split View trên Mac", "https://support.apple.com/guide/mac-help/mchl4fbe2921/mac"), ("Apple: Cho phép app trợ năng truy cập máy Mac", "https://support.apple.com/guide/mac-help/mh43185/mac"),
            ("Apple: Xếp cửa sổ trên Mac", "https://support.apple.com/guide/mac-help/mchlef287e5d/mac"),
@@ -2668,7 +2669,7 @@ GUIDES.append(dict(
 ))
 
 GUIDES.append(dict(
-  lang="en", slug="mintangle-window-tiling-mac", topic="start", date="2026-11-22", read="4 min read",
+  lang="en", slug="mintangle-window-tiling-mac", topic="start", date="2026-12-18", read="4 min read",
   title="How to Split Screen on Mac, With One Key | Tidymint",
   desc="Split screen on Mac with built-in Split View, or snap windows with one shortcut in Mintangle: halves, corners, drag to an edge. Off until you turn it on.",
   crumb="Mintangle",
@@ -2704,6 +2705,7 @@ GUIDES.append(dict(
   faq=[("A shortcut does nothing?", "Check that Tidymint is on in Privacy & Security › Accessibility. If the Mintangle page says a key is taken by another app, click that row to pick another key, or quit the other app (Rectangle, Magnet)."),
        ("Some window will not tile?", "Some apps set a minimum size or cannot be resized; then the window is moved but not shrunk to fit."),
        ("Permission granted but nothing happens?", "In Privacy & Security › Accessibility, switch Tidymint off and on again, then reopen Tidymint. macOS sometimes keeps a stale permission after an app update."),
+       ("How do I snap windows on Mac?", "On macOS 15 and later, drag a window to the left or right edge, use the Window menu, or press Fn-Control with an arrow key. Mintangle adds one key for each half and corner, on macOS 14 too."),
        ("What happens if I turn Mintangle off?", "Shortcuts and drag tiling stop at once. The Accessibility switch stays in System Settings until you turn it off; Tidymint no longer uses it.")],
   sources=[("Apple: Use apps in Split View on Mac", "https://support.apple.com/guide/mac-help/mchl4fbe2921/mac"), ("Apple: Allow accessibility apps to access your Mac", "https://support.apple.com/guide/mac-help/mh43185/mac"),
            ("Apple: Tile windows on Mac", "https://support.apple.com/guide/mac-help/mchlef287e5d/mac"),
@@ -3281,7 +3283,9 @@ GUIDES.extend([{'lang': 'en',
           'height="1050" loading="lazy"><figcaption>Mintclip in Tidymint: your recent copies, newest at the top, with a preview below.</figcaption></figure>\n'
           '<p>Turn it on in Tidymint under <b>Tools → Mintclip</b>. Everything stays on your Mac. The full walk-through: <a href="{HOME}mintclip-clipboard-history-mac/">clipboard history on '
           'Mac</a>.</p>\n',
-  'faq': [('What is the shortcut to copy and paste on Mac?',
+  'faq': [('How do I copy and paste on a MacBook Air?',
+           'The same way as on any Mac: Command-C to copy, Command-X to cut, Command-V to paste. MacBook Air, MacBook Pro and iMac share these keys. You can also Control-click the selection and choose Copy or Paste.'),
+          ('What is the shortcut to copy and paste on Mac?',
            'Command-C copies, Command-X cuts and Command-V pastes. Option-Shift-Command-V pastes and matches the style of the text around it. They work in most apps.'),
           ('How do I cut and paste a file on Mac?',
            'Finder has no Cut for files. Select the file, press Command-C, open the new folder and press Option-Command-V. The file moves instead of being copied.'),
@@ -3573,7 +3577,9 @@ GUIDES.extend([{'lang': 'en',
           '<figure class="fig-app wide"><img src="../mintclip.jpg" alt="Danh sách Mintclip nổi trên trang Mintclip của Tidymint, đang giữ chữ, link, một ảnh và một mã màu" width="1600" height="1050" '
           'loading="lazy"><figcaption>Mintclip trong Tidymint: các lần copy gần đây, mới nhất ở trên, xem trước ở dưới.</figcaption></figure>\n'
           '<p>Bật trong Tidymint ở <b>Công cụ → Mintclip</b>. Mọi thứ nằm trên máy bạn. Hướng dẫn đủ: <a href="{HOME}mintclip-lich-su-clipboard-mac/">lịch sử clipboard trên Mac</a>. Xem từng mẹo trong clip ngắn: <a href="{HOME}meo-mintclip/">Mẹo Mintclip</a>.</p>\n',
-  'faq': [('Phím tắt copy, paste trên MacBook là gì?',
+  'faq': [('Copy, paste trên MacBook Air có khác không?',
+           'Không khác. MacBook Air, MacBook Pro hay iMac đều dùng Command-C để sao chép, Command-X để cắt, Command-V để dán. Hoặc giữ Control rồi bấm vào phần đã chọn, chọn Sao chép hay Dán.'),
+          ('Phím tắt copy, paste trên MacBook là gì?',
            'Command-C sao chép, Command-X cắt, Command-V dán. Option-Shift-Command-V dán và khớp kiểu chữ xung quanh. Các phím này dùng được ở hầu hết app.'),
           ('Cắt và dán file trên Mac thế nào?', 'Finder không có lệnh Cắt cho file. Chọn file, nhấn Command-C, mở thư mục mới rồi nhấn Option-Command-V. File được chuyển sang chứ không tạo bản sao.'),
           ('Vì sao không copy, dán được trong một app?',
@@ -3853,10 +3859,15 @@ GUIDES.extend([{'lang': 'en',
           ('How do I rearrange menu bar icons on Mac?', 'Hold the Command key and drag an icon to a new spot in the menu bar, then let go.'),
           ('How do I hide the menu bar on Mac?', 'Open System Settings, Menu Bar, and set Automatically hide and show the menu bar to Always. Move the pointer to the top of the screen to show it.'),
           ('Why are some menu bar icons missing?',
-           "They may be turned off in Menu Bar settings, or pushed out of sight when an app's menus are long. On MacBooks with a notch, users also report icons hidden behind it.")],
+           "They may be turned off in Menu Bar settings, or pushed out of sight when an app's menus are long. On MacBooks with a notch, users also report icons hidden behind it."),
+          ('How do I show the battery percentage in the menu bar?',
+           'On a Mac laptop, open System Settings, Menu Bar, select Battery, click Battery Options, then turn on Show Percentage.'),
+          ('Why did my menu bar disappear?',
+           'Automatically hide and show the menu bar is likely set to Always, or the app is in full screen. Move the pointer to the top edge to show it. To keep it in view, set that option to Never.')],
   'sources': [("Apple: What's in the menu bar on Mac?", 'https://support.apple.com/guide/mac-help/mchlp1446/mac'),
               ('Apple: Change Menu Bar settings on Mac', 'https://support.apple.com/guide/mac-help/mchlad96d366/mac'),
-              ('Apple Community: menu bar items hidden by the notch (user reports)', 'https://discussions.apple.com/thread/255503848')],
+              ('Apple Community: menu bar items hidden by the notch (user reports)', 'https://discussions.apple.com/thread/255503848'),
+              ("Apple: Monitor your Mac laptop's battery", 'https://support.apple.com/guide/mac-help/mchlp1115/mac')],
   'related': [],
   'more': [('Mintbar tips, with short clips', '{HOME}mintbar-tips/', 'Open a group, widgets, shortcuts, in short clips.'),            ('Tidy a crowded menu bar with Mintbar', '{HOME}mintbar-tidy-menu-bar-mac/', 'Gather icons into groups, each one click away.'),
            ('How to stop apps opening at startup', '{HOME}stop-apps-opening-at-startup-mac/', 'Fewer apps at login means fewer icons up top.'),
@@ -4118,10 +4129,15 @@ GUIDES.extend([{'lang': 'en',
           ('Đổi chỗ icon trên thanh menu Mac thế nào?', 'Giữ phím Command, kéo icon tới chỗ mới trên menu bar rồi thả ra.'),
           ('Ẩn thanh menu trên Mac thế nào?', 'Mở Cài đặt hệ thống, Thanh menu, chọn Tự động ẩn và hiển thị thanh menu là Luôn luôn. Đưa con trỏ lên mép trên màn hình để hiện lại.'),
           ('Vì sao vài icon trên thanh menu biến mất?',
-           'Có thể icon đã bị tắt trong cài đặt Thanh menu, hoặc bị đẩy khuất khi menu của app dài. Trên MacBook có tai thỏ, người dùng còn báo icon bị khuất sau tai thỏ.')],
+           'Có thể icon đã bị tắt trong cài đặt Thanh menu, hoặc bị đẩy khuất khi menu của app dài. Trên MacBook có tai thỏ, người dùng còn báo icon bị khuất sau tai thỏ.'),
+          ('Hiện phần trăm pin trên thanh menu thế nào?',
+           'Trên Mac xách tay, mở Cài đặt hệ thống, Thanh menu, chọn Pin, bấm Tùy chọn pin rồi bật Hiển thị phần trăm.'),
+          ('Vì sao thanh menu biến mất?',
+           'Thường do Tự động ẩn và hiển thị thanh menu đang để Luôn luôn, hoặc app đang ở toàn màn hình. Đưa con trỏ lên mép trên để hiện lại. Muốn luôn thấy, chọn Không ở mục đó.')],
   'sources': [('Apple: Có gì trên thanh menu trên máy Mac?', 'https://support.apple.com/vi-vn/guide/mac-help/mchlp1446/mac'),
               ('Apple: Thay đổi cài đặt Thanh menu trên máy Mac', 'https://support.apple.com/vi-vn/guide/mac-help/mchlad96d366/mac'),
-              ('Apple Community: icon bị tai thỏ che (người dùng báo, tiếng Anh)', 'https://discussions.apple.com/thread/255503848')],
+              ('Apple Community: icon bị tai thỏ che (người dùng báo, tiếng Anh)', 'https://discussions.apple.com/thread/255503848'),
+              ('Apple: Theo dõi pin máy Mac xách tay', 'https://support.apple.com/vi-vn/guide/mac-help/mchlp1115/mac')],
   'related': [],
   'more': [('Mẹo Mintbar, có clip ngắn', '{HOME}meo-mintbar/', 'Mở nhóm, tiện ích, phím tắt, trong clip ngắn.'),            ('Gom icon thanh menu Mac bằng Mintbar', '{HOME}mintbar-gon-thanh-menu-mac/', 'Gom icon theo nhóm, bấm là mở.'),
            ('Cách tắt app tự mở khi khởi động MacBook', '{HOME}tat-app-tu-mo-khi-khoi-dong-mac/', 'Ít app tự mở thì ít icon trên menu bar.'),
@@ -9526,4 +9542,2151 @@ dict(
         ("Cách tìm file lớn trên Mac", "{HOME}tim-file-lon-tren-mac/", "Xem file và thư mục nào chiếm nhiều chỗ nhất."),
         ("Vì sao Mac tự đầy ổ", "{HOME}mac-tu-day-o/", "Sáu thứ âm thầm chiếm chỗ.")],
   alt="delete-local-ai-models-mac"),
+]
+
+
+# --- Wave 6, parts B and C, windows and menu bar (items 46 to 48), 18/12/2026, layout A.
+GUIDES += [
+
+# 46. close-minimize-windows-mac (EN)
+dict(
+  lang="en", slug="close-minimize-windows-mac", topic="start", date="2026-12-18", read="5 min read", layout="A",
+  title="How to Close and Minimize All Windows on Mac | Tidymint",
+  desc="Close one window or every window of an app, minimize them all to the Dock, hide other apps, or show the desktop on Mac. Keys for each, plus two settings.",
+  crumb="Close and minimize windows",
+  h1="How to Close or Minimize All Windows on Mac",
+  dek="Close one window or all of them, minimize every window of an app, or clear the screen in one go. The keys for each, and two settings that change what happens next.",
+  side="Keep the windows you need in view, one key each. Free.",
+  tldr="",
+  toc=[("close", "Close a window"),
+       ("close-all", "Close all windows of an app"),
+       ("quit", "Quit the app"),
+       ("minimize", "Minimize windows to the Dock"),
+       ("hide", "Hide an app instead"),
+       ("desktop", "Clear the screen: show the desktop"),
+       ("mintangle", "Keep what you need in view with Mintangle"),
+       ("faq", "FAQ")],
+  howto=("Close or minimize all windows of an app on Mac",
+         ["Click any window of the app.",
+          "Press Option-Command-W to close every window of that app.",
+          "Or press Option-Command-M to minimize every window of that app to the Dock.",
+          "Press Command-Q if you want to quit the app as well."]),
+  body='''
+<p>Twenty browser windows, three documents and a chat, and you only need one of them. Closing them one by one with the mouse takes a while. A few keys do it faster.</p>
+<p class="answer"><b>The short answer:</b> press <kbd>⌥</kbd> <kbd>⌘</kbd> <kbd>W</kbd> to close every window of the app in front, or <kbd>⌥</kbd> <kbd>⌘</kbd> <kbd>M</kbd> to minimize them all to the Dock. <kbd>⌘</kbd> <kbd>Q</kbd> quits the app. To clear the screen of every app, show the desktop with <kbd>Fn</kbd> <kbd>H</kbd>.</p>
+<div class="tbl"><table class="ways"><tr><th>Way</th><th>Works on</th><th>Keys</th></tr>
+<tr><td>Close</td><td>The front window; all windows of the app</td><td><kbd>⌘</kbd> <kbd>W</kbd>; <kbd>⌥</kbd> <kbd>⌘</kbd> <kbd>W</kbd></td></tr>
+<tr><td>Minimize</td><td>The front window; all windows of the app</td><td><kbd>⌘</kbd> <kbd>M</kbd>; <kbd>⌥</kbd> <kbd>⌘</kbd> <kbd>M</kbd></td></tr>
+<tr><td>Hide</td><td>The app in front; every other app</td><td><kbd>⌘</kbd> <kbd>H</kbd>; <kbd>⌥</kbd> <kbd>⌘</kbd> <kbd>H</kbd></td></tr>
+<tr><td>Show desktop</td><td>Every window, moved aside</td><td><kbd>Fn</kbd> <kbd>H</kbd>, <kbd>Fn</kbd> <kbd>F11</kbd></td></tr></table></div>
+
+<h2 id="close">Close a window</h2>
+<p>Good for you when you are done with one window and want the rest to stay.</p>
+<ul>
+<li>Click the red <b>Close</b> button in the top-left corner of the window.</li>
+<li>Or press <kbd>⌘</kbd> <kbd>W</kbd>. The window in front closes.</li>
+</ul>
+
+<h2 id="close-all">Close all windows of an app</h2>
+<p>Good for you when one app has piled up windows, such as a browser or Finder.</p>
+<ol>
+<li>Click any window of the app.</li>
+<li>Press <kbd>⌥</kbd> <kbd>⌘</kbd> <kbd>W</kbd>. Every window of that app closes.</li>
+</ol>
+<p>The app is still open: a small dot under its icon in the Dock shows it. These keys act on the app in front, so repeat them in each app you want to clear.</p>
+
+<h2 id="quit">Quit the app</h2>
+<p>Closing windows does not quit an app. To quit it, press <kbd>⌘</kbd> <kbd>Q</kbd>. If an app stops responding, press <kbd>⌥</kbd> <kbd>⌘</kbd> <kbd>Esc</kbd> to force it to quit, or Control-click its icon in the Dock and choose <b>Force Quit</b>. You may lose unsaved changes.</p>
+<h3>Stop windows from coming back</h3>
+<p>Some apps reopen their windows the next time you open them. To stop that, open <b>System Settings → Desktop &amp; Dock</b> and turn on <b>Close windows when quitting an application</b>.</p>
+
+<h2 id="minimize">Minimize windows to the Dock</h2>
+<p>Good for you when you want windows out of the way but not closed.</p>
+<ul>
+<li>Click the yellow button in the top-left corner, or press <kbd>⌘</kbd> <kbd>M</kbd>. The window goes to the Dock.</li>
+<li>Press <kbd>⌥</kbd> <kbd>⌘</kbd> <kbd>M</kbd> to minimize every window of the app in front.</li>
+</ul>
+<h3>Choose where minimized windows go</h3>
+<p>In <b>System Settings → Desktop &amp; Dock</b>:</p>
+<ul>
+<li><b>Minimize windows into application icon</b>: on, windows go into the app's icon in the Dock. Off, they go into an area of the Dock of their own.</li>
+<li><b>Window title bar double-click action</b>: choose <b>Minimize</b> to minimize a window by double-clicking its title bar.</li>
+</ul>
+
+<h2 id="hide">Hide an app instead</h2>
+<p>Hiding is quicker than minimizing many windows one by one, and good for you when you want the screen clear for a moment.</p>
+<ul>
+<li><kbd>⌘</kbd> <kbd>H</kbd> hides the windows of the app in front.</li>
+<li><kbd>⌥</kbd> <kbd>⌘</kbd> <kbd>H</kbd> keeps the app in front and hides every other app.</li>
+<li>In the Dock, Option-click the icon of the app you are using: you switch to the previous app and the current one is hidden.</li>
+</ul>
+<div class="ptip"><p><b>Pro tip:</b> in the Dock, hold <kbd>⌥</kbd> <kbd>⌘</kbd> and click the app you want to work in. You switch to it and every other app is hidden, in one click.</p></div>
+
+<h2 id="desktop">Clear the screen: show the desktop</h2>
+<p>Good for you when you need a file on the desktop and do not want to close anything.</p>
+<ul>
+<li>Press <kbd>⌘</kbd> and the Mission Control key, <kbd>Fn</kbd> <kbd>H</kbd>, or <kbd>Fn</kbd> <kbd>F11</kbd>. Every window moves aside.</li>
+<li>On a trackpad, spread your thumb and three fingers apart.</li>
+</ul>
+<p>More ways to move between windows: <a href="{HOME}switch-between-windows-mac/">how to switch between windows on Mac</a>.</p>
+
+<h2 id="mintangle">Keep what you need in view with Mintangle</h2>
+<p>Often you close windows only because they cover each other. Mintangle, the window tool in Tidymint, places the front window with one key, so the ones you need fit side by side.</p>
+<ol>
+<li>In Tidymint, choose <b>TOOLS › Mintangle</b> in the sidebar and click <b>Turn on and grant permission</b>. macOS asks you to switch Tidymint on in <b>Privacy &amp; Security › Accessibility</b>.</li>
+<li>Click a window and press <kbd>⌃</kbd> <kbd>⌥</kbd> with <kbd>U</kbd>, <kbd>I</kbd>, <kbd>J</kbd> or <kbd>K</kbd>. It takes the top left, top right, bottom left or bottom right of the screen.</li>
+<li>Need one window big for a while? Press <kbd>⌃</kbd> <kbd>⌥</kbd> <kbd>Return</kbd> to maximize it, and <kbd>⌃</kbd> <kbd>⌥</kbd> <kbd>Delete</kbd> to give it back its earlier size.</li>
+</ol>
+<figure class="fig-app fig-vid wide"><video src="../videos/mintangle/corners.mp4" autoplay loop muted playsinline preload="metadata" width="1280" height="720" aria-label="Four windows put in the four corners with Control-Option and U, I, J, K"></video><figcaption>Four windows put in the four corners with Control-Option and U, I, J, K.</figcaption></figure>
+<p>Halves, corners, maximize and restore are free. All the keys: <a href="{HOME}mintangle-window-tiling-mac/">how to split screen on Mac</a>.</p>
+''',
+  faq=[("How do I close all windows on a Mac at once?",
+        "Press Option-Command-W to close every window of the app in front, or Command-Q to quit the app. These keys work on one app at a time, so repeat them in each app. To only clear the screen, show the desktop with Fn-H."),
+       ("How do I minimize all windows on Mac?",
+        "Press Option-Command-M to minimize every window of the app in front to the Dock. To get every app out of the way, press Option-Command-H to hide all other apps, or show the desktop with Fn-H."),
+       ("Does closing a window quit the app on Mac?",
+        "No. The app keeps running after you close its windows, and a small dot under its Dock icon shows it is still open. Press Command-Q to quit it, or Option-Command-Esc if it stops responding."),
+       ("Why do my windows come back when I reopen an app?",
+        "Some apps reopen the windows you had open when you quit. Open System Settings, click Desktop & Dock, and turn on Close windows when quitting an application. Windows then stay closed the next time you open the app.")],
+  sources=[("Apple: Work with app windows on Mac", "https://support.apple.com/guide/mac-help/mchlp2469/mac"),
+           ("Apple: Mac keyboard shortcuts", "https://support.apple.com/102650"),
+           ("Apple: Change Desktop & Dock settings on Mac", "https://support.apple.com/guide/mac-help/mchlp1119/mac"),
+           ("Apple: Use the Dock on Mac", "https://support.apple.com/guide/mac-help/mh35859/mac"),
+           ("Apple: View open windows and spaces in Mission Control on Mac", "https://support.apple.com/guide/mac-help/mh35798/mac")],
+  related=[],
+  more=[("How to Switch Between Windows on Mac", "{HOME}switch-between-windows-mac/", "Command-Tab, Mission Control, show the desktop."),
+        ("How to Switch Desktops on Mac", "{HOME}switch-desktops-mac/", "Add desktops, move between them, move windows across."),
+        ("How to Go Full Screen on Mac", "{HOME}full-screen-mac/", "Enter and exit full screen, and fill the screen without it."),
+        ("How to Split Screen on Mac: Two Windows Side by Side", "{HOME}mintangle-window-tiling-mac/", "Halves and corners with one key, or drag to an edge.")],
+  alt="dong-thu-nho-cua-so-mac"),
+
+# 46. dong-thu-nho-cua-so-mac (VI)
+dict(
+  lang="vi", slug="dong-thu-nho-cua-so-mac", topic="start", date="2026-12-18", read="5 phút đọc", layout="A",
+  title="Cách đóng và thu nhỏ mọi cửa sổ trên Mac (2026) | Tidymint",
+  desc="Đóng một cửa sổ hay mọi cửa sổ của app, thu nhỏ tất cả vào Dock, ẩn app khác, hoặc hiện màn hình nền trên Mac. Phím tắt cho từng cách, kèm hai cài đặt.",
+  crumb="Đóng, thu nhỏ cửa sổ",
+  h1="Cách đóng và thu nhỏ mọi cửa sổ trên Mac",
+  dek="Đóng một cửa sổ hay tất cả, thu nhỏ mọi cửa sổ của một app, hoặc dọn trống màn hình trong một lần. Phím tắt cho từng cách, và hai cài đặt đổi điều xảy ra sau đó.",
+  side="Giữ cửa sổ cần dùng trong tầm mắt, mỗi cái một phím. Miễn phí.",
+  tldr="",
+  toc=[("dong", "Đóng một cửa sổ"),
+       ("dong-het", "Đóng mọi cửa sổ của một app"),
+       ("thoat", "Thoát app"),
+       ("thu-nho", "Thu nhỏ cửa sổ vào Dock"),
+       ("an", "Ẩn app thay vì thu nhỏ"),
+       ("man-hinh-nen", "Dọn trống màn hình: hiện màn hình nền"),
+       ("mintangle", "Giữ cửa sổ cần dùng trong tầm mắt bằng Mintangle"),
+       ("faq", "Câu hỏi thường gặp")],
+  howto=("Đóng hoặc thu nhỏ mọi cửa sổ của một app trên Mac",
+         ["Bấm vào một cửa sổ bất kỳ của app.",
+          "Nhấn Option-Command-W để đóng mọi cửa sổ của app đó.",
+          "Hoặc nhấn Option-Command-M để thu nhỏ mọi cửa sổ của app đó vào Dock.",
+          "Nhấn Command-Q nếu muốn thoát luôn app."]),
+  body='''
+<p>Hai mươi cửa sổ trình duyệt, ba file Word và một app chat, mà bạn chỉ cần một cái. Bấm đóng từng cái bằng chuột thì lâu. Vài phím tắt làm nhanh hơn.</p>
+<p class="answer"><b>Trả lời ngắn:</b> nhấn <kbd>⌥</kbd> <kbd>⌘</kbd> <kbd>W</kbd> để đóng mọi cửa sổ của app phía trước, hoặc <kbd>⌥</kbd> <kbd>⌘</kbd> <kbd>M</kbd> để thu nhỏ tất cả vào Dock. <kbd>⌘</kbd> <kbd>Q</kbd> thoát app. Muốn dọn trống màn hình khỏi mọi app, hiện màn hình nền bằng <kbd>Fn</kbd> <kbd>H</kbd>.</p>
+<div class="tbl"><table class="ways"><tr><th>Cách</th><th>Áp dụng cho</th><th>Phím</th></tr>
+<tr><td>Đóng</td><td>Cửa sổ phía trước; mọi cửa sổ của app</td><td><kbd>⌘</kbd> <kbd>W</kbd>; <kbd>⌥</kbd> <kbd>⌘</kbd> <kbd>W</kbd></td></tr>
+<tr><td>Thu nhỏ</td><td>Cửa sổ phía trước; mọi cửa sổ của app</td><td><kbd>⌘</kbd> <kbd>M</kbd>; <kbd>⌥</kbd> <kbd>⌘</kbd> <kbd>M</kbd></td></tr>
+<tr><td>Ẩn</td><td>App phía trước; mọi app khác</td><td><kbd>⌘</kbd> <kbd>H</kbd>; <kbd>⌥</kbd> <kbd>⌘</kbd> <kbd>H</kbd></td></tr>
+<tr><td>Hiện màn hình nền</td><td>Mọi cửa sổ, dạt sang bên</td><td><kbd>Fn</kbd> <kbd>H</kbd>, <kbd>Fn</kbd> <kbd>F11</kbd></td></tr></table></div>
+
+<h2 id="dong">Đóng một cửa sổ</h2>
+<p>Hợp với bạn khi xong việc với một cửa sổ và muốn giữ các cửa sổ còn lại.</p>
+<ul>
+<li>Bấm nút <b>Đóng</b> màu đỏ ở góc trên bên trái cửa sổ.</li>
+<li>Hoặc nhấn <kbd>⌘</kbd> <kbd>W</kbd>. Cửa sổ phía trước đóng lại.</li>
+</ul>
+
+<h2 id="dong-het">Đóng mọi cửa sổ của một app</h2>
+<p>Hợp với bạn khi một app đã mở cả chồng cửa sổ, như trình duyệt hay Finder.</p>
+<ol>
+<li>Bấm vào một cửa sổ bất kỳ của app.</li>
+<li>Nhấn <kbd>⌥</kbd> <kbd>⌘</kbd> <kbd>W</kbd>. Mọi cửa sổ của app đó đóng lại.</li>
+</ol>
+<p>App vẫn đang mở: dấu chấm nhỏ dưới icon của app trong Dock cho biết điều đó. Các phím này chỉ tác động lên app phía trước, nên lặp lại ở từng app bạn muốn dọn.</p>
+
+<h2 id="thoat">Thoát app</h2>
+<p>Đóng cửa sổ không thoát app. Muốn thoát, nhấn <kbd>⌘</kbd> <kbd>Q</kbd>. App không phản hồi thì nhấn <kbd>⌥</kbd> <kbd>⌘</kbd> <kbd>Esc</kbd> để buộc thoát, hoặc giữ Control khi bấm icon của app trong Dock rồi chọn <b>Bắt buộc thoát</b>. Thay đổi chưa lưu có thể mất.</p>
+<h3>Không cho cửa sổ tự mở lại</h3>
+<p>Một số app mở lại các cửa sổ cũ ở lần mở sau. Muốn tắt, mở <b>Cài đặt hệ thống → Màn hình nền &amp; Dock</b> và bật <b>Đóng các cửa sổ khi thoát ứng dụng</b>.</p>
+
+<h2 id="thu-nho">Thu nhỏ cửa sổ vào Dock</h2>
+<p>Hợp với bạn khi muốn cửa sổ tránh đường nhưng chưa muốn đóng.</p>
+<ul>
+<li>Bấm nút màu vàng ở góc trên bên trái, hoặc nhấn <kbd>⌘</kbd> <kbd>M</kbd>. Cửa sổ xuống Dock.</li>
+<li>Nhấn <kbd>⌥</kbd> <kbd>⌘</kbd> <kbd>M</kbd> để thu nhỏ mọi cửa sổ của app phía trước.</li>
+</ul>
+<h3>Chọn chỗ cho cửa sổ đã thu nhỏ</h3>
+<p>Trong <b>Cài đặt hệ thống → Màn hình nền &amp; Dock</b>:</p>
+<ul>
+<li><b>Thu nhỏ các cửa sổ vào biểu tượng ứng dụng</b>: bật thì cửa sổ thu vào icon của app trong Dock. Tắt thì cửa sổ nằm ở một vùng riêng của Dock.</li>
+<li><b>Tác vụ bấm hai lần vào thanh tiêu đề cửa sổ</b>: chọn <b>Thu nhỏ</b> để thu nhỏ cửa sổ bằng cách bấm hai lần vào thanh tiêu đề.</li>
+</ul>
+
+<h2 id="an">Ẩn app thay vì thu nhỏ</h2>
+<p>Ẩn nhanh hơn thu nhỏ từng cửa sổ, hợp với bạn khi cần màn hình trống một lúc.</p>
+<ul>
+<li><kbd>⌘</kbd> <kbd>H</kbd> ẩn các cửa sổ của app phía trước.</li>
+<li><kbd>⌥</kbd> <kbd>⌘</kbd> <kbd>H</kbd> giữ app phía trước, ẩn mọi app khác.</li>
+<li>Trong Dock, giữ Option rồi bấm icon của app đang dùng: bạn về app trước đó, app đang dùng được ẩn.</li>
+</ul>
+<div class="ptip"><p><b>Mẹo:</b> trong Dock, giữ <kbd>⌥</kbd> <kbd>⌘</kbd> rồi bấm app bạn muốn làm việc. Bạn chuyển sang app đó và mọi app khác được ẩn, chỉ một cú bấm.</p></div>
+
+<h2 id="man-hinh-nen">Dọn trống màn hình: hiện màn hình nền</h2>
+<p>Hợp với bạn khi cần một file ngoài màn hình nền mà không muốn đóng gì.</p>
+<ul>
+<li>Nhấn <kbd>⌘</kbd> cùng phím Mission Control, <kbd>Fn</kbd> <kbd>H</kbd>, hoặc <kbd>Fn</kbd> <kbd>F11</kbd>. Mọi cửa sổ dạt sang bên.</li>
+<li>Trên trackpad, dang ngón cái và ba ngón tay ra.</li>
+</ul>
+<p>Thêm cách qua lại giữa các cửa sổ: <a href="{HOME}chuyen-cua-so-mac/">cách chuyển qua lại giữa các cửa sổ trên Mac</a>.</p>
+
+<h2 id="mintangle">Giữ cửa sổ cần dùng trong tầm mắt bằng Mintangle</h2>
+<p>Nhiều khi bạn đóng cửa sổ chỉ vì chúng che nhau. Mintangle, công cụ xếp cửa sổ trong Tidymint, đặt cửa sổ phía trước vào chỗ bằng một phím, nên các cửa sổ cần dùng nằm vừa cạnh nhau.</p>
+<ol>
+<li>Trong Tidymint, chọn <b>CÔNG CỤ › Mintangle</b> ở thanh bên, bấm <b>Bật và cấp quyền</b>. macOS nhắc bạn bật Tidymint trong <b>Quyền riêng tư &amp; Bảo mật › Trợ năng</b>.</li>
+<li>Bấm vào một cửa sổ, nhấn <kbd>⌃</kbd> <kbd>⌥</kbd> cùng <kbd>U</kbd>, <kbd>I</kbd>, <kbd>J</kbd> hoặc <kbd>K</kbd>. Cửa sổ vào góc trên trái, trên phải, dưới trái hoặc dưới phải.</li>
+<li>Cần một cửa sổ to một lúc? Nhấn <kbd>⌃</kbd> <kbd>⌥</kbd> <kbd>Return</kbd> để phóng to hết, và <kbd>⌃</kbd> <kbd>⌥</kbd> <kbd>Delete</kbd> để trả về cỡ cũ.</li>
+</ol>
+<figure class="fig-app fig-vid wide"><video src="../../videos/mintangle/corners.mp4" autoplay loop muted playsinline preload="metadata" width="1280" height="720" aria-label="Bốn cửa sổ đặt vào bốn góc bằng Control-Option và U, I, J, K"></video><figcaption>Bốn cửa sổ đặt vào bốn góc bằng Control-Option và U, I, J, K.</figcaption></figure>
+<p>Nửa màn hình, bốn góc, phóng to và trả về cỡ cũ đều miễn phí. Đủ bảng phím: <a href="{HOME}mintangle-xep-cua-so-mac/">cách chia đôi màn hình MacBook</a>.</p>
+''',
+  faq=[("Làm sao đóng tất cả cửa sổ trên Mac cùng lúc?",
+        "Nhấn Option-Command-W để đóng mọi cửa sổ của app phía trước, hoặc Command-Q để thoát app. Các phím này tác động lên từng app một, nên lặp lại ở mỗi app. Chỉ cần màn hình trống thì hiện màn hình nền bằng Fn-H."),
+       ("Làm sao thu nhỏ tất cả cửa sổ trên Mac?",
+        "Nhấn Option-Command-M để thu nhỏ mọi cửa sổ của app phía trước vào Dock. Muốn mọi app tránh đường, nhấn Option-Command-H để ẩn các app khác, hoặc hiện màn hình nền bằng Fn-H."),
+       ("Đóng cửa sổ có thoát app trên Mac không?",
+        "Không. App vẫn chạy sau khi bạn đóng hết cửa sổ, dấu chấm nhỏ dưới icon trong Dock cho biết app còn mở. Nhấn Command-Q để thoát, hoặc Option-Command-Esc khi app không phản hồi."),
+       ("Vì sao mở lại app thì cửa sổ cũ hiện lại?",
+        "Một số app mở lại các cửa sổ đang mở lúc bạn thoát. Mở Cài đặt hệ thống, bấm Màn hình nền & Dock, bật Đóng các cửa sổ khi thoát ứng dụng. Lần mở app sau, cửa sổ cũ không hiện lại nữa.")],
+  sources=[("Apple: Di chuyển và sắp xếp các cửa sổ ứng dụng trên máy Mac", "https://support.apple.com/vi-vn/guide/mac-help/mchlp2469/mac"),
+           ("Apple: Phím tắt trên máy Mac", "https://support.apple.com/vi-vn/102650"),
+           ("Apple: Thay đổi cài đặt Màn hình nền & Dock trên máy Mac", "https://support.apple.com/vi-vn/guide/mac-help/mchlp1119/mac"),
+           ("Apple: Sử dụng Dock trên máy Mac", "https://support.apple.com/vi-vn/guide/mac-help/mh35859/mac"),
+           ("Apple: Xem các cửa sổ và không gian đang mở trong Mission Control trên máy Mac", "https://support.apple.com/vi-vn/guide/mac-help/mh35798/mac")],
+  related=[],
+  more=[("Cách chuyển qua lại giữa các cửa sổ trên Mac", "{HOME}chuyen-cua-so-mac/", "Command-Tab, Mission Control, hiện màn hình nền."),
+        ("Cách chuyển màn hình nền trên Mac", "{HOME}chuyen-man-hinh-nen-mac/", "Thêm màn hình nền, qua lại, đưa cửa sổ sang."),
+        ("Cách mở toàn màn hình trên Mac", "{HOME}toan-man-hinh-mac/", "Vào, thoát toàn màn hình, và phóng to mà không cần toàn màn hình."),
+        ("Cách chia đôi màn hình MacBook: hai cửa sổ cạnh nhau", "{HOME}mintangle-xep-cua-so-mac/", "Nửa màn hình và góc bằng một phím, hoặc kéo vào mép.")],
+  alt="close-minimize-windows-mac"),
+
+# 47. switch-desktops-mac (EN)
+dict(
+  lang="en", slug="switch-desktops-mac", topic="start", date="2026-12-18", read="5 min read", layout="A",
+  title="How to Switch Desktops on Mac: Use Spaces (2026) | Tidymint",
+  desc="Add desktops (Spaces) on Mac, switch between them with Control-arrow or a swipe, move a window to another desktop, and keep an app on one desktop or all.",
+  crumb="Switch desktops",
+  h1="How to Switch Desktops on Mac",
+  dek="Your Mac can have several desktops, called Spaces, each with its own windows. Here is how to add one, switch with a key or a swipe, and move windows between them.",
+  side="Send a window to the next desktop with one key.",
+  tldr="",
+  toc=[("add", "Add a desktop"),
+       ("switch", "Switch between desktops"),
+       ("move", "Move a window to another desktop"),
+       ("mintangle", "Move a window with one key: Mintangle Plus"),
+       ("assign", "Keep an app on one desktop, or on all"),
+       ("jump", "Stop the jump to another desktop"),
+       ("delete", "Remove a desktop"),
+       ("faq", "FAQ")],
+  howto=("Switch desktops on Mac",
+         ["Press Control-Up Arrow to open Mission Control.",
+          "Click the Add button in the Spaces bar to add a desktop.",
+          "Press Control-Right Arrow or Control-Left Arrow to move between desktops.",
+          "On a trackpad, swipe left or right with three or four fingers."]),
+  body='''
+<p>Work on one desktop, a chat and music on another, a project on a third. Spaces keeps each set of windows apart, so you switch the whole screen instead of digging for a window.</p>
+<p class="answer"><b>The short answer:</b> press <kbd>⌃</kbd> <kbd>→</kbd> or <kbd>⌃</kbd> <kbd>←</kbd> to move to the next desktop, or swipe left or right with three or four fingers. To add a desktop, open Mission Control with <kbd>⌃</kbd> <kbd>↑</kbd> and click the Add button in the Spaces bar.</p>
+<div class="tbl"><table class="ways"><tr><th>Way</th><th>Does</th><th>How</th></tr>
+<tr><td>Keyboard</td><td>Next or previous desktop</td><td><kbd>⌃</kbd> <kbd>→</kbd>, <kbd>⌃</kbd> <kbd>←</kbd></td></tr>
+<tr><td>Trackpad, Magic Mouse</td><td>Next or previous desktop</td><td>Swipe with three or four fingers; two on a Magic Mouse</td></tr>
+<tr><td>Mission Control</td><td>Any desktop; add or remove one</td><td><kbd>⌃</kbd> <kbd>↑</kbd>, then the Spaces bar</td></tr>
+<tr><td>Mintangle Plus</td><td>Moves the front window to the next desktop</td><td><kbd>⌃</kbd> <kbd>⌥</kbd> <kbd>⇧</kbd> <kbd>→</kbd>, <kbd>←</kbd></td></tr></table></div>
+
+<h2 id="add">Add a desktop</h2>
+<ol>
+<li>Press the <b>Mission Control</b> key, or <kbd>⌃</kbd> <kbd>↑</kbd>.</li>
+<li>In the Spaces bar along the top, click the <b>Add</b> button.</li>
+<li>Click the new desktop's thumbnail to go to it.</li>
+</ol>
+<p>You can have up to 16 desktops. Apps in full screen or Split View also show in the Spaces bar.</p>
+
+<h2 id="switch">Switch between desktops</h2>
+<p>Pick the way that suits your hands:</p>
+<ul>
+<li><b>Keyboard:</b> press <kbd>⌃</kbd> <kbd>→</kbd> or <kbd>⌃</kbd> <kbd>←</kbd>.</li>
+<li><b>Trackpad:</b> swipe left or right with three or four fingers.</li>
+<li><b>Magic Mouse:</b> swipe with two fingers.</li>
+<li><b>Mission Control:</b> press <kbd>⌃</kbd> <kbd>↑</kbd>, move the pointer to the top edge, then click a desktop in the Spaces bar.</li>
+</ul>
+<p>Control-arrow does nothing? These keys can be switched off. Check them in <b>System Settings → Keyboard → Keyboard Shortcuts → Mission Control</b>.</p>
+
+<h2 id="move">Move a window to another desktop</h2>
+<p>Good for you when a window opened on the wrong desktop.</p>
+<h3>Drag it to the edge</h3>
+<p>Drag the window by its title bar to the edge of the screen and hold it there. After a moment it moves to the next desktop.</p>
+<h3>Drag it in Mission Control</h3>
+<ol>
+<li>Go to the desktop that has the window.</li>
+<li>Press <kbd>⌃</kbd> <kbd>↑</kbd> to open Mission Control.</li>
+<li>Drag the window up onto the desktop you want in the Spaces bar.</li>
+</ol>
+<p>Drop it on a full-screen app's thumbnail instead, and the two apps share the screen in Split View.</p>
+
+<h2 id="mintangle">Move a window with one key: Mintangle Plus</h2>
+<p>Dragging works, but not if you move windows between desktops all day. Mintangle, the window tool in Tidymint, sends the front window to the desktop on the right or left with one key, part of Mintangle Plus.</p>
+<ol>
+<li>In Tidymint, choose <b>TOOLS › Mintangle</b> in the sidebar and click <b>Turn on and grant permission</b>. macOS asks you to switch Tidymint on in <b>Privacy &amp; Security › Accessibility</b>.</li>
+<li>Click the window you want to move.</li>
+<li>Press <kbd>⌃</kbd> <kbd>⌥</kbd> <kbd>⇧</kbd> <kbd>→</kbd> for the desktop on the right, or <kbd>⌃</kbd> <kbd>⌥</kbd> <kbd>⇧</kbd> <kbd>←</kbd> for the one on the left.</li>
+</ol>
+<figure class="fig-app fig-vid wide"><video src="../videos/mintangle/next-desktop.mp4" autoplay loop muted playsinline preload="metadata" width="1280" height="720" aria-label="A window carried to the desktop on the right with Control-Option-Shift-Right Arrow"></video><figcaption>A window carried to the desktop on the right with Control-Option-Shift-Right Arrow.</figcaption></figure>
+<p>Mintangle does what you would do by hand: it holds the window by its title bar and presses the macOS keys for switching desktops, so the window lands in the same spot on the next desktop and the pointer goes back where it was. If those macOS keys are switched off, Mintangle tells you and opens Keyboard settings. You can change the shortcut on the Mintangle page.</p>
+<p><a href="{HOME}plus/">See what Mintangle Plus adds</a>.</p>
+
+<h2 id="assign">Keep an app on one desktop, or on all</h2>
+<ol>
+<li>Control-click the app's icon in the Dock.</li>
+<li>Choose <b>Options</b>.</li>
+<li>Under <b>Assign To</b>, pick <b>All Desktops</b>, <b>This Desktop</b> or <b>None</b>. With more than one display you also see <b>Desktop on Display</b> and a number.</li>
+</ol>
+<div class="ptip"><p><b>Pro tip:</b> set your chat app or music player to <b>All Desktops</b>. It opens on every desktop, so you never switch just to reply.</p></div>
+
+<h2 id="jump">Stop the jump to another desktop</h2>
+<p>When you switch to an app, your Mac jumps to a desktop that already has that app's windows. If you'd rather stay where you are, open <b>System Settings → Desktop &amp; Dock</b>, find <b>Mission Control</b>, and turn off <b>When switching to an application, switch to a Space with open windows for the application</b>.</p>
+
+<h2 id="delete">Remove a desktop</h2>
+<ol>
+<li>Open Mission Control and move the pointer to the top edge.</li>
+<li>Hold the pointer over the desktop in the Spaces bar, then click its <b>Delete</b> button.</li>
+</ol>
+<p>Windows open on that desktop move to another one.</p>
+''',
+  faq=[("How do I switch desktops on Mac with the keyboard?",
+        "Press Control-Right Arrow or Control-Left Arrow. If nothing happens, open System Settings, then Keyboard, then Keyboard Shortcuts, and check the Mission Control shortcuts, where each one can be switched on or off."),
+       ("How many desktops can I have on a Mac?",
+        "Up to 16. Open Mission Control with Control-Up Arrow and click the Add button in the Spaces bar. Full-screen apps and Split View also show in that bar, next to your desktops."),
+       ("How do I move a window to another desktop on Mac?",
+        "Drag the window to the edge of the screen and wait a moment, or drag it onto another desktop in Mission Control. With Mintangle Plus in Tidymint, press Control-Option-Shift and an arrow key instead."),
+       ("Why does my Mac jump to another desktop when I open an app?",
+        "macOS switches to a desktop where that app already has windows open. To stay on the current desktop, turn off When switching to an application, switch to a Space with open windows for the application in Desktop & Dock settings.")],
+  sources=[("Apple: Work in multiple spaces on Mac", "https://support.apple.com/guide/mac-help/mh14112/mac"),
+           ("Apple: View open windows and spaces in Mission Control on Mac", "https://support.apple.com/guide/mac-help/mh35798/mac"),
+           ("Apple: Use macOS keyboard shortcuts", "https://support.apple.com/guide/mac-help/mchlp2262/mac"),
+           ("Apple Developer Forums: moving windows between Spaces (DTS)", "https://developer.apple.com/forums/thread/830748")],
+  related=[],
+  more=[("How to Switch Between Windows on Mac", "{HOME}switch-between-windows-mac/", "Command-Tab, Mission Control, show the desktop."),
+        ("How to Move a Window to Another Monitor on Mac", "{HOME}move-window-to-another-monitor-mac/", "Send a window to your second display."),
+        ("How to Close or Minimize All Windows on Mac", "{HOME}close-minimize-windows-mac/", "Close, minimize or hide every window of an app."),
+        ("Mintangle tips", "{HOME}mintangle-tips/", "Every Mintangle shortcut in a short clip.")],
+  alt="chuyen-man-hinh-nen-mac"),
+
+# 47. chuyen-man-hinh-nen-mac (VI)
+dict(
+  lang="vi", slug="chuyen-man-hinh-nen-mac", topic="start", date="2026-12-18", read="5 phút đọc", layout="A",
+  title="Cách chuyển màn hình nền Desktop trên Mac (2026) | Tidymint",
+  desc="Thêm màn hình nền (Spaces) trên Mac, chuyển qua lại bằng Control-mũi tên hay vuốt trackpad, đưa cửa sổ sang Desktop khác, giữ app ở một hay mọi màn hình nền.",
+  crumb="Chuyển màn hình nền",
+  h1="Cách chuyển màn hình nền trên Mac",
+  dek="Mac có thể có nhiều màn hình nền, gọi là Spaces, mỗi cái một bộ cửa sổ riêng. Cách thêm màn hình nền, chuyển bằng phím hay vuốt, và đưa cửa sổ qua lại.",
+  side="Đưa cửa sổ sang Desktop kế bên bằng một phím.",
+  tldr="",
+  toc=[("them", "Thêm màn hình nền"),
+       ("chuyen", "Chuyển qua lại giữa các màn hình nền"),
+       ("dua-cua-so", "Đưa cửa sổ sang màn hình nền khác"),
+       ("mintangle", "Đưa cửa sổ đi bằng một phím: Mintangle Plus"),
+       ("chi-dinh", "Giữ app ở một màn hình nền, hay ở mọi cái"),
+       ("nhay", "Không cho Mac tự nhảy sang màn hình nền khác"),
+       ("xoa", "Xoá một màn hình nền"),
+       ("faq", "Câu hỏi thường gặp")],
+  howto=("Chuyển màn hình nền trên Mac",
+         ["Nhấn Control-Mũi tên lên để mở Mission Control.",
+          "Bấm nút Thêm ở thanh Spaces để thêm một màn hình nền.",
+          "Nhấn Control-Mũi tên phải hoặc Control-Mũi tên trái để qua lại giữa các màn hình nền.",
+          "Trên trackpad, vuốt sang trái hoặc phải bằng ba hoặc bốn ngón."]),
+  body='''
+<p>Một màn hình nền cho việc, một cho chat và nhạc, một cho dự án riêng. Spaces tách từng bộ cửa sổ ra, nên bạn đổi cả màn hình thay vì lục tìm từng cửa sổ.</p>
+<p class="answer"><b>Trả lời ngắn:</b> nhấn <kbd>⌃</kbd> <kbd>→</kbd> hoặc <kbd>⌃</kbd> <kbd>←</kbd> để sang màn hình nền kế bên, hoặc vuốt sang trái, phải bằng ba hoặc bốn ngón. Muốn thêm màn hình nền, mở Mission Control bằng <kbd>⌃</kbd> <kbd>↑</kbd> rồi bấm nút Thêm ở thanh Spaces.</p>
+<div class="tbl"><table class="ways"><tr><th>Cách</th><th>Làm gì</th><th>Thao tác</th></tr>
+<tr><td>Bàn phím</td><td>Sang màn hình nền kế bên</td><td><kbd>⌃</kbd> <kbd>→</kbd>, <kbd>⌃</kbd> <kbd>←</kbd></td></tr>
+<tr><td>Trackpad, Magic Mouse</td><td>Sang màn hình nền kế bên</td><td>Vuốt ba hoặc bốn ngón; Magic Mouse hai ngón</td></tr>
+<tr><td>Mission Control</td><td>Tới bất kỳ màn hình nền nào; thêm, xoá</td><td><kbd>⌃</kbd> <kbd>↑</kbd>, rồi thanh Spaces</td></tr>
+<tr><td>Mintangle Plus</td><td>Đưa cửa sổ phía trước sang Desktop kế bên</td><td><kbd>⌃</kbd> <kbd>⌥</kbd> <kbd>⇧</kbd> <kbd>→</kbd>, <kbd>←</kbd></td></tr></table></div>
+
+<h2 id="them">Thêm màn hình nền</h2>
+<ol>
+<li>Nhấn phím <b>Mission Control</b>, hoặc <kbd>⌃</kbd> <kbd>↑</kbd>.</li>
+<li>Ở thanh Spaces phía trên, bấm nút <b>Thêm</b>.</li>
+<li>Bấm vào hình nhỏ của màn hình nền mới để chuyển sang.</li>
+</ol>
+<p>Bạn có tối đa 16 màn hình nền. App toàn màn hình và Split View cũng hiện ở thanh Spaces.</p>
+
+<h2 id="chuyen">Chuyển qua lại giữa các màn hình nền</h2>
+<p>Chọn cách hợp tay bạn:</p>
+<ul>
+<li><b>Bàn phím:</b> nhấn <kbd>⌃</kbd> <kbd>→</kbd> hoặc <kbd>⌃</kbd> <kbd>←</kbd>.</li>
+<li><b>Trackpad:</b> vuốt sang trái hoặc phải bằng ba hoặc bốn ngón.</li>
+<li><b>Magic Mouse:</b> vuốt bằng hai ngón.</li>
+<li><b>Mission Control:</b> nhấn <kbd>⌃</kbd> <kbd>↑</kbd>, đưa con trỏ lên mép trên, rồi bấm một màn hình nền ở thanh Spaces.</li>
+</ul>
+<p>Nhấn Control-mũi tên mà không có gì xảy ra? Các phím này tắt được. Kiểm tra trong <b>Cài đặt hệ thống → Bàn phím → Phím tắt → Mission Control</b>.</p>
+
+<h2 id="dua-cua-so">Đưa cửa sổ sang màn hình nền khác</h2>
+<p>Hợp với bạn khi một cửa sổ mở nhầm màn hình nền.</p>
+<h3>Kéo ra mép màn hình</h3>
+<p>Kéo cửa sổ bằng thanh tiêu đề ra mép màn hình và giữ ở đó. Một lúc sau, cửa sổ sang màn hình nền kế bên.</p>
+<h3>Kéo trong Mission Control</h3>
+<ol>
+<li>Tới màn hình nền đang có cửa sổ đó.</li>
+<li>Nhấn <kbd>⌃</kbd> <kbd>↑</kbd> để mở Mission Control.</li>
+<li>Kéo cửa sổ lên màn hình nền bạn muốn ở thanh Spaces.</li>
+</ol>
+<p>Thả lên hình nhỏ của một app toàn màn hình thì hai app dùng chung màn hình ở chế độ Split View.</p>
+
+<h2 id="mintangle">Đưa cửa sổ đi bằng một phím: Mintangle Plus</h2>
+<p>Kéo thì được, nhưng mệt nếu cả ngày bạn đưa cửa sổ qua lại. Mintangle, công cụ xếp cửa sổ trong Tidymint, đưa cửa sổ phía trước sang Desktop bên phải hoặc bên trái bằng một phím, có trong Mintangle Plus.</p>
+<ol>
+<li>Trong Tidymint, chọn <b>CÔNG CỤ › Mintangle</b> ở thanh bên, bấm <b>Bật và cấp quyền</b>. macOS nhắc bạn bật Tidymint trong <b>Quyền riêng tư &amp; Bảo mật › Trợ năng</b>.</li>
+<li>Bấm vào cửa sổ muốn đưa đi.</li>
+<li>Nhấn <kbd>⌃</kbd> <kbd>⌥</kbd> <kbd>⇧</kbd> <kbd>→</kbd> để sang Desktop bên phải, hoặc <kbd>⌃</kbd> <kbd>⌥</kbd> <kbd>⇧</kbd> <kbd>←</kbd> để sang bên trái.</li>
+</ol>
+<figure class="fig-app fig-vid wide"><video src="../../videos/mintangle/next-desktop.mp4" autoplay loop muted playsinline preload="metadata" width="1280" height="720" aria-label="Cửa sổ được đưa sang Desktop bên phải bằng Control-Option-Shift-Mũi tên phải"></video><figcaption>Cửa sổ được đưa sang Desktop bên phải bằng Control-Option-Shift-Mũi tên phải.</figcaption></figure>
+<p>Mintangle làm đúng như bạn làm bằng tay: giữ thanh tiêu đề của cửa sổ rồi nhấn phím chuyển màn hình nền của macOS, nên cửa sổ nằm đúng chỗ cũ ở màn hình nền mới và con trỏ trở về chỗ cũ. Phím chuyển màn hình nền của macOS đang tắt thì Mintangle báo và mở cài đặt Bàn phím. Bạn đổi được phím tắt ở trang Mintangle.</p>
+<p><a href="{HOME}plus/">Xem Mintangle Plus có gì</a>.</p>
+
+<h2 id="chi-dinh">Giữ app ở một màn hình nền, hay ở mọi cái</h2>
+<ol>
+<li>Giữ Control khi bấm icon của app trong Dock.</li>
+<li>Chọn <b>Tùy chọn</b>.</li>
+<li>Ở mục <b>Chỉ định cho</b>, chọn <b>Tất cả Màn hình nền</b>, <b>Màn hình nền này</b> hoặc <b>Không có</b>. Nối nhiều màn hình thì có thêm <b>Màn hình nền trên màn hình</b> kèm số.</li>
+</ol>
+<div class="ptip"><p><b>Mẹo:</b> đặt app chat hay app nghe nhạc thành <b>Tất cả Màn hình nền</b>. App mở ở mọi màn hình nền, nên bạn khỏi phải chuyển chỉ để trả lời tin nhắn.</p></div>
+
+<h2 id="nhay">Không cho Mac tự nhảy sang màn hình nền khác</h2>
+<p>Khi bạn chuyển sang một app, Mac nhảy tới màn hình nền đang có cửa sổ của app đó. Muốn ở yên chỗ cũ, mở <b>Cài đặt hệ thống → Màn hình nền &amp; Dock</b>, tìm mục <b>Mission Control</b>, tắt <b>Khi chuyển sang ứng dụng, chuyển sang Space có các cửa sổ đang mở cho ứng dụng đó</b>.</p>
+
+<h2 id="xoa">Xoá một màn hình nền</h2>
+<ol>
+<li>Mở Mission Control, đưa con trỏ lên mép trên.</li>
+<li>Giữ con trỏ trên màn hình nền ở thanh Spaces, rồi bấm nút <b>Xóa</b> của nó.</li>
+</ol>
+<p>Cửa sổ đang mở ở màn hình nền đó chuyển sang màn hình nền khác.</p>
+''',
+  faq=[("Phím tắt chuyển màn hình nền trên Mac là gì?",
+        "Nhấn Control-Mũi tên phải hoặc Control-Mũi tên trái. Nếu không có gì xảy ra, mở Cài đặt hệ thống, vào Bàn phím, Phím tắt, rồi xem các phím của Mission Control, nơi bật hoặc tắt từng phím."),
+       ("Mac có được bao nhiêu màn hình nền?",
+        "Tối đa 16. Mở Mission Control bằng Control-Mũi tên lên, rồi bấm nút Thêm ở thanh Spaces. App toàn màn hình và Split View cũng hiện ở thanh đó, cạnh các màn hình nền của bạn."),
+       ("Làm sao đưa cửa sổ sang màn hình nền khác trên Mac?",
+        "Kéo cửa sổ ra mép màn hình rồi chờ một lúc, hoặc kéo nó lên màn hình nền khác trong Mission Control. Có Mintangle Plus trong Tidymint thì chỉ cần nhấn Control-Option-Shift cùng phím mũi tên."),
+       ("Vì sao mở app thì Mac tự nhảy sang màn hình nền khác?",
+        "macOS chuyển tới màn hình nền đang có cửa sổ của app đó. Muốn ở yên, vào Màn hình nền & Dock, tắt mục Khi chuyển sang ứng dụng, chuyển sang Space có các cửa sổ đang mở cho ứng dụng đó.")],
+  sources=[("Apple: Làm việc trong nhiều không gian trên máy Mac", "https://support.apple.com/vi-vn/guide/mac-help/mh14112/mac"),
+           ("Apple: Xem các cửa sổ và không gian đang mở trong Mission Control trên máy Mac", "https://support.apple.com/vi-vn/guide/mac-help/mh35798/mac"),
+           ("Apple: Sử dụng phím tắt macOS", "https://support.apple.com/vi-vn/guide/mac-help/mchlp2262/mac"),
+           ("Apple Developer Forums: dời cửa sổ giữa các Space (DTS)", "https://developer.apple.com/forums/thread/830748")],
+  related=[],
+  more=[("Cách chuyển qua lại giữa các cửa sổ trên Mac", "{HOME}chuyen-cua-so-mac/", "Command-Tab, Mission Control, hiện màn hình nền."),
+        ("Cách đổi cửa sổ sang màn hình khác trên Mac", "{HOME}doi-cua-so-sang-man-hinh-khac-mac/", "Đưa cửa sổ sang màn hình thứ hai."),
+        ("Cách đóng và thu nhỏ mọi cửa sổ trên Mac", "{HOME}dong-thu-nho-cua-so-mac/", "Đóng, thu nhỏ hay ẩn mọi cửa sổ của một app."),
+        ("Mẹo dùng Mintangle", "{HOME}meo-mintangle/", "Từng phím tắt Mintangle trong một clip ngắn.")],
+  alt="switch-desktops-mac"),
+
+# 48. menu-bar-icons-hidden-notch-mac (EN)
+dict(
+  lang="en", slug="menu-bar-icons-hidden-notch-mac", topic="start", date="2026-12-18", read="5 min read", layout="A",
+  title="Menu Bar Icons Hidden Behind the Notch? 4 Fixes | Tidymint",
+  desc="Menu bar icons missing behind the notch on a MacBook? Turn off icons you don't need, reorder them, scale an app below the camera, or gather icons in groups.",
+  crumb="Icons hidden by the notch",
+  h1="How to Fix Menu Bar Icons Hidden Behind the Notch on Mac",
+  dek="On a MacBook with the camera in the screen, the middle of the menu bar is taken. Four ways to get your icons back in sight, from macOS settings to icon groups.",
+  side="Gather menu bar icons into groups, each one click away. Free.",
+  tldr="",
+  toc=[("why", "Why icons go missing"),
+       ("off", "Turn off icons you don't need"),
+       ("order", "Reorder icons"),
+       ("scale", "Scale an app to fit below the camera"),
+       ("mintbar", "Gather icons into groups with Mintbar"),
+       ("spacing", "Fit more icons: closer spacing with Mintbar Plus"),
+       ("faq", "FAQ")],
+  howto=("Get menu bar icons out from behind the notch",
+         ["Open System Settings and click Menu Bar.",
+          "Under Allow in the Menu Bar, turn off the apps whose icon you don't need.",
+          "Hold Command and drag the icons you use most to where you can see them.",
+          "Gather the rest into groups with Mintbar in Tidymint."]),
+  body='''
+<p>You install a VPN, then cloud sync, then a screen recorder, and one day an icon you need is gone. On a MacBook with a notch, it is often sitting behind the camera.</p>
+<p class="answer"><b>The short answer:</b> open <b>System Settings → Menu Bar</b> and turn off the app icons you don't need under <b>Allow in the Menu Bar</b>. Hold <kbd>⌘</kbd> and drag the rest into a better order. To keep every icon one click away, gather them into groups with Mintbar.</p>
+<div class="tbl"><table class="ways"><tr><th>Way</th><th>Good for</th><th>Note</th></tr>
+<tr><td>Menu Bar settings</td><td>Icons you never use</td><td>The icon is gone from the bar</td></tr>
+<tr><td>Hold <kbd>⌘</kbd> and drag</td><td>Putting key icons in view</td><td>Built into macOS</td></tr>
+<tr><td>Scale to fit below built-in camera</td><td>One app whose menus or icons are hidden</td><td>Everything shows below the camera while that app is open</td></tr>
+<tr><td>Mintbar groups</td><td>Keeping every icon, in less space</td><td>macOS 27; 2 groups of 4 apps free</td></tr></table></div>
+
+<h2 id="why">Why icons go missing</h2>
+<p>MacBook Air models with a Liquid Retina display and MacBook Pro models with a Liquid Retina XDR display have the camera built into the top of the screen. App menus on the left and icons on the right share the menu bar around it. When the app in front has long menus and there are many icons, there isn't room for all of them, and users report icons hidden behind the camera.</p>
+
+<h2 id="off">Turn off icons you don't need</h2>
+<p>Good for you when some icons belong to apps you rarely open from the menu bar.</p>
+<ol>
+<li>Open <b>System Settings</b> and click <b>Menu Bar</b>.</li>
+<li>Under <b>Allow in the Menu Bar</b>, turn off each app whose icon you don't need.</li>
+</ol>
+<p>You lose that icon until you turn it back on. More settings, such as hiding the whole bar: <a href="{HOME}customize-menu-bar-mac/">how to customize the menu bar on Mac</a>.</p>
+
+<h2 id="order">Reorder icons</h2>
+<ul>
+<li>Hold <kbd>⌘</kbd> and drag an icon to a new place. Put the ones you open most where you can always see them.</li>
+<li>Hold <kbd>⌘</kbd> and drag an icon off the menu bar to remove it quickly.</li>
+</ul>
+
+<h2 id="scale">Scale an app to fit below the camera</h2>
+<p>Good for you when one app's menus or menu bar items end up behind the camera. Apple added a setting for this.</p>
+<ol>
+<li>Quit the app.</li>
+<li>In Finder, click <b>Applications</b> in the sidebar and select the app.</li>
+<li>Choose <b>File → Get Info</b>, or press <kbd>⌘</kbd> <kbd>I</kbd>.</li>
+<li>Select <b>Scale to fit below built-in camera</b>, then open the app.</li>
+</ol>
+<p>While that app is open, the menu bar and app windows show below the camera, and other open apps do too until you quit it. If you don't see the setting, the app's developer has already updated it for your Mac.</p>
+
+<h2 id="mintbar">Gather icons into groups with Mintbar</h2>
+<p>Turning icons off means losing them. Mintbar, the menu bar tool in Tidymint, gathers several icons behind one group icon you choose, so the bar is shorter and every app stays one click away. It quits nothing.</p>
+<ol>
+<li>Open Tidymint, choose <b>TOOLS › Mintbar</b> in the sidebar, and click <b>Turn on</b>. On macOS 27, switch Tidymint on under <b>Accessibility</b> and <b>Screen &amp; System Audio Recording</b> in <b>Privacy &amp; Security</b>, then reopen Tidymint.</li>
+<li>Under <b>Groups</b>, click <b>New group</b>, then name it and pick an icon.</li>
+<li>Click <b>Add apps</b> and tick the apps to gather. Their icons leave the menu bar.</li>
+<li>Click the group icon: its apps open right below. Click one to open its menu.</li>
+</ol>
+<figure class="fig-app fig-vid wide"><video src="../videos/mintbar/open-group-en.mp4" autoplay loop muted playsinline preload="metadata" width="1280" height="720" aria-label="Click a group icon: its apps open right below"></video><figcaption>Click a group icon: its apps open right below.</figcaption></figure>
+<p>Tidymint has to be in the Applications folder. Groups are for macOS 27; on macOS 14 to 26 Mintbar works another way, see <a href="{HOME}mintbar-tidy-menu-bar-mac/">the Mintbar guide</a>. Two groups of four apps are free.</p>
+
+<h2 id="spacing">Fit more icons: closer spacing with Mintbar Plus</h2>
+<p>Each icon in the menu bar has space around it. Mintbar Plus lets you make that space smaller, so more icons fit beside the camera.</p>
+<ol>
+<li>On the Mintbar page, open <b>Appearance</b>.</li>
+<li>Move the <b>Icon spacing</b> slider, or type a number. macOS's own is 16 pt; <b>Default</b> puts it back.</li>
+</ol>
+<p>Other apps take the new spacing the next time they open. macOS's own icons, such as the clock and Control Center, keep theirs. <a href="{HOME}plus/">See what Mintbar Plus adds</a>.</p>
+<div class="ptip"><p><b>Pro tip:</b> put the icons you only need now and then in one group, and keep the two or three you click all day on the bar itself.</p></div>
+''',
+  faq=[("Why are my menu bar icons hidden behind the notch?",
+        "On MacBooks with the camera in the screen, the middle of the menu bar is taken. When the app in front has long menus and you have many icons, there isn't room for all of them, and users report icons hidden behind the camera."),
+       ("How do I get back menu bar icons hidden by the notch?",
+        "Turn off icons you don't need in System Settings, Menu Bar, and hold Command to drag the rest into a better order. To keep every icon, gather them into groups with Mintbar in Tidymint, each one click away."),
+       ("What does Scale to fit below built-in camera do?",
+        "It makes the menu bar and windows of that app show below the camera, so nothing is hidden. While the app is open, other apps show below the camera too. Find it in the app's Get Info window in Finder."),
+       ("Is Mintbar free?",
+        "Yes. Free Mintbar has 2 groups of up to 4 apps each, with no time limit. Mintbar Plus has no limit on groups or apps and adds icon spacing, search and more.")],
+  sources=[("Apple: Adjust an app's settings to appear below the camera area on MacBook Air or MacBook Pro", "https://support.apple.com/102125"),
+           ("Apple: What's in the menu bar on Mac?", "https://support.apple.com/guide/mac-help/mchlp1446/mac"),
+           ("Apple: Change Menu Bar settings on Mac", "https://support.apple.com/guide/mac-help/mchlad96d366/mac"),
+           ("Apple Community: menu bar items hidden by the notch (user reports)", "https://discussions.apple.com/thread/255503848")],
+  related=[],
+  more=[("How to Customize the Menu Bar on Mac", "{HOME}customize-menu-bar-mac/", "Choose icons, reorder them, hide the bar."),
+        ("Tidy a Crowded Menu Bar With Groups: Mintbar", "{HOME}mintbar-tidy-menu-bar-mac/", "Gather icons into groups, each one click away."),
+        ("Mintbar tips", "{HOME}mintbar-tips/", "Open a group, widgets, shortcuts, in short clips."),
+        ("Menu bar apps for Mac compared", "{HOME}menu-bar-apps-mac/", "Ways to tidy the menu bar, side by side.")],
+  alt="icon-menu-bar-bi-tai-tho-che-mac"),
+
+# 48. icon-menu-bar-bi-tai-tho-che-mac (VI)
+dict(
+  lang="vi", slug="icon-menu-bar-bi-tai-tho-che-mac", topic="start", date="2026-12-18", read="5 phút đọc", layout="A",
+  title="Icon menu bar bị tai thỏ che trên MacBook: 4 cách | Tidymint",
+  desc="Icon menu bar bị tai thỏ MacBook che mất? Tắt icon không cần, đổi thứ tự, cho app hiện dưới camera, hoặc gom icon vào nhóm để icon nào cũng một cú bấm là tới.",
+  crumb="Icon bị tai thỏ che",
+  h1="Cách lấy lại icon menu bar bị tai thỏ che trên Mac",
+  dek="Trên MacBook có camera nằm trong màn hình, giữa menu bar bị chiếm chỗ. Bốn cách đưa icon trở lại tầm mắt, từ cài đặt macOS tới gom icon vào nhóm.",
+  side="Gom icon menu bar vào nhóm, bấm một cái là tới. Miễn phí.",
+  tldr="",
+  toc=[("vi-sao", "Vì sao icon bị mất"),
+       ("tat", "Tắt icon không cần"),
+       ("thu-tu", "Đổi thứ tự icon"),
+       ("duoi-camera", "Cho app hiện bên dưới camera"),
+       ("mintbar", "Gom icon vào nhóm bằng Mintbar"),
+       ("khoang-cach", "Vừa thêm icon: thu hẹp khoảng cách với Mintbar Plus"),
+       ("faq", "Câu hỏi thường gặp")],
+  howto=("Lấy lại icon menu bar bị tai thỏ che",
+         ["Mở Cài đặt hệ thống, bấm Thanh menu.",
+          "Ở mục Cho phép trong thanh menu, tắt các app không cần icon.",
+          "Giữ Command rồi kéo các icon hay dùng tới chỗ dễ thấy.",
+          "Gom các icon còn lại vào nhóm bằng Mintbar trong Tidymint."]),
+  body='''
+<p>Cài VPN, rồi app đồng bộ, rồi app quay màn hình, và một ngày icon bạn cần biến mất. Trên MacBook có tai thỏ, nhiều khi nó đang nằm sau camera.</p>
+<p class="answer"><b>Trả lời ngắn:</b> mở <b>Cài đặt hệ thống → Thanh menu</b> và tắt icon của các app không cần ở mục <b>Cho phép trong thanh menu</b>. Giữ <kbd>⌘</kbd> rồi kéo để sắp lại các icon còn lại. Muốn giữ đủ icon mà icon nào cũng một cú bấm là tới, gom chúng vào nhóm bằng Mintbar.</p>
+<div class="tbl"><table class="ways"><tr><th>Cách</th><th>Hợp khi</th><th>Ghi chú</th></tr>
+<tr><td>Cài đặt Thanh menu</td><td>Icon không bao giờ dùng</td><td>Icon mất khỏi menu bar</td></tr>
+<tr><td>Giữ <kbd>⌘</kbd> rồi kéo</td><td>Đưa icon quan trọng ra chỗ dễ thấy</td><td>Có sẵn trong macOS</td></tr>
+<tr><td>Định tỷ lệ để vừa bên dưới camera tích hợp</td><td>Một app bị che menu hay icon</td><td>Mọi thứ hiện dưới camera khi app đó đang mở</td></tr>
+<tr><td>Nhóm Mintbar</td><td>Giữ đủ icon mà gọn chỗ</td><td>macOS 27; miễn phí 2 nhóm 4 app</td></tr></table></div>
+
+<h2 id="vi-sao">Vì sao icon bị mất</h2>
+<p>MacBook Air có màn hình Liquid Retina và MacBook Pro có màn hình Liquid Retina XDR có camera nằm trong mép trên màn hình, thường gọi là tai thỏ. Menu của app bên trái và icon bên phải dùng chung phần menu bar hai bên tai thỏ. Khi app phía trước có menu dài và bạn có nhiều icon, không đủ chỗ cho tất cả, và người dùng báo icon bị khuất sau camera.</p>
+
+<h2 id="tat">Tắt icon không cần</h2>
+<p>Hợp với bạn khi có icon của app mà bạn hiếm khi mở từ menu bar.</p>
+<ol>
+<li>Mở <b>Cài đặt hệ thống</b>, bấm <b>Thanh menu</b>.</li>
+<li>Ở mục <b>Cho phép trong thanh menu</b>, tắt từng app bạn không cần icon.</li>
+</ol>
+<p>Icon đó mất cho tới khi bạn bật lại. Thêm cài đặt, như ẩn cả menu bar: <a href="{HOME}tuy-chinh-thanh-menu-mac/">cách tuỳ chỉnh thanh menu trên Mac</a>.</p>
+
+<h2 id="thu-tu">Đổi thứ tự icon</h2>
+<ul>
+<li>Giữ <kbd>⌘</kbd> rồi kéo icon sang chỗ mới. Đặt icon hay mở ở chỗ bạn luôn nhìn thấy.</li>
+<li>Giữ <kbd>⌘</kbd> rồi kéo icon ra khỏi menu bar để bỏ nhanh.</li>
+</ul>
+
+<h2 id="duoi-camera">Cho app hiện bên dưới camera</h2>
+<p>Hợp với bạn khi menu hay mục menu bar của một app nằm sau camera. Apple có sẵn một cài đặt cho việc này.</p>
+<ol>
+<li>Thoát app đó.</li>
+<li>Trong Finder, bấm <b>Ứng dụng</b> ở thanh bên rồi chọn app.</li>
+<li>Chọn <b>Tệp → Lấy thông tin</b>, hoặc nhấn <kbd>⌘</kbd> <kbd>I</kbd>.</li>
+<li>Chọn <b>Định tỷ lệ để vừa bên dưới camera tích hợp</b>, rồi mở app.</li>
+</ol>
+<p>Khi app đó đang mở, menu bar và cửa sổ app hiện bên dưới camera, các app đang mở khác cũng vậy cho tới khi bạn thoát app. Không thấy mục này nghĩa là nhà phát triển đã cập nhật app cho máy của bạn.</p>
+
+<h2 id="mintbar">Gom icon vào nhóm bằng Mintbar</h2>
+<p>Tắt icon thì mất icon. Mintbar, công cụ gọn menu bar trong Tidymint, gom nhiều icon vào sau một icon nhóm do bạn chọn, nên menu bar ngắn lại mà app nào cũng một cú bấm là tới. Mintbar không tắt app nào.</p>
+<ol>
+<li>Mở Tidymint, chọn <b>CÔNG CỤ › Mintbar</b> ở thanh bên, bấm <b>Bật Mintbar</b>. Trên macOS 27, bật Tidymint ở <b>Trợ năng</b> và <b>Bản ghi âm thanh hệ thống &amp; màn hình</b> trong <b>Quyền riêng tư &amp; Bảo mật</b>, rồi mở lại Tidymint.</li>
+<li>Ở mục <b>Nhóm</b>, bấm <b>Thêm nhóm</b>, đặt tên và chọn icon.</li>
+<li>Bấm <b>Thêm app</b> và tick các app muốn gom. Icon của chúng rời menu bar.</li>
+<li>Bấm icon nhóm: các app hiện ngay bên dưới. Bấm một app để mở menu của nó.</li>
+</ol>
+<figure class="fig-app fig-vid wide"><video src="../../videos/mintbar/open-group-vi.mp4" autoplay loop muted playsinline preload="metadata" width="1280" height="720" aria-label="Bấm icon nhóm: các app hiện ngay bên dưới"></video><figcaption>Bấm icon nhóm: các app hiện ngay bên dưới.</figcaption></figure>
+<p>Tidymint phải nằm trong thư mục Ứng dụng. Nhóm dành cho macOS 27; trên macOS 14 tới 26 Mintbar làm theo cách khác, xem <a href="{HOME}mintbar-gon-thanh-menu-mac/">bài Mintbar</a>. Miễn phí 2 nhóm, mỗi nhóm 4 app.</p>
+
+<h2 id="khoang-cach">Vừa thêm icon: thu hẹp khoảng cách với Mintbar Plus</h2>
+<p>Mỗi icon trên menu bar có khoảng trống xung quanh. Mintbar Plus cho bạn thu hẹp khoảng trống đó, nên vừa thêm icon bên cạnh camera.</p>
+<ol>
+<li>Ở trang Mintbar, mở mục <b>Hiển thị</b>.</li>
+<li>Kéo thanh <b>Khoảng cách icon</b>, hoặc gõ số. Mặc định của macOS là 16 pt; nút <b>Mặc định</b> trả về như cũ.</li>
+</ol>
+<p>App khác đổi theo ở lần mở sau. Icon của chính macOS, như đồng hồ và Trung tâm điều khiển, giữ khoảng cách cũ. <a href="{HOME}plus/">Xem Mintbar Plus có gì</a>.</p>
+<div class="ptip"><p><b>Mẹo:</b> gom các icon thỉnh thoảng mới dùng vào một nhóm, chỉ để hai ba icon bấm cả ngày nằm thẳng trên menu bar.</p></div>
+''',
+  faq=[("Vì sao icon menu bar bị tai thỏ che?",
+        "Trên MacBook có camera nằm trong màn hình, giữa menu bar bị chiếm chỗ. Khi app phía trước có menu dài và bạn có nhiều icon, không đủ chỗ cho tất cả, và người dùng báo icon bị khuất sau camera."),
+       ("Làm sao lấy lại icon menu bar bị tai thỏ che?",
+        "Tắt icon không cần trong Cài đặt hệ thống, mục Thanh menu, rồi giữ Command kéo để sắp lại các icon còn lại. Muốn giữ đủ icon, gom chúng vào nhóm bằng Mintbar trong Tidymint, bấm một cái là tới."),
+       ("Định tỷ lệ để vừa bên dưới camera tích hợp là gì?",
+        "Cài đặt này cho menu bar và cửa sổ của app hiện bên dưới camera, nên không gì bị che. Khi app đó đang mở, các app khác cũng hiện dưới camera. Tìm nó trong cửa sổ Lấy thông tin của app trong Finder."),
+       ("Mintbar có miễn phí không?",
+        "Có. Mintbar miễn phí có 2 nhóm, mỗi nhóm tối đa 4 app, không hết hạn. Mintbar Plus không giới hạn nhóm hay app, thêm chỉnh khoảng cách icon, tìm icon và nhiều thứ khác.")],
+  sources=[("Apple: Cách điều chỉnh cài đặt để ứng dụng hiển thị bên dưới khu vực camera trên MacBook Air hoặc MacBook Pro", "https://support.apple.com/vi-vn/102125"),
+           ("Apple: Có gì trên thanh menu trên máy Mac?", "https://support.apple.com/vi-vn/guide/mac-help/mchlp1446/mac"),
+           ("Apple: Thay đổi cài đặt Thanh menu trên máy Mac", "https://support.apple.com/vi-vn/guide/mac-help/mchlad96d366/mac"),
+           ("Apple Community: mục menu bar bị tai thỏ che (người dùng báo)", "https://discussions.apple.com/thread/255503848")],
+  related=[],
+  more=[("Cách tuỳ chỉnh thanh menu trên Mac", "{HOME}tuy-chinh-thanh-menu-mac/", "Chọn icon, đổi thứ tự, ẩn menu bar."),
+        ("Gọn menu bar bằng nhóm icon: Mintbar", "{HOME}mintbar-gon-thanh-menu-mac/", "Gom icon vào nhóm, bấm một cái là tới."),
+        ("Mẹo dùng Mintbar", "{HOME}meo-mintbar/", "Mở nhóm, widget, phím tắt, trong clip ngắn."),
+        ("So sánh app gọn menu bar cho Mac", "{HOME}app-gon-thanh-menu-mac/", "Các cách gọn menu bar, đặt cạnh nhau.")],
+  alt="menu-bar-icons-hidden-notch-mac"),
+
+]
+
+
+# --- Wave 6, part D, copy and paste (items 49 to 52), 18/12/2026, layout A.
+GUIDES += [
+
+# 49. screenshot-to-clipboard-mac (EN)
+dict(
+  lang="en", slug="screenshot-to-clipboard-mac", topic="start", date="2026-12-18", read="5 min read", layout="A",
+  title="Screenshot to Clipboard on Mac: 3 Ways (2026) | Tidymint",
+  desc="Copy a screenshot to the clipboard on Mac: add Control to the shortcut or Control-click the thumbnail. Mintclip keeps every screenshot you copy, searchable.",
+  crumb="Screenshot to clipboard",
+  h1="How to Screenshot to Clipboard on Mac",
+  dek="A screenshot can skip the desktop and go straight to the clipboard, ready to paste into a chat or a document. Two built-in ways do it, and one more keeps every screenshot you copy.",
+  side="Keep every screenshot you copy, and find it by the words in it.",
+  tldr="",
+  toc=[("control", "Add Control to the shortcut"),
+       ("thumbnail", "Control-click the thumbnail"),
+       ("tidymint", "Keep every copied screenshot with Mintclip"),
+       ("faq", "FAQ")],
+  howto=("Screenshot to clipboard on Mac",
+         ["Press Control-Shift-Command-4.",
+          "Drag to select part of the screen, then let go.",
+          "Click where the picture goes and press Command-V."]),
+  body='''
+<p>A colleague asks what the error message says. Saving a screenshot to the desktop, finding it and attaching it takes longer than the chat itself.</p>
+<p class="answer"><b>The short answer:</b> hold Control as you take the screenshot. Press <kbd>⌃</kbd> <kbd>⇧</kbd> <kbd>⌘</kbd> <kbd>3</kbd> for the whole screen, or <kbd>⌃</kbd> <kbd>⇧</kbd> <kbd>⌘</kbd> <kbd>4</kbd> for part of it, then paste with <kbd>⌘</kbd> <kbd>V</kbd>. Already took a normal one? Control-click the thumbnail in the corner and choose <b>Save to Clipboard</b>.</p>
+<div class="tbl"><table class="ways"><tr><th>Way</th><th>Works on</th><th>Note</th></tr>
+<tr><td>Control + ⇧⌘3 or ⇧⌘4</td><td>The whole screen, or a part you drag</td><td>Built into macOS, no file on the desktop</td></tr>
+<tr><td>Thumbnail → Save to Clipboard</td><td>A screenshot you just took</td><td>Built into macOS, while the thumbnail shows</td></tr>
+<tr><td>Mintclip</td><td>Every screenshot you copy</td><td>Tidymint, free for your last 100 items</td></tr></table></div>
+
+<h2 id="control">Add Control to the shortcut</h2>
+<p>Good when you only want to paste the picture, not keep a file of it.</p>
+<ol>
+<li>Press <kbd>⌃</kbd> <kbd>⇧</kbd> <kbd>⌘</kbd> <kbd>3</kbd> to copy the whole screen.</li>
+<li>Or press <kbd>⌃</kbd> <kbd>⇧</kbd> <kbd>⌘</kbd> <kbd>4</kbd> and drag to select part of the screen. Press <kbd>Esc</kbd> to cancel.</li>
+<li>Click where the picture should go, then press <kbd>⌘</kbd> <kbd>V</kbd>.</li>
+</ol>
+<p>The screenshot goes to the clipboard instead of the desktop. Like any copy, it's replaced the next time you copy something. Not sure what the clipboard holds right now? See <a href="{HOME}where-is-the-clipboard-on-mac/">where the clipboard is on Mac</a>.</p>
+<h3>Move the selection while you drag</h3>
+<p>Hold the Space bar while you drag. The selection moves without changing its size.</p>
+<h3>Set a timer or another save place</h3>
+<p>Press <kbd>⇧</kbd> <kbd>⌘</kbd> <kbd>5</kbd> to open the Screenshot app. Its <b>Options</b> menu sets a timer, chooses where screenshots are saved, and shows or hides the floating thumbnail.</p>
+
+<h2 id="thumbnail">Control-click the thumbnail</h2>
+<p>Good when you took a normal screenshot, then decide you want to paste it.</p>
+<ol>
+<li>Take a screenshot with <kbd>⇧</kbd> <kbd>⌘</kbd> <kbd>3</kbd> or <kbd>⇧</kbd> <kbd>⌘</kbd> <kbd>4</kbd>.</li>
+<li>A thumbnail appears in the corner of the screen. Control-click it.</li>
+<li>Choose <b>Save to Clipboard</b>.</li>
+</ol>
+<p>The thumbnail stays while the pointer rests on it, so there's time to choose. Leave it alone and the screenshot is saved to the desktop.</p>
+<h3>A window or a menu</h3>
+<p>Press <kbd>⇧</kbd> <kbd>⌘</kbd> <kbd>4</kbd>, then the Space bar. The pointer turns into a camera: click the window or menu. Hold <kbd>⌥</kbd> as you click to leave out the window's shadow. Some apps, such as the Apple TV app, might not let you take screenshots of their windows.</p>
+<div class="ptip"><p><b>Pro tip:</b> skip the clipboard entirely. Drag the thumbnail straight into a document, an email, a note or a Finder window.</p></div>
+
+<h2 id="tidymint">Keep every copied screenshot with Mintclip</h2>
+<p>The clipboard holds one copy. Copy a second screenshot and the first is gone. Mintclip, the clipboard history in Tidymint, keeps the screenshots you copy, so you can paste an older one again. Turn it on under <b>TOOLS › Mintclip</b>.</p>
+<ol>
+<li>Copy screenshots as usual, with <kbd>⌃</kbd> <kbd>⇧</kbd> <kbd>⌘</kbd> <kbd>4</kbd> or Save to Clipboard.</li>
+<li>Press <kbd>⌃</kbd> <kbd>⌥</kbd> <kbd>V</kbd>, or click the paperclip icon in the menu bar.</li>
+<li>Type a word that appears in the screenshot. The picture shows up.</li>
+<li>Click it to paste it into the app you're using.</li>
+</ol>
+<figure class="fig-app wide"><video src="../videos/mintclip/text-in-image-en.mp4" autoplay muted loop playsinline preload="metadata" width="1280" height="720" aria-label="Type a word from a screenshot and Mintclip finds the picture."></video><figcaption>Type a word from a screenshot and Mintclip finds the picture.</figcaption></figure>
+<p>macOS reads the text in each picture right on your Mac, in English and Vietnamese. Nothing is sent anywhere. Pasting straight in needs Accessibility permission for Tidymint; without it, the picture goes on the clipboard and you press <kbd>⌘</kbd> <kbd>V</kbd>. Drag a picture out of the list and it becomes a PNG file for Finder or an email. More short clips: <a href="{HOME}mintclip-tips/">Mintclip tips</a>.</p>
+<p>Copied something private by mistake? Click the X beside it to delete it. Keeping and finding screenshots is free, for your last 100 items. Rather not keep pictures? Turn off <b>Keep copied images</b> on the Mintclip page.</p>
+''',
+  faq=[("Where do screenshots go on Mac?",
+        "Screenshots taken with the keyboard shortcuts are saved to the desktop as PNG files. To choose another place, press Shift-Command-5, click Options and pick a location under Save to. Add Control to the shortcut and the picture goes only to the clipboard."),
+       ("Why can't I take a screenshot of some app windows?",
+        "Apple notes that some apps, such as the Apple TV app, might not let you take screenshots of their windows. That is the app's choice, not a fault on your Mac, and adding Control doesn't change it."),
+       ("Can I change the screenshot shortcuts?",
+        "Yes. Open System Settings, click Keyboard, then Keyboard Shortcuts, and choose Screenshots. There you can set different keys for each kind of screenshot if the defaults clash with another app."),
+       ("How do I get back a screenshot I copied earlier?",
+        "The clipboard holds only your last copy, so an older screenshot is gone once you copy again. A clipboard history keeps them: Mintclip in Tidymint keeps your last 100 copies, screenshots included, and finds them by the words inside.")],
+  sources=[("Apple: Take a screenshot on Mac", "https://support.apple.com/102646"),
+           ("Apple: Take screenshots or screen recordings on Mac", "https://support.apple.com/guide/mac-help/mh26782/mac")],
+  related=[],
+  more=[("Where is the clipboard on Mac?", "{HOME}where-is-the-clipboard-on-mac/", "See your last copy, and recent ones in Spotlight."),
+        ("How to copy and paste on Mac", "{HOME}how-to-copy-and-paste-on-mac/", "The keys, the Edit menu and pasting between devices."),
+        ("Mintclip tips, with short clips", "{HOME}mintclip-tips/", "Search inside images, paste with one click, pin."),
+        ("Clipboard history on Mac", "{HOME}mintclip-clipboard-history-mac/", "Turn on Mintclip, what it keeps and what it skips.")],
+  alt="chup-man-hinh-macbook"),
+
+# 49. chup-man-hinh-macbook (VI)
+dict(
+  lang="vi", slug="chup-man-hinh-macbook", topic="start", date="2026-12-18", read="6 phút đọc", layout="A",
+  title="Cách chụp màn hình MacBook, quay màn hình (2026) | Tidymint",
+  desc="Cách chụp màn hình MacBook: toàn màn hình ⇧⌘3, một phần ⇧⌘4, cửa sổ, chép thẳng vào Bảng nhớ tạm, quay màn hình bằng ⇧⌘5. Mintclip giữ ảnh đã copy.",
+  crumb="Chụp màn hình MacBook",
+  h1="Cách chụp màn hình MacBook, kèm cách quay màn hình",
+  dek="Chụp toàn màn hình, một phần, một cửa sổ, chép thẳng vào Bảng nhớ tạm hay quay video màn hình đều có sẵn trong macOS. Bài này gom đủ phím tắt và các bước.",
+  side="Giữ mọi ảnh chụp đã copy, tìm lại theo chữ trong ảnh.",
+  tldr="",
+  toc=[("toan-man-hinh", "Chụp toàn màn hình"),
+       ("mot-phan", "Chụp một phần hoặc một cửa sổ"),
+       ("ung-dung", "Dùng ứng dụng Ảnh chụp màn hình"),
+       ("bang-nho-tam", "Chụp vào Bảng nhớ tạm"),
+       ("quay", "Quay màn hình MacBook"),
+       ("tidymint", "Giữ ảnh đã copy bằng Mintclip"),
+       ("faq", "Câu hỏi thường gặp")],
+  howto=("Chụp màn hình MacBook",
+         ["Nhấn Shift-Command-3 để chụp toàn màn hình.",
+          "Hoặc nhấn Shift-Command-4 rồi kéo để chụp một phần.",
+          "Ảnh lưu ra màn hình nền. Thêm phím Control để chép vào Bảng nhớ tạm."]),
+  body='''
+<p>Bạn cần gửi ảnh một thông báo lỗi, một hoá đơn hay một đoạn chat. Trên MacBook không có phím Print Screen, nhưng macOS có sẵn mấy tổ hợp phím làm việc đó.</p>
+<p class="answer"><b>Trả lời ngắn:</b> nhấn <kbd>⇧</kbd> <kbd>⌘</kbd> <kbd>3</kbd> để chụp toàn màn hình, <kbd>⇧</kbd> <kbd>⌘</kbd> <kbd>4</kbd> rồi kéo để chụp một phần. Ảnh lưu ra màn hình nền. Thêm phím <kbd>⌃</kbd> để chép thẳng vào Bảng nhớ tạm. Muốn quay màn hình, nhấn <kbd>⇧</kbd> <kbd>⌘</kbd> <kbd>5</kbd> rồi chọn Ghi toàn bộ màn hình.</p>
+<div class="tbl"><table class="ways"><tr><th>Cách</th><th>Phím</th><th>Ghi chú</th></tr>
+<tr><td>Toàn màn hình</td><td>⇧⌘3</td><td>Có sẵn trong macOS, lưu ra màn hình nền</td></tr>
+<tr><td>Một phần hoặc một cửa sổ</td><td>⇧⌘4, thêm phím Dấu cách cho cửa sổ</td><td>Có sẵn trong macOS, Esc để huỷ</td></tr>
+<tr><td>Ứng dụng Ảnh chụp màn hình</td><td>⇧⌘5</td><td>Có sẵn trong macOS, hẹn giờ, chọn nơi lưu, quay màn hình</td></tr>
+<tr><td>Mintclip</td><td>⌃⌥V</td><td>Tidymint, giữ ảnh đã copy, miễn phí 100 mục gần nhất</td></tr></table></div>
+
+<h2 id="toan-man-hinh">Chụp toàn màn hình</h2>
+<p>Hợp khi cần chụp mọi thứ đang hiện trên màn hình.</p>
+<ol>
+<li>Nhấn <kbd>⇧</kbd> <kbd>⌘</kbd> <kbd>3</kbd>.</li>
+<li>Một hình thu nhỏ có thể hiện ở góc màn hình. Bấm vào để sửa ảnh, hoặc chờ ảnh tự lưu ra màn hình nền.</li>
+</ol>
+<p>Ảnh là một file .png nằm trên màn hình nền.</p>
+
+<h2 id="mot-phan">Chụp một phần hoặc một cửa sổ</h2>
+<p>Hợp khi chỉ cần một vùng, khỏi phải cắt ảnh sau.</p>
+<ol>
+<li>Nhấn <kbd>⇧</kbd> <kbd>⌘</kbd> <kbd>4</kbd>. Con trỏ thành dấu thập.</li>
+<li>Kéo để chọn vùng cần chụp. Giữ phím Dấu cách trong lúc kéo để dời vùng chọn mà không đổi cỡ.</li>
+<li>Thả chuột hoặc bàn di chuột để chụp. Nhấn <kbd>Esc</kbd> để huỷ.</li>
+</ol>
+<h3>Chụp một cửa sổ hay một menu</h3>
+<p>Mở cửa sổ hay menu đó, nhấn <kbd>⇧</kbd> <kbd>⌘</kbd> <kbd>4</kbd> rồi nhấn phím Dấu cách. Con trỏ thành hình máy ảnh: bấm vào cửa sổ hay menu. Giữ <kbd>⌥</kbd> khi bấm để bỏ phần bóng của cửa sổ.</p>
+
+<h2 id="ung-dung">Dùng ứng dụng Ảnh chụp màn hình</h2>
+<p>Hợp khi cần hẹn giờ, chọn nơi lưu, hoặc muốn bấm nút thay vì nhớ phím.</p>
+<ol>
+<li>Nhấn <kbd>⇧</kbd> <kbd>⌘</kbd> <kbd>5</kbd>, hoặc mở <b>Ảnh chụp màn hình</b> trong thư mục Tiện ích.</li>
+<li>Trên thanh công cụ, chọn <b>Chụp toàn bộ màn hình</b>, <b>Chụp một cửa sổ</b> hoặc <b>Chụp một phần màn hình</b>.</li>
+<li>Bấm <b>Tùy chọn</b> để chọn <b>Lưu vào</b>, <b>Hẹn giờ</b>, hoặc tắt <b>Hiển thị hình thu nhỏ nổi</b>.</li>
+<li>Bấm <b>Chụp</b>. Chụp cửa sổ thì bấm vào cửa sổ đó.</li>
+</ol>
+<p>Ảnh lưu ở nơi bạn chọn trong Lưu vào. Ứng dụng này có từ macOS Mojave 10.14.</p>
+
+<h2 id="bang-nho-tam">Chụp vào Bảng nhớ tạm để dán ngay</h2>
+<p>Hợp khi chỉ cần dán ảnh vào tin nhắn hay tài liệu, không cần giữ file.</p>
+<ol>
+<li>Giữ thêm <kbd>⌃</kbd> khi chụp: <kbd>⌃</kbd> <kbd>⇧</kbd> <kbd>⌘</kbd> <kbd>3</kbd> cho toàn màn hình, <kbd>⌃</kbd> <kbd>⇧</kbd> <kbd>⌘</kbd> <kbd>4</kbd> cho một phần.</li>
+<li>Bấm vào chỗ cần dán, nhấn <kbd>⌘</kbd> <kbd>V</kbd>.</li>
+</ol>
+<p>Đã lỡ chụp kiểu thường? Giữ Control khi bấm hình thu nhỏ ở góc màn hình, chọn <b>Lưu vào Bảng nhớ tạm</b>. Bảng nhớ tạm chỉ giữ một thứ, copy gì khác là ảnh mất. Muốn xem nó đang giữ gì: <a href="{HOME}clipboard-o-dau-tren-mac/">Bảng nhớ tạm trên Mac nằm ở đâu</a>.</p>
+<div class="ptip"><p><b>Mẹo:</b> kéo hình thu nhỏ ở góc màn hình thả thẳng vào tài liệu, email, ghi chú hay cửa sổ Finder, khỏi chờ ảnh lưu ra màn hình nền.</p></div>
+
+<h2 id="quay">Quay màn hình MacBook</h2>
+<p>macOS quay màn hình bằng chính ứng dụng Ảnh chụp màn hình, không cần cài thêm.</p>
+<ol>
+<li>Nhấn <kbd>⇧</kbd> <kbd>⌘</kbd> <kbd>5</kbd>.</li>
+<li>Chọn <b>Ghi toàn bộ màn hình</b> hoặc <b>Ghi phần đã chọn</b>. Từ macOS Tahoe 26 có thêm <b>Ghi lại cửa sổ đã chọn</b>.</li>
+<li>Muốn thu tiếng, bấm <b>Tùy chọn</b> và chọn một micrô. Rồi bấm nút <b>Ghi</b>.</li>
+<li>Xong thì bấm nút <b>Dừng</b> trên menu bar, hoặc nhấn <kbd>⌘</kbd> <kbd>⌃</kbd> <kbd>Esc</kbd>.</li>
+</ol>
+<p>Bản ghi là file .mov, mặc định lưu ra màn hình nền, mở được bằng QuickTime Player hay iMovie.</p>
+<h3>Quay bằng QuickTime Player</h3>
+<p>Mở QuickTime Player, chọn <b>Tệp → Bản ghi màn hình mới</b>, hoặc nhấn <kbd>⌃</kbd> <kbd>⌘</kbd> <kbd>N</kbd>. Nếu thanh công cụ Ảnh chụp màn hình hiện ra, làm tiếp như các bước trên. Một số app, như Apple TV, có thể không cho ghi cửa sổ của chúng.</p>
+
+<h2 id="tidymint">Giữ lại mọi ảnh đã copy bằng Mintclip</h2>
+<p>Chụp vào Bảng nhớ tạm thì nhanh, nhưng copy ảnh thứ hai là ảnh trước mất. Mintclip, phần lịch sử copy trong Tidymint, giữ lại các ảnh bạn đã copy để dán lại lúc cần. Bật ở <b>CÔNG CỤ › Mintclip</b>.</p>
+<ol>
+<li>Chụp vào Bảng nhớ tạm như thường, bằng <kbd>⌃</kbd> <kbd>⇧</kbd> <kbd>⌘</kbd> <kbd>4</kbd> hoặc Lưu vào Bảng nhớ tạm.</li>
+<li>Nhấn <kbd>⌃</kbd> <kbd>⌥</kbd> <kbd>V</kbd>, hoặc bấm icon kẹp giấy trên menu bar.</li>
+<li>Gõ một chữ có trong ảnh. Ảnh đó hiện ra.</li>
+<li>Bấm vào ảnh để dán thẳng vào app đang dùng.</li>
+</ol>
+<figure class="fig-app wide"><video src="../../videos/mintclip/text-in-image-vi.mp4" autoplay muted loop playsinline preload="metadata" width="1280" height="720" aria-label="Gõ một chữ trong ảnh chụp, Mintclip tìm ra ảnh đó."></video><figcaption>Gõ một chữ trong ảnh chụp, Mintclip tìm ra ảnh đó.</figcaption></figure>
+<p>macOS đọc chữ trong ảnh ngay trên máy, cả tiếng Việt và tiếng Anh, không gửi gì ra ngoài. Dán thẳng cần quyền Trợ năng (Accessibility) cho Tidymint; chưa cấp thì ảnh được đưa lên Bảng nhớ tạm, bạn nhấn <kbd>⌘</kbd> <kbd>V</kbd>. Kéo ảnh ra khỏi danh sách là thành file PNG, thả vào Finder hay email được. Xem clip ngắn: <a href="{HOME}meo-mintclip/">Mẹo dùng Mintclip</a>.</p>
+<p>Giữ và tìm ảnh đã copy là miễn phí, cho 100 mục gần nhất. Không muốn lưu ảnh? Tắt <b>Lưu ảnh đã copy</b> ở trang Mintclip.</p>
+''',
+  faq=[("Ảnh chụp màn hình MacBook lưu ở đâu?",
+        "Chụp bằng phím tắt thì ảnh lưu ra màn hình nền, dạng file .png. Muốn đổi chỗ, nhấn ⇧⌘5, bấm Tùy chọn và chọn một nơi trong Lưu vào. Thêm phím Control khi chụp thì ảnh chỉ nằm trong Bảng nhớ tạm, không thành file."),
+       ("Vì sao không chụp được cửa sổ của một số app?",
+        "Apple ghi rằng một số app, như ứng dụng Apple TV, có thể không cho chụp hay ghi lại cửa sổ của chúng. Đó là do app chọn chặn, không phải máy bạn bị lỗi, và đổi phím tắt cũng không chụp được."),
+       ("Quay màn hình MacBook có thu được tiếng không?",
+        "Có. Trước khi bấm nút Ghi, mở Tùy chọn trên thanh công cụ Ảnh chụp màn hình và chọn một micrô để thu giọng nói hay âm thanh khác. Cùng menu đó có hẹn giờ và chọn nơi lưu bản ghi."),
+       ("Đổi phím tắt chụp màn hình ở đâu?",
+        "Mở Cài đặt hệ thống, chọn Bàn phím, bấm Phím tắt rồi chọn Ảnh chụp màn hình. Ở đó bạn đặt phím khác cho từng kiểu chụp, tiện khi phím mặc định trùng với phím của app khác.")],
+  sources=[("Apple: Chụp ảnh màn hình trên máy Mac", "https://support.apple.com/vi-vn/102646"),
+           ("Apple: Cách ghi màn hình trên máy Mac", "https://support.apple.com/vi-vn/102618"),
+           ("Apple: Lấy ảnh chụp màn hình hoặc bản ghi màn hình trên máy Mac", "https://support.apple.com/vi-vn/guide/mac-help/mh26782/mac")],
+  related=[],
+  more=[("Bảng nhớ tạm trên Mac nằm ở đâu?", "{HOME}clipboard-o-dau-tren-mac/", "Xem thứ vừa copy, và các mục gần đây trong Spotlight."),
+        ("Cách copy, paste trên MacBook", "{HOME}cach-copy-paste-tren-macbook/", "Phím tắt, menu Sửa và dán giữa các thiết bị."),
+        ("Mẹo dùng Mintclip, có clip ngắn", "{HOME}meo-mintclip/", "Tìm chữ trong ảnh, bấm là dán, ghim mục hay dùng."),
+        ("Lịch sử clipboard trên Mac", "{HOME}mintclip-lich-su-clipboard-mac/", "Bật Mintclip, giữ gì và bỏ qua gì.")],
+  alt="screenshot-to-clipboard-mac"),
+
+# 50. universal-clipboard-not-working-mac (EN)
+dict(
+  lang="en", slug="universal-clipboard-not-working-mac", topic="start", date="2026-12-18", read="5 min read", layout="A",
+  title="Universal Clipboard Not Working on Mac? 6 Fixes | Tidymint",
+  desc="Universal Clipboard not working between iPhone and Mac? Check the Apple Account, Bluetooth, Wi-Fi and Handoff, stay within 10 meters, then update and restart.",
+  crumb="Universal Clipboard not working",
+  h1="Universal Clipboard Not Working? How to Fix It on Mac and iPhone",
+  dek="You copy on your iPhone, press Command-V on your Mac, and nothing comes through. Six checks, in order, cover what Apple says Universal Clipboard needs on each device.",
+  side="Keep your last 100 copies on your Mac, no second device needed.",
+  tldr="",
+  toc=[("account", "Check the account and the distance"),
+       ("handoff-mac", "Turn on Handoff on your Mac"),
+       ("handoff-iphone", "Turn on Handoff on iPhone or iPad"),
+       ("paste-soon", "Paste soon after you copy"),
+       ("update", "Update and restart"),
+       ("tidymint", "Keep your copies with Mintclip"),
+       ("faq", "FAQ")],
+  howto=("Fix Universal Clipboard on Mac and iPhone",
+         ["Sign in with the same Apple Account on both devices.",
+          "Turn on Bluetooth, Wi-Fi and Handoff on both.",
+          "Keep the devices within 10 meters and paste soon after copying.",
+          "Install updates and restart both devices."]),
+  body='''
+<p>You copy an address on your iPhone, click into a form on your Mac and press <kbd>⌘</kbd> <kbd>V</kbd>. The Mac pastes what you copied an hour ago instead.</p>
+<p class="answer"><b>The short answer:</b> on both devices, check that you're signed in with the same Apple Account and that Bluetooth, Wi-Fi and Handoff are on. Keep them within 10 meters (30 feet) and paste soon after you copy. Still nothing? Install updates and restart both devices.</p>
+<div class="tbl"><table class="ways"><tr><th>Check</th><th>Where</th><th>Note</th></tr>
+<tr><td>Same Apple Account</td><td>Mac and iPhone or iPad</td><td>Needed on every device</td></tr>
+<tr><td>Bluetooth, Wi-Fi and Handoff on</td><td>Mac and iPhone or iPad</td><td>Handoff is on by default</td></tr>
+<tr><td>Close together, paste soon</td><td>Both devices</td><td>The copy stays only a short time</td></tr>
+<tr><td>Updates and a restart</td><td>Both devices</td><td>Apple's own first fix</td></tr></table></div>
+
+<h2 id="account">Check the account and the distance</h2>
+<p>Apple lists these for every device that uses Universal Clipboard. Check them on both the Mac and the iPhone or iPad.</p>
+<ol>
+<li>Make sure each device is signed in with the same Apple Account.</li>
+<li>Turn on Bluetooth and Wi-Fi on both.</li>
+<li>Keep the devices near each other: Apple's Mac guide says within 30 feet (10 meters).</li>
+</ol>
+<p>If one of these was off, try copying and pasting again before moving on.</p>
+
+<h2 id="handoff-mac">Turn on Handoff on your Mac</h2>
+<p>Universal Clipboard needs Handoff on every device. It's on by default, but it may have been turned off.</p>
+<ol>
+<li>Choose <b>Apple menu → System Settings</b>, then click <b>General</b> in the sidebar.</li>
+<li>Click <b>AirDrop &amp; Continuity</b> (on some versions, <b>AirDrop &amp; Handoff</b>).</li>
+<li>Turn on <b>Allow Handoff between this Mac and your iCloud devices</b>.</li>
+</ol>
+<p>These steps are for macOS Ventura 13 or later. On earlier macOS, the same option is under <b>System Preferences → General</b>.</p>
+
+<h2 id="handoff-iphone">Turn on Handoff on iPhone or iPad</h2>
+<ol>
+<li>Open <b>Settings</b>, then tap <b>General</b>.</li>
+<li>Tap <b>AirPlay &amp; Continuity</b> (or <b>AirPlay &amp; Handoff</b>).</li>
+<li>Turn on <b>Handoff</b>.</li>
+</ol>
+<p>Sidecar and Universal Control need Handoff too, so this check helps them as well.</p>
+
+<h2 id="paste-soon">Paste soon after you copy</h2>
+<p>The copy waits on the other device only briefly, or until you copy something else on either device. Copy, then paste right away.</p>
+<p>Universal Clipboard suits small things, such as a few lines of text or a copied image. To copy whole files from one Mac to another, both Macs need macOS High Sierra 10.13 or later.</p>
+<div class="ptip"><p><b>Pro tip:</b> test with one short word. Copy it on the iPhone, then paste into a note on the Mac straight away. If that works, the setup is fine.</p></div>
+
+<h2 id="update">Update and restart both devices</h2>
+<ol>
+<li>Install any available software updates on the Mac and on the iPhone or iPad.</li>
+<li>Restart both devices, then copy and paste again.</li>
+</ol>
+<h3>Check that your devices are supported</h3>
+<p>Universal Clipboard needs macOS Sierra 10.12 or later on a Mac from 2012 or later (Mac Pro from 2013), and iOS 10 or later on iPhone 5 or later.</p>
+
+<h2 id="tidymint">Keep your copies on the Mac with Mintclip</h2>
+<p>Universal Clipboard moves one copy between devices, for a short time. Mintclip, the clipboard history in Tidymint, does something different: it keeps what you copy on your Mac, so you can paste it again later. It doesn't send anything to your iPhone, and it needs no Bluetooth, Wi-Fi or second device.</p>
+<ol>
+<li>In Tidymint, choose <b>TOOLS › Mintclip</b> and click <b>Turn on</b>.</li>
+<li>Copy as usual. Your last 100 copies stay on the Mac: text, links, images and files.</li>
+<li>Press <kbd>⌃</kbd> <kbd>⌥</kbd> <kbd>V</kbd>, type a word you remember, then click the item to paste it.</li>
+</ol>
+<figure class="fig-app wide"><img src="../mintclip.jpg" alt="The Mintclip list floating over Tidymint's Mintclip page, holding text, links, an image and a colour code." width="1600" height="1050" loading="lazy"><figcaption>The Mintclip list: newest at the top, a preview below.</figcaption></figure>
+<p>The history stays in a file on your Mac that only your user account can read. Work on more than one Mac? Mintclip Plus can keep the same history on your Macs through your own iCloud Drive; it stays off until you turn it on. <a href="{HOME}plus/">See what Mintclip Plus adds</a>.</p>
+''',
+  faq=[("Why does what I copied disappear before I paste it?",
+        "Universal Clipboard keeps a copy on your other device only briefly, or until you copy something else on either device. Paste right after copying. To keep copies on your Mac for later, use a clipboard history such as Mintclip."),
+       ("Can I copy files between two Macs with Universal Clipboard?",
+        "Yes, if both Macs run macOS High Sierra 10.13 or later. Apple says Universal Clipboard suits small selections of text and copied images, and points to syncing your content when you need to move several files."),
+       ("Where is the Handoff setting on a Mac?",
+        "On macOS Ventura 13 or later, open System Settings, click General, then AirDrop & Continuity (or AirDrop & Handoff). Turn on Allow Handoff between this Mac and your iCloud devices. Universal Clipboard, Sidecar and Universal Control all need it."),
+       ("Copy and paste fails even inside one app. Is it Universal Clipboard?",
+        "No. If Command-C and Command-V fail on the Mac alone, open the Edit menu first: a dimmed Copy or Paste means the app doesn't allow it there. Otherwise quit and reopen the app, then restart the Mac if it still fails.")],
+  sources=[("Apple: Use Universal Clipboard to copy and paste between your Apple devices", "https://support.apple.com/102430"),
+           ("Apple: Use Handoff to continue tasks on your other Apple devices", "https://support.apple.com/102426"),
+           ("Apple: Copy and paste between your Mac and other Apple devices", "https://support.apple.com/guide/mac-help/mchl70368996/mac"),
+           ("Apple: Continuity features and requirements", "https://support.apple.com/108046")],
+  related=[],
+  more=[("Copy and paste not working on Mac?", "{HOME}copy-paste-not-working-mac/", "What to check, in order, when ⌘C or ⌘V does nothing."),
+        ("How to copy and paste on Mac", "{HOME}how-to-copy-and-paste-on-mac/", "The keys, the Edit menu and pasting between devices."),
+        ("Where is the clipboard on Mac?", "{HOME}where-is-the-clipboard-on-mac/", "See your last copy, and recent ones in Spotlight."),
+        ("Clipboard history on Mac", "{HOME}mintclip-clipboard-history-mac/", "Turn on Mintclip, what it keeps and what it skips.")],
+  alt="clipboard-chung-khong-chay-mac"),
+
+# 50. clipboard-chung-khong-chay-mac (VI)
+dict(
+  lang="vi", slug="clipboard-chung-khong-chay-mac", topic="start", date="2026-12-18", read="5 phút đọc", layout="A",
+  title="Clipboard chung iPhone, Mac không chạy: cách sửa | Tidymint",
+  desc="Bảng nhớ tạm chung (Universal Clipboard) không dán được từ iPhone sang Mac? Kiểm Tài khoản Apple, Bluetooth, Wi-Fi, Handoff, khoảng cách, rồi cập nhật máy.",
+  crumb="Clipboard chung không chạy",
+  h1="Clipboard chung giữa iPhone và Mac không chạy: cách sửa",
+  dek="Copy trên iPhone, nhấn Command-V trên Mac mà không ra gì. Sáu bước kiểm theo thứ tự, đúng những gì Apple nói Bảng nhớ tạm chung cần trên mỗi thiết bị.",
+  side="Giữ 100 mục copy gần nhất ngay trên Mac, không cần máy thứ hai.",
+  tldr="",
+  toc=[("tai-khoan", "Kiểm tài khoản và khoảng cách"),
+       ("handoff-mac", "Bật Handoff trên Mac"),
+       ("handoff-iphone", "Bật Handoff trên iPhone, iPad"),
+       ("dan-ngay", "Dán ngay sau khi copy"),
+       ("cap-nhat", "Cập nhật và khởi động lại"),
+       ("tidymint", "Giữ lịch sử copy bằng Mintclip"),
+       ("faq", "Câu hỏi thường gặp")],
+  howto=("Sửa Bảng nhớ tạm chung giữa iPhone và Mac",
+         ["Đăng nhập cùng một Tài khoản Apple trên hai máy.",
+          "Bật Bluetooth, Wi-Fi và Handoff trên cả hai.",
+          "Để hai máy trong vòng 10 mét, dán ngay sau khi copy.",
+          "Cập nhật phần mềm và khởi động lại cả hai máy."]),
+  body='''
+<p>Bạn copy một địa chỉ trên iPhone, bấm vào ô nhập trên Mac và nhấn <kbd>⌘</kbd> <kbd>V</kbd>. Mac lại dán ra thứ bạn copy từ một tiếng trước.</p>
+<p class="answer"><b>Trả lời ngắn:</b> trên cả hai máy, kiểm đã đăng nhập cùng một Tài khoản Apple, đã bật Bluetooth, Wi-Fi và Handoff. Để hai máy trong vòng 10 mét và dán ngay sau khi copy. Vẫn không được thì cập nhật phần mềm và khởi động lại cả hai.</p>
+<div class="tbl"><table class="ways"><tr><th>Kiểm</th><th>Ở đâu</th><th>Ghi chú</th></tr>
+<tr><td>Cùng Tài khoản Apple</td><td>Mac và iPhone hoặc iPad</td><td>Bắt buộc trên mọi máy</td></tr>
+<tr><td>Bật Bluetooth, Wi-Fi, Handoff</td><td>Mac và iPhone hoặc iPad</td><td>Handoff bật sẵn từ đầu</td></tr>
+<tr><td>Để gần, dán ngay</td><td>Cả hai máy</td><td>Nội dung chỉ nằm một lúc</td></tr>
+<tr><td>Cập nhật, khởi động lại</td><td>Cả hai máy</td><td>Cách sửa đầu tiên Apple nêu</td></tr></table></div>
+
+<h2 id="tai-khoan">Kiểm tài khoản và khoảng cách</h2>
+<p>Apple nêu các điều kiện này cho mọi thiết bị dùng Bảng nhớ tạm chung (Universal Clipboard). Kiểm trên cả Mac lẫn iPhone hay iPad.</p>
+<ol>
+<li>Hai máy đăng nhập cùng một Tài khoản Apple.</li>
+<li>Bật Bluetooth và Wi-Fi trên cả hai.</li>
+<li>Để hai máy gần nhau: hướng dẫn Mac của Apple ghi trong phạm vi 10 mét.</li>
+</ol>
+<p>Nếu có mục nào đang tắt, bật lên rồi thử copy và dán lại trước khi làm bước sau.</p>
+
+<h2 id="handoff-mac">Bật Handoff trên Mac</h2>
+<p>Bảng nhớ tạm chung cần Handoff trên mọi máy. Handoff bật sẵn, nhưng có thể đã bị ai đó tắt.</p>
+<ol>
+<li>Chọn <b>menu Apple → Cài đặt hệ thống</b>, bấm <b>Cài đặt chung</b> ở thanh bên.</li>
+<li>Bấm <b>AirDrop &amp; thông suốt</b> (bản khác có thể ghi <b>AirDrop &amp; Handoff</b>).</li>
+<li>Bật <b>Cho phép Handoff giữa máy Mac này và các thiết bị iCloud của bạn</b>.</li>
+</ol>
+<p>Các bước này cho macOS Ventura 13 trở lên. macOS cũ hơn thì tìm cùng tuỳ chọn ở <b>Tùy chọn hệ thống → Cài đặt chung</b>.</p>
+
+<h2 id="handoff-iphone">Bật Handoff trên iPhone, iPad</h2>
+<ol>
+<li>Mở <b>Cài đặt</b>, chạm <b>Cài đặt chung</b>.</li>
+<li>Chạm <b>AirPlay &amp; Thông suốt</b> (hoặc <b>AirPlay &amp; Handoff</b>).</li>
+<li>Bật <b>Handoff</b>.</li>
+</ol>
+<p>Sidecar và Universal Control cũng cần Handoff, nên bước này giúp cả hai tính năng đó.</p>
+
+<h2 id="dan-ngay">Dán ngay sau khi copy</h2>
+<p>Nội dung chỉ nằm trên máy kia một lúc, hoặc tới khi bạn copy thứ khác trên một trong hai máy. Copy xong thì dán liền.</p>
+<p>Bảng nhớ tạm chung hợp nhất với vài dòng chữ hay một ảnh đã copy. Muốn chép nguyên file từ Mac này sang Mac kia, cả hai máy cần macOS High Sierra 10.13 trở lên.</p>
+<div class="ptip"><p><b>Mẹo:</b> thử bằng một chữ ngắn. Copy trên iPhone, rồi dán liền vào một ghi chú trên Mac. Dán được là cài đặt đã đúng.</p></div>
+
+<h2 id="cap-nhat">Cập nhật và khởi động lại cả hai máy</h2>
+<ol>
+<li>Cài các bản cập nhật phần mềm đang có trên Mac và trên iPhone hoặc iPad.</li>
+<li>Khởi động lại cả hai máy, rồi copy và dán lại.</li>
+</ol>
+<h3>Kiểm máy có được hỗ trợ không</h3>
+<p>Bảng nhớ tạm chung cần macOS Sierra 10.12 trở lên trên Mac từ năm 2012 (Mac Pro từ 2013), và iOS 10 trở lên trên iPhone 5 trở lên.</p>
+
+<h2 id="tidymint">Giữ lịch sử copy ngay trên Mac bằng Mintclip</h2>
+<p>Bảng nhớ tạm chung chuyển một thứ giữa hai máy, trong thời gian ngắn. Mintclip, phần lịch sử copy trong Tidymint, làm việc khác: giữ lại những gì bạn copy ngay trên Mac để dán lại sau. Mintclip không gửi gì sang iPhone, và không cần Bluetooth, Wi-Fi hay máy thứ hai.</p>
+<ol>
+<li>Trong Tidymint, chọn <b>CÔNG CỤ › Mintclip</b>, bấm <b>Bật Mintclip</b>.</li>
+<li>Copy như thường. 100 mục gần nhất nằm lại trên Mac: chữ, link, ảnh và file.</li>
+<li>Nhấn <kbd>⌃</kbd> <kbd>⌥</kbd> <kbd>V</kbd>, gõ một chữ bạn nhớ, rồi bấm vào mục để dán.</li>
+</ol>
+<figure class="fig-app wide"><img src="../mintclip.jpg" alt="Danh sách Mintclip nổi trên trang Mintclip của Tidymint, có chữ, link, một ảnh và một mã màu." width="1600" height="1050" loading="lazy"><figcaption>Danh sách Mintclip: mục mới nhất ở trên, khung xem trước ở dưới.</figcaption></figure>
+<p>Lịch sử nằm trong một file trên Mac mà chỉ tài khoản người dùng của bạn đọc được. Dùng nhiều máy Mac? Mintclip Plus giữ cùng một lịch sử trên các máy Mac qua iCloud Drive của chính bạn, tắt sẵn cho tới khi bạn bật. <a href="{HOME}plus/">Xem Mintclip Plus có gì</a>.</p>
+''',
+  faq=[("Vì sao thứ vừa copy biến mất trước khi kịp dán?",
+        "Bảng nhớ tạm chung chỉ giữ nội dung trên máy kia một lúc, hoặc tới khi bạn copy thứ khác trên một trong hai máy. Hãy dán ngay sau khi copy. Muốn giữ lại để dán sau, dùng lịch sử copy như Mintclip."),
+       ("Chép file giữa hai máy Mac bằng Bảng nhớ tạm chung được không?",
+        "Được, nếu cả hai máy chạy macOS High Sierra 10.13 trở lên. Apple ghi Bảng nhớ tạm chung hợp nhất với đoạn chữ ngắn và ảnh đã copy; cần chuyển nhiều file thì Apple khuyên dùng cách đồng bộ nội dung."),
+       ("Handoff trên Mac nằm ở đâu?",
+        "Từ macOS Ventura 13: mở Cài đặt hệ thống, chọn Cài đặt chung, rồi AirDrop & thông suốt (hoặc AirDrop & Handoff). Bật Cho phép Handoff giữa máy Mac này và các thiết bị iCloud của bạn. Sidecar và Universal Control cũng cần mục này."),
+       ("Copy paste hỏng ngay trong một app thì có phải do Bảng nhớ tạm chung?",
+        "Không. Nếu Command-C và Command-V không chạy ngay trên Mac, mở menu Sửa trước: Sao chép hay Dán bị mờ là app không cho làm ở đó. Nếu không mờ, thoát app rồi mở lại, vẫn lỗi thì khởi động lại Mac.")],
+  sources=[("Apple: Sử dụng Bảng nhớ tạm chung để sao chép và dán giữa các thiết bị Apple", "https://support.apple.com/vi-vn/102430"),
+           ("Apple: Dùng Handoff để tiếp tục tác vụ trên thiết bị Apple kia", "https://support.apple.com/vi-vn/102426"),
+           ("Apple: Sao chép và dán giữa máy Mac và các thiết bị Apple khác", "https://support.apple.com/vi-vn/guide/mac-help/mchl70368996/mac"),
+           ("Apple: Continuity features and requirements", "https://support.apple.com/108046")],
+  related=[],
+  more=[("Copy paste không được trên Mac?", "{HOME}copy-paste-khong-duoc-mac/", "Kiểm theo thứ tự khi ⌘C hay ⌘V không chạy."),
+        ("Cách copy, paste trên MacBook", "{HOME}cach-copy-paste-tren-macbook/", "Phím tắt, menu Sửa và dán giữa các thiết bị."),
+        ("Bảng nhớ tạm trên Mac nằm ở đâu?", "{HOME}clipboard-o-dau-tren-mac/", "Xem thứ vừa copy, và các mục gần đây trong Spotlight."),
+        ("Lịch sử clipboard trên Mac", "{HOME}mintclip-lich-su-clipboard-mac/", "Bật Mintclip, giữ gì và bỏ qua gì.")],
+  alt="universal-clipboard-not-working-mac"),
+
+# 51. copy-file-path-mac (EN)
+dict(
+  lang="en", slug="copy-file-path-mac", topic="start", date="2026-12-18", read="5 min read", layout="A",
+  title="How to Copy a File Path on Mac: 4 Ways (2026) | Tidymint",
+  desc="Copy a file path on Mac: select the file and press Option-Command-C, use the Finder path bar, or drag it into Terminal. Mintclip keeps every path you copy.",
+  crumb="Copy a file path",
+  h1="How to Copy a File Path on Mac",
+  dek="A form, a script or a support chat wants the full path of a file. Finder and Terminal show and copy it, and Mintclip keeps every path you copy for later.",
+  side="Keep every file and path you copy, and find it by name.",
+  tldr="",
+  toc=[("shortcut", "Copy a file's path with ⌥⌘C"),
+       ("path-bar", "See and copy a path in the path bar"),
+       ("terminal", "Copy a full path with Terminal"),
+       ("tidymint", "Keep every path you copy with Mintclip"),
+       ("faq", "FAQ")],
+  howto=("Copy a file path on Mac",
+         ["Select the file in Finder.",
+          "Press Option-Command-C.",
+          "Paste the path where you need it with Command-V."]),
+  body='''
+<p>Support asks for the exact location of a file, or a script needs the full path to a folder. Typing it out by hand is slow, and one wrong letter breaks it.</p>
+<p class="answer"><b>The short answer:</b> select the file in Finder and press <kbd>⌥</kbd> <kbd>⌘</kbd> <kbd>C</kbd>. Its full path goes to the clipboard, ready to paste with <kbd>⌘</kbd> <kbd>V</kbd>. To see where a file is, choose <b>View → Show Path Bar</b>; Control-click a folder there to copy its path.</p>
+<div class="tbl"><table class="ways"><tr><th>Way</th><th>Works on</th><th>Note</th></tr>
+<tr><td>Finder: ⌥⌘C</td><td>The file you select</td><td>Built into macOS, the quickest</td></tr>
+<tr><td>Finder: path bar → Copy as Pathname</td><td>Folders in the path</td><td>Built into macOS, also shows where a file is</td></tr>
+<tr><td>Terminal: drag the item in</td><td>Any file or folder</td><td>Built into macOS, the full path in one line</td></tr>
+<tr><td>Mintclip</td><td>Every path and file you copy</td><td>Tidymint, free for your last 100 items</td></tr></table></div>
+
+<h2 id="shortcut">Copy a file's path with ⌥⌘C</h2>
+<p>The quickest way, for a file you can see in a Finder window or on the desktop.</p>
+<ol>
+<li>Select the file in Finder.</li>
+<li>Press <kbd>⌥</kbd> <kbd>⌘</kbd> <kbd>C</kbd>.</li>
+<li>Click where the path should go and press <kbd>⌘</kbd> <kbd>V</kbd>.</li>
+</ol>
+<p>It's the usual Copy shortcut with <kbd>⌥</kbd> added. Finder calls this command Copy “name” as Pathname, with the file's real name in it (checked on macOS 27.3).</p>
+
+<h2 id="path-bar">See and copy a path in the path bar</h2>
+<p>Good when you want to see where something is, or copy the path of a folder.</p>
+<ol>
+<li>Open a Finder window.</li>
+<li>Choose <b>View → Show Path Bar</b>, or press <kbd>⌥</kbd> <kbd>⌘</kbd> <kbd>P</kbd>. The folders that contain the item appear at the bottom of the window.</li>
+<li>Control-click a folder in the path bar.</li>
+<li>Choose <b>Copy “folder” as Pathname</b>, then paste the path where you need it.</li>
+</ol>
+<p>The menu shows the folder's real name in place of “folder”. Just want a quick look? Hold <kbd>⌥</kbd> and the path bar shows for a moment. Click a folder in the path bar to open it.</p>
+<h3>See the folders above this one</h3>
+<p>Command-click the name at the top of a Finder window. A menu lists the folders that contain the current folder.</p>
+
+<h2 id="terminal">Copy a full path with Terminal</h2>
+<p>Good when you're already working in Terminal, or want to see the whole path on one line before you copy it.</p>
+<ol>
+<li>Open the Terminal app.</li>
+<li>Drag the file or folder from Finder into the Terminal window. Its full path appears on the command line.</li>
+<li>Select the path and press <kbd>⌘</kbd> <kbd>C</kbd>.</li>
+</ol>
+<p>You can also drag a folder from the title bar at the top of a Finder window. Don't press Return afterwards: for a program file, that runs it.</p>
+<div class="ptip"><p><b>Pro tip:</b> to open a path you copied, press <kbd>⇧</kbd> <kbd>⌘</kbd> <kbd>G</kbd> in Finder. A Go to Folder window opens: paste the path there.</p></div>
+
+<h2 id="tidymint">Keep every path you copy with Mintclip</h2>
+<p>Copy three paths in a row and only the last one stays on the clipboard. Mintclip, the clipboard history in Tidymint, keeps them all. Turn it on under <b>TOOLS › Mintclip</b>.</p>
+<ol>
+<li>Copy as usual: a path with <kbd>⌥</kbd> <kbd>⌘</kbd> <kbd>C</kbd>, the path bar or Terminal, or a file itself with <kbd>⌘</kbd> <kbd>C</kbd> in Finder.</li>
+<li>Press <kbd>⌃</kbd> <kbd>⌥</kbd> <kbd>V</kbd>. Click <b>File</b> above the list to see only copied files.</li>
+<li>Type part of the name or the path. Select an item and the preview below shows its full path.</li>
+<li>Click a copied path to paste it again, or drag a file item onto the <a href="{HOME}mintdrop-drop-shelf-mac/">Mintdrop shelf</a>.</li>
+</ol>
+<figure class="fig-app wide"><video src="../videos/mintclip/search-en.mp4" autoplay muted loop playsinline preload="metadata" width="1280" height="720" aria-label="Type to search: only the matching items stay in the Mintclip list."></video><figcaption>Type to search: only the matching items stay in the Mintclip list.</figcaption></figure>
+<p>A copied file shows by its name in the list, so a long run of paths stays easy to read. The filter button next to the search field narrows the list to one app, Today or the last 7 days.</p>
+<p>For a copied file, Mintclip keeps the path, not a second copy of the file. Keeping and finding your last 100 items is free. More short clips: <a href="{HOME}mintclip-tips/">Mintclip tips</a>.</p>
+''',
+  faq=[("Is there a keyboard shortcut to copy a file path on Mac?",
+        "Yes. Select the file in Finder and press Option-Command-C: Finder calls it Copy as Pathname. Option-Command-P shows or hides the path bar, where you can Control-click a folder to copy that folder's path."),
+       ("How do I see the full path of a file on Mac?",
+        "Turn on the path bar with View, Show Path Bar in Finder: it shows the folders that contain the selected item. For the whole path as text, drag the file into a Terminal window and read it on the command line."),
+       ("Does Mintclip keep a copy of the file itself?",
+        "No. When you copy a file in Finder, Mintclip keeps its path and shows the full path in the preview. The file stays where it is, and Mintclip makes no second copy of it."),
+       ("How do I open a folder from a path I copied?",
+        "In Finder, press Shift-Command-G to open a Go to Folder window, then paste the path into it. If you copied the path with Mintclip running, it is still in the list even after you copy other things.")],
+  sources=[("Apple: Get file, folder, and disk information on Mac", "https://support.apple.com/guide/mac-help/mchlp1774/mac"),
+           ("Apple: Drag items into a Terminal window on Mac", "https://support.apple.com/guide/terminal/trml106/mac"),
+           ("Apple: Mac keyboard shortcuts", "https://support.apple.com/102650")],
+  related=[],
+  more=[("How to show hidden files on Mac", "{HOME}show-hidden-files-mac/", "See the files and folders macOS hides."),
+        ("How to select multiple files on Mac", "{HOME}select-multiple-files-mac/", "Pick many files at once in Finder."),
+        ("Where is the clipboard on Mac?", "{HOME}where-is-the-clipboard-on-mac/", "See your last copy, and recent ones in Spotlight."),
+        ("Clipboard history on Mac", "{HOME}mintclip-clipboard-history-mac/", "Turn on Mintclip, what it keeps and what it skips.")],
+  alt="chep-duong-dan-file-mac"),
+
+# 51. chep-duong-dan-file-mac (VI)
+dict(
+  lang="vi", slug="chep-duong-dan-file-mac", topic="start", date="2026-12-18", read="5 phút đọc", layout="A",
+  title="Cách copy đường dẫn file trên Mac: 4 cách (2026) | Tidymint",
+  desc="Cách copy đường dẫn file trên Mac: chọn file rồi nhấn Option-Command-C, dùng thanh đường dẫn của Finder, kéo file vào Terminal, hoặc để Mintclip giữ lại.",
+  crumb="Copy đường dẫn file",
+  h1="Cách copy đường dẫn file trên Mac",
+  dek="Biểu mẫu, đoạn lệnh hay bên hỗ trợ cần đường dẫn đầy đủ của một file. Finder và Terminal hiện và chép được nó, còn Mintclip giữ mọi đường dẫn bạn đã copy.",
+  side="Giữ mọi file và đường dẫn đã copy, tìm lại theo tên.",
+  tldr="",
+  toc=[("phim-tat", "Copy đường dẫn file bằng ⌥⌘C"),
+       ("thanh-duong-dan", "Xem và chép đường dẫn trên thanh đường dẫn"),
+       ("terminal", "Chép đường dẫn đầy đủ bằng Terminal"),
+       ("tidymint", "Giữ mọi đường dẫn đã copy bằng Mintclip"),
+       ("faq", "Câu hỏi thường gặp")],
+  howto=("Copy đường dẫn file trên Mac",
+         ["Chọn file trong Finder.",
+          "Nhấn Option-Command-C.",
+          "Dán đường dẫn vào chỗ cần bằng Command-V."]),
+  body='''
+<p>Bên hỗ trợ hỏi file đang nằm đúng chỗ nào, hay một đoạn lệnh cần đường dẫn đầy đủ tới một thư mục. Gõ tay thì chậm, sai một chữ là hỏng.</p>
+<p class="answer"><b>Trả lời ngắn:</b> chọn file trong Finder rồi nhấn <kbd>⌥</kbd> <kbd>⌘</kbd> <kbd>C</kbd>. Đường dẫn đầy đủ vào Bảng nhớ tạm, dán bằng <kbd>⌘</kbd> <kbd>V</kbd>. Muốn xem file nằm ở đâu, chọn <b>Xem → Hiển thị thanh đường dẫn</b>; giữ Control khi bấm một thư mục trên thanh đó để chép đường dẫn thư mục.</p>
+<div class="tbl"><table class="ways"><tr><th>Cách</th><th>Dùng cho</th><th>Ghi chú</th></tr>
+<tr><td>Finder: ⌥⌘C</td><td>File đang chọn</td><td>Có sẵn trong macOS, nhanh nhất</td></tr>
+<tr><td>Finder: thanh đường dẫn → chép dưới dạng tên đường dẫn</td><td>Các thư mục trên đường dẫn</td><td>Có sẵn trong macOS, xem luôn file nằm ở đâu</td></tr>
+<tr><td>Terminal: kéo file vào</td><td>File hay thư mục bất kỳ</td><td>Có sẵn trong macOS, đường dẫn đầy đủ trên một dòng</td></tr>
+<tr><td>Mintclip</td><td>Mọi đường dẫn và file đã copy</td><td>Tidymint, miễn phí 100 mục gần nhất</td></tr></table></div>
+
+<h2 id="phim-tat">Copy đường dẫn file bằng ⌥⌘C</h2>
+<p>Cách nhanh nhất, cho một file đang thấy trong cửa sổ Finder hay trên màn hình nền.</p>
+<ol>
+<li>Chọn file trong Finder.</li>
+<li>Nhấn <kbd>⌥</kbd> <kbd>⌘</kbd> <kbd>C</kbd>.</li>
+<li>Bấm vào chỗ cần dán, nhấn <kbd>⌘</kbd> <kbd>V</kbd>.</li>
+</ol>
+<p>Đây là phím Sao chép quen thuộc, thêm <kbd>⌥</kbd>. Finder gọi lệnh này là Sao chép “tên” dưới dạng tên đường dẫn, với tên thật của file (kiểm trên macOS 27.3).</p>
+
+<h2 id="thanh-duong-dan">Xem và chép đường dẫn trên thanh đường dẫn</h2>
+<p>Hợp khi muốn biết một thứ nằm ở đâu, hoặc cần đường dẫn của một thư mục.</p>
+<ol>
+<li>Mở một cửa sổ Finder.</li>
+<li>Chọn <b>Xem → Hiển thị thanh đường dẫn</b>, hoặc nhấn <kbd>⌥</kbd> <kbd>⌘</kbd> <kbd>P</kbd>. Các thư mục chứa mục đang chọn hiện ở cuối cửa sổ.</li>
+<li>Giữ Control khi bấm một thư mục trên thanh đường dẫn.</li>
+<li>Chọn <b>Sao chép “thư mục” dưới dạng tên đường dẫn</b>, rồi dán vào chỗ cần.</li>
+</ol>
+<p>Trong menu, chữ “thư mục” được thay bằng tên thật của thư mục đó. Chỉ cần xem nhanh? Giữ <kbd>⌥</kbd> là thanh đường dẫn hiện ra một lúc. Bấm một thư mục trên thanh để mở nó.</p>
+<h3>Xem các thư mục bên trên</h3>
+<p>Giữ Command khi bấm vào tên ở đầu cửa sổ Finder. Một menu hiện ra, liệt kê các thư mục chứa thư mục đang mở.</p>
+
+<h2 id="terminal">Chép đường dẫn đầy đủ bằng Terminal</h2>
+<p>Hợp khi bạn đang làm việc trong Terminal, hoặc muốn nhìn cả đường dẫn trên một dòng trước khi copy.</p>
+<ol>
+<li>Mở ứng dụng Terminal.</li>
+<li>Kéo file hay thư mục từ Finder thả vào cửa sổ Terminal. Đường dẫn tuyệt đối hiện trên dòng lệnh.</li>
+<li>Chọn đoạn đường dẫn và nhấn <kbd>⌘</kbd> <kbd>C</kbd>.</li>
+</ol>
+<p>Bạn cũng kéo được thư mục từ thanh tiêu đề ở đầu cửa sổ Finder. Đừng nhấn Return sau đó: với file chương trình, Return là chạy nó.</p>
+<div class="ptip"><p><b>Mẹo:</b> muốn mở một đường dẫn đã copy, nhấn <kbd>⇧</kbd> <kbd>⌘</kbd> <kbd>G</kbd> trong Finder. Cửa sổ Đi tới thư mục mở ra, dán đường dẫn vào đó.</p></div>
+
+<h2 id="tidymint">Giữ mọi đường dẫn đã copy bằng Mintclip</h2>
+<p>Copy ba đường dẫn liền nhau thì Bảng nhớ tạm chỉ còn cái cuối. Mintclip, phần lịch sử copy trong Tidymint, giữ lại cả ba. Bật ở <b>CÔNG CỤ › Mintclip</b>.</p>
+<ol>
+<li>Copy như thường: đường dẫn bằng <kbd>⌥</kbd> <kbd>⌘</kbd> <kbd>C</kbd>, thanh đường dẫn hay Terminal, hoặc chính file bằng <kbd>⌘</kbd> <kbd>C</kbd> trong Finder.</li>
+<li>Nhấn <kbd>⌃</kbd> <kbd>⌥</kbd> <kbd>V</kbd>. Bấm <b>File</b> phía trên danh sách để chỉ xem các file đã copy.</li>
+<li>Gõ một phần tên hay đường dẫn. Chọn một mục, khung xem trước bên dưới hiện đủ đường dẫn.</li>
+<li>Bấm một đường dẫn đã copy để dán lại, hoặc kéo mục file lên <a href="{HOME}mintdrop-ke-tha-file-mac/">kệ Mintdrop</a>.</li>
+</ol>
+<figure class="fig-app wide"><video src="../../videos/mintclip/search-vi.mp4" autoplay muted loop playsinline preload="metadata" width="1280" height="720" aria-label="Gõ để tìm: danh sách Mintclip chỉ còn các mục khớp."></video><figcaption>Gõ để tìm: danh sách Mintclip chỉ còn các mục khớp.</figcaption></figure>
+<p>File đã copy hiện bằng tên trong danh sách, nên nhiều đường dẫn liền nhau vẫn dễ đọc. Nút lọc cạnh ô tìm thu danh sách lại theo một app, Hôm nay hoặc 7 ngày qua.</p>
+<p>Với file đã copy, Mintclip giữ đường dẫn, không tạo thêm bản sao của file. Giữ và tìm 100 mục gần nhất là miễn phí. Xem clip ngắn: <a href="{HOME}meo-mintclip/">Mẹo dùng Mintclip</a>.</p>
+''',
+  faq=[("Có phím tắt copy đường dẫn file trên Mac không?",
+        "Có. Chọn file trong Finder rồi nhấn Option-Command-C: Finder gọi lệnh này là Sao chép dưới dạng tên đường dẫn. Option-Command-P ẩn hoặc hiện thanh đường dẫn, nơi bạn giữ Control khi bấm một thư mục để chép đường dẫn thư mục đó."),
+       ("Xem đường dẫn đầy đủ của file trên Mac ở đâu?",
+        "Bật thanh đường dẫn bằng Xem, Hiển thị thanh đường dẫn trong Finder: thanh cho thấy các thư mục chứa mục đang chọn. Muốn có cả đường dẫn dạng chữ, kéo file vào cửa sổ Terminal và đọc trên dòng lệnh."),
+       ("Mintclip có lưu luôn bản sao của file không?",
+        "Không. Khi bạn copy một file trong Finder, Mintclip giữ đường dẫn của file và hiện đủ đường dẫn ở khung xem trước. File vẫn nằm nguyên chỗ cũ, Mintclip không tạo thêm bản sao nào."),
+       ("Mở thư mục từ một đường dẫn đã copy thế nào?",
+        "Trong Finder, nhấn Shift-Command-G để mở cửa sổ Đi tới thư mục, rồi dán đường dẫn vào. Nếu bạn copy đường dẫn lúc Mintclip đang bật, nó vẫn còn trong danh sách dù sau đó bạn đã copy thứ khác.")],
+  sources=[("Apple: Nhận thông tin tệp, thư mục và ổ đĩa trên máy Mac", "https://support.apple.com/vi-vn/guide/mac-help/mchlp1774/mac"),
+           ("Apple: Kéo các mục vào cửa sổ Terminal trên máy Mac", "https://support.apple.com/vi-vn/guide/terminal/trml106/mac"),
+           ("Apple: Phím tắt trên máy Mac", "https://support.apple.com/vi-vn/102650")],
+  related=[],
+  more=[("Cách hiện file ẩn trên Mac", "{HOME}hien-file-an-mac/", "Xem các file và thư mục macOS giấu đi."),
+        ("Cách chọn nhiều file trên Mac", "{HOME}chon-nhieu-file-mac/", "Chọn nhiều file cùng lúc trong Finder."),
+        ("Bảng nhớ tạm trên Mac nằm ở đâu?", "{HOME}clipboard-o-dau-tren-mac/", "Xem thứ vừa copy, và các mục gần đây trong Spotlight."),
+        ("Lịch sử clipboard trên Mac", "{HOME}mintclip-lich-su-clipboard-mac/", "Bật Mintclip, giữ gì và bỏ qua gì.")],
+  alt="copy-file-path-mac"),
+
+# 52. text-replacement-mac (EN)
+dict(
+  lang="en", slug="text-replacement-mac", topic="start", date="2026-12-18", read="5 min read", layout="A",
+  title="Text Replacement on Mac: Shortcuts and Symbols | Tidymint",
+  desc="Set up text replacement on Mac in Keyboard settings, sync it with iCloud Drive, and type special characters with the Character Viewer or the accent menu.",
+  crumb="Text replacement",
+  h1="How to Use Text Replacement and Special Characters on Mac",
+  dek="Type a short code and macOS writes the whole phrase. Text replacement handles words you type often; the Character Viewer and the accent menu handle symbols and accents.",
+  side="Pin the text you paste often, and paste it with one click.",
+  tldr="",
+  toc=[("add", "Add a text replacement"),
+       ("sync", "Use them on all your devices"),
+       ("characters", "Type special characters and symbols"),
+       ("tidymint", "Pin longer text with Mintclip"),
+       ("faq", "FAQ")],
+  howto=("Add a text replacement on Mac",
+         ["Open System Settings, then click Keyboard.",
+          "Click Text Replacements.",
+          "Click Add, type the short code and the text it becomes, then click Add.",
+          "Click Done."]),
+  body='''
+<p>You type your address, your company name or the same reply ten times a day. Each time it's the same keys, and the same chance of a typo.</p>
+<p class="answer"><b>The short answer:</b> open <b>System Settings → Keyboard</b> and click <b>Text Replacements</b>. Click the Add button, type a short code and the text it becomes, then click <b>Add</b> and <b>Done</b>. For special characters, press <kbd>Fn</kbd> <kbd>E</kbd> or <kbd>⌃</kbd> <kbd>⌘</kbd> <kbd>Space</kbd> to open the Character Viewer.</p>
+<div class="tbl"><table class="ways"><tr><th>Way</th><th>Good for</th><th>Note</th></tr>
+<tr><td>Text Replacements</td><td>Short phrases you type often</td><td>Built into macOS, syncs through iCloud Drive</td></tr>
+<tr><td>Character Viewer</td><td>Symbols, arrows, emoji</td><td>Built into macOS, Fn-E or ⌃⌘Space</td></tr>
+<tr><td>Press and hold a key</td><td>Letters with accents</td><td>Built into macOS</td></tr>
+<tr><td>Mintclip pins</td><td>Longer text, images or files you paste often</td><td>Mintclip Plus</td></tr></table></div>
+
+<h2 id="add">Add a text replacement</h2>
+<p>Good for short phrases you type the same way every time.</p>
+<ol>
+<li>Choose <b>Apple menu → System Settings</b>, then click <b>Keyboard</b> in the sidebar. You may need to scroll down.</li>
+<li>Click <b>Text Replacements</b>.</li>
+<li>Click the Add button. Type the short code, such as <code>addr</code>, and the text it becomes, then click <b>Add</b>.</li>
+<li>Click <b>Done</b>.</li>
+</ol>
+<p>Type the short code in an app and it's replaced with the full text. Text replacements aren't available in all apps. In an app that has them, <b>Edit → Substitutions → Text Replacement</b> turns them on or off; a checkmark means on.</p>
+<h3>Replace text you already typed</h3>
+<p>Select the text, choose <b>Edit → Substitutions → Show Substitutions</b> and check <b>Text Replacement</b>. Then click <b>Replace in Selection</b>, or <b>Replace All</b> for the whole document.</p>
+
+<h2 id="sync">Use them on all your devices</h2>
+<p>Text replacements sync through iCloud. Turn on iCloud Drive on your Mac, iPhone and iPad, and sign in with the same Apple Account on each. A replacement added on one device then works on the others.</p>
+<p>To back them up or share them, open Text Replacements, select them (<b>Edit → Select All</b> takes them all) and drag them to the desktop. That makes a file named property list.plist. On another Mac, drag that file onto the Text Replacements window, then click <b>Done</b>.</p>
+
+<h2 id="characters">Type special characters and symbols</h2>
+<p>Good for symbols like ©, → or €, and for emoji.</p>
+<ol>
+<li>Click where the character should go.</li>
+<li>Press <kbd>Fn</kbd> <kbd>E</kbd> (Globe-E) or <kbd>⌃</kbd> <kbd>⌘</kbd> <kbd>Space</kbd>, or choose <b>Edit → Emoji &amp; Symbols</b>.</li>
+<li>Click the Expand button in the upper-right corner to see the full Character Viewer.</li>
+<li>Double-click a character to insert it.</li>
+</ol>
+<p>Use one often? Select it and click <b>Add to Favorites</b>. Favorites stay at the top of the viewer.</p>
+<h3>Letters with accents</h3>
+<p>Press and hold a letter key, such as <kbd>a</kbd>, until the accent menu appears. Click a character, or press the number shown under it. Keys with no accents show no menu. With the ABC layout, you can also press <kbd>⌥</kbd> <kbd>N</kbd>, then <kbd>a</kbd>, to type ã.</p>
+<div class="ptip"><p><b>Pro tip:</b> writing code or plain text? In <b>System Settings → Keyboard → Text Input</b>, click <b>Edit</b> and turn off <b>Use smart quotes and dashes</b> to keep quotes straight.</p></div>
+
+<h2 id="tidymint">Pin longer text with Mintclip</h2>
+<p>Text replacement suits short phrases you type. For a longer block, such as an email signature or a reply with links, a pinned item in Mintclip is often quicker: copy it once and keep it. Mintclip is the clipboard history in Tidymint; turn it on under <b>TOOLS › Mintclip</b>.</p>
+<ol>
+<li>Copy the text once.</li>
+<li>Press <kbd>⌃</kbd> <kbd>⌥</kbd> <kbd>V</kbd> to open the list.</li>
+<li>Click the pin beside the item. It moves to the top.</li>
+<li>Next time, open the list and click it to paste, or press <kbd>⌘</kbd> <kbd>1</kbd> for the first item.</li>
+</ol>
+<figure class="fig-app wide"><video src="../videos/mintclip/pin-en.mp4" autoplay muted loop playsinline preload="metadata" width="1280" height="720" aria-label="Pin an item and it stays at the top of the Mintclip list."></video><figcaption>Pin an item and it stays at the top of the Mintclip list.</figcaption></figure>
+<p>A pinned item stays when older items go, when you clear the history and when items expire on a timer. It pastes with its formatting, such as bold and links; hold <kbd>⌥</kbd> as you click to paste plain text. Images and files can be pinned too. More short clips: <a href="{HOME}mintclip-tips/">Mintclip tips</a>.</p>
+<p>Pins, ⌘1 to ⌘9 and pasting without formatting come with Mintclip Plus. <a href="{HOME}plus/">See what Mintclip Plus adds</a>.</p>
+''',
+  faq=[("Why isn't my text replacement working?",
+        "Text replacements aren't available in all apps. In an app that has them, open Edit, then Substitutions, and check that Text Replacement has a checkmark. Also check that the short code you type matches the one saved in Keyboard settings."),
+       ("Do text replacements sync to my iPhone?",
+        "Yes, through iCloud. Turn on iCloud Drive on your Mac, iPhone and iPad, and sign in with the same Apple Account on each. A replacement added on one device then works on the others."),
+       ("How do I type symbols like © or → on Mac?",
+        "Press Fn-E or Control-Command-Space to open the Character Viewer, click the Expand button to see every category, then double-click the symbol. Add the ones you use often to Favorites so they stay at the top."),
+       ("Text replacement or a pinned Mintclip item: which should I use?",
+        "Text replacement types a phrase when you enter a short code, in apps that support it. A pinned Mintclip item is pasted from the list with a click, keeps its formatting, and can be an image or a file. Pins need Mintclip Plus.")],
+  sources=[("Apple: Replace text and punctuation in documents on Mac", "https://support.apple.com/guide/mac-help/mh35735/mac"),
+           ("Apple: Back up and share text replacements on Mac", "https://support.apple.com/guide/mac-help/mchl2a7bd795/mac"),
+           ("Apple: Use emoji and symbols on Mac", "https://support.apple.com/guide/mac-help/mchlp1560/mac"),
+           ("Apple: Enter characters with accent marks on Mac", "https://support.apple.com/guide/mac-help/mh27474/mac")],
+  related=[],
+  more=[("Mac keyboard shortcuts", "{HOME}mac-keyboard-shortcuts/", "The macOS keys worth knowing, with Tidymint's own."),
+        ("How to paste without formatting on Mac", "{HOME}paste-without-formatting-mac/", "The built-in ways, app by app."),
+        ("Mintclip tips, with short clips", "{HOME}mintclip-tips/", "Search inside images, paste with one click, pin."),
+        ("How to copy and paste on Mac", "{HOME}how-to-copy-and-paste-on-mac/", "The keys, the Edit menu and pasting between devices.")],
+  alt="thay-the-van-ban-mac"),
+
+# 52. thay-the-van-ban-mac (VI)
+dict(
+  lang="vi", slug="thay-the-van-ban-mac", topic="start", date="2026-12-18", read="5 phút đọc", layout="A",
+  title="Thay thế văn bản trên Mac: gõ tắt, ký tự đặc biệt | Tidymint",
+  desc="Cách tạo gõ tắt bằng Thay thế văn bản trên Mac, đồng bộ qua iCloud Drive, gõ ký tự đặc biệt bằng Trình xem ký tự, và ghim đoạn chữ hay dán bằng Mintclip.",
+  crumb="Thay thế văn bản",
+  h1="Thay thế văn bản và ký tự đặc biệt trên Mac",
+  dek="Gõ vài chữ tắt là macOS viết ra cả câu. Thay thế văn bản lo những câu gõ hoài, còn Trình xem ký tự và menu dấu nhấn lo ký hiệu và chữ có dấu.",
+  side="Ghim đoạn chữ hay dán, bấm một lần là dán.",
+  tldr="",
+  toc=[("them", "Tạo một mục gõ tắt"),
+       ("dong-bo", "Dùng trên mọi thiết bị"),
+       ("ky-tu", "Gõ ký tự đặc biệt và ký hiệu"),
+       ("tidymint", "Ghim đoạn chữ dài bằng Mintclip"),
+       ("faq", "Câu hỏi thường gặp")],
+  howto=("Tạo gõ tắt bằng Thay thế văn bản trên Mac",
+         ["Mở Cài đặt hệ thống, bấm Bàn phím.",
+          "Bấm Thay thế văn bản.",
+          "Bấm nút Thêm, gõ chữ tắt và câu đầy đủ, rồi bấm Thêm.",
+          "Bấm Xong."]),
+  body='''
+<p>Ngày nào bạn cũng gõ địa chỉ, tên công ty hay cùng một câu trả lời cho khách. Lần nào cũng bấm lại chừng ấy phím, và lần nào cũng có thể gõ sai.</p>
+<p class="answer"><b>Trả lời ngắn:</b> mở <b>Cài đặt hệ thống → Bàn phím</b>, bấm <b>Thay thế văn bản</b>. Bấm nút Thêm, gõ chữ tắt và câu nó sẽ thành, rồi bấm <b>Thêm</b> và <b>Xong</b>. Cần ký tự đặc biệt thì nhấn <kbd>Fn</kbd> <kbd>E</kbd> hoặc <kbd>⌃</kbd> <kbd>⌘</kbd> <kbd>Space</kbd> để mở Trình xem ký tự.</p>
+<div class="tbl"><table class="ways"><tr><th>Cách</th><th>Hợp với</th><th>Ghi chú</th></tr>
+<tr><td>Thay thế văn bản</td><td>Câu ngắn gõ thường xuyên</td><td>Có sẵn trong macOS, đồng bộ qua iCloud Drive</td></tr>
+<tr><td>Trình xem ký tự</td><td>Ký hiệu, mũi tên, biểu tượng cảm xúc</td><td>Có sẵn trong macOS, Fn-E hoặc ⌃⌘Space</td></tr>
+<tr><td>Nhấn giữ một phím</td><td>Chữ có dấu nhấn</td><td>Có sẵn trong macOS</td></tr>
+<tr><td>Ghim trong Mintclip</td><td>Đoạn chữ dài, ảnh hay file hay dán</td><td>Mintclip Plus</td></tr></table></div>
+
+<h2 id="them">Tạo một mục gõ tắt</h2>
+<p>Hợp với những câu ngắn lần nào bạn cũng gõ y như nhau.</p>
+<ol>
+<li>Chọn <b>menu Apple → Cài đặt hệ thống</b>, bấm <b>Bàn phím</b> ở thanh bên. Có thể phải cuộn xuống.</li>
+<li>Bấm <b>Thay thế văn bản</b>.</li>
+<li>Bấm nút Thêm. Gõ chữ tắt, ví dụ <code>dc</code>, và câu nó sẽ thành, rồi bấm <b>Thêm</b>.</li>
+<li>Bấm <b>Xong</b>.</li>
+</ol>
+<p>Gõ chữ tắt trong một app là nó được thay bằng câu đầy đủ. Không phải app nào cũng có tính năng này. Ở app có, mục <b>Sửa → Phương án thay thế → Thay thế văn bản</b> bật hoặc tắt nó; có dấu kiểm là đang bật.</p>
+<h3>Thay chữ đã gõ sẵn</h3>
+<p>Chọn đoạn chữ, chọn <b>Sửa → Phương án thay thế → Hiển thị phương án thay thế</b> và đánh dấu <b>Thay thế văn bản</b>. Rồi bấm <b>Thay thế trong phần lựa chọn</b>, hoặc <b>Thay thế tất cả</b> cho cả tài liệu.</p>
+
+<h2 id="dong-bo">Dùng trên mọi thiết bị</h2>
+<p>Các mục thay thế văn bản đồng bộ qua iCloud. Bật iCloud Drive trên Mac, iPhone và iPad, đăng nhập cùng một Tài khoản Apple trên từng máy. Thêm một mục ở máy này là dùng được ở máy kia.</p>
+<p>Muốn sao lưu hay gửi cho người khác, mở Thay thế văn bản, chọn các mục (<b>Sửa → Chọn tất cả</b> để chọn hết) rồi kéo ra màn hình nền. Bạn được một file tên property list.plist. Trên Mac khác, kéo file đó thả vào cửa sổ Thay thế văn bản, rồi bấm <b>Xong</b>.</p>
+
+<h2 id="ky-tu">Gõ ký tự đặc biệt và ký hiệu</h2>
+<p>Hợp với các ký hiệu như ©, → hay €, và biểu tượng cảm xúc.</p>
+<ol>
+<li>Bấm vào chỗ cần chèn ký tự.</li>
+<li>Nhấn <kbd>Fn</kbd> <kbd>E</kbd> (phím Địa cầu-E) hoặc <kbd>⌃</kbd> <kbd>⌘</kbd> <kbd>Space</kbd>, hoặc chọn <b>Sửa → Biểu tượng &amp; Ký hiệu</b>.</li>
+<li>Bấm nút Mở rộng ở góc trên bên phải để xem Trình xem ký tự đầy đủ.</li>
+<li>Bấm đúp vào ký tự để chèn.</li>
+</ol>
+<p>Ký tự nào hay dùng thì chọn nó và bấm <b>Thêm vào Mục ưa thích</b>. Mục ưa thích nằm ở đầu trình xem.</p>
+<h3>Chữ có dấu nhấn</h3>
+<p>Nhấn giữ một phím chữ, ví dụ <kbd>a</kbd>, tới khi menu dấu nhấn hiện ra. Bấm vào ký tự, hoặc nhấn số ghi dưới ký tự đó. Phím không có dấu nhấn thì không hiện menu. Với bố cục bàn phím ABC, bạn còn có thể nhấn <kbd>⌥</kbd> <kbd>N</kbd> rồi <kbd>a</kbd> để gõ ã.</p>
+<div class="ptip"><p><b>Mẹo:</b> viết code hay chữ thuần? Trong <b>Cài đặt hệ thống → Bàn phím → Nhập văn bản</b>, bấm <b>Sửa</b> và tắt <b>Sử dụng trích dẫn và gạch ngang thông minh</b> để giữ dấu ngoặc kép thẳng.</p></div>
+
+<h2 id="tidymint">Ghim đoạn chữ dài bằng Mintclip</h2>
+<p>Thay thế văn bản hợp với câu ngắn bạn gõ. Với đoạn dài hơn, như chữ ký email hay câu trả lời có kèm link, ghim nó trong Mintclip thường nhanh hơn: copy một lần, giữ luôn. Mintclip là phần lịch sử copy trong Tidymint, bật ở <b>CÔNG CỤ › Mintclip</b>.</p>
+<ol>
+<li>Copy đoạn chữ một lần.</li>
+<li>Nhấn <kbd>⌃</kbd> <kbd>⌥</kbd> <kbd>V</kbd> để mở danh sách.</li>
+<li>Bấm nút ghim cạnh mục đó. Mục nhảy lên đầu.</li>
+<li>Lần sau, mở danh sách và bấm vào để dán, hoặc nhấn <kbd>⌘</kbd> <kbd>1</kbd> để dán mục đầu tiên.</li>
+</ol>
+<figure class="fig-app wide"><video src="../../videos/mintclip/pin-vi.mp4" autoplay muted loop playsinline preload="metadata" width="1280" height="720" aria-label="Ghim một mục, nó nằm yên ở đầu danh sách Mintclip."></video><figcaption>Ghim một mục, nó nằm yên ở đầu danh sách Mintclip.</figcaption></figure>
+<p>Mục đã ghim ở lại khi các mục cũ bị đẩy ra, khi bạn xoá lịch sử và khi các mục tự xoá theo giờ. Khi dán, mục giữ nguyên định dạng như chữ đậm và link; giữ <kbd>⌥</kbd> khi bấm để dán chữ thường. Ghim được cả ảnh và file. Xem clip ngắn: <a href="{HOME}meo-mintclip/">Mẹo dùng Mintclip</a>.</p>
+<p>Ghim, ⌘1 đến ⌘9 và dán không kèm định dạng có trong Mintclip Plus. <a href="{HOME}plus/">Xem Mintclip Plus có gì</a>.</p>
+''',
+  faq=[("Vì sao gõ tắt không chạy?",
+        "Không phải app nào cũng có Thay thế văn bản. Ở app có, mở Sửa, rồi Phương án thay thế, và xem mục Thay thế văn bản có dấu kiểm chưa. Kiểm thêm chữ tắt bạn gõ có khớp đúng chữ đã lưu trong cài đặt Bàn phím không."),
+       ("Gõ tắt trên Mac có sang iPhone không?",
+        "Có, qua iCloud. Bật iCloud Drive trên Mac, iPhone và iPad, đăng nhập cùng một Tài khoản Apple trên từng máy. Thêm một mục gõ tắt ở máy này là dùng được ở các máy kia."),
+       ("Gõ ký hiệu như © hay → trên Mac thế nào?",
+        "Nhấn Fn-E hoặc Control-Command-Space để mở Trình xem ký tự, bấm nút Mở rộng để thấy mọi nhóm, rồi bấm đúp vào ký hiệu. Ký hiệu hay dùng thì thêm vào Mục ưa thích để nó nằm sẵn ở đầu."),
+       ("Nên dùng Thay thế văn bản hay ghim trong Mintclip?",
+        "Thay thế văn bản gõ ra cả câu khi bạn gõ chữ tắt, ở app có hỗ trợ. Mục ghim trong Mintclip được dán bằng một cú bấm từ danh sách, giữ định dạng, và có thể là ảnh hay file. Ghim cần Mintclip Plus.")],
+  sources=[("Apple: Thay thế văn bản và dấu câu trong tài liệu trên máy Mac", "https://support.apple.com/vi-vn/guide/mac-help/mh35735/mac"),
+           ("Apple: Sao lưu và chia sẻ các phương án thay thế văn bản trên máy Mac", "https://support.apple.com/vi-vn/guide/mac-help/mchl2a7bd795/mac"),
+           ("Apple: Sử dụng biểu tượng và ký hiệu trên máy Mac", "https://support.apple.com/vi-vn/guide/mac-help/mchlp1560/mac"),
+           ("Apple: Nhập các ký tự có dấu nhấn trên máy Mac", "https://support.apple.com/vi-vn/guide/mac-help/mh27474/mac")],
+  related=[],
+  more=[("Phím tắt MacBook", "{HOME}phim-tat-macbook/", "Các phím macOS nên biết, kèm phím của Tidymint."),
+        ("Dán không định dạng trên Mac", "{HOME}dan-khong-dinh-dang-mac/", "Các cách có sẵn, theo từng app."),
+        ("Mẹo dùng Mintclip, có clip ngắn", "{HOME}meo-mintclip/", "Tìm chữ trong ảnh, bấm là dán, ghim mục hay dùng."),
+        ("Cách copy, paste trên MacBook", "{HOME}cach-copy-paste-tren-macbook/", "Phím tắt, menu Sửa và dán giữa các thiết bị.")],
+  alt="text-replacement-mac"),
+
+]
+
+
+# --- Wave 6, part E, files, disk, shortcuts (items 53 to 56), 18/12/2026, layout A.
+GUIDES += [
+
+# 53. compress-pdf-mac (EN)
+dict(
+  lang="en", slug="compress-pdf-mac", topic="start", date="2026-12-18", read="5 min read", layout="A",
+  title="How to Compress a PDF on Mac: 3 Ways (2026) | Tidymint",
+  desc="Compress a PDF on Mac with Preview or ColorSync Utility, both built in, or shrink the pictures inside a PDF on the Mintdrop shelf and keep the text sharp.",
+  crumb="Compress a PDF",
+  h1="How to Compress a PDF on Mac",
+  dek="Make a PDF small enough to email or upload. Two ways are built into macOS, and one more shrinks only the pictures inside, so scanned text stays readable.",
+  side="Compress PDFs on the shelf: keep scans sharp, or get under 20 MB.",
+  tldr="",
+  toc=[("preview", "Reduce File Size in Preview"),
+       ("colorsync", "Apply a filter in ColorSync Utility"),
+       ("tidymint", "Compress on the Mintdrop shelf"),
+       ("faq", "FAQ")],
+  howto=("Compress a PDF on Mac",
+         ["Open the PDF in Preview.",
+          "Choose File, then Export.",
+          "In the Quartz Filter menu, choose Reduce File Size.",
+          "Click Save."]),
+  body='''
+<p>The upload form takes PDFs up to a few megabytes, and your scanned contract is far bigger. Email sends it back too. You need the same pages in a smaller file.</p>
+<p class="answer"><b>The short answer:</b> open the PDF in <b>Preview</b>, choose <b>File → Export</b>, pick <b>Reduce File Size</b> in the <b>Quartz Filter</b> menu and click <b>Save</b>. Apple notes the result may be of lower quality. Want a spare copy first? Select the file in Finder and press <kbd>⌘</kbd> <kbd>D</kbd>. To keep scanned text readable, compress the pictures at a set resolution instead, as Mintdrop does.</p>
+<div class="tbl"><table class="ways"><tr><th>Way</th><th>Works on</th><th>Note</th></tr>
+<tr><td>Preview: File → Export → Reduce File Size</td><td>The PDF you have open</td><td>Built into macOS, may look less sharp</td></tr>
+<tr><td>ColorSync Utility: Filter → Reduce File Size</td><td>The PDF you have open</td><td>Built into macOS, Apply saves into the file</td></tr>
+<tr><td>Mintdrop: Compress PDF</td><td>PDFs on the shelf, several at once</td><td>Tidymint Plus, three levels, text stays sharp</td></tr></table></div>
+
+<h2 id="preview">Reduce File Size in Preview</h2>
+<p>Good for one PDF that only needs to get smaller, when a softer picture is fine.</p>
+<ol>
+<li>Open the PDF in <b>Preview</b>.</li>
+<li>Choose <b>File → Export</b>.</li>
+<li>Click the <b>Quartz Filter</b> pop-up menu and choose <b>Reduce File Size</b>.</li>
+<li>Click <b>Save</b>.</li>
+</ol>
+<p>If Preview asks whether to replace the existing file, click <b>Save</b> to replace it. To keep the original, click <b>Cancel</b>, type a new name in the <b>Export As</b> field, then click <b>Save</b>. Apple notes that the compressed PDF may be of lower quality than the original, so open it and check that small text still reads well.</p>
+
+<h2 id="colorsync">Apply a filter in ColorSync Utility</h2>
+<p>Good when you want to see the result before you save. ColorSync Utility is in the Utilities folder of Applications, and it applies the same kind of Quartz filter to a PDF.</p>
+<ol>
+<li>Open <b>ColorSync Utility</b>, choose <b>File → Open</b> and select the PDF.</li>
+<li>Click the <b>Filter</b> pop-up menu at the bottom left of the window.</li>
+<li>Choose <b>Reduce File Size</b>. The window shows the result; the file is not changed yet.</li>
+<li>Click <b>Apply</b> to save the change.</li>
+</ol>
+<p>Apply saves into the PDF you opened. To keep the original, select it in Finder and press <kbd>⌘</kbd> <kbd>D</kbd> to duplicate it first, then open the copy.</p>
+<div class="ptip"><p><b>Pro tip:</b> combine first, compress last. Merge your pages into one PDF, then compress that one file, so you check the quality only once. <a href="{HOME}combine-pdf-mac/">How to combine PDF files on Mac</a>.</p></div>
+
+<h2 id="tidymint">Compress PDFs on the Mintdrop shelf</h2>
+<p>Mintdrop is the floating file shelf in Tidymint. Its Quick actions, part of Mintdrop Plus, re-encode the pictures inside each PDF at the resolution you choose and leave text and drawings as they are. Turn it on under <b>TOOLS › Mintdrop</b>.</p>
+<ol>
+<li>Drop the PDFs on the shelf. Shake the pointer while dragging, or press <kbd>⌃</kbd> <kbd>⌥</kbd> <kbd>S</kbd>.</li>
+<li>Select the ones to compress, or select none to compress them all.</li>
+<li>Click <b>Quick actions</b> at the bottom of the shelf, or right-click a row.</li>
+<li>Choose <b>Compress PDF</b>, then a level.</li>
+</ol>
+<figure class="fig-app wide"><img src="../mintdrop-merge-pdf.jpg" alt="Quick actions on the Mintdrop shelf: Compress PDF and Merge into one PDF under PDF." width="1600" height="1386" loading="lazy"><figcaption>Quick actions on the Mintdrop shelf: Compress PDF and Merge into one PDF under PDF.</figcaption></figure>
+<h3>Which level to pick</h3>
+<p><b>Keep it sharp (150 dpi)</b> suits scans you need to read or print. <b>Smaller (110 dpi)</b> goes further when that is not enough. <b>For email: under 20 MB</b> starts at 150 dpi and tries lower steps until the file fits; if one is still over, the shelf says so.</p>
+<h3>What happens to the original</h3>
+<p>The shelf shows the size before and after. By default the smaller file takes the original's name and place, and the original goes to the Trash; Undo puts it back. To keep both, turn on <b>Keep originals when compressing</b> on the Mintdrop page, and the smaller copy is saved as "name (compressed).pdf". A PDF that would not get at least 5% smaller is left as it was, and a PDF with a password is skipped with a note. Levels of your own, with another resolution or a size limit, can be added under Quick actions on the Mintdrop page. More clips: <a href="{HOME}mintdrop-tips/">Mintdrop tips</a>.</p>
+<p>Quick actions come with Mintdrop Plus, a one-time purchase. <a href="{HOME}plus/">See what Mintdrop Plus adds</a>.</p>
+''',
+  faq=[("Does compressing a PDF lower its quality?",
+        "It can. Apple notes that a PDF compressed in Preview may be of lower quality than the original. Mintdrop re-encodes only the pictures inside, at 150 or 110 dpi, and leaves text and drawings untouched, so typed text stays as sharp as before."),
+       ("How do I get a PDF under 20 MB for email?",
+        "On the Mintdrop shelf, choose Compress PDF, then For email: under 20 MB. It starts at 150 dpi and steps down until the file fits, and the shelf tells you if a file is still over. In Preview, try Reduce File Size."),
+       ("Will compressing replace my original PDF?",
+        "In Preview, only if you click Save when it asks to replace the file. ColorSync Utility's Apply saves into the file you opened. Mintdrop replaces by default and moves the original to the Trash for Undo; turn on Keep originals when compressing to keep both."),
+       ("Why didn't my PDF get smaller?",
+        "Mintdrop shrinks only the pictures inside a PDF, so a PDF of mostly text has little to gain. It leaves a file as it was when the result would not be at least 5% smaller, and skips a PDF that has a password.")],
+  sources=[("Apple: Reduce the size of a PDF in Preview on Mac", "https://support.apple.com/guide/preview/prvw1509/mac"),
+           ("Apple: Modify PDF files with Quartz filters in ColorSync Utility", "https://support.apple.com/guide/colorsync-utility/csyn39f07727/mac"),
+           ("Apple: Mac keyboard shortcuts", "https://support.apple.com/102650")],
+  related=[],
+  more=[("How to combine PDF files on Mac", "{HOME}combine-pdf-mac/", "Merge PDFs and photos into one file, in order."),
+        ("How to compress a video on Mac", "{HOME}compress-video-mac/", "Make a video small enough to send."),
+        ("How to zip files on Mac", "{HOME}zip-files-mac/", "Send many files as one, and open a .zip you get."),
+        ("Mintdrop tips, with short clips", "{HOME}mintdrop-tips/", "Shake to open the shelf, drag all out, convert images.")],
+  alt="nen-pdf-mac"),
+
+# 53. nen-pdf-mac (VI)
+dict(
+  lang="vi", slug="nen-pdf-mac", topic="start", date="2026-12-18", read="5 phút đọc", layout="A",
+  title="Cách nén file PDF trên Mac mà chữ vẫn rõ (2026) | Tidymint",
+  desc="Nén file PDF trên Mac bằng Xem trước hoặc Tiện ích ColorSync có sẵn, hoặc nén ảnh bên trong PDF ngay trên kệ Mintdrop mà chữ vẫn sắc nét như bản gốc.",
+  crumb="Nén file PDF",
+  h1="Cách nén file PDF trên Mac",
+  dek="Làm PDF nhẹ đủ để gửi email hay tải lên. macOS có sẵn hai cách, thêm một cách chỉ nén ảnh bên trong, nên chữ trong bản scan vẫn đọc rõ.",
+  side="Nén PDF ngay trên kệ: giữ nét bản scan, hoặc xuống dưới 20 MB.",
+  tldr="",
+  toc=[("xem-truoc", "Giảm kích cỡ tệp bằng Xem trước"),
+       ("colorsync", "Dùng bộ lọc trong Tiện ích ColorSync"),
+       ("tidymint", "Nén trên kệ Mintdrop"),
+       ("faq", "Câu hỏi thường gặp")],
+  howto=("Nén file PDF trên Mac",
+         ["Mở file PDF bằng Xem trước.",
+          "Chọn Tệp, rồi Xuất.",
+          "Ở menu Bộ lọc Quartz, chọn Giảm kích cỡ tệp.",
+          "Bấm Lưu."]),
+  body='''
+<p>Biểu mẫu chỉ nhận PDF vài MB, mà hợp đồng scan của bạn nặng hơn nhiều. Gửi email cũng bị trả về. Bạn cần đúng các trang đó trong một file nhẹ hơn.</p>
+<p class="answer"><b>Trả lời ngắn:</b> mở PDF bằng <b>Xem trước</b>, chọn <b>Tệp → Xuất</b>, chọn <b>Giảm kích cỡ tệp</b> ở menu <b>Bộ lọc Quartz</b> rồi bấm <b>Lưu</b>. Apple lưu ý file nén có thể kém chất lượng hơn bản gốc. Muốn giữ một bản dự phòng, chọn file trong Finder rồi nhấn <kbd>⌘</kbd> <kbd>D</kbd>. Muốn chữ trong bản scan vẫn đọc rõ, hãy nén ảnh theo một độ phân giải cố định, như cách Mintdrop làm.</p>
+<div class="tbl"><table class="ways"><tr><th>Cách</th><th>Dùng cho</th><th>Ghi chú</th></tr>
+<tr><td>Xem trước: Tệp → Xuất → Giảm kích cỡ tệp</td><td>PDF đang mở</td><td>Có sẵn trong macOS, có thể kém nét</td></tr>
+<tr><td>Tiện ích ColorSync: Bộ lọc → Giảm kích cỡ tệp</td><td>PDF đang mở</td><td>Có sẵn trong macOS, Áp dụng là lưu đè</td></tr>
+<tr><td>Mintdrop: Nén PDF</td><td>PDF trên kệ, nhiều file một lần</td><td>Tidymint Plus, ba mức, chữ vẫn nét</td></tr></table></div>
+
+<h2 id="xem-truoc">Giảm kích cỡ tệp bằng Xem trước</h2>
+<p>Hợp khi chỉ cần một file PDF nhẹ hơn, ảnh hơi mờ đi cũng không sao.</p>
+<ol>
+<li>Mở file PDF bằng <b>Xem trước</b>.</li>
+<li>Chọn <b>Tệp → Xuất</b>.</li>
+<li>Bấm menu bật lên <b>Bộ lọc Quartz</b>, chọn <b>Giảm kích cỡ tệp</b>.</li>
+<li>Bấm <b>Lưu</b>.</li>
+</ol>
+<p>Nếu Xem trước hỏi có thay thế tệp hiện có không, bấm <b>Lưu</b> để thay. Muốn giữ bản gốc, bấm <b>Hủy</b>, nhập tên mới vào trường <b>Xuất dưới dạng</b>, rồi bấm <b>Lưu</b>. Apple lưu ý file PDF nén có thể kém chất lượng hơn bản gốc, nên mở ra xem chữ nhỏ còn đọc được không.</p>
+
+<h2 id="colorsync">Dùng bộ lọc trong Tiện ích ColorSync</h2>
+<p>Hợp khi muốn xem kết quả trước rồi mới lưu. Tiện ích ColorSync nằm trong thư mục Tiện ích của Ứng dụng, và áp cùng kiểu bộ lọc Quartz cho file PDF.</p>
+<ol>
+<li>Mở <b>Tiện ích ColorSync</b>, chọn <b>Tệp → Mở</b> rồi chọn file PDF.</li>
+<li>Bấm menu bật lên <b>Bộ lọc</b> ở góc dưới bên trái cửa sổ.</li>
+<li>Chọn <b>Giảm kích cỡ tệp</b>. Cửa sổ hiện kết quả, file chưa bị đổi.</li>
+<li>Bấm <b>Áp dụng</b> để lưu thay đổi.</li>
+</ol>
+<p>Áp dụng sẽ lưu thẳng vào file PDF đang mở. Muốn giữ bản gốc, chọn file trong Finder rồi nhấn <kbd>⌘</kbd> <kbd>D</kbd> để nhân bản trước, sau đó mở bản sao.</p>
+<div class="ptip"><p><b>Mẹo:</b> gộp trước, nén sau. Gộp các trang thành một PDF rồi mới nén file đó, để chỉ phải kiểm chất lượng một lần. <a href="{HOME}gop-file-pdf-mac/">Cách gộp file PDF trên Mac</a>.</p></div>
+
+<h2 id="tidymint">Nén PDF trên kệ Mintdrop</h2>
+<p>Mintdrop là kệ thả file nổi của Tidymint. Làm nhanh, phần của Mintdrop Plus, nén lại ảnh bên trong từng PDF theo độ phân giải bạn chọn, chữ và hình vẽ giữ nguyên. Bật kệ ở <b>CÔNG CỤ › Mintdrop</b>.</p>
+<ol>
+<li>Thả các PDF lên kệ. Lắc chuột khi đang kéo file, hoặc nhấn <kbd>⌃</kbd> <kbd>⌥</kbd> <kbd>S</kbd>.</li>
+<li>Chọn những file cần nén, hoặc không chọn gì để nén hết.</li>
+<li>Bấm <b>Làm nhanh</b> ở cuối kệ, hoặc bấm chuột phải vào một dòng.</li>
+<li>Chọn <b>Nén PDF</b>, rồi chọn một mức.</li>
+</ol>
+<figure class="fig-app wide"><img src="../mintdrop-merge-pdf.jpg" alt="Làm nhanh trên kệ Mintdrop: Nén PDF và Gộp thành một PDF ở nhóm PDF." width="1600" height="1386" loading="lazy"><figcaption>Làm nhanh trên kệ Mintdrop: Nén PDF và Gộp thành một PDF ở nhóm PDF.</figcaption></figure>
+<h3>Chọn mức nào</h3>
+<p><b>Giữ nét (150 dpi)</b> hợp với bản scan cần đọc hay in. <b>Nhỏ hơn (110 dpi)</b> nén mạnh hơn khi mức trên chưa đủ. <b>Gửi email: dưới 20 MB</b> bắt đầu ở 150 dpi rồi thử các bước thấp hơn tới khi file vừa; file nào vẫn quá, kệ báo rõ.</p>
+<h3>File gốc thì sao</h3>
+<p>Kệ hiện dung lượng trước và sau. Mặc định file nhẹ hơn thế chỗ và mang tên file gốc, file gốc vào Thùng rác; Hoàn tác trả lại. Muốn giữ cả hai, bật <b>Giữ file gốc khi nén</b> trên trang Mintdrop, bản nhẹ được lưu thành "tên (nén).pdf". PDF nén xong không nhẹ đi ít nhất 5% thì để nguyên, PDF có mật khẩu bị bỏ qua và kệ báo lý do. Muốn có mức riêng, với độ phân giải hay giới hạn dung lượng khác, thêm ở mục Làm nhanh trên trang Mintdrop. Xem thêm clip ở <a href="{HOME}meo-mintdrop/">Mẹo Mintdrop</a>.</p>
+<p>Làm nhanh có trong Mintdrop Plus, mua một lần. <a href="{HOME}plus/">Xem Mintdrop Plus có gì</a>.</p>
+''',
+  faq=[("Nén PDF có làm giảm chất lượng không?",
+        "Có thể. Apple lưu ý PDF nén bằng Xem trước có thể kém chất lượng hơn bản gốc. Mintdrop chỉ nén lại ảnh bên trong, ở 150 hoặc 110 dpi, chữ và hình vẽ giữ nguyên, nên chữ đánh máy vẫn nét như trước."),
+       ("Làm sao nén PDF xuống dưới 20 MB để gửi email?",
+        "Trên kệ Mintdrop, chọn Nén PDF rồi Gửi email: dưới 20 MB. Mức này bắt đầu ở 150 dpi rồi hạ dần tới khi file vừa, file nào vẫn quá thì kệ báo. Với Xem trước, thử Giảm kích cỡ tệp rồi xem dung lượng trong Finder."),
+       ("Nén PDF có thay mất file gốc không?",
+        "Với Xem trước, chỉ khi bạn bấm Lưu lúc được hỏi thay thế tệp. Áp dụng của Tiện ích ColorSync lưu thẳng vào file đang mở. Mintdrop mặc định thay file gốc, file gốc vào Thùng rác để Hoàn tác; bật Giữ file gốc khi nén để giữ cả hai."),
+       ("Sao PDF của tôi không nhẹ đi?",
+        "Mintdrop chỉ nén ảnh bên trong PDF, nên PDF gần như toàn chữ không nhẹ đi được mấy. Mintdrop để nguyên file khi bản nén không nhẹ đi ít nhất 5%, và bỏ qua PDF có mật khẩu.")],
+  sources=[("Apple: Giảm kích cỡ tệp PDF trong Xem trước trên máy Mac", "https://support.apple.com/vi-vn/guide/preview/prvw1509/mac"),
+           ("Apple: Sửa đổi tệp PDF bằng bộ lọc Quartz trong Tiện ích ColorSync", "https://support.apple.com/vi-vn/guide/colorsync-utility/csyn39f07727/mac"),
+           ("Apple: Phím tắt trên máy Mac", "https://support.apple.com/vi-vn/102650")],
+  related=[],
+  more=[("Cách gộp file PDF trên Mac", "{HOME}gop-file-pdf-mac/", "Gộp PDF và ảnh thành một file, đúng thứ tự."),
+        ("Cách nén video trên Mac", "{HOME}nen-video-mac/", "Làm video nhẹ đủ để gửi đi."),
+        ("Cách nén file trên MacBook", "{HOME}nen-file-mac/", "Gửi nhiều file thành một, và mở file .zip nhận được."),
+        ("Mẹo Mintdrop, có clip ngắn", "{HOME}meo-mintdrop/", "Lắc chuột mở kệ, kéo cả kệ, đổi định dạng ảnh.")],
+  alt="compress-pdf-mac"),
+
+# 54. show-hidden-files-mac (EN)
+# Shift-Command-Period: no Apple page; Chú tested it by hand on macOS 27.3 (18/12/2026). See sources-notes.md section 5.
+dict(
+  lang="en", slug="show-hidden-files-mac", topic="disk", date="2026-12-18", read="6 min read", layout="A",
+  title="How to Show Hidden Files on Mac: 4 Ways (2026) | Tidymint",
+  desc="Show hidden files on Mac with a Finder shortcut, open the hidden Library folder, list dot files in Terminal, or see hidden folders by size on a disk map.",
+  crumb="Show hidden files",
+  h1="How to Show Hidden Files on Mac",
+  dek="macOS hides some files and folders so they don't get moved by accident. Here are four ways to see them, and what to leave alone once you do.",
+  side="See hidden folders by size, with a note on what each one is.",
+  tldr="",
+  toc=[("finder", "Show hidden files in Finder"),
+       ("library", "Open the Library folder"),
+       ("terminal", "List hidden files in Terminal"),
+       ("tidymint", "See hidden folders by size"),
+       ("faq", "FAQ")],
+  howto=("Show hidden files on Mac",
+         ["Open a Finder window.",
+          "Press Shift-Command-Period.",
+          "Press the same keys again to hide the files."]),
+  body='''
+<p>A guide tells you to open <code>~/Library</code> or a folder named <code>.npm</code>, and Finder doesn't show it. Or your disk is full and the folders you can see don't add up.</p>
+<p class="answer"><b>The short answer:</b> in a Finder window, press <kbd>⇧</kbd> <kbd>⌘</kbd> <kbd>.</kbd> to show hidden files and folders; press it again to hide them. For the Library folder, hold <kbd>⌥</kbd> and choose <b>Go → Library</b> in Finder. Many hidden items belong to an app, so look before you delete.</p>
+<div class="tbl"><table class="ways"><tr><th>Way</th><th>Works on</th><th>Note</th></tr>
+<tr><td>Finder: <kbd>⇧</kbd> <kbd>⌘</kbd> <kbd>.</kbd></td><td>Every Finder window</td><td>Built into macOS, press again to hide</td></tr>
+<tr><td>Finder: <kbd>⌥</kbd> + Go → Library</td><td>Your Library folder</td><td>Built into macOS</td></tr>
+<tr><td>Terminal: <code>ls -a</code></td><td>Any folder</td><td>Built into macOS, lists names only</td></tr>
+<tr><td>Tidymint: Space Lens</td><td>Your home folder and drives</td><td>Free, shows sizes and a note per folder</td></tr></table></div>
+
+<h2 id="finder">Show hidden files in Finder</h2>
+<p>Good when you need to open one hidden folder and close it again.</p>
+<ol>
+<li>Open a Finder window, for example your home folder (<kbd>⇧</kbd> <kbd>⌘</kbd> <kbd>H</kbd>).</li>
+<li>Press <kbd>⇧</kbd> <kbd>⌘</kbd> <kbd>.</kbd> (Shift, Command and the period key).</li>
+<li>Hidden files and folders appear in the window.</li>
+<li>Press the same keys again to hide them.</li>
+</ol>
+<p>If you know the path, you don't need to show anything. Choose <b>Go → Go to Folder</b> or press <kbd>⇧</kbd> <kbd>⌘</kbd> <kbd>G</kbd>, start typing the path, such as <code>~/.npm</code>, then double-click the folder you want.</p>
+
+<h2 id="library">Open the Library folder</h2>
+<p>The Library folder in your home folder holds app settings, caches and support files. Apple hides it, and advises against keeping your own files there.</p>
+<ol>
+<li>In Finder, click <b>Go</b> in the menu bar.</li>
+<li>Press and hold <kbd>⌥</kbd> Option. <b>Library</b> appears in the menu.</li>
+<li>Choose <b>Library</b>.</li>
+</ol>
+<p>The folder opens like any other. Caches can be cleared; settings and app data are better left to the app that made them. <a href="{HOME}clear-cache-mac/">How to clear cache on Mac</a> says which is which.</p>
+
+<h2 id="terminal">List hidden files in Terminal</h2>
+<p>Good if you are comfortable typing commands. Open <b>Terminal</b> from Applications › Utilities.</p>
+<ol>
+<li>Type <code>ls -a ~</code> and press Return. The list includes names that begin with a dot, such as <code>.Trash</code> or <code>.zshrc</code>.</li>
+<li>To see the folder in Finder, type <code>open ~/.npm</code> with the folder you want.</li>
+</ol>
+<h3>Make a hidden file visible for good</h3>
+<p>Some files are hidden from Finder by a flag. <code>chflags nohidden ~/path/to/file</code> removes that flag, and <code>chflags hidden</code> sets it again. Type <code>man chflags</code> in Terminal to read its manual page.</p>
+<div class="ptip"><p><b>Pro tip:</b> a hidden folder named after an app (<code>.ollama</code>, <code>.npm</code>, <code>.cache</code>) usually belongs to that app or tool. Remove what is inside through the app itself when it has a way, and leave a folder alone when you don't know what made it.</p></div>
+
+<h2 id="tidymint">See hidden folders by size with Tidymint</h2>
+<p>Showing hidden files tells you they exist, not how much space they take. Space Lens in Tidymint maps your home folder by size, hidden folders included, and adds a one-line note for the ones it knows.</p>
+<ol>
+<li>Open Tidymint and choose <b>ADVANCED › Space Lens</b> in the sidebar.</li>
+<li>Look for names with a dot, such as <code>.ollama</code> or <code>.npm</code>, next to their size.</li>
+<li>Click a folder to open it, or tick an item to move it to the Trash.</li>
+</ol>
+<figure class="fig-app wide"><img src="../lens.jpg" alt="Space Lens in Tidymint listing the home folder by size, with the hidden folders Library, .ollama, .npm and .cache among the rest." width="1600" height="1079" loading="lazy"><figcaption>Space Lens lists the home folder by size, hidden folders such as .ollama, .npm and .cache included.</figcaption></figure>
+<p>Space Lens won't move the home folder's own Library, Desktop, Documents, Downloads or Trash to the Trash. Large Files, under the same menu, lists files over 100 MB, hidden ones tagged "Hidden file, often kept by an app or tool", and nothing is ticked for you. <a href="{HOME}find-large-files-mac/">How to find large files on Mac</a>. Everything goes to the Trash first, and Undo brings back the last clean while it is still there.</p>
+''',
+  faq=[("How do I hide the files again?",
+        "In Finder, press Shift, Command and the period key again, and the hidden items disappear. Nothing about the files changes: they are only shown or not shown. In Terminal, chflags hidden hides a file you made visible with chflags nohidden."),
+       ("Where is the Library folder on Mac?",
+        "Each user has one in their home folder, at ~/Library. Apple hides it. In Finder, hold Option and choose Go, then Library, or press Shift-Command-G and type ~/Library. It holds app settings and caches; Apple advises keeping your own files elsewhere."),
+       ("Is it safe to delete hidden files on Mac?",
+        "Not as a rule. Many hidden folders belong to an app, and deleting them can reset its settings or data. Caches are the usual exception. Tidymint's Space Lens adds a note for the folders it knows and keeps the main home folders out of reach."),
+       ("Do hidden files take up space?",
+        "Yes, they count like any other file. Finder doesn't show their size until you show them. Space Lens in Tidymint includes hidden folders when it sizes your home folder, so you can see whether one is large.")],
+  sources=[("Apple: Library folder", "https://support.apple.com/guide/mac-help/glos5b6dba24/mac"),
+           ("Apple: Go directly to a specific folder on Mac", "https://support.apple.com/guide/mac-help/mchlp1236/mac"),
+           ("Apple: Mac keyboard shortcuts", "https://support.apple.com/102650")],
+  related=[],
+  more=[("How to find large files on Mac", "{HOME}find-large-files-mac/", "See which files and folders take the most space."),
+        ("How to clear cache on Mac", "{HOME}clear-cache-mac/", "What you can delete in Library, and what to keep."),
+        ("Why does my Mac storage keep filling up?", "{HOME}mac-storage-keeps-filling-up/", "Find what grows on its own."),
+        ("How to clear System Data on Mac", "{HOME}clear-system-data-mac/", "What is in System Data and what you can remove.")],
+  alt="hien-file-an-mac"),
+
+# 54. hien-file-an-mac (VI)
+# ⇧⌘.: không có trang Apple; Chú đã thử tay trên macOS 27.3 (18/12/2026).
+dict(
+  lang="vi", slug="hien-file-an-mac", topic="disk", date="2026-12-18", read="6 phút đọc", layout="A",
+  title="Cách hiện file ẩn trên Mac và ẩn lại (2026) | Tidymint",
+  desc="Hiện file ẩn trên Mac bằng phím tắt trong Finder, mở thư mục Thư viện bị ẩn, liệt kê file chấm bằng Terminal, hoặc xem thư mục ẩn nặng bao nhiêu.",
+  crumb="Hiện file ẩn",
+  h1="Cách hiện file ẩn trên Mac",
+  dek="macOS ẩn một số file và thư mục để bạn không lỡ tay dời đi. Bài này có bốn cách để thấy chúng, và chỗ nào nên để yên khi đã thấy.",
+  side="Xem thư mục ẩn theo dung lượng, kèm một dòng giải thích.",
+  tldr="",
+  toc=[("finder", "Hiện file ẩn trong Finder"),
+       ("thu-vien", "Mở thư mục Thư viện"),
+       ("terminal", "Liệt kê file ẩn bằng Terminal"),
+       ("tidymint", "Xem thư mục ẩn theo dung lượng"),
+       ("faq", "Câu hỏi thường gặp")],
+  howto=("Hiện file ẩn trên Mac",
+         ["Mở một cửa sổ Finder.",
+          "Nhấn Shift, Command và phím dấu chấm.",
+          "Nhấn lại tổ hợp đó để ẩn đi."]),
+  body='''
+<p>Bài hướng dẫn bảo mở <code>~/Library</code> hay thư mục <code>.npm</code>, mà Finder không thấy đâu. Hoặc ổ đầy mà cộng các thư mục nhìn thấy vẫn không ra con số.</p>
+<p class="answer"><b>Trả lời ngắn:</b> trong cửa sổ Finder, nhấn <kbd>⇧</kbd> <kbd>⌘</kbd> <kbd>.</kbd> để hiện file và thư mục ẩn; nhấn lần nữa để ẩn lại. Với thư mục Thư viện, giữ <kbd>⌥</kbd> rồi chọn <b>Đi → Thư viện</b> trong Finder. Nhiều mục ẩn thuộc về một app, nên xem kỹ trước khi xoá.</p>
+<div class="tbl"><table class="ways"><tr><th>Cách</th><th>Dùng cho</th><th>Ghi chú</th></tr>
+<tr><td>Finder: <kbd>⇧</kbd> <kbd>⌘</kbd> <kbd>.</kbd></td><td>Mọi cửa sổ Finder</td><td>Có sẵn trong macOS, nhấn lại để ẩn</td></tr>
+<tr><td>Finder: <kbd>⌥</kbd> + Đi → Thư viện</td><td>Thư mục Thư viện của bạn</td><td>Có sẵn trong macOS</td></tr>
+<tr><td>Terminal: <code>ls -a</code></td><td>Thư mục bất kỳ</td><td>Có sẵn trong macOS, chỉ liệt kê tên</td></tr>
+<tr><td>Tidymint: Bản đồ ổ đĩa</td><td>Thư mục nhà và các ổ</td><td>Miễn phí, có dung lượng và lời giải thích</td></tr></table></div>
+
+<h2 id="finder">Hiện file ẩn trong Finder</h2>
+<p>Hợp khi cần mở một thư mục ẩn rồi đóng lại.</p>
+<ol>
+<li>Mở một cửa sổ Finder, ví dụ thư mục Nhà (<kbd>⇧</kbd> <kbd>⌘</kbd> <kbd>H</kbd>).</li>
+<li>Nhấn <kbd>⇧</kbd> <kbd>⌘</kbd> <kbd>.</kbd> (Shift, Command và phím dấu chấm).</li>
+<li>File và thư mục ẩn hiện ra trong cửa sổ.</li>
+<li>Nhấn lại tổ hợp đó để ẩn đi.</li>
+</ol>
+<p>Biết đường dẫn thì khỏi cần hiện gì cả. Chọn <b>Đi → Đi tới thư mục</b> hoặc nhấn <kbd>⇧</kbd> <kbd>⌘</kbd> <kbd>G</kbd>, gõ đường dẫn, ví dụ <code>~/.npm</code>, rồi bấm hai lần vào thư mục cần mở.</p>
+
+<h2 id="thu-vien">Mở thư mục Thư viện</h2>
+<p>Thư mục Thư viện (Library) trong thư mục nhà chứa cài đặt, bộ nhớ đệm và dữ liệu của app. Apple ẩn nó, và khuyên không cất file của bạn ở đó.</p>
+<ol>
+<li>Trong Finder, bấm <b>Đi</b> trên menu bar.</li>
+<li>Nhấn và giữ phím <kbd>⌥</kbd> Option. Mục <b>Thư viện</b> hiện ra trong menu.</li>
+<li>Chọn <b>Thư viện</b>.</li>
+</ol>
+<p>Thư mục mở ra như mọi thư mục khác. Bộ nhớ đệm thì xoá được; cài đặt và dữ liệu app nên để app tự lo. <a href="{HOME}xoa-bo-nho-dem-macbook/">Cách xoá bộ nhớ đệm trên MacBook</a> chỉ rõ chỗ nào là chỗ nào.</p>
+
+<h2 id="terminal">Liệt kê file ẩn bằng Terminal</h2>
+<p>Hợp nếu bạn quen gõ lệnh. Mở <b>Terminal</b> trong Ứng dụng › Tiện ích.</p>
+<ol>
+<li>Gõ <code>ls -a ~</code> rồi nhấn Return. Danh sách có cả những tên bắt đầu bằng dấu chấm, như <code>.Trash</code> hay <code>.zshrc</code>.</li>
+<li>Muốn xem trong Finder, gõ <code>open ~/.npm</code> với thư mục bạn cần.</li>
+</ol>
+<h3>Cho một file ẩn hiện hẳn ra</h3>
+<p>Có file bị ẩn khỏi Finder bằng một cờ. <code>chflags nohidden ~/đường/dẫn/file</code> gỡ cờ đó, <code>chflags hidden</code> gắn lại. Gõ <code>man chflags</code> trong Terminal để đọc trang hướng dẫn lệnh.</p>
+<div class="ptip"><p><b>Mẹo:</b> thư mục ẩn mang tên một app (<code>.ollama</code>, <code>.npm</code>, <code>.cache</code>) thường là của app hay công cụ đó. Muốn dọn bên trong thì dùng cách của chính app nếu có, còn thư mục không rõ của ai thì để yên.</p></div>
+
+<h2 id="tidymint">Xem thư mục ẩn theo dung lượng với Tidymint</h2>
+<p>Hiện file ẩn chỉ cho biết chúng có ở đó, không cho biết nặng bao nhiêu. Bản đồ ổ đĩa của Tidymint xếp thư mục nhà theo dung lượng, tính cả thư mục ẩn, và ghi một dòng giải thích cho những thư mục nó biết.</p>
+<ol>
+<li>Mở Tidymint, chọn <b>NÂNG CAO › Bản đồ ổ đĩa</b> ở thanh bên.</li>
+<li>Tìm các tên có dấu chấm, như <code>.ollama</code> hay <code>.npm</code>, cạnh dung lượng của chúng.</li>
+<li>Bấm vào thư mục để mở, hoặc tick một mục để chuyển vào Thùng rác.</li>
+</ol>
+<figure class="fig-app wide"><img src="../lens.jpg" alt="Bản đồ ổ đĩa của Tidymint xếp thư mục nhà theo dung lượng, có cả các thư mục ẩn Library, .ollama, .npm và .cache." width="1600" height="1079" loading="lazy"><figcaption>Bản đồ ổ đĩa xếp thư mục nhà theo dung lượng, tính cả thư mục ẩn như .ollama, .npm, .cache.</figcaption></figure>
+<p>Bản đồ ổ đĩa không cho chuyển chính các thư mục Library, Desktop, Documents, Downloads hay Thùng rác của thư mục nhà vào Thùng rác. File lớn, cùng nhóm Nâng cao, liệt kê file trên 100 MB, file ẩn được gắn nhãn "File ẩn, thường do app hoặc công cụ giữ", và không tick sẵn file nào. <a href="{HOME}tim-file-lon-tren-mac/">Cách tìm file lớn trên Mac</a>. Mọi thứ vào Thùng rác trước, Hoàn tác trả lại lần dọn gần nhất khi file còn trong Thùng rác.</p>
+''',
+  faq=[("Ẩn file lại bằng cách nào?",
+        "Trong Finder, nhấn lại Shift, Command và phím dấu chấm, các mục ẩn biến mất. File không hề bị đổi gì, chỉ là hiện hay không hiện. Trong Terminal, chflags hidden ẩn lại file bạn đã cho hiện bằng chflags nohidden."),
+       ("Thư mục Library trên Mac nằm ở đâu?",
+        "Mỗi người dùng có một thư mục Thư viện trong thư mục nhà, tại ~/Library. Apple ẩn nó. Trong Finder, giữ Option rồi chọn Đi, Thư viện, hoặc nhấn Shift-Command-G và gõ ~/Library."),
+       ("Xoá file ẩn trên Mac có an toàn không?",
+        "Không nên xoá tràn. Nhiều thư mục ẩn thuộc về một app, xoá đi có thể làm app mất cài đặt hay dữ liệu. Bộ nhớ đệm là ngoại lệ thường gặp. Bản đồ ổ đĩa của Tidymint giải thích các thư mục nó biết."),
+       ("File ẩn có chiếm dung lượng không?",
+        "Có, tính như mọi file khác. Finder không hiện dung lượng của chúng khi chúng còn ẩn. Bản đồ ổ đĩa của Tidymint tính cả thư mục ẩn khi đo thư mục nhà, nên bạn thấy ngay thư mục nào nặng.")],
+  sources=[("Apple: Thư mục Thư viện", "https://support.apple.com/vi-vn/guide/mac-help/glos5b6dba24/mac"),
+           ("Apple: Đi tới một thư mục cụ thể trên máy Mac", "https://support.apple.com/vi-vn/guide/mac-help/mchlp1236/mac"),
+           ("Apple: Phím tắt trên máy Mac", "https://support.apple.com/vi-vn/102650")],
+  related=[],
+  more=[("Cách tìm file lớn trên Mac", "{HOME}tim-file-lon-tren-mac/", "Xem file và thư mục nào chiếm nhiều chỗ nhất."),
+        ("Cách xoá bộ nhớ đệm trên MacBook", "{HOME}xoa-bo-nho-dem-macbook/", "Trong Thư viện, cái gì xoá được, cái gì nên giữ."),
+        ("Mac tự đầy ổ, vì sao?", "{HOME}mac-tu-day-o/", "Tìm thứ tự phình lên mà bạn không biết."),
+        ("Dữ liệu hệ thống trên Mac là gì", "{HOME}du-lieu-he-thong-mac/", "Trong đó có gì và phần nào dọn được.")],
+  alt="show-hidden-files-mac"),
+
+# 55. clear-downloads-mac (EN)
+dict(
+  lang="en", slug="clear-downloads-mac", topic="disk", date="2026-12-18", read="5 min read", layout="A",
+  title="How to Clear Downloads on Mac: 4 Ways (2026) | Tidymint",
+  desc="Clear the Downloads folder on Mac: sort by Date Added and move old files to the Trash, or let Tidymint list downloads older than 14 days for you to review.",
+  crumb="Clear Downloads",
+  h1="How to Clear Downloads on Mac",
+  dek="Installers, zips and PDFs pile up in Downloads until they take gigabytes. Here is how to find the old ones, clear them, and keep the folder tidy afterwards.",
+  side="See downloads older than 14 days, nothing ticked for you.",
+  tldr="",
+  toc=[("finder", "Clear Downloads in Finder"),
+       ("browser", "Change where downloads go"),
+       ("tidymint", "Review old downloads with Tidymint"),
+       ("mintsort", "Keep Downloads tidy"),
+       ("faq", "FAQ")],
+  howto=("Clear Downloads on Mac",
+         ["In Finder, press Option-Command-L to open Downloads.",
+          "Sort by Date Added.",
+          "Select the old files and press Command-Delete.",
+          "Empty the Trash to free the space."]),
+  body='''
+<p>The installer you ran last spring is still in Downloads, next to three copies of the same PDF and a zip you opened once. Each file is small; together they take gigabytes.</p>
+<p class="answer"><b>The short answer:</b> in Finder, press <kbd>⌥</kbd> <kbd>⌘</kbd> <kbd>L</kbd> to open <b>Downloads</b>, sort by <b>Date Added</b>, select the files you no longer need and press <kbd>⌘</kbd> <kbd>⌫</kbd>. They go to the Trash, and the space comes back only when you empty it.</p>
+<div class="tbl"><table class="ways"><tr><th>Way</th><th>Works on</th><th>Note</th></tr>
+<tr><td>Finder: sort by Date Added, <kbd>⌘</kbd> <kbd>⌫</kbd></td><td>The Downloads folder</td><td>Built into macOS, you pick each file</td></tr>
+<tr><td>Safari: File download location</td><td>New downloads</td><td>Built into Safari, sends files elsewhere</td></tr>
+<tr><td>Tidymint: Clean Now → Old Downloads</td><td>Items added over 14 days ago</td><td>Free, nothing ticked for you</td></tr>
+<tr><td>Mintsort: Keep Downloads tidy</td><td>New downloads</td><td>Tidymint Plus, files go into type folders</td></tr></table></div>
+
+<h2 id="finder">Clear Downloads in Finder</h2>
+<p>The main way, and the one to use when you want to see every file before it goes.</p>
+<ol>
+<li>Open Downloads: press <kbd>⌥</kbd> <kbd>⌘</kbd> <kbd>L</kbd> in Finder, click <b>Downloads</b> in the sidebar, or choose <b>Go → Downloads</b>.</li>
+<li>Click the <b>Sort By</b> pop-up menu and choose <b>Date Added</b>. In list view, you can click a column name instead, such as <b>Size</b>.</li>
+<li>Select the files you no longer need. <kbd>⌘</kbd>-click picks several, <kbd>⇧</kbd>-click a range.</li>
+<li>Press <kbd>⌘</kbd> <kbd>⌫</kbd>, or drag them to the Trash in the Dock.</li>
+</ol>
+<p>Date Added is the day the file arrived in the folder, which is usually the day you downloaded it. Finder keeps the sort order the next time you open Downloads.</p>
+<h3>Free the space</h3>
+<p>Files in the Trash still take space until you empty it. Press <kbd>⇧</kbd> <kbd>⌘</kbd> <kbd>⌫</kbd> in Finder, or open the Trash from the Dock and click <b>Empty</b>. After that, the files are gone for good. <a href="{HOME}empty-trash-mac/">How to empty the Trash on Mac</a>.</p>
+<div class="ptip"><p><b>Pro tip:</b> before you delete a zip, check that its contents are somewhere else. Opening a .zip in Finder puts the files next to it, in Downloads too, so the folder often holds both.</p></div>
+
+<h2 id="browser">Change where downloads go</h2>
+<p>Good if you want some downloads to land somewhere else, such as the Desktop for files you use once.</p>
+<ol>
+<li>In Safari, choose <b>Safari → Settings</b>, then click <b>General</b>.</li>
+<li>Click the <b>File download location</b> pop-up menu and choose a folder.</li>
+</ol>
+<p>Safari also keeps a list of downloads. By default it removes an item from that list after one day; to find a file again, click the magnifying glass next to its name in the list.</p>
+
+<h2 id="tidymint">Review old downloads with Tidymint</h2>
+<p>Sorting works, but you still go through the folder by hand. Clean Now in Tidymint finds what has sat in Downloads for a while and shows it with your caches and logs, without ticking anything in Downloads.</p>
+<ol>
+<li>Open Tidymint and click <b>Clean Now</b>.</li>
+<li>Find the <b>Old Downloads (14+ days)</b> card, marked <b>You choose</b>.</li>
+<li>Click <b>Review</b>, tick the items you no longer need.</li>
+<li>Click <b>Clean</b>. The items go to the Trash.</li>
+</ol>
+<figure class="fig-app wide"><img src="../smart.jpg" alt="Clean Now in Tidymint after a scan: safe groups selected, Project Drafts and Old Downloads (14+ days) marked You choose and not selected." width="1600" height="1079" loading="lazy"><figcaption>Clean Now after a scan: Old Downloads (14+ days) is marked You choose and is not selected.</figcaption></figure>
+<p>The card lists the files and folders directly in Downloads that were added more than 14 days ago, by the same Date Added Finder shows. It never ticks them for you: they are your files, and once the Trash is emptied they are gone. Until then, Undo brings back the last clean. For big files anywhere in your folders, see <a href="{HOME}find-large-files-mac/">how to find large files on Mac</a>.</p>
+
+<h2 id="mintsort">Keep Downloads tidy with Mintsort</h2>
+<p>Mintsort, part of Tidymint Plus, sorts a folder into groups such as Installers, Documents, Images and Archives. It starts on Downloads.</p>
+<ol>
+<li>Open <b>Mintsort</b> under TOOLS in the sidebar.</li>
+<li>Click <b>Plan</b> and look at where each file would go.</li>
+<li>Click <b>Apply</b>. For 30 days, Undo puts the files back, as long as they are still where Mintsort put them.</li>
+</ol>
+<p>Turn on <b>Keep Downloads tidy</b> and new downloads move into their type folder inside Downloads about 2 minutes after they finish. Files already there are left alone, and this automatic sorting moves files without asking first. It is off by default. Identical copies go to the Trash rather than being deleted for good, and that switch can be turned off.</p>
+<p>Mintsort comes with Tidymint Plus, a one-time purchase. <a href="{HOME}plus/">See what Plus adds</a>.</p>
+''',
+  faq=[("Is it safe to delete everything in Downloads?",
+        "Only if you have checked it. Downloads holds whatever you saved from the web, mail or chat apps, and some of it may exist nowhere else. Sort by Date Added, delete what you recognise, and keep the rest until you know."),
+       ("Does deleting downloads free up space right away?",
+        "No. Files you delete go to the Trash and still take space until you empty it. Empty the Trash with Shift-Command-Delete in Finder, and the space is free. Until then you can still open the Trash and choose File, Put Back."),
+       ("How do I clear the download list in Safari?",
+        "In the downloads list, click Clear, or Control-click one item and choose Remove From List. By default Safari already removes an item from the list after one day. To free space, clear the files in your Downloads folder in Finder."),
+       ("How does Tidymint decide a download is old?",
+        "Clean Now lists items in Downloads added more than 14 days ago, using the date the item arrived in the folder, as Finder's Date Added shows. They are never ticked for you; you review and choose.")],
+  sources=[("Apple: Free up storage space on Mac", "https://support.apple.com/102624"),
+           ("Apple: Sort and arrange items in the Finder on Mac", "https://support.apple.com/guide/mac-help/mchlp1745/mac"),
+           ("Apple: Delete files and folders on Mac", "https://support.apple.com/guide/mac-help/mchlp1093/mac"),
+           ("Apple: Download items from the web in Safari on Mac", "https://support.apple.com/guide/safari/sfri40598/mac"),
+           ("Apple: Mac keyboard shortcuts", "https://support.apple.com/102650")],
+  related=[],
+  more=[("How to free up space on Mac", "{HOME}free-up-space-mac/", "The whole list, from the Trash to System Data."),
+        ("How to empty the Trash on Mac", "{HOME}empty-trash-mac/", "All the ways, and what Empty really deletes."),
+        ("How to find large files on Mac", "{HOME}find-large-files-mac/", "See which files and folders take the most space."),
+        ("How to remove duplicate files on Mac", "{HOME}remove-duplicate-files-mac/", "Find the same file saved twice, and keep one.")],
+  alt="don-thu-muc-tai-ve-mac"),
+
+# 55. don-thu-muc-tai-ve-mac (VI)
+dict(
+  lang="vi", slug="don-thu-muc-tai-ve-mac", topic="disk", date="2026-12-18", read="5 phút đọc", layout="A",
+  title="Cách dọn thư mục Tải về trên Mac (2026) | Tidymint",
+  desc="Dọn thư mục Tải về (Downloads) trên Mac: sắp theo Ngày Thêm rồi bỏ file cũ vào Thùng rác, hoặc để Tidymint liệt kê file tải về quá 14 ngày cho bạn xem.",
+  crumb="Dọn thư mục Tải về",
+  h1="Cách dọn thư mục Tải về trên Mac",
+  dek="File cài đặt, file nén, PDF dồn dần trong Tải về tới vài GB. Bài này chỉ cách tìm file cũ, dọn đi, và giữ thư mục gọn về sau.",
+  side="Xem file tải về quá 14 ngày, không tick sẵn file nào.",
+  tldr="",
+  toc=[("finder", "Dọn Tải về trong Finder"),
+       ("trinh-duyet", "Đổi nơi lưu file tải về"),
+       ("tidymint", "Xem file tải về cũ với Tidymint"),
+       ("mintsort", "Giữ Tải về luôn gọn"),
+       ("faq", "Câu hỏi thường gặp")],
+  howto=("Dọn thư mục Tải về trên Mac",
+         ["Trong Finder, nhấn Option-Command-L để mở Tải về.",
+          "Sắp xếp theo Ngày Thêm.",
+          "Chọn các file cũ rồi nhấn Command-Delete.",
+          "Dọn sạch Thùng rác để lấy lại dung lượng."]),
+  body='''
+<p>File cài đặt bạn chạy từ mùa xuân năm ngoái vẫn nằm trong Tải về, cạnh ba bản của cùng một PDF và một file zip mở đúng một lần. Từng file thì nhỏ, cộng lại là vài GB.</p>
+<p class="answer"><b>Trả lời ngắn:</b> trong Finder, nhấn <kbd>⌥</kbd> <kbd>⌘</kbd> <kbd>L</kbd> để mở <b>Tải về</b>, sắp xếp theo <b>Ngày Thêm</b>, chọn các file không còn cần rồi nhấn <kbd>⌘</kbd> <kbd>⌫</kbd>. File vào Thùng rác, và chỉ khi dọn sạch Thùng rác bạn mới lấy lại dung lượng.</p>
+<div class="tbl"><table class="ways"><tr><th>Cách</th><th>Dùng cho</th><th>Ghi chú</th></tr>
+<tr><td>Finder: sắp theo Ngày Thêm, <kbd>⌘</kbd> <kbd>⌫</kbd></td><td>Thư mục Tải về</td><td>Có sẵn trong macOS, bạn chọn từng file</td></tr>
+<tr><td>Safari: Vị trí tải về tệp</td><td>File tải mới</td><td>Có sẵn trong Safari, lưu sang chỗ khác</td></tr>
+<tr><td>Tidymint: Dọn ngay → Downloads cũ</td><td>Mục đã thêm quá 14 ngày</td><td>Miễn phí, không tick sẵn</td></tr>
+<tr><td>Mintsort: Tự xếp thư mục Tải về</td><td>File tải mới</td><td>Tidymint Plus, file vào thư mục theo loại</td></tr></table></div>
+
+<h2 id="finder">Dọn Tải về trong Finder</h2>
+<p>Cách chính, hợp khi bạn muốn nhìn từng file trước khi bỏ.</p>
+<ol>
+<li>Mở Tải về: nhấn <kbd>⌥</kbd> <kbd>⌘</kbd> <kbd>L</kbd> trong Finder, bấm <b>Tải về</b> ở thanh bên, hoặc chọn <b>Đi → Tải về</b>.</li>
+<li>Bấm menu bật lên <b>Sắp xếp theo</b>, chọn <b>Ngày Thêm</b>. Ở dạng danh sách, bạn có thể bấm tên cột, ví dụ <b>Kích cỡ</b>.</li>
+<li>Chọn các file không còn cần. Giữ <kbd>⌘</kbd> khi bấm để chọn nhiều file, giữ <kbd>⇧</kbd> để chọn cả dải.</li>
+<li>Nhấn <kbd>⌘</kbd> <kbd>⌫</kbd>, hoặc kéo vào Thùng rác trên Dock.</li>
+</ol>
+<p>Ngày Thêm là ngày file vào thư mục, thường chính là ngày bạn tải về. Finder nhớ cách sắp này cho lần mở Tải về sau.</p>
+<h3>Lấy lại dung lượng</h3>
+<p>File trong Thùng rác vẫn chiếm chỗ cho tới khi dọn sạch. Nhấn <kbd>⇧</kbd> <kbd>⌘</kbd> <kbd>⌫</kbd> trong Finder, hoặc mở Thùng rác từ Dock rồi bấm <b>Dọn sạch</b>. Sau bước này file mất hẳn. <a href="{HOME}do-thung-rac-mac/">Cách đổ Thùng rác trên Mac</a>.</p>
+<div class="ptip"><p><b>Mẹo:</b> trước khi xoá file zip, xem phần bên trong đã nằm ở chỗ khác chưa. Mở file .zip trong Finder sẽ bung file ra ngay cạnh nó, cũng trong Tải về, nên thư mục hay có cả hai.</p></div>
+
+<h2 id="trinh-duyet">Đổi nơi lưu file tải về</h2>
+<p>Hợp khi muốn file tải về rơi vào chỗ khác, ví dụ màn hình nền cho file chỉ dùng một lần.</p>
+<ol>
+<li>Trong Safari, chọn <b>Safari → Cài đặt</b>, rồi bấm <b>Cài đặt chung</b>.</li>
+<li>Bấm menu bật lên <b>Vị trí tải về tệp</b> và chọn một thư mục.</li>
+</ol>
+<p>Safari còn giữ một danh sách tải về. Theo mặc định, Safari tự xoá một mục khỏi danh sách sau một ngày; muốn tìm lại file, bấm kính lúp cạnh tên file trong danh sách.</p>
+
+<h2 id="tidymint">Xem file tải về cũ với Tidymint</h2>
+<p>Sắp xếp thì được, nhưng bạn vẫn phải lướt tay cả thư mục. Dọn ngay của Tidymint tìm những gì nằm lâu trong Tải về và hiện chung với bộ nhớ đệm, nhật ký, không tick sẵn mục nào trong Tải về.</p>
+<ol>
+<li>Mở Tidymint, bấm <b>Dọn ngay</b>.</li>
+<li>Tìm thẻ <b>Downloads cũ hơn 14 ngày</b>, có nhãn <b>Bạn tự chọn</b>.</li>
+<li>Bấm <b>Xem</b>, tick các mục không còn cần.</li>
+<li>Bấm <b>Dọn</b>. Các mục vào Thùng rác.</li>
+</ol>
+<figure class="fig-app wide"><img src="../smart.jpg" alt="Dọn ngay của Tidymint sau khi quét: các nhóm an toàn đã chọn, Nháp trong thư mục dự án và Downloads cũ hơn 14 ngày để bạn tự chọn, không chọn sẵn." width="1600" height="1079" loading="lazy"><figcaption>Dọn ngay sau khi quét: thẻ Downloads cũ hơn 14 ngày để bạn tự chọn, không chọn sẵn.</figcaption></figure>
+<p>Thẻ này liệt kê file và thư mục nằm ngay trong Tải về, đã thêm vào quá 14 ngày, theo đúng Ngày Thêm mà Finder hiện. Tidymint không bao giờ tick sẵn: đó là file của bạn, đổ Thùng rác rồi là mất. Trước lúc đó, Hoàn tác trả lại lần dọn gần nhất. Muốn tìm file lớn ở mọi thư mục, xem <a href="{HOME}tim-file-lon-tren-mac/">cách tìm file lớn trên Mac</a>.</p>
+
+<h2 id="mintsort">Giữ Tải về luôn gọn với Mintsort</h2>
+<p>Mintsort, phần của Tidymint Plus, xếp file trong một thư mục thành các nhóm như Bộ cài app, Tài liệu, Ảnh, File nén. Thư mục mở sẵn là Tải về.</p>
+<ol>
+<li>Mở <b>Mintsort</b> ở mục CÔNG CỤ trên thanh bên.</li>
+<li>Bấm <b>Lập kế hoạch</b>, xem từng file sẽ đi đâu.</li>
+<li>Bấm <b>Áp dụng</b>. Trong 30 ngày, Hoàn tác trả file về chỗ cũ, miễn file vẫn nằm ở chỗ Mintsort đã chuyển tới.</li>
+</ol>
+<p>Bật <b>Tự xếp thư mục Tải về</b> thì file mới tải về được chuyển vào thư mục theo loại ngay trong Tải về, khoảng 2 phút sau khi tải xong. File có sẵn lúc bật không bị động tới, và chế độ tự xếp này chuyển file mà không hỏi trước. Mặc định tắt. Bản trùng y hệt được đưa vào Thùng rác, không bị xoá hẳn, và công tắc này tắt được.</p>
+<p>Mintsort có trong Tidymint Plus, mua một lần. <a href="{HOME}plus/">Xem Plus có gì</a>.</p>
+''',
+  faq=[("Xoá hết file trong Tải về có sao không?",
+        "Chỉ nên xoá khi đã xem qua. Tải về chứa mọi thứ bạn lưu từ web, mail hay app chat, có file không còn ở đâu khác. Sắp theo Ngày Thêm, xoá cái bạn nhận ra, phần còn lại giữ tới khi chắc."),
+       ("Xoá file tải về có lấy lại dung lượng ngay không?",
+        "Chưa. File xoá đi nằm trong Thùng rác và vẫn chiếm chỗ cho tới khi dọn sạch. Nhấn Shift-Command-Delete trong Finder để dọn sạch Thùng rác, dung lượng mới trống ra. Trước đó vẫn lấy lại được bằng Tệp, Đưa trở lại."),
+       ("Xoá danh sách tải về trong Safari thế nào?",
+        "Trong danh sách bản tải về, bấm Xóa, hoặc giữ Control khi bấm một mục rồi chọn Xóa khỏi Danh sách. Theo mặc định Safari đã tự xoá một mục sau một ngày. Muốn lấy lại dung lượng, dọn file trong thư mục Tải về bằng Finder."),
+       ("Tidymint dựa vào đâu để coi file tải về là cũ?",
+        "Dọn ngay liệt kê các mục trong Tải về đã thêm vào quá 14 ngày, theo ngày mục đó vào thư mục, giống cột Ngày Thêm của Finder. Không mục nào được tick sẵn; bạn xem rồi tự chọn.")],
+  sources=[("Apple: Giải phóng dung lượng lưu trữ trên máy Mac", "https://support.apple.com/vi-vn/102624"),
+           ("Apple: Sắp xếp các mục trong Finder trên máy Mac", "https://support.apple.com/vi-vn/guide/mac-help/mchlp1745/mac"),
+           ("Apple: Xóa tệp và thư mục trên máy Mac", "https://support.apple.com/vi-vn/guide/mac-help/mchlp1093/mac"),
+           ("Apple: Tải về các mục từ web trong Safari trên máy Mac", "https://support.apple.com/vi-vn/guide/safari/sfri40598/mac"),
+           ("Apple: Phím tắt trên máy Mac", "https://support.apple.com/vi-vn/102650")],
+  related=[],
+  more=[("Cách giải phóng dung lượng MacBook", "{HOME}giai-phong-dung-luong-macbook/", "Cả danh sách, từ Thùng rác tới Dữ liệu hệ thống."),
+        ("Cách đổ Thùng rác trên Mac", "{HOME}do-thung-rac-mac/", "Mọi cách đổ, và Dọn sạch xoá những gì."),
+        ("Cách tìm file lớn trên Mac", "{HOME}tim-file-lon-tren-mac/", "Xem file và thư mục nào chiếm nhiều chỗ nhất."),
+        ("Cách xoá file trùng trên Mac", "{HOME}xoa-file-trung-mac/", "Tìm file lưu hai lần, giữ lại một bản.")],
+  alt="clear-downloads-mac"),
+
+# 56. mac-keyboard-shortcuts (EN)
+dict(
+  lang="en", slug="mac-keyboard-shortcuts", topic="start", date="2026-12-18", read="6 min read", layout="A",
+  title="Mac Keyboard Shortcuts You'll Use Daily (2026) | Tidymint",
+  desc="The Mac keyboard shortcuts worth learning first: copy and paste, apps and windows, Finder, screenshots, plus the default keys of Tidymint's Mint tools.",
+  crumb="Mac keyboard shortcuts",
+  h1="Mac Keyboard Shortcuts You'll Use Every Day",
+  dek="Most of what you do with the mouse has a key. Here are the shortcuts worth learning first, grouped by task, and the default keys of the Tidymint tools.",
+  side="Windows, shelf and clipboard on a key: ⌃⌥ plus one letter.",
+  tldr="",
+  toc=[("keys", "What the symbols mean"),
+       ("text", "Copy, paste and undo"),
+       ("apps", "Apps and windows"),
+       ("finder", "Finder and files"),
+       ("system", "Screenshots and system"),
+       ("tidymint", "Tidymint's shortcuts"),
+       ("faq", "FAQ")],
+  howto=("Use a keyboard shortcut on Mac",
+         ["Press and hold the modifier keys, such as Command.",
+          "Press the last key of the shortcut.",
+          "Let go of all the keys."]),
+  body='''
+<p>You reach for the mouse to copy a line, switch apps or take a screenshot, many times a day. A handful of keys does the same in a fraction of the time.</p>
+<p class="answer"><b>The short answer:</b> hold the modifier keys, press the last key, then let go. The ones to learn first: <kbd>⌘</kbd> <kbd>C</kbd> copy, <kbd>⌘</kbd> <kbd>V</kbd> paste, <kbd>⌘</kbd> <kbd>Z</kbd> undo, <kbd>⌘</kbd> <kbd>Tab</kbd> switch apps, <kbd>⌘</kbd> <kbd>Space</kbd> Spotlight and <kbd>⇧</kbd> <kbd>⌘</kbd> <kbd>5</kbd> screenshot. They work the same on every Mac.</p>
+<div class="tbl"><table class="ways"><tr><th>Shortcut</th><th>What it does</th><th>Where</th></tr>
+<tr><td><kbd>⌘</kbd> <kbd>C</kbd> / <kbd>⌘</kbd> <kbd>V</kbd></td><td>Copy, paste</td><td>Every app, files in Finder too</td></tr>
+<tr><td><kbd>⌘</kbd> <kbd>Tab</kbd></td><td>Switch to another open app</td><td>Everywhere</td></tr>
+<tr><td><kbd>⇧</kbd> <kbd>⌘</kbd> <kbd>5</kbd></td><td>Screenshot or screen recording</td><td>Everywhere</td></tr>
+<tr><td><kbd>⌃</kbd> <kbd>⌥</kbd> <kbd>←</kbd> / <kbd>→</kbd></td><td>Window to the left or right half</td><td>Tidymint, Mintangle on</td></tr></table></div>
+
+<h2 id="keys">What the symbols mean</h2>
+<p>Menus and guides write modifier keys as symbols. On most Mac keyboards the key also shows the symbol.</p>
+<div class="tbl"><table><tr><th>Symbol</th><th>Key</th></tr>
+<tr><td>⌘</td><td>Command (or Cmd)</td></tr>
+<tr><td>⌥</td><td>Option (or Alt)</td></tr>
+<tr><td>⌃</td><td>Control (or Ctrl)</td></tr>
+<tr><td>⇧</td><td>Shift</td></tr>
+<tr><td>⇪</td><td>Caps Lock</td></tr>
+<tr><td>⌫</td><td>Delete</td></tr>
+<tr><td>Fn</td><td>Fn (Function) or Globe</td></tr></table></div>
+
+<h2 id="text">Copy, paste and undo</h2>
+<ul>
+<li><kbd>⌘</kbd> <kbd>X</kbd> cut, <kbd>⌘</kbd> <kbd>C</kbd> copy, <kbd>⌘</kbd> <kbd>V</kbd> paste.</li>
+<li><kbd>⌥</kbd> <kbd>⇧</kbd> <kbd>⌘</kbd> <kbd>V</kbd> paste and match style: the text takes the look of the text around it.</li>
+<li><kbd>⌘</kbd> <kbd>Z</kbd> undo, <kbd>⇧</kbd> <kbd>⌘</kbd> <kbd>Z</kbd> redo.</li>
+<li><kbd>⌘</kbd> <kbd>A</kbd> select all, <kbd>⌘</kbd> <kbd>F</kbd> find, <kbd>⌘</kbd> <kbd>G</kbd> find the next one.</li>
+<li><kbd>⌘</kbd> <kbd>←</kbd> / <kbd>→</kbd> jump to the start or end of the line.</li>
+<li><kbd>⌘</kbd> <kbd>S</kbd> save, <kbd>⌘</kbd> <kbd>P</kbd> print.</li>
+</ul>
+<p>More on this: <a href="{HOME}how-to-copy-and-paste-on-mac/">How to copy and paste on Mac</a>.</p>
+
+<h2 id="apps">Apps and windows</h2>
+<ul>
+<li><kbd>⌘</kbd> <kbd>Tab</kbd> switch to the app you used last; keep holding <kbd>⌘</kbd> and use the arrow keys to pick another.</li>
+<li><kbd>⌘</kbd> <kbd>`</kbd> switch between windows of the same app.</li>
+<li><kbd>⌘</kbd> <kbd>W</kbd> close the window, <kbd>⌥</kbd> <kbd>⌘</kbd> <kbd>W</kbd> close all windows of the app.</li>
+<li><kbd>⌘</kbd> <kbd>M</kbd> minimize to the Dock, <kbd>⌘</kbd> <kbd>H</kbd> hide the app.</li>
+<li><kbd>⌘</kbd> <kbd>Q</kbd> quit the app, <kbd>⌥</kbd> <kbd>⌘</kbd> <kbd>Esc</kbd> force quit one that is stuck.</li>
+<li><kbd>⌃</kbd> <kbd>⌘</kbd> <kbd>F</kbd> full screen, if the app supports it.</li>
+<li><kbd>⌘</kbd> <kbd>,</kbd> open the app's settings. <kbd>⌘</kbd> <kbd>T</kbd> new tab.</li>
+</ul>
+<p>More on this: <a href="{HOME}switch-between-windows-mac/">How to switch between windows on Mac</a>.</p>
+
+<h2 id="finder">Finder and files</h2>
+<ul>
+<li><kbd>Space</kbd> preview the selected file with Quick Look.</li>
+<li><kbd>⌘</kbd> <kbd>⌫</kbd> move to the Trash, <kbd>⇧</kbd> <kbd>⌘</kbd> <kbd>⌫</kbd> empty the Trash.</li>
+<li><kbd>⇧</kbd> <kbd>⌘</kbd> <kbd>N</kbd> new folder, <kbd>⌘</kbd> <kbd>D</kbd> duplicate, <kbd>⌘</kbd> <kbd>I</kbd> Get Info.</li>
+<li><kbd>⌥</kbd> <kbd>⌘</kbd> <kbd>L</kbd> open Downloads, <kbd>⇧</kbd> <kbd>⌘</kbd> <kbd>H</kbd> open your home folder.</li>
+<li><kbd>⇧</kbd> <kbd>⌘</kbd> <kbd>G</kbd> go to a folder by typing its path.</li>
+<li><kbd>⌘</kbd> <kbd>1</kbd> to <kbd>⌘</kbd> <kbd>4</kbd> icons, list, columns, gallery.</li>
+<li><kbd>⌘</kbd> <kbd>↑</kbd> the folder above, <kbd>⌘</kbd> <kbd>↓</kbd> open the selected item.</li>
+<li><kbd>⌥</kbd> <kbd>⌘</kbd> <kbd>V</kbd> after <kbd>⌘</kbd> <kbd>C</kbd> on a file: move it here instead of copying.</li>
+</ul>
+
+<h2 id="system">Screenshots and system</h2>
+<ul>
+<li><kbd>⇧</kbd> <kbd>⌘</kbd> <kbd>5</kbd> screenshot or screen recording, with options. <kbd>⇧</kbd> <kbd>⌘</kbd> <kbd>3</kbd> and <kbd>⇧</kbd> <kbd>⌘</kbd> <kbd>4</kbd> also take screenshots.</li>
+<li><kbd>⌘</kbd> <kbd>Space</kbd> show or hide Spotlight.</li>
+<li><kbd>⌃</kbd> <kbd>⌘</kbd> <kbd>Space</kbd> emoji and other symbols.</li>
+<li><kbd>⌃</kbd> <kbd>⌘</kbd> <kbd>Q</kbd> lock the screen, <kbd>⇧</kbd> <kbd>⌘</kbd> <kbd>Q</kbd> log out.</li>
+</ul>
+<div class="ptip"><p><b>Pro tip:</b> the top row of many Apple keyboards controls brightness, volume and more. To use those keys as F1, F2 and so on, hold <kbd>Fn</kbd> or the Globe key while you press them.</p></div>
+
+<h2 id="tidymint">Tidymint's shortcuts</h2>
+<p>Tidymint's Mint tools are off until you turn them on, and each one then listens for its own keys. They all start with <kbd>⌃</kbd> <kbd>⌥</kbd>, which macOS doesn't use for its own shortcuts listed above.</p>
+<div class="tbl"><table><tr><th>Shortcut</th><th>What it does</th><th>Tool</th></tr>
+<tr><td><kbd>⌃</kbd> <kbd>⌥</kbd> <kbd>←</kbd> <kbd>→</kbd> <kbd>↑</kbd> <kbd>↓</kbd></td><td>Window to the left, right, top or bottom half</td><td>Mintangle</td></tr>
+<tr><td><kbd>⌃</kbd> <kbd>⌥</kbd> <kbd>U</kbd> <kbd>I</kbd> <kbd>J</kbd> <kbd>K</kbd></td><td>Window to a corner: top left, top right, bottom left, bottom right</td><td>Mintangle</td></tr>
+<tr><td><kbd>⌃</kbd> <kbd>⌥</kbd> <kbd>Return</kbd> / <kbd>C</kbd></td><td>Maximize, center</td><td>Mintangle</td></tr>
+<tr><td><kbd>⌃</kbd> <kbd>⌥</kbd> <kbd>⌫</kbd></td><td>Give the window its size back</td><td>Mintangle</td></tr>
+<tr><td><kbd>⌃</kbd> <kbd>⌥</kbd> <kbd>S</kbd></td><td>Open the file shelf</td><td>Mintdrop</td></tr>
+<tr><td><kbd>⌃</kbd> <kbd>⌥</kbd> <kbd>V</kbd></td><td>Open clipboard history</td><td>Mintclip</td></tr>
+<tr><td><kbd>⌃</kbd> <kbd>⌥</kbd> <kbd>B</kbd></td><td>Hide or show menu bar icons (macOS 14 to 26)</td><td>Mintbar</td></tr></table></div>
+<p>Mintangle asks macOS for Accessibility permission when you turn it on. You can change the keys of Mintangle, Mintdrop and Mintclip on each tool's page; Mintbar's key can be turned off. Inside the Tidymint window, <kbd>⌘</kbd> <kbd>1</kbd> to <kbd>⌘</kbd> <kbd>9</kbd> open the pages in the sidebar, from Clean Now to Mintsort, and <kbd>⌘</kbd> <kbd>,</kbd> opens Settings.</p>
+<figure class="fig-app wide"><img src="../smart.jpg" alt="The Tidymint window: each page in the sidebar shows its shortcut, from ⌘1 for Clean Now to ⌘9 for Mintsort." width="1600" height="1079" loading="lazy"><figcaption>The sidebar shows each page's shortcut, from ⌘1 for Clean Now to ⌘9 for Mintsort.</figcaption></figure>
+<p>The free tools cover halves, corners, the shelf and clipboard history. Some extras need Plus, such as window thirds or pasting one of the first nine items in the list with <kbd>⌘</kbd> <kbd>1</kbd> to <kbd>⌘</kbd> <kbd>9</kbd> in Mintclip. <a href="{HOME}plus/">See what Plus adds</a>. More clips: <a href="{HOME}mintangle-tips/">Mintangle tips</a>.</p>
+''',
+  faq=[("Which key is Command on a Mac?",
+        "The key marked ⌘, on each side of the space bar. Option is ⌥, also called Alt, and Control is ⌃. Menus in macOS write shortcuts with these symbols, so ⌥⌘L means Option, Command and L together."),
+       ("Are the shortcuts the same on MacBook Air, MacBook Pro and iMac?",
+        "Yes. Apple's list of Mac keyboard shortcuts is one list for every Mac. What differs is the top row: on some keyboards you hold Fn or Globe to use F1, F2 and the other function keys."),
+       ("Why doesn't a shortcut work?",
+        "The app in front may not have that command, or another app may have taken the same keys. Tidymint's tool pages say when their shortcut is taken; pick other keys there. For Mintangle, also check that Accessibility permission is on."),
+       ("Can I change Tidymint's shortcuts?",
+        "Yes, for Mintangle, Mintdrop and Mintclip: on the tool's page, click the keycap and press the new keys. Mintbar's ⌃⌥B can be switched off on its page. The ⌘1 to ⌘9 page keys in the Tidymint window are fixed.")],
+  sources=[("Apple: Mac keyboard shortcuts", "https://support.apple.com/102650"),
+           ("Apple: Window tiling keyboard shortcuts on Mac", "https://support.apple.com/guide/mac-help/mchl9674d0b0/mac")],
+  related=[],
+  more=[("How to copy and paste on Mac", "{HOME}how-to-copy-and-paste-on-mac/", "Keys, menus and the trackpad, and pasting without formatting."),
+        ("How to switch between windows on Mac", "{HOME}switch-between-windows-mac/", "Command-Tab, Mission Control and the desktop."),
+        ("Mintangle tips, with short clips", "{HOME}mintangle-tips/", "Halves, corners and thirds from the keyboard."),
+        ("Mintclip tips, with short clips", "{HOME}mintclip-tips/", "Open the history with a key, search, paste again.")],
+  alt="phim-tat-macbook"),
+
+# 56. phim-tat-macbook (VI) - the main version for this item
+dict(
+  lang="vi", slug="phim-tat-macbook", topic="start", date="2026-12-18", read="6 phút đọc", layout="A",
+  title="Các phím tắt trên MacBook hay dùng (2026) | Tidymint",
+  desc="Các phím tắt MacBook nên nhớ trước: copy dán, chuyển app và cửa sổ, Finder, chụp màn hình, kèm phím mặc định của các công cụ Mint trong Tidymint.",
+  crumb="Phím tắt MacBook",
+  h1="Các phím tắt trên MacBook hay dùng",
+  dek="Phần lớn việc bạn làm bằng chuột đều có phím tắt. Đây là các phím nên nhớ trước, chia theo việc, kèm phím mặc định của các công cụ trong Tidymint.",
+  side="Cửa sổ, kệ file, lịch sử copy: ⌃⌥ cộng một chữ.",
+  tldr="",
+  toc=[("ky-hieu", "Ký hiệu phím nghĩa là gì"),
+       ("van-ban", "Copy, dán, hoàn tác"),
+       ("app", "App và cửa sổ"),
+       ("finder", "Finder và file"),
+       ("he-thong", "Chụp màn hình và hệ thống"),
+       ("tidymint", "Phím tắt của Tidymint"),
+       ("faq", "Câu hỏi thường gặp")],
+  howto=("Dùng phím tắt trên MacBook",
+         ["Nhấn giữ các phím bổ trợ, như Command.",
+          "Nhấn phím cuối của tổ hợp.",
+          "Thả tất cả các phím ra."]),
+  body='''
+<p>Mỗi ngày bạn với tay sang chuột hàng chục lần chỉ để copy một dòng, đổi app hay chụp màn hình. Vài phím tắt làm y hệt, nhanh hơn nhiều.</p>
+<p class="answer"><b>Trả lời ngắn:</b> nhấn giữ các phím bổ trợ, nhấn phím cuối, rồi thả ra. Các phím nên nhớ trước: <kbd>⌘</kbd> <kbd>C</kbd> copy, <kbd>⌘</kbd> <kbd>V</kbd> dán, <kbd>⌘</kbd> <kbd>Z</kbd> hoàn tác, <kbd>⌘</kbd> <kbd>Tab</kbd> đổi app, <kbd>⌘</kbd> <kbd>Space</kbd> mở Spotlight và <kbd>⇧</kbd> <kbd>⌘</kbd> <kbd>5</kbd> chụp màn hình. MacBook Air, MacBook Pro hay iMac đều dùng chung.</p>
+<div class="tbl"><table class="ways"><tr><th>Phím tắt</th><th>Làm gì</th><th>Dùng ở đâu</th></tr>
+<tr><td><kbd>⌘</kbd> <kbd>C</kbd> / <kbd>⌘</kbd> <kbd>V</kbd></td><td>Copy, dán</td><td>Mọi app, cả file trong Finder</td></tr>
+<tr><td><kbd>⌘</kbd> <kbd>Tab</kbd></td><td>Chuyển sang app khác đang mở</td><td>Mọi nơi</td></tr>
+<tr><td><kbd>⇧</kbd> <kbd>⌘</kbd> <kbd>5</kbd></td><td>Chụp hoặc quay màn hình</td><td>Mọi nơi</td></tr>
+<tr><td><kbd>⌃</kbd> <kbd>⌥</kbd> <kbd>←</kbd> / <kbd>→</kbd></td><td>Đưa cửa sổ sang nửa trái, nửa phải</td><td>Tidymint, khi bật Mintangle</td></tr></table></div>
+
+<h2 id="ky-hieu">Ký hiệu phím nghĩa là gì</h2>
+<p>Menu và bài hướng dẫn ghi phím bổ trợ bằng ký hiệu. Trên phần lớn bàn phím Mac, ký hiệu in sẵn trên phím.</p>
+<div class="tbl"><table><tr><th>Ký hiệu</th><th>Phím</th></tr>
+<tr><td>⌘</td><td>Command (hoặc Cmd)</td></tr>
+<tr><td>⌥</td><td>Option (hoặc Alt)</td></tr>
+<tr><td>⌃</td><td>Control (hoặc Ctrl)</td></tr>
+<tr><td>⇧</td><td>Shift</td></tr>
+<tr><td>⇪</td><td>Caps Lock</td></tr>
+<tr><td>⌫</td><td>Delete (Apple tiếng Việt gọi là phím Xóa)</td></tr>
+<tr><td>Fn</td><td>Fn (Function) hoặc Quả địa cầu</td></tr></table></div>
+
+<h2 id="van-ban">Copy, dán, hoàn tác</h2>
+<ul>
+<li><kbd>⌘</kbd> <kbd>X</kbd> cắt, <kbd>⌘</kbd> <kbd>C</kbd> copy, <kbd>⌘</kbd> <kbd>V</kbd> dán.</li>
+<li><kbd>⌥</kbd> <kbd>⇧</kbd> <kbd>⌘</kbd> <kbd>V</kbd> dán và khớp kiểu: chữ dán vào theo kiểu chữ xung quanh.</li>
+<li><kbd>⌘</kbd> <kbd>Z</kbd> hoàn tác, <kbd>⇧</kbd> <kbd>⌘</kbd> <kbd>Z</kbd> làm lại.</li>
+<li><kbd>⌘</kbd> <kbd>A</kbd> chọn tất cả, <kbd>⌘</kbd> <kbd>F</kbd> tìm, <kbd>⌘</kbd> <kbd>G</kbd> tìm chỗ tiếp theo.</li>
+<li><kbd>⌘</kbd> <kbd>←</kbd> / <kbd>→</kbd> nhảy về đầu hay cuối dòng.</li>
+<li><kbd>⌘</kbd> <kbd>S</kbd> lưu, <kbd>⌘</kbd> <kbd>P</kbd> in.</li>
+</ul>
+<p>Xem thêm: <a href="{HOME}cach-copy-paste-tren-macbook/">cách copy paste trên MacBook</a>.</p>
+
+<h2 id="app">App và cửa sổ</h2>
+<ul>
+<li><kbd>⌘</kbd> <kbd>Tab</kbd> chuyển sang app dùng gần nhất; giữ <kbd>⌘</kbd> rồi dùng phím mũi tên để chọn app khác.</li>
+<li><kbd>⌘</kbd> <kbd>`</kbd> chuyển giữa các cửa sổ của cùng một app.</li>
+<li><kbd>⌘</kbd> <kbd>W</kbd> đóng cửa sổ, <kbd>⌥</kbd> <kbd>⌘</kbd> <kbd>W</kbd> đóng mọi cửa sổ của app.</li>
+<li><kbd>⌘</kbd> <kbd>M</kbd> thu nhỏ vào Dock, <kbd>⌘</kbd> <kbd>H</kbd> ẩn app.</li>
+<li><kbd>⌘</kbd> <kbd>Q</kbd> thoát app, <kbd>⌥</kbd> <kbd>⌘</kbd> <kbd>Esc</kbd> buộc thoát app bị treo.</li>
+<li><kbd>⌃</kbd> <kbd>⌘</kbd> <kbd>F</kbd> toàn màn hình, nếu app có hỗ trợ.</li>
+<li><kbd>⌘</kbd> <kbd>,</kbd> mở cài đặt của app. <kbd>⌘</kbd> <kbd>T</kbd> mở tab mới.</li>
+</ul>
+<p>Xem thêm: <a href="{HOME}chuyen-cua-so-mac/">cách chuyển cửa sổ trên Mac</a>.</p>
+
+<h2 id="finder">Finder và file</h2>
+<ul>
+<li><kbd>Space</kbd> xem nhanh file đang chọn.</li>
+<li><kbd>⌘</kbd> <kbd>⌫</kbd> chuyển vào Thùng rác, <kbd>⇧</kbd> <kbd>⌘</kbd> <kbd>⌫</kbd> dọn sạch Thùng rác.</li>
+<li><kbd>⇧</kbd> <kbd>⌘</kbd> <kbd>N</kbd> tạo thư mục mới, <kbd>⌘</kbd> <kbd>D</kbd> nhân bản, <kbd>⌘</kbd> <kbd>I</kbd> lấy thông tin.</li>
+<li><kbd>⌥</kbd> <kbd>⌘</kbd> <kbd>L</kbd> mở thư mục Tải về, <kbd>⇧</kbd> <kbd>⌘</kbd> <kbd>H</kbd> mở thư mục Nhà.</li>
+<li><kbd>⇧</kbd> <kbd>⌘</kbd> <kbd>G</kbd> đi tới một thư mục bằng cách gõ đường dẫn.</li>
+<li><kbd>⌘</kbd> <kbd>1</kbd> tới <kbd>⌘</kbd> <kbd>4</kbd> xem dạng biểu tượng, danh sách, cột, thư viện.</li>
+<li><kbd>⌘</kbd> <kbd>↑</kbd> lên thư mục cha, <kbd>⌘</kbd> <kbd>↓</kbd> mở mục đang chọn.</li>
+<li><kbd>⌥</kbd> <kbd>⌘</kbd> <kbd>V</kbd> sau khi <kbd>⌘</kbd> <kbd>C</kbd> một file: chuyển file tới đây thay vì chép.</li>
+</ul>
+
+<h2 id="he-thong">Chụp màn hình và hệ thống</h2>
+<ul>
+<li><kbd>⇧</kbd> <kbd>⌘</kbd> <kbd>5</kbd> chụp hoặc quay màn hình, có tuỳ chọn. <kbd>⇧</kbd> <kbd>⌘</kbd> <kbd>3</kbd> và <kbd>⇧</kbd> <kbd>⌘</kbd> <kbd>4</kbd> cũng để chụp màn hình.</li>
+<li><kbd>⌘</kbd> <kbd>Space</kbd> mở hay ẩn ô tìm Spotlight.</li>
+<li><kbd>⌃</kbd> <kbd>⌘</kbd> <kbd>Space</kbd> chọn biểu tượng cảm xúc và ký hiệu.</li>
+<li><kbd>⌃</kbd> <kbd>⌘</kbd> <kbd>Q</kbd> khoá màn hình, <kbd>⇧</kbd> <kbd>⌘</kbd> <kbd>Q</kbd> đăng xuất.</li>
+</ul>
+<div class="ptip"><p><b>Mẹo:</b> hàng phím trên cùng của nhiều bàn phím Apple chỉnh độ sáng, âm lượng và hơn thế. Muốn dùng chúng như F1, F2…, giữ <kbd>Fn</kbd> hoặc phím Quả địa cầu khi nhấn.</p></div>
+
+<h2 id="tidymint">Phím tắt của Tidymint</h2>
+<p>Các công cụ Mint của Tidymint tắt sẵn, bật lên thì mỗi công cụ nhận phím riêng. Tất cả đều bắt đầu bằng <kbd>⌃</kbd> <kbd>⌥</kbd>, không trùng các phím tắt của macOS kể trên.</p>
+<div class="tbl"><table><tr><th>Phím tắt</th><th>Làm gì</th><th>Công cụ</th></tr>
+<tr><td><kbd>⌃</kbd> <kbd>⌥</kbd> <kbd>←</kbd> <kbd>→</kbd> <kbd>↑</kbd> <kbd>↓</kbd></td><td>Cửa sổ sang nửa trái, phải, trên, dưới</td><td>Mintangle</td></tr>
+<tr><td><kbd>⌃</kbd> <kbd>⌥</kbd> <kbd>U</kbd> <kbd>I</kbd> <kbd>J</kbd> <kbd>K</kbd></td><td>Cửa sổ vào góc: trên trái, trên phải, dưới trái, dưới phải</td><td>Mintangle</td></tr>
+<tr><td><kbd>⌃</kbd> <kbd>⌥</kbd> <kbd>Return</kbd> / <kbd>C</kbd></td><td>Phóng to hết, căn giữa</td><td>Mintangle</td></tr>
+<tr><td><kbd>⌃</kbd> <kbd>⌥</kbd> <kbd>⌫</kbd></td><td>Trả cửa sổ về cỡ cũ</td><td>Mintangle</td></tr>
+<tr><td><kbd>⌃</kbd> <kbd>⌥</kbd> <kbd>S</kbd></td><td>Mở kệ file</td><td>Mintdrop</td></tr>
+<tr><td><kbd>⌃</kbd> <kbd>⌥</kbd> <kbd>V</kbd></td><td>Mở lịch sử copy</td><td>Mintclip</td></tr>
+<tr><td><kbd>⌃</kbd> <kbd>⌥</kbd> <kbd>B</kbd></td><td>Thu gọn hay hiện icon menu bar (macOS 14 tới 26)</td><td>Mintbar</td></tr></table></div>
+<p>Mintangle hỏi quyền Trợ năng của macOS khi bạn bật. Phím của Mintangle, Mintdrop, Mintclip đổi được trên trang của từng công cụ; phím của Mintbar tắt được. Trong cửa sổ Tidymint, <kbd>⌘</kbd> <kbd>1</kbd> tới <kbd>⌘</kbd> <kbd>9</kbd> mở các trang ở thanh bên, từ Dọn ngay tới Mintsort, còn <kbd>⌘</kbd> <kbd>,</kbd> mở Cài đặt.</p>
+<figure class="fig-app wide"><img src="../smart.jpg" alt="Cửa sổ Tidymint: mỗi trang ở thanh bên ghi phím tắt của nó, từ ⌘1 cho Dọn ngay tới ⌘9 cho Mintsort." width="1600" height="1079" loading="lazy"><figcaption>Thanh bên ghi phím tắt của từng trang, từ ⌘1 cho Dọn ngay tới ⌘9 cho Mintsort.</figcaption></figure>
+<p>Bản miễn phí có chia đôi, chia góc, kệ file và lịch sử copy. Vài phần thêm cần Plus, như chia ba cửa sổ, hay dán một trong chín mục đầu danh sách bằng <kbd>⌘</kbd> <kbd>1</kbd> tới <kbd>⌘</kbd> <kbd>9</kbd> trong Mintclip. <a href="{HOME}plus/">Xem Plus có gì</a>. Xem thêm clip ở <a href="{HOME}meo-mintangle/">Mẹo Mintangle</a>.</p>
+''',
+  faq=[("Phím Command trên Mac là phím nào?",
+        "Là phím có ký hiệu ⌘, nằm hai bên phím cách. Option là ⌥, còn gọi là Alt, và Control là ⌃. Menu của macOS ghi phím tắt bằng các ký hiệu này, nên ⌥⌘L nghĩa là nhấn cùng lúc Option, Command và L."),
+       ("MacBook Air, MacBook Pro và iMac có dùng chung phím tắt không?",
+        "Có. Bảng phím tắt của Apple viết chung cho máy Mac, không chia theo đời máy. Khác nhau ở hàng phím trên cùng: có bàn phím phải giữ Fn hoặc Quả địa cầu mới dùng được F1, F2 và các phím chức năng khác."),
+       ("Sao phím tắt không chạy?",
+        "App đang mở có thể không có lệnh đó, hoặc một app khác đã giữ cùng tổ hợp phím. Trang công cụ của Tidymint báo khi phím bị trùng; chọn phím khác ngay ở đó. Với Mintangle, xem lại quyền Trợ năng đã bật chưa."),
+       ("Đổi phím tắt của Tidymint được không?",
+        "Được, với Mintangle, Mintdrop và Mintclip: trên trang công cụ, bấm vào ô phím rồi nhấn tổ hợp mới. Phím ⌃⌥B của Mintbar thì tắt được trên trang của nó. Phím ⌘1 tới ⌘9 để mở trang trong cửa sổ Tidymint là cố định.")],
+  sources=[("Apple: Phím tắt trên máy Mac", "https://support.apple.com/vi-vn/102650"),
+           ("Apple: Phím tắt xếp cửa sổ trên máy Mac", "https://support.apple.com/vi-vn/guide/mac-help/mchl9674d0b0/mac")],
+  related=[],
+  more=[("Cách copy paste trên MacBook", "{HOME}cach-copy-paste-tren-macbook/", "Phím tắt, menu, trackpad, và dán không kèm định dạng."),
+        ("Cách chuyển cửa sổ trên Mac", "{HOME}chuyen-cua-so-mac/", "Command-Tab, Mission Control và màn hình nền."),
+        ("Mẹo Mintangle, có clip ngắn", "{HOME}meo-mintangle/", "Chia đôi, chia góc, chia ba bằng bàn phím."),
+        ("Mẹo Mintclip, có clip ngắn", "{HOME}meo-mintclip/", "Mở lịch sử bằng phím, tìm, dán lại.")],
+  alt="mac-keyboard-shortcuts"),
+
 ]

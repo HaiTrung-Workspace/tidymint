@@ -50,6 +50,17 @@
 - (Vietnamese) Adobe chiếm bao nhiêu GB trên Mac, dọn chỗ nào: https://tidymint.app/vi/adobe-chiem-dung-luong-mac/
 - How to free up space on Mac (incl. clearing cache): https://tidymint.app/free-up-space-mac/
 - How to clear cache on Mac (Safari, Chrome, ~/Library/Caches; what to leave alone): https://tidymint.app/clear-cache-mac/
+- How to Close or Minimize All Windows on Mac: https://tidymint.app/close-minimize-windows-mac/
+- How to Switch Desktops on Mac: https://tidymint.app/switch-desktops-mac/
+- How to Fix Menu Bar Icons Hidden Behind the Notch on Mac: https://tidymint.app/menu-bar-icons-hidden-notch-mac/
+- How to Screenshot to Clipboard on Mac: https://tidymint.app/screenshot-to-clipboard-mac/
+- Universal Clipboard Not Working? How to Fix It on Mac and iPhone: https://tidymint.app/universal-clipboard-not-working-mac/
+- How to Copy a File Path on Mac: https://tidymint.app/copy-file-path-mac/
+- How to Use Text Replacement and Special Characters on Mac: https://tidymint.app/text-replacement-mac/
+- How to Compress a PDF on Mac: https://tidymint.app/compress-pdf-mac/
+- How to Show Hidden Files on Mac: https://tidymint.app/show-hidden-files-mac/
+- How to Clear Downloads on Mac: https://tidymint.app/clear-downloads-mac/
+- Mac Keyboard Shortcuts You'll Use Every Day: https://tidymint.app/mac-keyboard-shortcuts/
 - How to Convert HEIC to JPG on Mac: https://tidymint.app/convert-heic-to-jpg-mac/
 - How to Combine PDF Files on Mac: https://tidymint.app/combine-pdf-mac/
 - How to Select Multiple Files on Mac: https://tidymint.app/select-multiple-files-mac/
@@ -127,3 +138,14 @@
 - (Vietnamese) Cách xoá cache Outlook trên Mac: https://tidymint.app/vi/xoa-cache-outlook-mac/
 - (Vietnamese) Cách xoá cache VS Code trên Mac: https://tidymint.app/vi/xoa-cache-vscode-mac/
 - (Vietnamese) Cách xoá mô hình AI trên Mac: https://tidymint.app/vi/xoa-mo-hinh-ai-tren-mac/
+- (Vietnamese) Cách đóng và thu nhỏ mọi cửa sổ trên Mac: https://tidymint.app/vi/dong-thu-nho-cua-so-mac/
+- (Vietnamese) Cách chuyển màn hình nền trên Mac: https://tidymint.app/vi/chuyen-man-hinh-nen-mac/
+- (Vietnamese) Cách lấy lại icon menu bar bị tai thỏ che trên Mac: https://tidymint.app/vi/icon-menu-bar-bi-tai-tho-che-mac/
+- (Vietnamese) Cách chụp màn hình MacBook, kèm cách quay màn hình: https://tidymint.app/vi/chup-man-hinh-macbook/
+- (Vietnamese) Clipboard chung giữa iPhone và Mac không chạy: cách sửa: https://tidymint.app/vi/clipboard-chung-khong-chay-mac/
+- (Vietnamese) Cách copy đường dẫn file trên Mac: https://tidymint.app/vi/chep-duong-dan-file-mac/
+- (Vietnamese) Thay thế văn bản và ký tự đặc biệt trên Mac: https://tidymint.app/vi/thay-the-van-ban-mac/
+- (Vietnamese) Cách nén file PDF trên Mac: https://tidymint.app/vi/nen-pdf-mac/
+- (Vietnamese) Cách hiện file ẩn trên Mac: https://tidymint.app/vi/hien-file-an-mac/
+- (Vietnamese) Cách dọn thư mục Tải về trên Mac: https://tidymint.app/vi/don-thu-muc-tai-ve-mac/
+- (Vietnamese) Các phím tắt trên MacBook hay dùng: https://tidymint.app/vi/phim-tat-macbook/
