@@ -949,9 +949,9 @@ dict(
 ),
 
 dict(
-  lang="en", slug="cleanmymac-alternative", topic="compare", date="2026-11-22", read="6 min read",
+  lang="en", slug="cleanmymac-alternative", topic="compare", date="2026-12-18", read="6 min read",
   title="Free CleanMyMac Alternative (Open Source) | Tidymint",
-  desc="Free CleanMyMac alternative? Compare Tidymint, AppCleaner, Pearcleaner, OnyX and the tools built into macOS, including what each one can't do.",
+  desc="Looking for a free Mac cleaner instead of CleanMyMac? Compare Tidymint, AppCleaner, Pearcleaner, OnyX and the tools built into macOS, and what each can't do.",
   crumb="Free CleanMyMac alternative",
   h1="The best free CleanMyMac alternatives",
   tldr="CleanMyMac has no free tier, only a <b>7-day trial</b>, then about <b>$40 a year</b> for one Mac. If you mainly need to <b>clear caches, uninstall apps cleanly and get disk space back</b>, free options cover it: <b>Tidymint</b> (all-in-one, free to clean), <b>AppCleaner</b> and <b>Pearcleaner</b> (uninstallers), <b>OnyX</b> (maintenance for power users) and macOS's own Storage settings. None of them replace CleanMyMac's malware scanner.",
@@ -1094,7 +1094,7 @@ dict(
 <li><b>Bản sao tạm của trình duyệt.</b> Chrome và các trình duyệt cùng lõi như Edge, Brave đặt một bản sao của chính nó vào thư mục tạm mỗi khi mở. Bản sao có thể bị sót lại, ví dụ khi trình duyệt không thoát bình thường. macOS dọn thư mục này khi khởi động lại máy, nên Tidymint chỉ báo dung lượng và để macOS lo. Trên máy thử của chúng tôi, phần này chiếm 7,6 GB.</li>
 <li><b>Dọn ngay</b> gom bộ nhớ đệm, nhật ký, bộ nhớ npm, file tải về cũ, nháp trong thư mục dự án, chia nhóm trước khi bạn bấm Dọn.</li>
 <li><b>Dọn theo ứng dụng</b> cho thấy Chrome, Cốc Cốc, Zalo, CapCut đang giữ bao nhiêu.</li>
-<li><b>Bản đồ ổ đĩa</b> vẽ bong bóng cho cả ổ, kèm ghi chú dễ hiểu cho các thư mục như <code>.ollama</code>.</li>
+<li><b>Bản đồ ổ đĩa</b> vẽ bong bóng cho thư mục người dùng, kèm ghi chú dễ hiểu cho các thư mục như <code>.ollama</code>.</li>
 </ul>
 <p>Bản chụp Time Machine thì Tidymint để macOS tự lo. Mọi thứ bạn chọn <b>luôn vào Thùng rác trước</b>, có thể hoàn tác.</p>
 {CTA}
@@ -1912,7 +1912,7 @@ dict(
   alt="free-up-ram-mac",
 ),
 dict(
-  lang="vi", slug="capcut-chiem-dung-luong-mac", topic="apps", date="2026-10-29", read="6 phút đọc",
+  lang="vi", slug="capcut-chiem-dung-luong-mac", topic="apps", date="2026-12-18", read="6 phút đọc",
   title="CapCut chiếm dung lượng Mac: dọn sao an toàn | Tidymint",
   desc="CapCut trên Mac cất bộ nhớ đệm và dự án trong Movies/CapCut. Thư mục nào phình to, phần nào xoá được an toàn, phần nào là bản dựng của bạn không được đụng.",
   crumb="CapCut chiếm dung lượng Mac",
@@ -1942,8 +1942,8 @@ dict(
 <tr><th>Thư mục</th><th>Chứa gì</th><th>Xoá được không?</th></tr>
 <tr><td><code>Cache/frameThumbnail</code></td><td>Ảnh thu nhỏ khung hình trên dòng thời gian</td><td class="y">Được, CapCut tạo lại</td></tr>
 <tr><td><code>Cache/audioWave</code></td><td>Hình sóng âm của các đoạn nhạc, giọng nói</td><td class="y">Được, CapCut tạo lại</td></tr>
-<tr><td><code>Cache/recognize</code>, <code>AlgorithmCache</code></td><td>Dữ liệu nhận diện, phân tích video</td><td class="y">Được, CapCut tạo lại</td></tr>
-<tr><td><code>Cache/ttsTemp</code></td><td>File tạm của giọng đọc chữ thành tiếng</td><td class="y">Được</td></tr>
+<tr><td><code>Cache/AlgorithmCache</code></td><td>Dữ liệu phân tích video</td><td class="y">Được, CapCut tạo lại</td></tr>
+<tr><td><code>Cache/recognize</code>, <code>ttsTemp</code>, <code>tmp</code></td><td>File làm việc của phụ đề tự động và giọng đọc chữ thành tiếng</td><td>Xem trước: dự án đang dựng có thể còn dùng</td></tr>
 <tr><td><code>Cache/prerender</code></td><td>Bản dựng sẵn để xem trước mượt hơn (Rendering cache)</td><td class="y">Được, xoá bằng nút trong CapCut</td></tr>
 <tr><td><code>Cache/agencycache</code></td><td>File proxy, bản sao độ phân giải thấp của video gốc</td><td class="y">Được, xoá bằng nút trong CapCut</td></tr>
 <tr><td><code>Cache/RemuxCache</code></td><td>File CapCut chuyển định dạng để phát mượt (Auto remux)</td><td class="y">Được, xoá bằng nút trong CapCut</td></tr>
@@ -1969,7 +1969,7 @@ dict(
 <ol class="steps">
 <li><b>Thoát hẳn CapCut</b> (Cmd+Q).</li>
 <li>Trong Finder bấm <b>Shift+Cmd+G</b>, mở <code>~/Movies/CapCut/User Data/Cache</code>.</li>
-<li>Chuyển các thư mục <code>frameThumbnail</code>, <code>audioWave</code>, <code>recognize</code>, <code>AlgorithmCache</code>, <code>ttsTemp</code> vào Thùng rác.</li>
+<li>Chuyển các thư mục <code>frameThumbnail</code>, <code>audioWave</code>, <code>AlgorithmCache</code> vào Thùng rác. Để yên <code>recognize</code>, <code>ttsTemp</code> khi còn dự án đang dùng phụ đề tự động hay giọng đọc.</li>
 <li>Mở lại CapCut và một dự án để kiểm tra mọi thứ bình thường, rồi mới đổ Thùng rác.</li>
 </ol>
 <p>Lần mở dự án đầu tiên sau khi dọn có thể chậm hơn một chút, vì CapCut tạo lại ảnh thu nhỏ và sóng âm.</p>
@@ -2008,6 +2008,7 @@ dict(
     ("Đỗ Văn Phương: CapCut đã làm đầy ổ đĩa máy tính của bạn như thế nào?", "https://dovanphuong.com/capcut-lam-full-o-cung.html"),
   ],
   related=[("Zalo chiếm bao nhiêu GB trên MacBook", "{HOME}zalo-chiem-dung-luong-macbook/"), ("Adobe chiếm bao nhiêu GB trên Mac", "{HOME}adobe-chiem-dung-luong-mac/"), ("10 cách giải phóng dung lượng MacBook", "{HOME}giai-phong-dung-luong-macbook/")],
+  alt="capcut-storage-mac",
 ),
 ]
 
@@ -4722,7 +4723,9 @@ GUIDES.extend([{'lang': 'en',
           '<li>Under <b>Groups</b>, click <b>New group</b> and tick the apps to gather.</li>\n'
           '</ol>\n'
           '<p>The full walk-through: <a href="{HOME}mintbar-tidy-menu-bar-mac/">tidy a crowded menu bar with Mintbar</a>. Each trick in a short clip: <a href="{HOME}mintbar-tips/">Mintbar tips</a>.</p>\n',
-  'faq': [('Is there a free alternative to Bartender?',
+  'faq': [('Hidden Bar or Ice: which one should I use?',
+           'Hidden Bar is the simpler one: a single arrow that hides icons, still updated (1.14.0, December 2026); on macOS 27 use its GitHub or Homebrew build. Ice can show icons on hover and runs on macOS 14 or later, but has had no stable release since October 2024.'),
+          ('Is there a free alternative to Bartender?',
            "Ice and Hidden Bar are free and open source, and Mintbar is free for two groups. On macOS 27, use the GitHub build of Hidden Bar: its App Store build can't hide icons there."),
           ('Can I hide menu bar icons without an app?',
            'You can turn icons off in System Settings, Menu Bar, or hold Command and drag them off the bar. They are gone, not hidden, until you turn them back on.'),
@@ -5168,7 +5171,9 @@ GUIDES.extend([{'lang': 'en',
           '<li>Ở mục <b>Nhóm</b>, bấm <b>Thêm nhóm</b>, tick các app muốn gom.</li>\n'
           '</ol>\n'
           '<p>Hướng dẫn đủ: <a href="{HOME}mintbar-gon-thanh-menu-mac/">gom icon thanh menu Mac bằng Mintbar</a>. Xem từng mẹo trong clip ngắn: <a href="{HOME}meo-mintbar/">Mẹo Mintbar</a>.</p>\n',
-  'faq': [('Có app miễn phí thay Bartender không?',
+  'faq': [('Nên dùng Hidden Bar hay Ice?',
+           'Hidden Bar đơn giản hơn: một mũi tên để giấu icon, vẫn được cập nhật (bản 1.14.0, tháng 12/2026); trên macOS 27 dùng bản GitHub hoặc Homebrew. Ice hiện icon khi rê chuột tới và chạy từ macOS 14, nhưng chưa có bản ổn định nào từ tháng 10/2024.'),
+          ('Có app miễn phí thay Bartender không?',
            'Ice và Hidden Bar miễn phí, mã nguồn mở, Mintbar miễn phí 2 nhóm. Trên macOS 27, dùng Hidden Bar bản GitHub: bản App Store không giấu được icon ở đó.'),
           ('Giấu icon thanh menu mà không cần app được không?',
            'Bạn tắt icon được trong Cài đặt hệ thống, Thanh menu, hoặc giữ Command rồi kéo icon ra khỏi thanh. Icon khi đó mất hẳn, không phải bị giấu, tới khi bạn bật lại.'),
@@ -11688,5 +11693,1212 @@ dict(
         ("Mẹo Mintangle, có clip ngắn", "{HOME}meo-mintangle/", "Chia đôi, chia góc, chia ba bằng bàn phím."),
         ("Mẹo Mintclip, có clip ngắn", "{HOME}meo-mintclip/", "Mở lịch sử bằng phím, tìm, dán lại.")],
   alt="mac-keyboard-shortcuts"),
+
+]
+
+
+# --- Wave 7, part C, clean by app (items 63 to 65), 18/12/2026, layout A.
+GUIDES += [
+
+# 63. clear-slack-cache-mac (EN)
+dict(
+  lang="en", slug="clear-slack-cache-mac", topic="apps", date="2026-12-18", read="5 min read", layout="A",
+  title="How to Clear Slack Cache on Mac Safely (2026) | Tidymint",
+  desc="Clear Slack cache on Mac with Clear Cache and Restart, find the right Slack folder for the App Store or direct version, and keep logins and workspace data.",
+  crumb="Clear Slack cache",
+  h1="How to Clear Slack Cache on Mac",
+  dek="Slack keeps pages, images and scripts on your Mac so it opens fast. When it loads wrong or grows large, clear the cache. Here are two ways, and what to leave alone.",
+  side="Clear Slack's cache and logs. Logins and workspace data stay locked.",
+  tldr="",
+  toc=[("slack", "Clear Cache and Restart in Slack"),
+       ("where", "Where Slack keeps its data"),
+       ("tidymint", "Clear Slack cache with Tidymint"),
+       ("faq", "FAQ")],
+  howto=("Clear Slack cache on Mac",
+         ["Open the Slack desktop app.",
+          "Click Help in the menu bar at the top of the screen.",
+          "Choose Troubleshooting.",
+          "Click Clear Cache and Restart, then wait for Slack to open again."]),
+  body='''
+<p>Slack shows a blank window, messages won't load, or its folder on your Mac keeps growing. Clearing the cache is the first thing Slack itself suggests, and it takes a minute.</p>
+<p class="answer"><b>The short answer:</b> in Slack, click <b>Help → Troubleshooting → Clear Cache and Restart</b> in the menu bar. Slack clears its cache and opens again. To clear Slack's caches and logs while its sign-in data stays locked, quit Slack with <kbd>⌘</kbd><kbd>Q</kbd> and use Tidymint.</p>
+<div class="tbl"><table class="ways"><tr><th>Way</th><th>Works with</th><th>Note</th></tr>
+<tr><td>Clear Cache and Restart</td><td>Any Slack desktop app</td><td>Built into Slack, restarts it</td></tr>
+<tr><td>Tidymint Clean by App</td><td>Slack from the Mac App Store</td><td>Logins and workspace data stay locked</td></tr></table></div>
+
+<h2 id="slack">Clear Cache and Restart in Slack</h2>
+<p>Good for you if Slack won't load, shows old content, or behaves oddly after an update. Slack's help center lists this as step one for loading trouble.</p>
+<ol>
+<li>Open the Slack desktop app.</li>
+<li>Click <b>Help</b> in the menu bar at the top of your screen.</li>
+<li>Choose <b>Troubleshooting</b>, then click <b>Clear Cache and Restart</b>.</li>
+</ol>
+<p>Slack closes and opens again. The first screens may load a little slower while Slack fetches them again. We checked that the menu item is still there in Slack 4.53 for Mac.</p>
+
+<h2 id="where">Where Slack keeps its data</h2>
+<p>Slack has two desktop apps for Mac: one from the Mac App Store and one you download from slack.com. They keep their data in different folders:</p>
+<ul>
+<li>Mac App Store: <code>~/Library/Containers/com.tinyspeck.slackmacgap/Data/Library/Application Support/Slack</code></li>
+<li>Downloaded from slack.com: <code>~/Library/Application Support/Slack</code></li>
+</ul>
+<p>To see which one you have, click <b>Slack → About Slack</b>. The App Store version says so in that window.</p>
+<p>Slack's own help uses these folders for one thing only: a clean reinstall when an update fails. You quit Slack, move the app to the Trash, empty this folder, and download Slack again. Treat that as starting over, not as clearing a cache. The same folder holds the files Tidymint labels <b>Login and workspace data</b>.</p>
+<div class="ptip"><p><b>Pro tip:</b> try <b>Clear Cache and Restart</b> before any reinstall. It's the step Slack suggests first, and you don't have to download anything.</p></div>
+
+<h2 id="tidymint">Clear Slack cache with Tidymint</h2>
+<p>Good for you if you want to see how much space Slack's cache takes, and clear it without going near your sign-in data.</p>
+<ol>
+<li>Quit Slack. In Tidymint, click <b>Clean by App</b>, then <b>Slack</b>.</li>
+<li>Check the groups. <b>Cache and logs</b> is marked <b>Safe</b> and ticked. <b>Login and workspace data</b> is <b>Locked</b>.</li>
+<li>Click <b>Move to Trash</b>, then confirm.</li>
+</ol>
+<figure class="fig-app wide"><img src="../byapp.jpg" alt="Clean by App in Tidymint: the Slack row shows Cache and logs, and Login and workspace data" width="1600" height="1079" loading="lazy"><figcaption>Clean by App in Tidymint: the Slack row shows Cache and logs, and Login and workspace data.</figcaption></figure>
+<p>The cache group holds pages, images and scripts that load again from Slack's servers, plus logs and finished crash reports. If Slack is still open, Tidymint asks you to quit it first, since it may be writing to these files. Everything goes to the Trash, and Undo puts it back while it's still there.</p>
+<p>Tidymint reads the Mac App Store version's folder. If you downloaded Slack from slack.com, Slack doesn't appear in Clean by App: use <b>Clear Cache and Restart</b>. For caches from other apps, see <a href="{HOME}clear-cache-mac/">how to clear cache on Mac</a>.</p>
+''',
+  faq=[("Will clearing Slack cache delete my messages?",
+        "No. Tidymint's cache group holds pages, images and scripts that load again from Slack's servers, and the folders with logins and workspace data stay locked. Slack suggests Clear Cache and Restart as a first fix for loading problems."),
+       ("Where is the Slack cache on Mac?",
+        "It depends on your version. The Mac App Store version keeps its data in ~/Library/Containers/com.tinyspeck.slackmacgap/Data/Library/Application Support/Slack. The version from slack.com uses ~/Library/Application Support/Slack. Check yours in Slack → About Slack."),
+       ("Can I clear Slack cache while Slack is open?",
+        "With Slack's own Clear Cache and Restart, yes: Slack restarts itself. Tidymint is different. If Slack is open, Tidymint asks you to quit it first, because Slack may be writing to those files."),
+       ("Why doesn't Slack show up in Tidymint?",
+        "Tidymint's Slack rule reads the Mac App Store version's folder. If you downloaded Slack from slack.com, or there's no Slack data on this Mac, it isn't listed. Use Clear Cache and Restart in Slack instead.")],
+  sources=[("Slack Help: Troubleshoot connection issues (Clear Cache and Restart)", "https://slack.com/help/articles/205138367-Troubleshoot-connection-issues"),
+           ("Slack Help: Update the Slack desktop app (App Store and direct download folders)", "https://slack.com/help/articles/360048367814-Update-the-Slack-desktop-app")],
+  related=[],
+  more=[("How to clear cache on Mac", "{HOME}clear-cache-mac/", "What is safe to delete in your caches, and what to leave alone."),
+        ("Telegram and WhatsApp taking up space on Mac", "{HOME}telegram-whatsapp-storage-mac/", "Clear chat media and cache, keep your messages."),
+        ("How to clear Outlook cache on Mac", "{HOME}clear-outlook-cache-mac/", "Clear caches and logs, keep your mailbox."),
+        ("How to free up space on Mac: 10 safe ways", "{HOME}free-up-space-mac/", "Caches, downloads, large and duplicate files, old apps.")],
+  alt="xoa-cache-slack-mac"),
+
+# 63. xoa-cache-slack-mac (VI)
+dict(
+  lang="vi", slug="xoa-cache-slack-mac", topic="apps", date="2026-12-18", read="5 phút đọc", layout="A",
+  title="Xoá cache Slack trên Mac, giữ đăng nhập (2026) | Tidymint",
+  desc="Xoá cache Slack trên Mac bằng Clear Cache and Restart, tìm đúng thư mục của bản App Store hay bản tải từ slack.com, giữ nguyên đăng nhập và dữ liệu workspace.",
+  crumb="Xoá cache Slack",
+  h1="Cách xoá cache Slack trên Mac",
+  dek="Slack giữ giao diện, ảnh và script trên Mac để mở cho nhanh. Khi Slack tải sai hoặc phình to, xoá cache là đủ. Bài này chỉ hai cách, và phần không nên đụng vào.",
+  side="Dọn bộ nhớ đệm và nhật ký Slack. Đăng nhập và dữ liệu workspace luôn được khoá.",
+  tldr="",
+  toc=[("slack", "Clear Cache and Restart trong Slack"),
+       ("noi-luu", "Slack lưu dữ liệu ở đâu"),
+       ("tidymint", "Xoá cache Slack bằng Tidymint"),
+       ("faq", "Câu hỏi thường gặp")],
+  howto=("Xoá cache Slack trên Mac",
+         ["Mở app Slack trên Mac.",
+          "Bấm Help trên thanh menu ở đầu màn hình.",
+          "Chọn Troubleshooting.",
+          "Bấm Clear Cache and Restart, rồi đợi Slack mở lại."]),
+  body='''
+<p>Slack hiện cửa sổ trắng, tin nhắn không tải, hoặc thư mục của Slack trên Mac cứ lớn dần. Xoá cache là việc đầu tiên chính Slack khuyên làm, và chỉ mất một phút.</p>
+<p class="answer"><b>Trả lời ngắn:</b> trong Slack, bấm <b>Help → Troubleshooting → Clear Cache and Restart</b> trên thanh menu. Slack xoá bộ nhớ đệm rồi tự mở lại. Muốn dọn bộ nhớ đệm và nhật ký của Slack mà dữ liệu đăng nhập vẫn được khoá, thoát Slack bằng <kbd>⌘</kbd><kbd>Q</kbd> rồi dùng Tidymint.</p>
+<div class="tbl"><table class="ways"><tr><th>Cách</th><th>Dùng được với</th><th>Ghi chú</th></tr>
+<tr><td>Clear Cache and Restart</td><td>Mọi bản Slack cho máy tính</td><td>Có sẵn trong Slack, Slack tự mở lại</td></tr>
+<tr><td>Dọn theo ứng dụng của Tidymint</td><td>Slack tải từ Mac App Store</td><td>Đăng nhập và dữ liệu workspace luôn được khoá</td></tr></table></div>
+
+<h2 id="slack">Clear Cache and Restart trong Slack</h2>
+<p>Hợp khi Slack không tải được, hiện nội dung cũ, hoặc chạy lạ sau khi cập nhật. Trung tâm trợ giúp của Slack ghi đây là bước đầu tiên khi Slack tải lỗi.</p>
+<ol>
+<li>Mở app Slack trên Mac.</li>
+<li>Bấm <b>Help</b> trên thanh menu ở đầu màn hình.</li>
+<li>Chọn <b>Troubleshooting</b>, rồi bấm <b>Clear Cache and Restart</b>.</li>
+</ol>
+<p>Slack đóng rồi mở lại. Vài màn hình đầu có thể tải chậm hơn một chút vì Slack lấy lại từ máy chủ. Chúng tôi đã kiểm mục menu này vẫn có trong Slack 4.53 cho Mac.</p>
+
+<h2 id="noi-luu">Slack lưu dữ liệu ở đâu</h2>
+<p>Slack có hai bản cho Mac: bản trên Mac App Store và bản tải từ slack.com. Hai bản lưu dữ liệu ở hai thư mục khác nhau:</p>
+<ul>
+<li>Bản Mac App Store: <code>~/Library/Containers/com.tinyspeck.slackmacgap/Data/Library/Application Support/Slack</code></li>
+<li>Bản tải từ slack.com: <code>~/Library/Application Support/Slack</code></li>
+</ul>
+<p>Muốn biết mình dùng bản nào, bấm <b>Slack → About Slack</b>. Bản App Store có ghi rõ trong cửa sổ đó.</p>
+<p>Hướng dẫn của Slack chỉ dùng các thư mục này cho một việc: cài lại sạch khi cập nhật lỗi. Bạn thoát Slack, bỏ app vào Thùng rác, làm trống thư mục này rồi tải Slack về lại. Hãy coi đó là làm lại từ đầu, không phải xoá cache. Cũng thư mục này chứa các file Tidymint gắn nhãn <b>Đăng nhập và dữ liệu workspace</b>.</p>
+<div class="ptip"><p><b>Mẹo:</b> thử <b>Clear Cache and Restart</b> trước khi cài lại. Đây là bước Slack khuyên làm đầu tiên, và không phải tải gì về.</p></div>
+
+<h2 id="tidymint">Xoá cache Slack bằng Tidymint</h2>
+<p>Hợp khi bạn muốn xem cache Slack chiếm bao nhiêu chỗ, và dọn nó mà không đụng tới dữ liệu đăng nhập.</p>
+<ol>
+<li>Thoát Slack. Trong Tidymint, bấm <b>Dọn theo ứng dụng</b>, rồi <b>Slack</b>.</li>
+<li>Xem các nhóm. <b>Bộ nhớ đệm và nhật ký</b> có nhãn <b>An toàn</b> và được chọn sẵn. <b>Đăng nhập và dữ liệu workspace</b> luôn <b>Khoá</b>.</li>
+<li>Bấm <b>Chuyển vào Thùng rác</b>, rồi xác nhận.</li>
+</ol>
+<figure class="fig-app wide"><img src="../byapp.jpg" alt="Dọn theo ứng dụng trong Tidymint: dòng Slack ghi Bộ nhớ đệm và nhật ký, cùng Đăng nhập và dữ liệu workspace" width="1600" height="1079" loading="lazy"><figcaption>Dọn theo ứng dụng trong Tidymint: dòng Slack ghi Bộ nhớ đệm và nhật ký, cùng Đăng nhập và dữ liệu workspace.</figcaption></figure>
+<p>Nhóm bộ nhớ đệm gồm giao diện, ảnh, script sẽ tải lại từ máy chủ Slack, cùng nhật ký và báo cáo lỗi đã gửi xong. Nếu Slack còn mở, Tidymint nhắc bạn tắt trước, vì app có thể đang ghi vào các file này. Mọi thứ luôn vào Thùng rác trước, và Hoàn tác trả lại khi chúng còn trong Thùng rác.</p>
+<p>Tidymint đọc thư mục của bản Mac App Store. Nếu bạn tải Slack từ slack.com, Slack sẽ không hiện trong Dọn theo ứng dụng: hãy dùng <b>Clear Cache and Restart</b>. Bộ nhớ đệm của các app khác: xem <a href="{HOME}xoa-bo-nho-dem-macbook/">cách xoá bộ nhớ đệm trên MacBook</a>.</p>
+''',
+  faq=[("Xoá cache Slack có mất tin nhắn không?",
+        "Không. Nhóm bộ nhớ đệm của Tidymint chỉ gồm giao diện, ảnh, script tải lại được từ máy chủ Slack; thư mục đăng nhập và dữ liệu workspace luôn được khoá. Slack khuyên Clear Cache and Restart là bước đầu khi app tải lỗi."),
+       ("Cache Slack trên Mac nằm ở đâu?",
+        "Tuỳ bản. Bản Mac App Store lưu ở ~/Library/Containers/com.tinyspeck.slackmacgap/Data/Library/Application Support/Slack. Bản tải từ slack.com lưu ở ~/Library/Application Support/Slack. Xem bản của bạn ở Slack → About Slack."),
+       ("Slack đang mở có xoá cache được không?",
+        "Với Clear Cache and Restart của Slack thì được: Slack tự khởi động lại. Tidymint thì khác. Nếu Slack đang mở, Tidymint nhắc bạn tắt trước, vì Slack có thể đang ghi vào các file đó."),
+       ("Vì sao Tidymint không thấy Slack?",
+        "Luật Slack của Tidymint đọc thư mục của bản Mac App Store. Nếu bạn tải Slack từ slack.com, hoặc máy chưa có dữ liệu Slack, app sẽ không hiện. Khi đó dùng Clear Cache and Restart trong Slack.")],
+  sources=[("Slack Help: Troubleshoot connection issues (Clear Cache and Restart)", "https://slack.com/help/articles/205138367-Troubleshoot-connection-issues"),
+           ("Slack Help: Update the Slack desktop app (thư mục của bản App Store và bản tải trực tiếp)", "https://slack.com/help/articles/360048367814-Update-the-Slack-desktop-app")],
+  related=[],
+  more=[("Cách xoá bộ nhớ đệm trên MacBook", "{HOME}xoa-bo-nho-dem-macbook/", "Phần nào xoá được, phần nào nên để yên."),
+        ("Telegram, WhatsApp chiếm dung lượng Mac", "{HOME}telegram-whatsapp-chiem-dung-luong-mac/", "Dọn ảnh, video và bộ nhớ đệm, giữ tin nhắn."),
+        ("Cách xoá cache Outlook trên Mac", "{HOME}xoa-cache-outlook-mac/", "Dọn bộ nhớ đệm, nhật ký, giữ hộp thư."),
+        ("10 cách giải phóng dung lượng MacBook", "{HOME}giai-phong-dung-luong-macbook/", "Bộ nhớ đệm, file tải về, file lớn, file trùng, app cũ.")],
+  alt="clear-slack-cache-mac"),
+
+# 64. telegram-whatsapp-storage-mac (EN)
+dict(
+  lang="en", slug="telegram-whatsapp-storage-mac", topic="apps", date="2026-12-18", read="6 min read", layout="A",
+  title="Clear Telegram and WhatsApp Cache on Mac (2026) | Tidymint",
+  desc="Telegram or WhatsApp taking up space on Mac? Clear Telegram's cache in Storage Usage, cut WhatsApp auto-downloads, and clean old chat media month by month.",
+  crumb="Telegram and WhatsApp storage",
+  h1="Telegram and WhatsApp Taking Up Space on Mac? Clear the Cache",
+  dek="Every photo and video you open in a chat is kept on your Mac. Here is how to clear Telegram's cache, keep WhatsApp from filling up, and clean old chat media safely.",
+  side="Clean old chat media month by month. Messages and logins stay locked.",
+  tldr="",
+  toc=[("why", "Why chat apps grow on a Mac"),
+       ("telegram", "Clear Telegram cache on Mac"),
+       ("whatsapp", "Keep WhatsApp from filling up your Mac"),
+       ("tidymint", "Clean chat media with Tidymint"),
+       ("faq", "FAQ")],
+  howto=("Clear Telegram cache on Mac",
+         ["Open Telegram and go to Settings.",
+          "Click Data and Storage, then Storage Usage.",
+          "Wait while Telegram works out how much space it uses.",
+          "Click Clear Entire Cache, or pick the media types to clear."]),
+  body='''
+<p>Your chat apps take gigabytes on your Mac, and you'd like that space back without losing a conversation. The good news: most of it is media you've already seen.</p>
+<p class="answer"><b>The short answer:</b> in Telegram, open <b>Settings → Data and Storage → Storage Usage</b> and clear the cache. Your media stays in the Telegram cloud. In WhatsApp, save the files you want to keep, then cut what downloads on its own in <b>Settings → Chats → Media auto-download</b>. To clean old chat media month by month in both apps, quit them and use Tidymint.</p>
+<div class="tbl"><table class="ways"><tr><th>Way</th><th>Works in</th><th>Note</th></tr>
+<tr><td>Storage Usage</td><td>Telegram</td><td>Media downloads again from the cloud</td></tr>
+<tr><td>Media auto-download</td><td>WhatsApp</td><td>Stops new media piling up</td></tr>
+<tr><td>Tidymint Clean by App</td><td>Telegram and WhatsApp</td><td>Messages and logins stay locked</td></tr></table></div>
+
+<h2 id="why">Why chat apps grow on a Mac</h2>
+<p>Telegram keeps your chats in its cloud. When you open a photo or video, a copy goes into Telegram's cache on your Mac. Telegram's FAQ says the app itself needs less than 100 MB; the rest is that cache.</p>
+<p>WhatsApp on a Mac is a linked device. WhatsApp's help says your phone sends a copy of your recent message history to the Mac, where it's stored locally, though not every chat syncs. Media you open but don't save goes into a cache folder.</p>
+<p>So the space is mostly media from chats you've already opened. Your messages are a much smaller part, and they're the part to keep.</p>
+
+<h2 id="telegram">Clear Telegram cache on Mac</h2>
+<p>Good for you if Telegram is the big one. These steps are for Telegram for macOS, the native Mac app.</p>
+<ol>
+<li>Open Telegram, then go to <b>Settings → Data and Storage → Storage Usage</b>.</li>
+<li>Wait while Telegram works out how much space it uses.</li>
+<li>Click <b>Clear Entire Cache</b>, or choose media types such as photos, videos or files and clear only those.</li>
+</ol>
+<p>Telegram says cleared media stays in its cloud, and you can download it again when you need it. To keep the cache from growing back, set <b>Keep Media</b> for <b>Private Chats</b>, <b>Group Chats</b> and <b>Channels</b>. Photos, videos and files you haven't opened in that time are removed from your Mac. <b>Maximum Cache Size</b> caps the total: past the limit, Telegram removes the oldest media first.</p>
+<div class="ptip"><p><b>Pro tip:</b> channels and large groups often take the most space. A short Keep Media time for <b>Channels</b> alone can stop most of the growth.</p></div>
+
+<h2 id="whatsapp">Keep WhatsApp from filling up your Mac</h2>
+<p>Good for you if WhatsApp grows every week. WhatsApp's help says a photo you open on your computer isn't saved for good until you download it, so save what matters first.</p>
+<ol>
+<li>To keep a file, click it, click the <b>Menu</b> icon, then <b>Save to downloads</b>.</li>
+<li>To stop new media piling up, open <b>Settings → Chats → Media auto-download</b> and untick the types you don't need.</li>
+</ol>
+<p>WhatsApp on a Mac keeps only part of your history; your phone has the full one. Before you clean media on the Mac, check that the chats you care about are still on your phone.</p>
+
+<h2 id="tidymint">Clean chat media with Tidymint</h2>
+<p>Good for you if you want to see how much each app holds and clean old media first, by month.</p>
+<ol>
+<li>Quit Telegram and WhatsApp. In Tidymint, click <b>Clean by App</b>, then <b>Telegram</b> or <b>WhatsApp</b>.</li>
+<li>Check the groups. Temporary files, logs and cache are marked <b>Safe</b> and ticked. <b>Photos, videos and files in chats</b> waits for you to choose. <b>Messages and login</b> is <b>Locked</b>.</li>
+<li>Pick media by month, or choose <b>Older than 3 months</b>, <b>6 months</b> or <b>1 year</b>. Click <b>Move to Trash</b>, then confirm.</li>
+</ol>
+<figure class="fig-app wide"><img src="../byapp.jpg" alt="Clean by App in Tidymint: Telegram and WhatsApp rows show chat media apart from messages and login" width="1600" height="1079" loading="lazy"><figcaption>Clean by App in Tidymint: Telegram and WhatsApp rows show chat media apart from messages and login.</figcaption></figure>
+<p>Chat media is never ticked for you. For Telegram, Tidymint notes that media downloads again from its servers when you open the chat. For WhatsApp, the note is stricter: media you clean is gone from this Mac, and stays on your phone only if the chat is still there. If an app is still open, Tidymint asks you to quit it first. Everything goes to the Trash, and Undo puts it back while it's still there.</p>
+<p>Tidymint covers Telegram for macOS. Telegram Desktop, the cross-platform app, isn't listed. For other big folders, see <a href="{HOME}find-large-files-mac/">how to find large files on Mac</a>.</p>
+''',
+  faq=[("Does clearing Telegram cache delete messages?",
+        "No. Clearing the cache removes local copies of media. Telegram says media from cloud chats stays in its cloud and downloads again when you open it. In Tidymint, Telegram's messages and login are locked."),
+       ("Where does WhatsApp store files on Mac?",
+        "WhatsApp's help says media you open but don't save goes to a cache folder, and Save to downloads keeps a file for good. Tidymint finds WhatsApp's chat media in its shared folder and shows it month by month."),
+       ("Will deleting WhatsApp media on Mac delete it from my phone?",
+        "Cleaning with Tidymint removes the files from this Mac only. Tidymint's note says they stay on your phone if the chat is still there; otherwise they may be gone for good. Check your phone first."),
+       ("How do I stop Telegram from using so much space?",
+        "In Settings → Data and Storage → Storage Usage, set Keep Media for private chats, groups and channels, and set Maximum Cache Size. Telegram then removes media you haven't opened, oldest first.")],
+  sources=[("Telegram FAQ (storage and cache)", "https://telegram.org/faq"),
+           ("Telegram Blog: Clearing Cache and Keep Media", "https://telegram.org/blog/cache-and-stickers"),
+           ("WhatsApp Help: How to download media files on Mac and Windows computers", "https://faq.whatsapp.com/2607164852789714/"),
+           ("WhatsApp Help: How to configure auto-download", "https://faq.whatsapp.com/366146522333492/"),
+           ("WhatsApp Help: About message history on linked devices", "https://faq.whatsapp.com/653480766448040/")],
+  related=[],
+  more=[("How to clear Slack cache on Mac", "{HOME}clear-slack-cache-mac/", "Clear Slack's cache, keep your logins."),
+        ("How to find large files on Mac", "{HOME}find-large-files-mac/", "See which files take the most space."),
+        ("How to clear cache on Mac", "{HOME}clear-cache-mac/", "What is safe to delete in your caches, and what to leave alone."),
+        ("How to free up space on Mac: 10 safe ways", "{HOME}free-up-space-mac/", "Caches, downloads, large and duplicate files, old apps.")],
+  alt="telegram-whatsapp-chiem-dung-luong-mac"),
+
+# 64. telegram-whatsapp-chiem-dung-luong-mac (VI)
+dict(
+  lang="vi", slug="telegram-whatsapp-chiem-dung-luong-mac", topic="apps", date="2026-12-18", read="6 phút đọc", layout="A",
+  title="Telegram, WhatsApp chiếm dung lượng Mac (2026) | Tidymint",
+  desc="Telegram, WhatsApp chiếm nhiều dung lượng Mac? Xoá cache Telegram trong Storage Usage, giảm tự tải media WhatsApp, dọn ảnh video cũ theo tháng, giữ tin nhắn.",
+  crumb="Telegram, WhatsApp chiếm dung lượng",
+  h1="Telegram, WhatsApp chiếm dung lượng Mac: dọn sao cho không mất tin nhắn",
+  dek="Mỗi ảnh, video bạn mở trong cuộc trò chuyện đều được giữ lại trên Mac. Bài này chỉ cách xoá cache Telegram, giữ WhatsApp không phình, và dọn media cũ an toàn.",
+  side="Dọn ảnh, video cũ trong tin nhắn theo tháng. Tin nhắn và đăng nhập luôn được khoá.",
+  tldr="",
+  toc=[("vi-sao", "Vì sao app chat phình to trên Mac"),
+       ("telegram", "Xoá cache Telegram trên Mac"),
+       ("whatsapp", "Giữ WhatsApp không làm đầy Mac"),
+       ("tidymint", "Dọn media tin nhắn bằng Tidymint"),
+       ("faq", "Câu hỏi thường gặp")],
+  howto=("Xoá cache Telegram trên Mac",
+         ["Mở Telegram, vào Settings.",
+          "Bấm Data and Storage, rồi Storage Usage.",
+          "Đợi Telegram tính xong dung lượng đang dùng.",
+          "Bấm Clear Entire Cache, hoặc chọn loại media muốn xoá."]),
+  body='''
+<p>App chat chiếm vài GB trên Mac, và bạn muốn lấy lại chỗ mà không mất cuộc trò chuyện nào. Tin tốt: phần lớn là ảnh, video bạn đã xem rồi.</p>
+<p class="answer"><b>Trả lời ngắn:</b> trong Telegram, mở <b>Settings → Data and Storage → Storage Usage</b> rồi xoá cache. Media vẫn nằm trên cloud Telegram. Trong WhatsApp, lưu file muốn giữ, rồi giảm phần tự tải ở <b>Settings → Chats → Media auto-download</b>. Muốn dọn media cũ theo tháng ở cả hai app, thoát app rồi dùng Tidymint.</p>
+<div class="tbl"><table class="ways"><tr><th>Cách</th><th>Dùng được ở</th><th>Ghi chú</th></tr>
+<tr><td>Storage Usage</td><td>Telegram</td><td>Media tải lại được từ cloud</td></tr>
+<tr><td>Media auto-download</td><td>WhatsApp</td><td>Chặn media mới dồn thêm</td></tr>
+<tr><td>Dọn theo ứng dụng của Tidymint</td><td>Telegram và WhatsApp</td><td>Tin nhắn và đăng nhập luôn được khoá</td></tr></table></div>
+
+<h2 id="vi-sao">Vì sao app chat phình to trên Mac</h2>
+<p>Telegram giữ cuộc trò chuyện trên cloud. Khi bạn mở một ảnh hay video, một bản sao vào bộ nhớ đệm của Telegram trên Mac. Trang hỏi đáp của Telegram ghi bản thân app cần dưới 100 MB; phần còn lại là bộ nhớ đệm đó.</p>
+<p>WhatsApp trên Mac là thiết bị liên kết. Trợ giúp của WhatsApp ghi điện thoại gửi bản sao lịch sử tin nhắn gần đây sang Mac và lưu trên máy, dù không phải cuộc trò chuyện nào cũng đồng bộ. Media bạn mở mà không lưu sẽ nằm trong thư mục bộ nhớ đệm.</p>
+<p>Vì vậy chỗ bị chiếm chủ yếu là media của các cuộc trò chuyện đã mở. Tin nhắn chỉ là phần nhỏ, và là phần cần giữ.</p>
+
+<h2 id="telegram">Xoá cache Telegram trên Mac</h2>
+<p>Hợp khi Telegram là app nặng nhất. Các bước dưới đây cho Telegram for macOS, app viết riêng cho Mac.</p>
+<ol>
+<li>Mở Telegram, vào <b>Settings → Data and Storage → Storage Usage</b>.</li>
+<li>Đợi Telegram tính xong dung lượng đang dùng.</li>
+<li>Bấm <b>Clear Entire Cache</b>, hoặc chọn loại media như ảnh, video, file và chỉ xoá loại đó.</li>
+</ol>
+<p>Telegram ghi media đã xoá vẫn nằm trên cloud, cần thì tải lại. Để bộ nhớ đệm không phình lại, đặt <b>Keep Media</b> cho <b>Private Chats</b>, <b>Group Chats</b> và <b>Channels</b>. Ảnh, video, file không mở trong khoảng đó sẽ bị xoá khỏi Mac. <b>Maximum Cache Size</b> đặt mức trần: vượt mức thì Telegram xoá media cũ nhất trước.</p>
+<div class="ptip"><p><b>Mẹo:</b> kênh và nhóm đông thường chiếm nhiều chỗ nhất. Chỉ cần đặt Keep Media ngắn cho <b>Channels</b> là chặn được phần lớn.</p></div>
+
+<h2 id="whatsapp">Giữ WhatsApp không làm đầy Mac</h2>
+<p>Hợp khi WhatsApp lớn dần mỗi tuần. Trợ giúp của WhatsApp ghi ảnh mở trên máy tính chưa được lưu lâu dài cho tới khi bạn tải về, nên lưu thứ quan trọng trước.</p>
+<ol>
+<li>Muốn giữ một file: bấm vào file, bấm biểu tượng <b>Menu</b>, chọn <b>Save to downloads</b>.</li>
+<li>Muốn chặn media mới dồn thêm: mở <b>Settings → Chats → Media auto-download</b> và bỏ chọn các loại không cần.</li>
+</ol>
+<p>WhatsApp trên Mac chỉ giữ một phần lịch sử; điện thoại mới có đủ. Trước khi dọn media trên Mac, kiểm tra các cuộc trò chuyện quan trọng vẫn còn trên điện thoại.</p>
+
+<h2 id="tidymint">Dọn media tin nhắn bằng Tidymint</h2>
+<p>Hợp khi bạn muốn xem mỗi app giữ bao nhiêu và dọn media cũ trước, theo từng tháng.</p>
+<ol>
+<li>Thoát Telegram và WhatsApp. Trong Tidymint, bấm <b>Dọn theo ứng dụng</b>, rồi <b>Telegram</b> hoặc <b>WhatsApp</b>.</li>
+<li>Xem các nhóm. File tạm, nhật ký, bộ nhớ đệm có nhãn <b>An toàn</b> và được chọn sẵn. <b>Ảnh, video, file trong tin nhắn</b> để bạn tự chọn. <b>Tin nhắn và đăng nhập</b> luôn <b>Khoá</b>.</li>
+<li>Chọn media theo tháng, hoặc chọn <b>Cũ hơn 3 tháng</b>, <b>6 tháng</b> hay <b>1 năm</b>. Bấm <b>Chuyển vào Thùng rác</b>, rồi xác nhận.</li>
+</ol>
+<figure class="fig-app wide"><img src="../byapp.jpg" alt="Dọn theo ứng dụng trong Tidymint: dòng Telegram và WhatsApp tách media tin nhắn khỏi tin nhắn và đăng nhập" width="1600" height="1079" loading="lazy"><figcaption>Dọn theo ứng dụng trong Tidymint: dòng Telegram và WhatsApp tách media tin nhắn khỏi tin nhắn và đăng nhập.</figcaption></figure>
+<p>Media tin nhắn không bao giờ được chọn sẵn. Với Telegram, Tidymint ghi chú media sẽ tải lại từ máy chủ khi mở lại cuộc trò chuyện. Với WhatsApp, ghi chú chặt hơn: dọn là mất trên máy này, chỉ còn trên điện thoại nếu cuộc trò chuyện còn. Nếu app còn mở, Tidymint nhắc bạn tắt trước. Mọi thứ luôn vào Thùng rác trước, và Hoàn tác trả lại khi chúng còn trong Thùng rác.</p>
+<p>Tidymint hỗ trợ Telegram for macOS. Telegram Desktop, bản dùng chung nhiều nền tảng, chưa có trong danh sách. Thư mục lớn khác trên máy: xem <a href="{HOME}tim-file-lon-tren-mac/">cách tìm file lớn trên Mac</a>.</p>
+''',
+  faq=[("Xoá cache Telegram có mất tin nhắn không?",
+        "Không. Xoá cache chỉ bỏ bản sao media trên máy. Telegram ghi media trong cuộc trò chuyện cloud vẫn nằm trên cloud và tải lại khi bạn mở. Trong Tidymint, tin nhắn và đăng nhập của Telegram luôn được khoá."),
+       ("WhatsApp lưu file ở đâu trên Mac?",
+        "Trợ giúp của WhatsApp ghi media mở mà không lưu sẽ nằm trong thư mục bộ nhớ đệm, còn Save to downloads giữ file lâu dài. Tidymint tìm media tin nhắn trong thư mục dùng chung của WhatsApp và chia theo tháng."),
+       ("Xoá media WhatsApp trên Mac có mất trên điện thoại không?",
+        "Dọn bằng Tidymint chỉ xoá file trên Mac này. Ghi chú của Tidymint nói file vẫn còn trên điện thoại nếu cuộc trò chuyện còn; nếu không thì có thể mất hẳn. Hãy kiểm tra điện thoại trước."),
+       ("Làm sao để Telegram bớt chiếm dung lượng?",
+        "Vào Settings → Data and Storage → Storage Usage, đặt Keep Media cho chat riêng, nhóm và kênh, rồi đặt Maximum Cache Size. Telegram sẽ tự xoá media lâu không mở, cũ nhất trước.")],
+  sources=[("Telegram FAQ (dung lượng và bộ nhớ đệm)", "https://telegram.org/faq"),
+           ("Telegram Blog: Clearing Cache và Keep Media", "https://telegram.org/blog/cache-and-stickers"),
+           ("WhatsApp Help: Tải file media trên máy Mac và Windows", "https://faq.whatsapp.com/2607164852789714/"),
+           ("WhatsApp Help: Cài đặt tự động tải xuống", "https://faq.whatsapp.com/366146522333492/"),
+           ("WhatsApp Help: Lịch sử tin nhắn trên thiết bị liên kết", "https://faq.whatsapp.com/653480766448040/")],
+  related=[],
+  more=[("Cách xoá cache Slack trên Mac", "{HOME}xoa-cache-slack-mac/", "Dọn bộ nhớ đệm Slack, giữ đăng nhập."),
+        ("Zalo chiếm bao nhiêu GB trên MacBook", "{HOME}zalo-chiem-dung-luong-macbook/", "Dọn ảnh, video, file Zalo theo tháng."),
+        ("Cách tìm file lớn trên Mac", "{HOME}tim-file-lon-tren-mac/", "Xem file nào chiếm nhiều chỗ nhất."),
+        ("10 cách giải phóng dung lượng MacBook", "{HOME}giai-phong-dung-luong-macbook/", "Bộ nhớ đệm, file tải về, file lớn, file trùng, app cũ.")],
+  alt="telegram-whatsapp-storage-mac"),
+
+# 65. capcut-storage-mac (EN, pairs with VI capcut-chiem-dung-luong-mac)
+dict(
+  lang="en", slug="capcut-storage-mac", topic="apps", date="2026-12-18", read="6 min read", layout="A",
+  title="Clear CapCut Cache on Mac, Keep Your Projects | Tidymint",
+  desc="CapCut keeps its cache and projects in Movies/CapCut on your Mac. See which folders grow, what's safe to clear, and which folder holds your edits.",
+  crumb="CapCut storage on Mac",
+  h1="CapCut Taking Up Space on Mac? Clear the Cache, Keep Your Projects",
+  dek="CapCut keeps thumbnails, previews, proxies and downloaded effects next to your projects. Here is what each folder holds, how to clear it in CapCut, and what never to delete.",
+  side="Clear CapCut's scratch files. Your projects stay locked.",
+  tldr="",
+  toc=[("where", "Where CapCut keeps its data on Mac"),
+       ("inside", "What's inside, and what's safe to clear"),
+       ("capcut", "Clear the cache in CapCut"),
+       ("finder", "Clear CapCut's scratch files by hand"),
+       ("keep", "What never to delete"),
+       ("tidymint", "Clear CapCut with Tidymint"),
+       ("faq", "FAQ")],
+  howto=("Clear CapCut cache on Mac",
+         ["Open CapCut and click the gear icon on the home screen to open Settings.",
+          "On the Draft tab, click the trash icon next to Cache size.",
+          "On the Performance tab, clear Rendering cache, Proxy and Auto remux files if you need more space.",
+          "Open a project to check it plays as before."]),
+  body='''
+<p>CapCut has filled your Mac's disk, and you're not sure what you can delete without losing an edit. Most of the space is cache that CapCut makes again. One folder is your work.</p>
+<p class="answer"><b>The short answer:</b> CapCut keeps everything in <code>~/Movies/CapCut/User Data</code>. In CapCut, open <b>Settings</b> and click the trash icon next to <b>Cache size</b> on the <b>Draft</b> tab. Never delete the <code>Projects</code> folder: it holds your edits. To clear only the scratch files CapCut rebuilds, quit CapCut with <kbd>⌘</kbd><kbd>Q</kbd> and use Tidymint.</p>
+<div class="tbl"><table class="ways"><tr><th>Way</th><th>What it clears</th><th>Note</th></tr>
+<tr><td>CapCut Settings</td><td>Cache, rendering cache, proxies, remux files</td><td>Built into CapCut</td></tr>
+<tr><td>Finder</td><td>Named scratch folders only</td><td>Quit CapCut first</td></tr>
+<tr><td>Tidymint Clean by App</td><td>Scratch files; you choose the rest</td><td>Projects stay locked</td></tr></table></div>
+
+<h2 id="where">Where CapCut keeps its data on Mac</h2>
+<p>Unlike most apps, CapCut doesn't use your Library folder. It keeps its data in your <b>Movies</b> folder:</p>
+<p><code>~/Movies/CapCut/User Data</code></p>
+<p>To open it, press <kbd>⇧</kbd><kbd>⌘</kbd><kbd>G</kbd> in Finder, paste the path and press Return. We checked this path on a real Mac with CapCut from the App Store. CapCut has no help page on where its Mac data lives.</p>
+<p>The folder that grows is <code>Cache</code>. One editing guide puts it at 15 to 30 GB for people who edit often; that's a user report, not a CapCut figure. On our test Mac, after short test edits, <code>Cache</code> held 764 MB, and most of it sat in folders such as <code>effect</code> that Tidymint leaves alone.</p>
+
+<h2 id="inside">What's inside, and what's safe to clear</h2>
+<div class="tbl"><table><tr><th>Folder</th><th>What it holds</th><th>Safe to clear?</th></tr>
+<tr><td><code>Cache/frameThumbnail</code></td><td>Frame thumbnails on the timeline</td><td class="y">Yes, CapCut rebuilds them</td></tr>
+<tr><td><code>Cache/audioWave</code></td><td>Waveforms of music and voice clips</td><td class="y">Yes, CapCut rebuilds them</td></tr>
+<tr><td><code>Cache/AlgorithmCache</code></td><td>Analysis data for your clips</td><td class="y">Yes, CapCut rebuilds it</td></tr>
+<tr><td><code>Cache/recognize</code>, <code>ttsTemp</code>, <code>tmp</code></td><td>Working files for auto captions and text-to-speech</td><td>Check first: a project may still use them</td></tr>
+<tr><td><code>Cache/prerender</code></td><td>Rendering cache for smooth previews</td><td class="y">Yes, with CapCut's own button</td></tr>
+<tr><td><code>Cache/agencycache</code></td><td>Proxies: low-res copies of your clips</td><td class="y">Yes, with CapCut's own button</td></tr>
+<tr><td><code>Cache/RemuxCache</code></td><td>Clips CapCut converted to play smoothly</td><td class="y">Yes, with CapCut's own button</td></tr>
+<tr><td>Other folders in <code>Cache</code></td><td>Effects, templates, downloaded music, imported files</td><td>Leave alone if unsure</td></tr>
+<tr><td><code>Projects</code></td><td><b>Your projects (drafts)</b></td><td class="n">No</td></tr></table></div>
+<p><code>Cache</code> has a few dozen subfolders. Some hold copies of clips you dragged in, such as <code>ImportMedias</code>. That's why we only suggest the named scratch folders above, never the whole <code>Cache</code> folder.</p>
+
+<h2 id="capcut">Clear the cache in CapCut</h2>
+<p>Good for you if you want the quickest way. CapCut's help center points to the trash icon next to <b>Cache size</b>. On the Mac we checked, CapCut's Settings (the gear icon on the home screen) had these options:</p>
+<div class="tbl"><table><tr><th>Tab</th><th>Option</th><th>What it does</th></tr>
+<tr><td><b>Draft</b></td><td><b>Cache size</b> and a trash icon</td><td>Shows and clears CapCut's cache</td></tr>
+<tr><td><b>Draft</b></td><td><b>Cache</b>: Don't delete, or Auto delete cache from 30 days ago</td><td>Off by default. Pick the second to clear old cache on its own</td></tr>
+<tr><td><b>Performance</b></td><td><b>Rendering cache size</b> and a trash icon</td><td>Clears preview renders</td></tr>
+<tr><td><b>Performance</b></td><td><b>Auto clear</b>: 10 GB</td><td>Old preview renders go once they pass this size. Lower it on a small disk</td></tr>
+<tr><td><b>Performance</b></td><td><b>Proxy size</b>, <b>File size</b> (Auto remux) and trash icons</td><td>Clears proxies and converted clips</td></tr></table></div>
+<p>The <b>Draft</b> tab also has a <b>Save to</b> line that shows where your projects are saved. CapCut doesn't list which folders its cache button clears.</p>
+
+<h2 id="finder">Clear CapCut's scratch files by hand</h2>
+<p>Good for you if you want to clear only what CapCut rebuilds fast, and keep downloaded effects, templates and music.</p>
+<ol>
+<li>Quit CapCut with <kbd>⌘</kbd><kbd>Q</kbd>.</li>
+<li>In Finder, press <kbd>⇧</kbd><kbd>⌘</kbd><kbd>G</kbd> and open <code>~/Movies/CapCut/User Data/Cache</code>.</li>
+<li>Move <code>frameThumbnail</code>, <code>audioWave</code> and <code>AlgorithmCache</code> to the Trash.</li>
+<li>Open CapCut and a project to check everything looks right, then empty the Trash.</li>
+</ol>
+<p>The first time you open a project, it may load a bit slower while CapCut draws thumbnails and waveforms again.</p>
+<div class="ptip"><p><b>Pro tip:</b> leave <code>recognize</code> and <code>ttsTemp</code> while you're still editing a project with auto captions or a text-to-speech voice. Clear them once those projects are exported.</p></div>
+
+<h2 id="keep">What never to delete</h2>
+<ul>
+<li><b>The <code>Projects</code> folder</b> (the <b>Save to</b> line on the Draft tab): your timelines, effects and edits. Delete it and the edits are gone. To remove an old project, delete it from the project list in CapCut.</li>
+<li><b>Exported videos</b>: CapCut saves them where you choose when you export. They're your finished work.</li>
+<li><b>The whole <code>User Data</code> folder</b>: don't delete it in one go. Pick only the scratch folders.</li>
+</ul>
+
+<h2 id="tidymint">Clear CapCut with Tidymint</h2>
+<p>Good for you if you want each folder sorted for you, with the safe part ticked.</p>
+<ol>
+<li>Quit CapCut. In Tidymint, click <b>Clean by App</b>, then <b>CapCut</b>.</li>
+<li>Check the groups. <b>Scratch files</b> (thumbnails, waveforms, analysis caches, logs) is marked <b>Safe</b> and ticked. <b>Captions and voice-over scratch</b> and <b>Rendering cache and proxies</b> wait for you to choose. <b>Projects</b> is <b>Locked</b>.</li>
+<li>Click <b>Move to Trash</b>, then confirm.</li>
+</ol>
+<figure class="fig-app wide"><img src="../byapp.jpg" alt="Clean by App in Tidymint: the CapCut row shows Scratch files, Captions and voice-over scratch, Rendering cache and proxies, and Projects" width="1600" height="1079" loading="lazy"><figcaption>Clean by App in Tidymint: the CapCut row shows Scratch files, Captions and voice-over scratch, Rendering cache and proxies, and Projects.</figcaption></figure>
+<p>Tidymint shows how much space <b>Projects</b> takes, but never touches it. It leaves the other <code>Cache</code> folders alone too, such as <code>ImportMedias</code>, where files you added to a project may sit. If CapCut is still open, Tidymint asks you to quit it first. Everything goes to the Trash, and Undo puts it back while it's still there. To shrink finished videos, see <a href="{HOME}compress-video-mac/">how to compress a video on Mac</a>.</p>
+''',
+  faq=[("Where does CapCut store files on Mac?",
+        "In ~/Movies/CapCut/User Data. The Cache folder holds CapCut's cache, and the Projects folder holds the projects you're editing. Exported videos go wherever you choose when you export. To open the folder, press Shift-Command-G in Finder and paste the path."),
+       ("Will clearing CapCut cache delete my projects?",
+        "Projects live in their own folder, not in Cache. But a project can point to files in Cache, such as imported clips in Cache/ImportMedias, and CapCut doesn't say how far clearing goes. Back up important projects and clear only scratch folders."),
+       ("Should I turn on auto delete in CapCut?",
+        "If your disk is small, yes. On the Draft tab of Settings, set Cache to Auto delete cache from 30 days ago. On the Performance tab, Auto clear caps the rendering cache at 10 GB, and you can lower it."),
+       ("Is it safe to clean CapCut with Tidymint?",
+        "Tidymint ticks only the scratch files CapCut rebuilds. Captions, voice-over, rendering cache and proxies wait for you to choose. Projects are locked. Everything goes to the Trash first, so you can put it back.")],
+  sources=[("CapCut Help: What should I do if the edits don't match the preview? (clear cache on desktop)", "https://www.capcut.com/help/editing-not-match-displayed"),
+           ("Ultimate Systems Blog: CapCut folders and cache paths on Mac and PC", "https://blog.usro.net/2025/08/capcut-folders-cache-mac-and-pc-paths/"),
+           ("EditLogic: Clear CapCut cache without deleting projects", "https://editlogic.io/how-to-clear-capcut-cache-safely-without-deleting-projects-the-ultimate-performance-guide/")],
+  related=[],
+  more=[("How to compress a video on Mac", "{HOME}compress-video-mac/", "Make finished videos smaller before you share them."),
+        ("How to find large files on Mac", "{HOME}find-large-files-mac/", "See which files take the most space."),
+        ("Adobe taking up space on Mac", "{HOME}adobe-storage-mac/", "Media Cache, Camera Raw: what is safe to delete."),
+        ("How to free up space on Mac: 10 safe ways", "{HOME}free-up-space-mac/", "Caches, downloads, large and duplicate files, old apps.")],
+  alt="capcut-chiem-dung-luong-mac"),
+
+]
+
+
+# --- Wave 7, part B, comparisons (items 59 to 62), 18/12/2026, layout A.
+GUIDES += [
+
+# 59. disk-space-analyzer-mac (EN)
+dict(
+  lang="en", slug="disk-space-analyzer-mac", topic="compare", date="2026-12-18", read="7 min read", layout="A",
+  title="OmniDiskSweeper vs GrandPerspective vs DaisyDisk | Tidymint",
+  desc="Disk space analyzers for Mac compared: Storage settings, OmniDiskSweeper, GrandPerspective, DaisyDisk and Space Lens. How each shows space and what it costs.",
+  crumb="Disk space analyzers compared",
+  h1="OmniDiskSweeper, GrandPerspective or DaisyDisk? Disk Space Analyzers for Mac",
+  dek="Your disk is almost full and you don't know why. These apps show where the space went: as a list, rectangles, rings or bubbles. What each one shows, what it costs, and how to choose.",
+  side="See which folders take the most space, then decide.",
+  tldr="",
+  toc=[("matters", "What matters in a disk space analyzer"),
+       ("apps", "The apps worth considering"),
+       ("glance", "At a glance"),
+       ("start", "Getting started with Space Lens"),
+       ("faq", "FAQ")],
+  body='''
+<p>The Storage bar says your Mac is almost full, but not which folders did it. A disk space analyzer measures every folder and shows the biggest ones first, so you know where to look.</p>
+<p>The apps below all measure folders. They differ in how they draw the result (a list, rectangles, rings or bubbles), whether they can delete from the map, which places they can reach, and what they cost.</p>
+<p>Space Lens, part of Tidymint, is ours; we say so where it appears. Prices and versions are as listed on each app's site or the App Store on December 18, 2026. Check them before you buy.</p>
+
+<h2 id="matters">What matters in a disk space analyzer</h2>
+<ul>
+<li><b>The view:</b> a sorted list, a map, or both. A map shows proportions at a glance; a list is easier to read.</li>
+<li><b>Reach:</b> your home folder only, the whole disk, external drives, folders that need an administrator.</li>
+<li><b>Removing:</b> whether you can remove from the map, and whether files go to the Trash first.</li>
+<li><b>Help reading it:</b> notes on what a folder is, and which ones to leave alone.</li>
+<li><b>Price:</b> free, pay once, or a trial with limits.</li>
+<li><b>Upkeep:</b> when it was last updated, and which macOS it supports.</li>
+</ul>
+
+<h2 id="apps">The apps worth considering</h2>
+<h3>Storage settings (built in)</h3>
+<p>Start with what's on your Mac. In <b>System Settings → General → Storage</b>, click the Info button next to a category to see its files by size. In the Documents window, <b>File Browser</b> shows how much space each folder uses.</p>
+<ul>
+<li><b>Good for:</b> a quick look at your own files.</li>
+<li><b>Trade-offs:</b> no map, and System Data stays a single number.</li>
+<li><b>Price:</b> free, built in.</li>
+<li><b>Runs on:</b> every Mac.</li>
+</ul>
+<h3><a href="https://www.omnigroup.com/more" rel="nofollow">OmniDiskSweeper</a></h3>
+<p>OmniDiskSweeper from The Omni Group is the classic list view. Omni's page says it shows the files on your drive, largest to smallest, and lets you move them to the Trash or open them. There is no map: you open folders column by column. The current download on Omni's server is version 1.16, dated September 12, 2025.</p>
+<ul>
+<li><b>Good for:</b> people who like a plain list sorted by size.</li>
+<li><b>Trade-offs:</b> no map and no notes on what a folder is. Omni's page lists no system requirements.</li>
+<li><b>Price:</b> a download from Omni's site, with no price listed.</li>
+<li><b>Runs on:</b> not stated for 1.16; Omni keeps older builds for macOS 10.4 to 10.13.</li>
+</ul>
+<h3><a href="https://grandperspectiv.sourceforge.net" rel="nofollow">GrandPerspective</a></h3>
+<p>GrandPerspective draws your disk as a treemap: each file is a rectangle, and the area of the rectangle is proportional to its size. Deleting from the view is off by default; once you turn it on in Settings, deleted items go to the Trash. It is open source under the GPL. Version 3.8.2 came out on December 6, 2026.</p>
+<ul>
+<li><b>Good for:</b> seeing large single files fast, for free.</li>
+<li><b>Trade-offs:</b> thousands of small rectangles take time to read. The App Store build trails SourceForge by a few weeks.</li>
+<li><b>Price:</b> free on SourceForge; $2.99 on the Mac App Store.</li>
+<li><b>Runs on:</b> macOS 14 and later.</li>
+</ul>
+<h3><a href="https://daisydiskapp.com" rel="nofollow">DaisyDisk</a></h3>
+<p>DaisyDisk shows your disk as a sunburst map of rings. It can scan as an administrator to reach restricted folders, look for hidden space, reclaim purgeable space and manage snapshots. Its privacy page says nothing is sent out to the network. Version 4.34.5 came out on December 14, 2026.</p>
+<ul>
+<li><b>Good for:</b> a polished map, including folders a normal scan can't open.</li>
+<li><b>Trade-offs:</b> its guide says it removes files permanently, not to the Trash, with 5 seconds to cancel. The free trial has no time limit but can't delete files, scan as an administrator or scan cloud storage.</li>
+<li><b>Price:</b> $9.99 once, on up to 5 personal Macs, with a 30-day money-back guarantee. Also $9.99 on the Mac App Store.</li>
+<li><b>Runs on:</b> macOS 12 and later.</li>
+</ul>
+<h3>Space Lens (in Tidymint)</h3>
+<p>Space Lens is the disk map in Tidymint, the Mac app we make. It shows each folder as a bubble, larger for more space, with its size and share. Start from your home folder, Library, Documents or an external drive that is plugged in. Click a bubble to open it.</p>
+<p>The list next to the map explains common folders in plain words, such as Caches, Containers or DerivedData. Tick what you don't need and move it to the Trash; Undo puts the last clean back. Your Photos library, Mail, Keychains and cloud folders are protected and can't be removed here.</p>
+<figure class="fig-app wide"><img src="../lens.jpg" alt="Space Lens in Tidymint: each folder is a bubble, sized by the space it takes" width="1600" height="1079" loading="lazy"><figcaption>Space Lens in Tidymint: the bigger the bubble, the more space the folder takes.</figcaption></figure>
+<ul>
+<li><b>Good for:</b> understanding your own folders, then cleaning with a way back.</li>
+<li><b>Trade-offs:</b> it maps your home folder and external drives, not system folders, and has no administrator scan. iCloud Drive and other cloud folders are left out of the count.</li>
+<li><b>Price:</b> free. Tidymint is free to clean.</li>
+<li><b>Runs on:</b> macOS 14 and later.</li>
+</ul>
+<p>For caches, logs and other items you can clear without looking folder by folder, <b>Clean Now</b> in Tidymint lists them in one scan.</p>
+
+<h2 id="glance">At a glance</h2>
+<div class="tbl"><table><tr><th>App</th><th>Shows space as</th><th>Remove from the view</th><th>Price</th><th>Runs on</th></tr>
+<tr><td>Storage settings</td><td>Lists by category</td><td>Yes, your files</td><td>Free</td><td>Every Mac</td></tr>
+<tr><td>OmniDiskSweeper</td><td>Sorted list</td><td>Yes, to the Trash</td><td>No price listed</td><td>Not stated</td></tr>
+<tr><td>GrandPerspective</td><td>Treemap</td><td>Yes, to the Trash (off by default)</td><td>Free (App Store $2.99)</td><td>macOS 14+</td></tr>
+<tr><td>DaisyDisk</td><td>Sunburst rings</td><td>Paid version only, removed for good</td><td>$9.99 once</td><td>macOS 12+</td></tr>
+<tr><td>Space Lens</td><td>Bubbles</td><td>Yes, to the Trash, with Undo</td><td>Free</td><td>macOS 14+</td></tr></table></div>
+<div class="ptip"><p><b>Pro tip:</b> before you remove a large folder from any map, open it once. A folder named after an app is often that app's data, not junk.</p></div>
+
+<h2 id="start">Getting started with Space Lens</h2>
+<ol>
+<li>Download Tidymint and open it.</li>
+<li>In the sidebar, open <b>Advanced</b> and choose <b>Space Lens</b>, then click <b>Scan</b>.</li>
+<li>Click a bubble to go into a folder. Tick what you don't need and click <b>Move to Trash</b>.</li>
+</ol>
+<p>Files over 100 MB, one by one: <a href="{HOME}find-large-files-mac/">how to find large files on Mac</a>. If most of the space is System Data, see <a href="{HOME}clear-system-data-mac/">how to clear System Data</a>.</p>
+''',
+  faq=[
+    ("What is a disk space analyzer?", "An app that measures every folder on a disk and shows the largest first, as a list or a map, so you can see what is filling your Mac."),
+    ("Which disk space analyzers are free?", "Storage settings in macOS, OmniDiskSweeper, GrandPerspective from SourceForge, and Space Lens in Tidymint. DaisyDisk's trial maps your disk but can't delete files."),
+    ("Is OmniDiskSweeper still available?", "Yes. The Omni Group still offers it on its website. The current download is version 1.16, from September 2025, with older builds for macOS 10.4 to 10.13."),
+    ("Is it safe to delete what a disk analyzer shows?", "Your own files, once you've checked them, yes. Leave app data, your Photos library and system folders to the app or macOS. An app that moves items to the Trash first gives you a way back."),
+  ],
+  sources=[
+    ("The Omni Group: OmniDiskSweeper", "https://www.omnigroup.com/more"),
+    ("GrandPerspective (SourceForge)", "https://grandperspectiv.sourceforge.net/"),
+    ("GrandPerspective on the Mac App Store", "https://apps.apple.com/app/grandperspective/id1111570163"),
+    ("DaisyDisk pricing", "https://daisydiskapp.com/support/pricing"),
+    ("DaisyDisk: full version and trial", "https://daisydiskapp.com/guide/full-vs-trial"),
+    ("DaisyDisk release notes", "https://daisydiskapp.com/releases"),
+    ("DaisyDisk guide: deleting files", "https://daisydiskapp.com/guide/4/en/DeletingFiles/"),
+    ("GrandPerspective help: navigating views", "https://grandperspectiv.sourceforge.net/HelpDocumentation/NavigatingViews.html"),
+    ("Apple: Change Storage settings on Mac", "https://support.apple.com/guide/mac-help/mchl3d437fbc/mac"),
+  ],
+  related=[],
+  more=[("How to find large files on Mac", "{HOME}find-large-files-mac/", "Storage settings, File Browser and a map of your disk."),
+        ("How to clear System Data on Mac", "{HOME}clear-system-data-mac/", "What it holds, and what you can safely remove."),
+        ("Mac uninstaller apps compared", "{HOME}mac-uninstaller-apps/", "Pearcleaner, AppCleaner and Tidymint's Uninstaller."),
+        ("How to free up space on Mac", "{HOME}free-up-space-mac/", "Safe ways to get disk space back.")],
+  alt="phan-tich-o-dia-mac",
+),
+
+# 59. phan-tich-o-dia-mac (VI)
+dict(
+  lang="vi", slug="phan-tich-o-dia-mac", topic="compare", date="2026-12-18", read="7 phút đọc", layout="A",
+  title="OmniDiskSweeper vs GrandPerspective vs DaisyDisk | Tidymint",
+  desc="So sánh app xem dung lượng ổ đĩa trên Mac: Cài đặt Dung lượng, OmniDiskSweeper, GrandPerspective, DaisyDisk và Bản đồ ổ đĩa. Mỗi app hiện thế nào, giá ra sao.",
+  crumb="So sánh app xem ổ đĩa",
+  h1="OmniDiskSweeper, GrandPerspective hay DaisyDisk? So sánh app xem dung lượng ổ đĩa Mac",
+  dek="Ổ sắp đầy mà không biết vì đâu. Các app dưới đây chỉ ra dung lượng nằm ở đâu: dạng danh sách, ô chữ nhật, vòng tròn hay bong bóng. Mỗi app hiện gì, giá bao nhiêu, và chọn thế nào.",
+  side="Xem thư mục nào chiếm nhiều chỗ nhất, rồi mới quyết.",
+  tldr="",
+  toc=[("tieu-chi", "Nên xem gì ở app xem ổ đĩa"),
+       ("cac-app", "Các app đáng cân nhắc"),
+       ("tom-tat", "Bảng tóm tắt"),
+       ("bat-dau", "Bắt đầu với Bản đồ ổ đĩa"),
+       ("faq", "Câu hỏi thường gặp")],
+  body='''
+<p>Thanh Dung lượng báo máy sắp đầy, nhưng không nói thư mục nào gây ra. App phân tích ổ đĩa đo từng thư mục và đưa thư mục lớn nhất lên đầu, để bạn biết nên soi chỗ nào.</p>
+<p>Các app dưới đây đều đo thư mục. Chúng khác nhau ở cách vẽ kết quả (danh sách, ô chữ nhật, vòng tròn hay bong bóng), có xoá ngay trên bản đồ được không, với tới những chỗ nào, và giá.</p>
+<p>Bản đồ ổ đĩa, một phần của Tidymint, là app của chúng tôi; chúng tôi ghi rõ ở chỗ nhắc tới. Giá và phiên bản lấy theo trang của từng app hoặc App Store ngày 18/12/2026. Hãy kiểm lại trước khi mua.</p>
+
+<h2 id="tieu-chi">Nên xem gì ở app xem ổ đĩa</h2>
+<ul>
+<li><b>Cách hiện:</b> danh sách xếp theo dung lượng, bản đồ, hay cả hai. Bản đồ cho thấy tỉ lệ ngay; danh sách dễ đọc hơn.</li>
+<li><b>Tầm với:</b> chỉ thư mục người dùng, cả ổ, ổ cứng rời, thư mục cần quyền quản trị.</li>
+<li><b>Gỡ bỏ:</b> có gỡ ngay trên bản đồ được không, file có vào Thùng rác trước không.</li>
+<li><b>Giúp đọc:</b> có ghi chú thư mục đó là gì, chỗ nào nên để yên.</li>
+<li><b>Giá:</b> miễn phí, mua một lần, hay dùng thử có giới hạn.</li>
+<li><b>Bảo trì:</b> lần cập nhật gần nhất, chạy trên bản macOS nào.</li>
+</ul>
+
+<h2 id="cac-app">Các app đáng cân nhắc</h2>
+<h3>Cài đặt Dung lượng (có sẵn)</h3>
+<p>Bắt đầu từ thứ có sẵn trên máy. Vào <b>Cài đặt hệ thống → Cài đặt chung → Dung lượng</b>, bấm nút thông tin cạnh một nhóm để xem file theo dung lượng. Trong cửa sổ Tài liệu, <b>Trình duyệt tệp</b> cho biết mỗi thư mục chiếm bao nhiêu.</p>
+<ul>
+<li><b>Hợp với:</b> xem nhanh file của chính bạn.</li>
+<li><b>Đổi lại:</b> không có bản đồ, Dữ liệu hệ thống chỉ hiện một con số.</li>
+<li><b>Giá:</b> miễn phí, có sẵn.</li>
+<li><b>Chạy trên:</b> mọi máy Mac.</li>
+</ul>
+<h3><a href="https://www.omnigroup.com/more" rel="nofollow">OmniDiskSweeper</a></h3>
+<p>OmniDiskSweeper của The Omni Group là kiểu danh sách lâu đời. Trang của Omni ghi app hiện file trên ổ từ lớn tới nhỏ, cho bạn chuyển vào Thùng rác hoặc mở ra. App không có bản đồ: bạn mở thư mục theo từng cột. Bản đang tải trên máy chủ của Omni là 1.16, ngày 12/9/2025.</p>
+<ul>
+<li><b>Hợp với:</b> người thích danh sách gọn, xếp theo dung lượng.</li>
+<li><b>Đổi lại:</b> không bản đồ, không ghi chú thư mục là gì. Trang của Omni không ghi yêu cầu hệ thống.</li>
+<li><b>Giá:</b> tải từ trang của Omni, trang không ghi giá.</li>
+<li><b>Chạy trên:</b> bản 1.16 không ghi; Omni giữ bản cũ cho macOS 10.4 tới 10.13.</li>
+</ul>
+<h3><a href="https://grandperspectiv.sourceforge.net" rel="nofollow">GrandPerspective</a></h3>
+<p>GrandPerspective vẽ ổ đĩa thành bản đồ ô (treemap): mỗi file là một ô chữ nhật, diện tích ô tỉ lệ với dung lượng. Xoá ngay trên bản đồ tắt sẵn; bật trong Cài đặt của app thì mục bị xoá sẽ vào Thùng rác. App có mã nguồn mở, giấy phép GPL. Bản 3.8.2 ra ngày 6/12/2026.</p>
+<ul>
+<li><b>Hợp với:</b> tìm nhanh file đơn lẻ thật lớn, miễn phí.</li>
+<li><b>Đổi lại:</b> hàng nghìn ô nhỏ khá khó đọc. Bản App Store ra chậm hơn bản SourceForge vài tuần.</li>
+<li><b>Giá:</b> miễn phí trên SourceForge; 2,99 USD trên Mac App Store.</li>
+<li><b>Chạy trên:</b> macOS 14 trở lên.</li>
+</ul>
+<h3><a href="https://daisydiskapp.com" rel="nofollow">DaisyDisk</a></h3>
+<p>DaisyDisk hiện ổ đĩa thành bản đồ hình vòng tròn đồng tâm. App quét được với quyền quản trị để vào thư mục bị giới hạn, tìm dung lượng ẩn, lấy lại dung lượng có thể xoá và quản lý bản chụp nhanh. Trang quyền riêng tư ghi app không gửi gì ra mạng. Bản 4.34.5 ra ngày 14/12/2026.</p>
+<ul>
+<li><b>Hợp với:</b> bản đồ đẹp, chỉn chu, vào được cả thư mục lần quét thường không mở được.</li>
+<li><b>Đổi lại:</b> hướng dẫn của app ghi file bị xoá hẳn, không vào Thùng rác, có 5 giây để huỷ. Bản dùng thử không giới hạn thời gian nhưng không xoá được file, không quét với quyền quản trị, không quét lưu trữ đám mây.</li>
+<li><b>Giá:</b> 9,99 USD mua một lần, dùng trên tối đa 5 máy cá nhân, hoàn tiền trong 30 ngày. Trên Mac App Store cũng 9,99 USD.</li>
+<li><b>Chạy trên:</b> macOS 12 trở lên.</li>
+</ul>
+<h3>Bản đồ ổ đĩa (trong Tidymint)</h3>
+<p>Bản đồ ổ đĩa là phần xem ổ đĩa của Tidymint, app Mac do chúng tôi làm. Mỗi thư mục là một bong bóng, càng lớn càng chiếm nhiều chỗ, kèm dung lượng và tỉ lệ. Bắt đầu từ thư mục người dùng, Library, Documents hoặc ổ cứng rời đang cắm. Bấm vào bong bóng để mở thư mục.</p>
+<p>Danh sách bên cạnh giải thích các thư mục hay gặp bằng lời dễ hiểu, như Caches, Containers hay DerivedData. Tick mục không cần rồi chuyển vào Thùng rác; Hoàn tác đưa lần dọn vừa rồi về chỗ cũ. Thư viện Ảnh, Mail, Chuỗi khoá và thư mục đám mây được bảo vệ, không xoá từ đây được.</p>
+<figure class="fig-app wide"><img src="../lens.jpg" alt="Bản đồ ổ đĩa trong Tidymint: mỗi thư mục là một bong bóng, to nhỏ theo dung lượng" width="1600" height="1079" loading="lazy"><figcaption>Bản đồ ổ đĩa trong Tidymint: bong bóng càng to, thư mục càng chiếm nhiều chỗ.</figcaption></figure>
+<ul>
+<li><b>Hợp với:</b> hiểu thư mục của chính bạn, rồi dọn mà vẫn có đường lui.</li>
+<li><b>Đổi lại:</b> chỉ xem thư mục người dùng và ổ cứng rời, không xem thư mục hệ thống, không có quét quyền quản trị. iCloud Drive và thư mục đám mây khác không tính vào.</li>
+<li><b>Giá:</b> miễn phí. Tidymint dọn dẹp miễn phí.</li>
+<li><b>Chạy trên:</b> macOS 14 trở lên.</li>
+</ul>
+<p>Với bộ nhớ đệm, file nhật ký và các mục xoá được mà không cần soi từng thư mục, <b>Dọn ngay</b> trong Tidymint gom hết trong một lần quét.</p>
+
+<h2 id="tom-tat">Bảng tóm tắt</h2>
+<div class="tbl"><table><tr><th>App</th><th>Hiện dung lượng</th><th>Gỡ ngay trên bản đồ</th><th>Giá</th><th>Chạy trên</th></tr>
+<tr><td>Cài đặt Dung lượng</td><td>Danh sách theo nhóm</td><td>Có, file của bạn</td><td>Miễn phí</td><td>Mọi máy Mac</td></tr>
+<tr><td>OmniDiskSweeper</td><td>Danh sách xếp theo cỡ</td><td>Có, vào Thùng rác</td><td>Không ghi giá</td><td>Không ghi</td></tr>
+<tr><td>GrandPerspective</td><td>Ô chữ nhật</td><td>Có, vào Thùng rác (tắt sẵn)</td><td>Miễn phí (App Store 2,99 USD)</td><td>macOS 14+</td></tr>
+<tr><td>DaisyDisk</td><td>Vòng tròn đồng tâm</td><td>Chỉ bản trả phí, xoá hẳn</td><td>9,99 USD một lần</td><td>macOS 12+</td></tr>
+<tr><td>Bản đồ ổ đĩa</td><td>Bong bóng</td><td>Có, vào Thùng rác, có Hoàn tác</td><td>Miễn phí</td><td>macOS 14+</td></tr></table></div>
+<div class="ptip"><p><b>Mẹo:</b> trước khi gỡ một thư mục lớn trên bản đồ nào cũng vậy, hãy mở nó ra xem một lần. Thư mục mang tên một app thường là dữ liệu của app đó, không phải rác.</p></div>
+
+<h2 id="bat-dau">Bắt đầu với Bản đồ ổ đĩa</h2>
+<ol>
+<li>Tải Tidymint và mở app.</li>
+<li>Ở thanh bên, mở <b>Nâng cao</b>, chọn <b>Bản đồ ổ đĩa</b>, bấm <b>Quét</b>.</li>
+<li>Bấm vào bong bóng để vào thư mục. Tick mục không cần, bấm <b>Chuyển vào Thùng rác</b>.</li>
+</ol>
+<p>Tìm từng file trên 100 MB: <a href="{HOME}tim-file-lon-tren-mac/">cách tìm file lớn trên Mac</a>. Nếu phần lớn là Dữ liệu hệ thống, xem <a href="{HOME}du-lieu-he-thong-mac/">cách dọn Dữ liệu hệ thống</a>.</p>
+''',
+  faq=[
+    ("App phân tích ổ đĩa là gì?", "Là app đo từng thư mục trên ổ và đưa thư mục lớn nhất lên đầu, dạng danh sách hoặc bản đồ, để bạn thấy thứ gì đang làm đầy máy."),
+    ("App xem ổ đĩa nào miễn phí?", "Cài đặt Dung lượng của macOS, OmniDiskSweeper, GrandPerspective bản SourceForge, và Bản đồ ổ đĩa trong Tidymint. Bản dùng thử DaisyDisk vẽ được bản đồ nhưng không xoá được file."),
+    ("OmniDiskSweeper còn tải được không?", "Còn. The Omni Group vẫn để app trên trang của hãng. Bản đang tải là 1.16, từ tháng 9/2025, kèm bản cũ cho macOS 10.4 tới 10.13."),
+    ("Xoá thứ app xem ổ đĩa chỉ ra có an toàn không?", "File của chính bạn thì được, sau khi đã kiểm. Dữ liệu app, thư viện Ảnh và thư mục hệ thống thì để app hoặc macOS lo. App chuyển vào Thùng rác trước sẽ cho bạn đường lui."),
+  ],
+  sources=[
+    ("The Omni Group: OmniDiskSweeper", "https://www.omnigroup.com/more"),
+    ("GrandPerspective (SourceForge)", "https://grandperspectiv.sourceforge.net/"),
+    ("GrandPerspective trên Mac App Store", "https://apps.apple.com/app/grandperspective/id1111570163"),
+    ("Bảng giá DaisyDisk", "https://daisydiskapp.com/support/pricing"),
+    ("DaisyDisk: bản đầy đủ và bản dùng thử", "https://daisydiskapp.com/guide/full-vs-trial"),
+    ("Lịch sử phiên bản DaisyDisk", "https://daisydiskapp.com/releases"),
+    ("Hướng dẫn DaisyDisk: xoá file (tiếng Anh)", "https://daisydiskapp.com/guide/4/en/DeletingFiles/"),
+    ("Hướng dẫn GrandPerspective: thao tác trên bản đồ (tiếng Anh)", "https://grandperspectiv.sourceforge.net/HelpDocumentation/NavigatingViews.html"),
+    ("Apple: Thay đổi cài đặt Dung lượng trên Mac (tiếng Anh)", "https://support.apple.com/guide/mac-help/mchl3d437fbc/mac"),
+  ],
+  related=[],
+  more=[("Cách tìm file lớn trên Mac", "{HOME}tim-file-lon-tren-mac/", "Cài đặt Dung lượng, Trình duyệt tệp và bản đồ ổ đĩa."),
+        ("Dọn Dữ liệu hệ thống trên Mac", "{HOME}du-lieu-he-thong-mac/", "Nó gồm gì, phần nào gỡ được an toàn."),
+        ("So sánh app gỡ ứng dụng Mac", "{HOME}app-go-ung-dung-mac/", "Pearcleaner, AppCleaner và Gỡ app của Tidymint."),
+        ("Giải phóng dung lượng MacBook", "{HOME}giai-phong-dung-luong-macbook/", "Các cách lấy lại chỗ trống an toàn.")],
+  alt="disk-space-analyzer-mac",
+),
+
+# 60. mac-uninstaller-apps (EN)
+dict(
+  lang="en", slug="mac-uninstaller-apps", topic="compare", date="2026-12-18", read="7 min read", layout="A",
+  title="Pearcleaner vs AppCleaner: Mac Uninstaller Apps | Tidymint",
+  desc="Mac uninstaller apps compared: Finder, AppCleaner, Pearcleaner and Tidymint's Uninstaller. What each finds, what it pre-selects, and where removed files go.",
+  crumb="Uninstaller apps compared",
+  h1="Pearcleaner vs AppCleaner: Mac Uninstaller Apps Compared",
+  dek="Dragging an app to the Trash leaves its settings and caches in your Library folder. These apps find what's left. What each finds, what it ticks for you, and how to choose.",
+  side="Remove an app with its leftovers, and keep a way back.",
+  tldr="",
+  toc=[("matters", "What matters in an uninstaller"),
+       ("apps", "The apps worth considering"),
+       ("glance", "At a glance"),
+       ("start", "Getting started with the Uninstaller"),
+       ("faq", "FAQ")],
+  body='''
+<p>Drag an app to the Trash and the app is gone, but the files it made while you used it stay in <code>~/Library</code>. An uninstaller app looks for those files and removes them with the app.</p>
+<p>The hard part is not finding files. It is telling which ones really belong to the app. A folder that only shares the app's name can belong to something else, or hold your own data. So the most useful question is: what does the app tick for you, and can you undo it?</p>
+<p>The Uninstaller in Tidymint is ours; we say so where it appears. Versions are as listed on each app's site or GitHub on December 18, 2026.</p>
+
+<h2 id="matters">What matters in an uninstaller</h2>
+<ul>
+<li><b>Matching:</b> by the app's bundle id (such as <code>com.spotify.client</code>), or also by name. Name matches find more, and get more wrong.</li>
+<li><b>Pre-selection:</b> what is ticked before you look. Databases and shared folders should never be.</li>
+<li><b>A way back:</b> whether the app and its files go to the Trash, with Undo.</li>
+<li><b>Leftovers:</b> files from apps you deleted long ago.</li>
+<li><b>Apps for every user:</b> App Store apps and apps from installers need an administrator password.</li>
+<li><b>Upkeep:</b> when it was last updated, and which macOS it supports.</li>
+</ul>
+
+<h2 id="apps">The apps worth considering</h2>
+<h3>Finder and the app's own uninstaller (built in)</h3>
+<p>Apple's way: quit the app and drag it from Applications to the Trash. If the app came with its own uninstaller, as many Adobe and Microsoft apps do, use that instead: it also removes helpers the app installed.</p>
+<ul>
+<li><b>Good for:</b> small apps, and big apps with their own uninstaller.</li>
+<li><b>Trade-offs:</b> Finder leaves settings, caches and data in your Library folder.</li>
+<li><b>Price:</b> free, built in.</li>
+<li><b>Runs on:</b> every Mac.</li>
+</ul>
+<h3><a href="https://freemacsoft.net/appcleaner/" rel="nofollow">AppCleaner</a></h3>
+<p>AppCleaner from FreeMacSoft does one job. Drop an app onto its window, it finds the related files, and you remove them with one button. Version 3.7 came out on September 22, 2026, adds macOS 27 support and asks for Full Disk Access, without which some files may not be removed.</p>
+<ul>
+<li><b>Good for:</b> a quick, simple uninstall, one app at a time.</li>
+<li><b>Trade-offs:</b> its site doesn't say whether removed files go to the Trash or are deleted. Version 3.7 needs macOS 15; older Macs use an older build.</li>
+<li><b>Price:</b> a free download, with a donate link.</li>
+<li><b>Runs on:</b> macOS 15 and later for 3.7 (its update feed asks for 15.6); older builds back to macOS 10.10.</li>
+</ul>
+<h3><a href="https://github.com/alienator88/Pearcleaner" rel="nofollow">Pearcleaner</a></h3>
+<p>Pearcleaner is a free, source-available uninstaller (Apache 2.0 with Commons Clause). Besides uninstalling, it searches for orphaned files, watches the Trash for apps you drag there, and adds tools for Homebrew, installer packages and development folders. Since version 5.4.0, every delete goes to the Trash and can be undone.</p>
+<p>Its README says development has been on hold since the end of 2025, and the last release, 5.4.3, came out on November 26, 2025. Some open bug reports on GitHub, filed by users, say an uninstall also removed files that belonged to something else, such as a Documents folder with the app's name (#587) or profiles shared with another Firefox (#506). Both were reported on 5.4.3, the latest version. With the project on hold, they have no reply or fix yet.</p>
+<ul>
+<li><b>Good for:</b> power users who want many tools in one app, and check each list before removing.</li>
+<li><b>Trade-offs:</b> no updates for now; the README lists macOS 13 to 26. Review what is ticked before you remove.</li>
+<li><b>Price:</b> free, on GitHub or with <code>brew install --cask pearcleaner</code>.</li>
+<li><b>Runs on:</b> macOS 13 Ventura to macOS 26, per its README.</li>
+</ul>
+<h3>Uninstaller (in Tidymint)</h3>
+<p>The Uninstaller is part of Tidymint, the Mac app we make. Click an app to see everything it installed: caches, settings, containers, saved state, startup items and the folders of its extensions. Only files that match the app's bundle id are ticked. Name-only matches, folders shared by apps from one developer, and anything holding a database are listed for you to decide.</p>
+<p>The app and its files go to the Trash together, and Undo puts the app back too. Folders of another app with a similar id are never offered. A running app has to be quit first. For an app installed for every user, macOS asks for your password in its own window; Tidymint never sees it.</p>
+<figure class="fig-app wide"><img src="../apps.jpg" alt="Tidymint's Uninstaller showing Slack together with its leftover files in Library" width="1600" height="1079" loading="lazy"><figcaption>Tidymint's Uninstaller: the app and every related file are listed first, and you review them before anything moves to the Trash.</figcaption></figure>
+<p>Two more tabs: <b>Leftovers</b> lists files from apps that are no longer installed, with only rebuildable caches ticked, and <b>Installers</b> lists old .dmg and .pkg files. An option in Settings, off by default, lists what an app left behind when you drag it to the Trash in Finder.</p>
+<ul>
+<li><b>Good for:</b> careful uninstalls with a way back, alongside Tidymint's other cleaning.</li>
+<li><b>Trade-offs:</b> you pick apps from a list; there is no drop target. Mac only, English and Vietnamese.</li>
+<li><b>Price:</b> free. Tidymint is free to clean.</li>
+<li><b>Runs on:</b> macOS 14 and later.</li>
+</ul>
+
+<h2 id="glance">At a glance</h2>
+<div class="tbl"><table><tr><th>App</th><th>Finds</th><th>Removed files go to</th><th>Price</th><th>Runs on</th><th>Last release</th></tr>
+<tr><td>Finder</td><td>The app only</td><td>Trash</td><td>Free</td><td>Every Mac</td><td>With macOS</td></tr>
+<tr><td>AppCleaner</td><td>Related files</td><td>Not stated</td><td>Free</td><td>macOS 15+ (3.7)</td><td>Sep 2026</td></tr>
+<tr><td>Pearcleaner</td><td>Related and orphaned files</td><td>Trash, with Undo</td><td>Free</td><td>macOS 13 to 26</td><td>Nov 2025</td></tr>
+<tr><td>Tidymint</td><td>Related files, leftovers, installers</td><td>Trash, with Undo</td><td>Free</td><td>macOS 14+</td><td>Dec 2026</td></tr></table></div>
+<div class="ptip"><p><b>Pro tip:</b> whichever app you use, look at anything ticked under Application Support or Group Containers before you remove it. That is where apps keep data you may want back.</p></div>
+
+<h2 id="start">Getting started with the Uninstaller</h2>
+<ol>
+<li>Download Tidymint and open it.</li>
+<li>Choose <b>Uninstaller</b> in the sidebar and click an app.</li>
+<li>Check the list, then click <b>Uninstall</b>. Everything goes to the Trash.</li>
+</ol>
+<p>Step by step, with the folders to check by hand: <a href="{HOME}uninstall-apps-mac/">how to uninstall apps on Mac completely</a>.</p>
+''',
+  faq=[
+    ("Does dragging an app to the Trash remove everything?", "No. It removes the app itself. Its settings, caches and data stay in your Library folder until you remove them or use an uninstaller."),
+    ("Is Pearcleaner safe to use?", "It moves deletes to the Trash with Undo since 5.4.0. Some open GitHub reports say it removed files of other apps, and its README says development is on hold, so check every ticked item first."),
+    ("Is AppCleaner still updated?", "Yes. Version 3.7 came out on September 22, 2026, with macOS 27 support. It needs macOS 15 or later; older Macs use an older build."),
+    ("Which uninstaller is free?", "AppCleaner, Pearcleaner and the Uninstaller in Tidymint are all free. Tidymint is free to clean, with no account."),
+    ("Can I undo an uninstall in Tidymint?", "Yes, while the items are still in the Trash. Undo puts the app and its related files back where they were."),
+  ],
+  sources=[
+    ("AppCleaner (FreeMacSoft)", "https://freemacsoft.net/appcleaner/"),
+    ("AppCleaner release notes", "https://freemacsoft.net/appcleaner/releasenotes.html"),
+    ("Pearcleaner (GitHub)", "https://github.com/alienator88/Pearcleaner"),
+    ("Pearcleaner releases", "https://github.com/alienator88/Pearcleaner/releases"),
+    ("Pearcleaner issue #587", "https://github.com/alienator88/Pearcleaner/issues/587"),
+    ("Pearcleaner issue #506", "https://github.com/alienator88/Pearcleaner/issues/506"),
+    ("Apple: Uninstall apps on your Mac", "https://support.apple.com/en-us/102610"),
+  ],
+  related=[],
+  more=[("How to uninstall apps on Mac completely", "{HOME}uninstall-apps-mac/", "Finder, the app's own uninstaller, and the leftovers."),
+        ("How to stop apps from opening at startup", "{HOME}stop-apps-opening-at-startup-mac/", "Login items and background items."),
+        ("Disk space analyzers compared", "{HOME}disk-space-analyzer-mac/", "OmniDiskSweeper, GrandPerspective, DaisyDisk and Space Lens."),
+        ("Free CleanMyMac alternative", "{HOME}cleanmymac-alternative/", "Free tools for cleaning and uninstalling.")],
+  alt="app-go-ung-dung-mac",
+),
+
+# 60. app-go-ung-dung-mac (VI)
+dict(
+  lang="vi", slug="app-go-ung-dung-mac", topic="compare", date="2026-12-18", read="7 phút đọc", layout="A",
+  title="So sánh Pearcleaner, AppCleaner: gỡ app trên Mac | Tidymint",
+  desc="So sánh app gỡ ứng dụng trên Mac: Finder, AppCleaner, Pearcleaner và Gỡ app của Tidymint. Mỗi app tìm gì, tick sẵn gì, và file đã gỡ đi đâu.",
+  crumb="So sánh app gỡ ứng dụng",
+  h1="Pearcleaner hay AppCleaner? So sánh app gỡ ứng dụng trên Mac",
+  dek="Kéo app vào Thùng rác vẫn để lại cài đặt và bộ nhớ đệm trong Library. Các app dưới đây tìm phần còn sót. Mỗi app tìm gì, tick sẵn gì, và chọn thế nào.",
+  side="Gỡ app cùng phần sót lại, mà vẫn có đường lui.",
+  tldr="",
+  toc=[("tieu-chi", "Nên xem gì ở app gỡ ứng dụng"),
+       ("cac-app", "Các app đáng cân nhắc"),
+       ("tom-tat", "Bảng tóm tắt"),
+       ("bat-dau", "Bắt đầu với Gỡ app"),
+       ("faq", "Câu hỏi thường gặp")],
+  body='''
+<p>Kéo app vào Thùng rác là app mất, nhưng file app tạo ra trong lúc bạn dùng vẫn nằm trong <code>~/Library</code>. App gỡ ứng dụng tìm các file đó và gỡ chung với app.</p>
+<p>Chỗ khó không phải là tìm file, mà là biết file nào đúng của app. Một thư mục chỉ trùng tên app có thể là của thứ khác, hoặc chứa dữ liệu của bạn. Nên câu hỏi đáng hỏi nhất là: app tick sẵn những gì, và có hoàn tác được không?</p>
+<p>Gỡ app trong Tidymint là của chúng tôi; chúng tôi ghi rõ ở chỗ nhắc tới. Phiên bản lấy theo trang của từng app hoặc GitHub ngày 18/12/2026.</p>
+
+<h2 id="tieu-chi">Nên xem gì ở app gỡ ứng dụng</h2>
+<ul>
+<li><b>Cách nhận file:</b> theo mã định danh (bundle id, như <code>com.spotify.client</code>), hay cả theo tên. Khớp theo tên tìm được nhiều hơn, và cũng nhầm nhiều hơn.</li>
+<li><b>Tick sẵn:</b> thứ gì được chọn trước khi bạn xem. Cơ sở dữ liệu và thư mục dùng chung không bao giờ nên tick sẵn.</li>
+<li><b>Đường lui:</b> app và file có vào Thùng rác không, có Hoàn tác không.</li>
+<li><b>File sót:</b> file của các app đã xoá từ lâu.</li>
+<li><b>App cài cho mọi tài khoản:</b> app App Store và app cài bằng file .pkg cần mật khẩu quản trị.</li>
+<li><b>Bảo trì:</b> lần cập nhật gần nhất, chạy trên bản macOS nào.</li>
+</ul>
+
+<h2 id="cac-app">Các app đáng cân nhắc</h2>
+<h3>Finder và trình gỡ riêng của app (có sẵn)</h3>
+<p>Cách của Apple: tắt app, kéo app từ Ứng dụng vào Thùng rác. Nếu app có trình gỡ riêng, như nhiều app Adobe và Microsoft, hãy dùng trình đó: nó gỡ cả các thành phần phụ app đã cài.</p>
+<ul>
+<li><b>Hợp với:</b> app nhỏ, và app lớn có trình gỡ riêng.</li>
+<li><b>Đổi lại:</b> Finder để lại cài đặt, bộ nhớ đệm và dữ liệu trong Library.</li>
+<li><b>Giá:</b> miễn phí, có sẵn.</li>
+<li><b>Chạy trên:</b> mọi máy Mac.</li>
+</ul>
+<h3><a href="https://freemacsoft.net/appcleaner/" rel="nofollow">AppCleaner</a></h3>
+<p>AppCleaner của FreeMacSoft làm đúng một việc. Thả app vào cửa sổ, app tìm các file liên quan, bạn gỡ bằng một nút. Bản 3.7 ra ngày 22/9/2026, hỗ trợ macOS 27 và hỏi quyền Truy cập toàn bộ ổ đĩa; thiếu quyền này, một số file có thể không gỡ được.</p>
+<ul>
+<li><b>Hợp với:</b> gỡ nhanh, đơn giản, từng app một.</li>
+<li><b>Đổi lại:</b> trang của app không ghi file đã gỡ vào Thùng rác hay bị xoá luôn. Bản 3.7 cần macOS 15; máy cũ dùng bản cũ.</li>
+<li><b>Giá:</b> tải miễn phí, có nút ủng hộ.</li>
+<li><b>Chạy trên:</b> macOS 15 trở lên với bản 3.7 (kênh cập nhật của app ghi 15.6); bản cũ hỗ trợ tới macOS 10.10.</li>
+</ul>
+<h3><a href="https://github.com/alienator88/Pearcleaner" rel="nofollow">Pearcleaner</a></h3>
+<p>Pearcleaner là app gỡ ứng dụng miễn phí, công khai mã nguồn (giấy phép Apache 2.0 kèm Commons Clause). Ngoài gỡ app, Pearcleaner tìm file mồ côi, theo dõi Thùng rác khi bạn kéo app vào, và có thêm công cụ cho Homebrew, gói cài đặt, thư mục lập trình. Từ bản 5.4.0, mọi lần xoá đều vào Thùng rác và hoàn tác được.</p>
+<p>README ghi việc phát triển đã tạm dừng từ cuối năm 2025, bản cuối là 5.4.3 ra ngày 26/11/2025. Một số báo lỗi còn mở trên GitHub, do người dùng tự báo, nói lần gỡ app đã xoá cả file của thứ khác, như thư mục trong Documents trùng tên app (#587) hay hồ sơ dùng chung với một bản Firefox khác (#506). Cả hai đều báo trên bản 5.4.3, bản mới nhất. Dự án đang tạm dừng nên hai lỗi này chưa có trả lời hay bản sửa.</p>
+<ul>
+<li><b>Hợp với:</b> người rành máy muốn nhiều công cụ trong một app, và soi từng danh sách trước khi gỡ.</li>
+<li><b>Đổi lại:</b> hiện không có bản cập nhật; README ghi hỗ trợ macOS 13 tới 26. Xem kỹ mục được tick trước khi gỡ.</li>
+<li><b>Giá:</b> miễn phí, trên GitHub hoặc bằng lệnh <code>brew install --cask pearcleaner</code>.</li>
+<li><b>Chạy trên:</b> macOS 13 Ventura tới macOS 26, theo README.</li>
+</ul>
+<h3>Gỡ app (trong Tidymint)</h3>
+<p>Gỡ app là một phần của Tidymint, app Mac do chúng tôi làm. Bấm vào một app để xem mọi thứ nó cài lên máy: bộ nhớ đệm, cài đặt, container, trạng thái cửa sổ, mục tự chạy và thư mục của các tiện ích mở rộng. Chỉ file khớp mã định danh của app mới được tick sẵn. File chỉ khớp tên, thư mục dùng chung giữa các app cùng hãng, và mọi thứ chứa cơ sở dữ liệu đều chờ bạn tự quyết.</p>
+<p>App và file liên quan cùng vào Thùng rác, Hoàn tác đưa cả app về chỗ cũ. Thư mục của app khác có mã định danh gần giống không bao giờ bị đưa vào danh sách. App đang mở phải tắt trước. Với app cài cho mọi tài khoản, macOS hỏi mật khẩu trong hộp thoại của macOS; Tidymint không thấy mật khẩu của bạn.</p>
+<figure class="fig-app wide"><img src="../apps.jpg" alt="Gỡ app trong Tidymint: Slack cùng các file liên quan trong Library" width="1600" height="1079" loading="lazy"><figcaption>Gỡ app trong Tidymint: app và mọi file liên quan hiện ra trước, bạn xem rồi mới chuyển vào Thùng rác.</figcaption></figure>
+<p>Thêm hai thẻ: <b>File sót</b> liệt kê file của các app không còn trên máy, chỉ tick sẵn bộ nhớ đệm app tự tạo lại được, và <b>File cài đặt</b> liệt kê file .dmg, .pkg cũ. Một lựa chọn trong Cài đặt, tắt sẵn, sẽ liệt kê phần app để lại khi bạn kéo app vào Thùng rác trong Finder.</p>
+<ul>
+<li><b>Hợp với:</b> gỡ app cẩn thận mà vẫn có đường lui, đi cùng các phần dọn dẹp khác của Tidymint.</li>
+<li><b>Đổi lại:</b> bạn chọn app trong danh sách, không thả app vào cửa sổ được. Chỉ có trên Mac, tiếng Anh và tiếng Việt.</li>
+<li><b>Giá:</b> miễn phí. Tidymint dọn dẹp miễn phí.</li>
+<li><b>Chạy trên:</b> macOS 14 trở lên.</li>
+</ul>
+
+<h2 id="tom-tat">Bảng tóm tắt</h2>
+<div class="tbl"><table><tr><th>App</th><th>Tìm được</th><th>File đã gỡ đi đâu</th><th>Giá</th><th>Chạy trên</th><th>Bản gần nhất</th></tr>
+<tr><td>Finder</td><td>Chỉ app</td><td>Thùng rác</td><td>Miễn phí</td><td>Mọi máy Mac</td><td>Theo macOS</td></tr>
+<tr><td>AppCleaner</td><td>File liên quan</td><td>Không ghi</td><td>Miễn phí</td><td>macOS 15+ (bản 3.7)</td><td>9/2026</td></tr>
+<tr><td>Pearcleaner</td><td>File liên quan, file mồ côi</td><td>Thùng rác, có Hoàn tác</td><td>Miễn phí</td><td>macOS 13 tới 26</td><td>11/2025</td></tr>
+<tr><td>Tidymint</td><td>File liên quan, file sót, file cài đặt</td><td>Thùng rác, có Hoàn tác</td><td>Miễn phí</td><td>macOS 14+</td><td>12/2026</td></tr></table></div>
+<div class="ptip"><p><b>Mẹo:</b> dùng app nào cũng vậy, hãy xem kỹ mục được tick trong Application Support hay Group Containers trước khi gỡ. Đó là nơi app giữ dữ liệu bạn có thể muốn lấy lại.</p></div>
+
+<h2 id="bat-dau">Bắt đầu với Gỡ app</h2>
+<ol>
+<li>Tải Tidymint và mở app.</li>
+<li>Chọn <b>Gỡ app</b> ở thanh bên, bấm vào một app.</li>
+<li>Xem danh sách, rồi bấm <b>Gỡ app</b>. Mọi thứ vào Thùng rác.</li>
+</ol>
+<p>Hướng dẫn từng bước, kèm các thư mục cần soi bằng tay: <a href="{HOME}xoa-ung-dung-macbook/">cách xoá ứng dụng trên MacBook</a>.</p>
+''',
+  faq=[
+    ("Kéo app vào Thùng rác có xoá hết không?", "Không. Chỉ xoá chính app. Cài đặt, bộ nhớ đệm và dữ liệu vẫn nằm trong Library tới khi bạn tự gỡ hoặc dùng app gỡ ứng dụng."),
+    ("Dùng Pearcleaner có an toàn không?", "Từ bản 5.4.0, mọi lần xoá vào Thùng rác và hoàn tác được. Một số báo lỗi còn mở trên GitHub nói app đã xoá file của app khác, README ghi đang tạm dừng phát triển, nên hãy soi từng mục được tick."),
+    ("AppCleaner còn được cập nhật không?", "Còn. Bản 3.7 ra ngày 22/9/2026, hỗ trợ macOS 27. Bản này cần macOS 15 trở lên; máy cũ dùng bản cũ."),
+    ("App gỡ ứng dụng nào miễn phí?", "AppCleaner, Pearcleaner và Gỡ app trong Tidymint đều miễn phí. Tidymint dọn dẹp miễn phí, không cần tài khoản."),
+    ("Gỡ app bằng Tidymint có hoàn tác được không?", "Được, khi các mục còn trong Thùng rác. Hoàn tác đưa app và file liên quan về đúng chỗ cũ."),
+  ],
+  sources=[
+    ("AppCleaner (FreeMacSoft)", "https://freemacsoft.net/appcleaner/"),
+    ("Lịch sử phiên bản AppCleaner", "https://freemacsoft.net/appcleaner/releasenotes.html"),
+    ("Pearcleaner (GitHub)", "https://github.com/alienator88/Pearcleaner"),
+    ("Các bản phát hành Pearcleaner", "https://github.com/alienator88/Pearcleaner/releases"),
+    ("Pearcleaner, báo lỗi #587", "https://github.com/alienator88/Pearcleaner/issues/587"),
+    ("Pearcleaner, báo lỗi #506", "https://github.com/alienator88/Pearcleaner/issues/506"),
+    ("Apple: Gỡ cài đặt ứng dụng trên Mac (tiếng Anh)", "https://support.apple.com/en-us/102610"),
+  ],
+  related=[],
+  more=[("Cách xoá ứng dụng trên MacBook", "{HOME}xoa-ung-dung-macbook/", "Finder, trình gỡ riêng của app, và phần còn sót."),
+        ("Tắt app tự mở khi khởi động Mac", "{HOME}tat-app-tu-mo-khi-khoi-dong-mac/", "Mục đăng nhập và mục chạy nền."),
+        ("So sánh app xem ổ đĩa Mac", "{HOME}phan-tich-o-dia-mac/", "OmniDiskSweeper, GrandPerspective, DaisyDisk và Bản đồ ổ đĩa."),
+        ("CleanMyMac miễn phí: các lựa chọn thay thế", "{HOME}cleanmymac-mien-phi/", "Công cụ miễn phí để dọn máy và gỡ app.")],
+  alt="mac-uninstaller-apps",
+),
+
+# 61. onyx-mac (EN)
+dict(
+  lang="en", slug="onyx-mac", topic="compare", date="2026-12-18", read="5 min read", layout="A",
+  title="What Is OnyX for Mac, and Is It Safe? (2026) | Tidymint",
+  desc="OnyX for Mac explained: what its maintenance and cleaning tasks do, what its developer says on safe use, and how it differs from Tidymint. Free on macOS 27.",
+  crumb="OnyX for Mac",
+  h1="What Is OnyX for Mac, and Is It Safe?",
+  dek="OnyX is a free maintenance tool that has been around since 2003. What it does, how to use it safely, and when a cleaner like Tidymint is the better fit.",
+  side="Clean caches and apps, with everything going to the Trash first.",
+  tldr="",
+  toc=[("what", "What OnyX does"),
+       ("safe", "Is OnyX safe?"),
+       ("versus", "OnyX vs Tidymint"),
+       ("builtin", "Built-in tools that do part of the job"),
+       ("faq", "FAQ")],
+  body='''
+<p>You read that OnyX can fix a slow Mac or a broken Spotlight, and you want to know what it actually does before you click anything.</p>
+<p class="answer"><b>The short answer:</b> OnyX is a free maintenance utility from Titanium Software. It checks system files, runs maintenance tasks, rebuilds indexes, clears caches and changes hidden settings. It is signed and notarized by Apple, and safe when you use the version made for your macOS and know what each task does. Tidymint, the Mac app we make, does a different job: it cleans and frees space, and runs no maintenance tasks.</p>
+
+<h2 id="what">What OnyX does</h2>
+<p>Titanium Software calls OnyX a multifunction utility. Its page lists these jobs:</p>
+<ul>
+<li><b>Verify</b> the structure of the system files on your startup disk.</li>
+<li><b>Maintenance:</b> run cleaning and maintenance tasks, and rebuild databases and indexes.</li>
+<li><b>Cleaning:</b> delete caches and remove some problem files and folders.</li>
+<li><b>Settings:</b> change hidden options in Finder, the Dock, Safari and some Apple apps.</li>
+<li><b>Uninstall</b> apps.</li>
+</ul>
+<p>Each major macOS has its own OnyX. On December 18, 2026, OnyX 5.1.4 (released December 15, 2026) is the version for macOS 27, on Apple silicon Macs, and OnyX 5.0.6 is the version for macOS 26, on Intel or Apple silicon.</p>
+
+<h2 id="safe">Is OnyX safe?</h2>
+<p>Yes, from its own site. Titanium Software says it has signed all its apps and Apple has notarized them. Download OnyX only from titanium-software.fr. The developer adds one firm rule: use the version for your macOS, never one made for an older one.</p>
+<p>The risk is in the tasks, not the app. OnyX does with a click what would otherwise take Terminal commands, and some tasks change how macOS behaves. A few habits help:</p>
+<ul>
+<li>Make a Time Machine backup before your first run.</li>
+<li>Run only the tasks you understand, one at a time, rather than everything.</li>
+<li>Note the hidden settings you change, so you can change them back.</li>
+<li>Restart if OnyX asks you to.</li>
+</ul>
+
+<h2 id="versus">OnyX vs Tidymint</h2>
+<p>They overlap only on caches and uninstalling. OnyX works on macOS itself; Tidymint works on your files and apps, and moves everything to the Trash first.</p>
+<div class="tbl"><table><tr><th></th><th>OnyX</th><th>Tidymint</th></tr>
+<tr><td>Verify system files</td><td class="y">Yes</td><td class="n">No</td></tr>
+<tr><td>Maintenance tasks, rebuild indexes</td><td class="y">Yes</td><td class="n">No</td></tr>
+<tr><td>Hidden Finder and Dock settings</td><td class="y">Yes</td><td class="n">No</td></tr>
+<tr><td>Clear caches</td><td class="y">Yes</td><td class="y">Yes, listed by app first</td></tr>
+<tr><td>Uninstall apps with leftovers</td><td class="y">Yes</td><td class="y">Yes, with Undo</td></tr>
+<tr><td>Disk map, large files, duplicates</td><td class="n">No</td><td class="y">Yes</td></tr>
+<tr><td>Where removed files go</td><td>Its page doesn't say</td><td class="y">Trash, with Undo</td></tr>
+<tr><td>Price</td><td>Free, donations welcome</td><td>Free to clean</td></tr>
+<tr><td>Versions</td><td>One for each macOS</td><td>One app for macOS 14 and later</td></tr></table></div>
+<figure class="fig-app wide"><img src="../smart.jpg" alt="Clean Now in Tidymint: safe items are ticked, old downloads wait for you to choose." width="1600" height="1079" loading="lazy"><figcaption>Clean Now in Tidymint: safe items are ticked, the rest waits for you.</figcaption></figure>
+<p><b>Pick OnyX</b> when you want to verify system files, rebuild an index or change a hidden setting, and you are comfortable with what each task does. <b>Pick Tidymint</b> when the goal is disk space: caches, old apps, large files and duplicates, each listed before anything moves to the Trash. You can use both.</p>
+
+<h2 id="builtin">Built-in tools that do part of the job</h2>
+<ul>
+<li><b>Check the disk:</b> Disk Utility's First Aid checks for and fixes errors in the disk's format and directory structure.</li>
+<li><b>Rebuild Spotlight:</b> add your disk to Spotlight's privacy list in System Settings, wait a few seconds, then remove it. Spotlight indexes it again.</li>
+<li><b>Free up space:</b> System Settings → General → Storage, or <a href="{HOME}free-up-space-mac/">these safe ways to free up space</a>.</li>
+</ul>
+<p>If your Mac feels slow, start with <a href="{HOME}mac-running-slow/">why a Mac runs slow and what helps</a> before you run any maintenance task.</p>
+''',
+  faq=[
+    ("Is OnyX free?", "Yes. Titanium Software makes OnyX free for every Mac user and accepts donations. Download it only from titanium-software.fr."),
+    ("Does OnyX work on macOS 27?", "Yes. OnyX 5.1.4, released December 15, 2026, is the version for macOS 27 on Apple silicon Macs. macOS 26 uses OnyX 5.0.6."),
+    ("Is OnyX a virus or malware?", "No. Titanium Software signs its apps and Apple notarizes them. A copy from another website is a different matter: get it from the developer's site."),
+    ("Does Tidymint run maintenance scripts like OnyX?", "No. Tidymint does not verify system files, rebuild indexes or change hidden settings. It cleans and uninstalls, and everything goes to the Trash first."),
+    ("Can I use OnyX and Tidymint together?", "Yes. They do different jobs. Run one at a time, and let OnyX finish before you clean with Tidymint."),
+  ],
+  sources=[
+    ("Titanium Software: OnyX", "https://www.titanium-software.fr/en/onyx.html"),
+    ("Titanium Software: applications", "https://www.titanium-software.fr/en/applications.html"),
+    ("Apple: Repair a storage device in Disk Utility", "https://support.apple.com/guide/disk-utility/repair-a-storage-device-dskutl1040/mac"),
+    ("Apple: About Spotlight indexing and search results", "https://support.apple.com/en-us/102321"),
+  ],
+  related=[],
+  more=[("Why is my Mac running slow?", "{HOME}mac-running-slow/", "What slows a Mac down, and what actually helps."),
+        ("How to clear cache on Mac", "{HOME}clear-cache-mac/", "Which caches are safe to clear, and how."),
+        ("Is CleanMyMac safe?", "{HOME}is-cleanmymac-safe/", "What MacPaw says, and where people get caught out."),
+        ("Free CleanMyMac alternative", "{HOME}cleanmymac-alternative/", "Free tools for cleaning and uninstalling.")],
+  alt="onyx-tren-mac",
+),
+
+# 61. onyx-tren-mac (VI)
+dict(
+  lang="vi", slug="onyx-tren-mac", topic="compare", date="2026-12-18", read="5 phút đọc", layout="A",
+  title="OnyX trên Mac là gì, có an toàn không? (2026) | Tidymint",
+  desc="OnyX trên Mac: các việc bảo trì và dọn dẹp của app, nhà phát triển dặn gì để dùng an toàn, và khác Tidymint ở đâu. Miễn phí, có bản cho macOS 27.",
+  crumb="OnyX trên Mac",
+  h1="OnyX trên Mac là gì, dùng có an toàn không?",
+  dek="OnyX là công cụ bảo trì miễn phí có từ năm 2003. App làm gì, dùng sao cho an toàn, và khi nào một app dọn dẹp như Tidymint hợp hơn.",
+  side="Dọn bộ nhớ đệm và app, mọi thứ luôn vào Thùng rác trước.",
+  tldr="",
+  toc=[("lam-gi", "OnyX làm gì"),
+       ("an-toan", "OnyX có an toàn không?"),
+       ("so-sanh", "OnyX và Tidymint"),
+       ("co-san", "Công cụ có sẵn làm được một phần"),
+       ("faq", "Câu hỏi thường gặp")],
+  body='''
+<p>Bạn đọc thấy OnyX sửa được máy chậm hay Spotlight tìm không ra, và muốn biết app thật ra làm gì trước khi bấm.</p>
+<p class="answer"><b>Trả lời ngắn:</b> OnyX là công cụ bảo trì miễn phí của Titanium Software. App kiểm tra file hệ thống, chạy các việc bảo trì, dựng lại chỉ mục, xoá bộ nhớ đệm và đổi các cài đặt ẩn. App được ký và được Apple công chứng, dùng an toàn khi bạn chọn đúng bản cho macOS đang dùng và hiểu từng việc. Tidymint, app Mac do chúng tôi làm, làm việc khác: dọn dẹp và lấy lại dung lượng, không chạy việc bảo trì nào.</p>
+
+<h2 id="lam-gi">OnyX làm gì</h2>
+<p>Titanium Software gọi OnyX là công cụ đa năng. Trang của app liệt kê các việc:</p>
+<ul>
+<li><b>Kiểm tra</b> cấu trúc file hệ thống trên ổ khởi động.</li>
+<li><b>Bảo trì:</b> chạy các việc dọn dẹp, bảo trì, dựng lại cơ sở dữ liệu và chỉ mục.</li>
+<li><b>Dọn dẹp:</b> xoá bộ nhớ đệm, gỡ một số file và thư mục hay gây lỗi.</li>
+<li><b>Cài đặt:</b> đổi các tuỳ chọn ẩn của Finder, Dock, Safari và vài app của Apple.</li>
+<li><b>Gỡ</b> ứng dụng.</li>
+</ul>
+<p>Mỗi bản macOS lớn có một bản OnyX riêng. Tính tới 18/12/2026, OnyX 5.1.4 (ra ngày 15/12/2026) là bản cho macOS 27 trên máy Mac chip Apple, còn OnyX 5.0.6 là bản cho macOS 26, chạy trên máy Intel hoặc chip Apple.</p>
+
+<h2 id="an-toan">OnyX có an toàn không?</h2>
+<p>Có, nếu tải từ trang của nhà phát triển. Titanium Software ghi mọi app của hãng đều được ký và được Apple công chứng. Chỉ tải OnyX từ titanium-software.fr. Nhà phát triển dặn một luật cứng: dùng đúng bản cho macOS của bạn, không bao giờ dùng bản làm cho macOS cũ hơn.</p>
+<p>Rủi ro nằm ở từng việc, không nằm ở app. OnyX làm bằng một cú bấm những việc vốn phải gõ lệnh trong Terminal, và có việc đổi cách macOS chạy. Vài thói quen giúp yên tâm:</p>
+<ul>
+<li>Sao lưu bằng Time Machine trước lần chạy đầu.</li>
+<li>Chỉ chạy việc bạn hiểu, từng việc một, thay vì chạy hết.</li>
+<li>Ghi lại cài đặt ẩn đã đổi, để đổi lại khi cần.</li>
+<li>Khởi động lại máy nếu OnyX yêu cầu.</li>
+</ul>
+
+<h2 id="so-sanh">OnyX và Tidymint</h2>
+<p>Hai app chỉ trùng nhau ở bộ nhớ đệm và gỡ app. OnyX làm việc với chính macOS; Tidymint làm việc với file và app của bạn, mọi thứ luôn vào Thùng rác trước.</p>
+<div class="tbl"><table><tr><th></th><th>OnyX</th><th>Tidymint</th></tr>
+<tr><td>Kiểm tra file hệ thống</td><td class="y">Có</td><td class="n">Không</td></tr>
+<tr><td>Việc bảo trì, dựng lại chỉ mục</td><td class="y">Có</td><td class="n">Không</td></tr>
+<tr><td>Cài đặt ẩn của Finder, Dock</td><td class="y">Có</td><td class="n">Không</td></tr>
+<tr><td>Xoá bộ nhớ đệm</td><td class="y">Có</td><td class="y">Có, liệt kê theo từng app trước</td></tr>
+<tr><td>Gỡ app cùng phần sót</td><td class="y">Có</td><td class="y">Có, kèm Hoàn tác</td></tr>
+<tr><td>Bản đồ ổ đĩa, file lớn, file trùng</td><td class="n">Không</td><td class="y">Có</td></tr>
+<tr><td>File đã gỡ đi đâu</td><td>Trang của app không ghi</td><td class="y">Thùng rác, có Hoàn tác</td></tr>
+<tr><td>Giá</td><td>Miễn phí, nhận ủng hộ</td><td>Dọn dẹp miễn phí</td></tr>
+<tr><td>Phiên bản</td><td>Mỗi macOS một bản</td><td>Một app cho macOS 14 trở lên</td></tr></table></div>
+<figure class="fig-app wide"><img src="../smart.jpg" alt="Dọn ngay trong Tidymint: mục an toàn được tick sẵn, Downloads cũ chờ bạn tự chọn." width="1600" height="1079" loading="lazy"><figcaption>Dọn ngay trong Tidymint: mục an toàn được tick sẵn, phần còn lại chờ bạn chọn.</figcaption></figure>
+<p><b>Chọn OnyX</b> khi bạn cần kiểm tra file hệ thống, dựng lại một chỉ mục hay đổi một cài đặt ẩn, và hiểu rõ từng việc. <b>Chọn Tidymint</b> khi mục tiêu là dung lượng: bộ nhớ đệm, app cũ, file lớn, file trùng, mỗi thứ đều hiện ra trước khi vào Thùng rác. Dùng cả hai cũng được.</p>
+
+<h2 id="co-san">Công cụ có sẵn làm được một phần</h2>
+<ul>
+<li><b>Kiểm tra ổ đĩa:</b> Sơ cứu (First Aid) trong Tiện ích Ổ đĩa kiểm tra và sửa lỗi định dạng, cấu trúc thư mục của ổ.</li>
+<li><b>Dựng lại Spotlight:</b> thêm ổ đĩa vào danh sách quyền riêng tư của Spotlight trong Cài đặt hệ thống, chờ vài giây, rồi gỡ ra. Spotlight sẽ lập chỉ mục lại.</li>
+<li><b>Lấy lại dung lượng:</b> Cài đặt hệ thống → Cài đặt chung → Dung lượng, hoặc <a href="{HOME}giai-phong-dung-luong-macbook/">các cách giải phóng dung lượng an toàn</a>.</li>
+</ul>
+<p>Nếu máy chạy chậm, đọc <a href="{HOME}mac-chay-cham/">vì sao Mac chạy chậm và cách xử lý</a> trước khi chạy bất kỳ việc bảo trì nào.</p>
+''',
+  faq=[
+    ("OnyX có miễn phí không?", "Có. Titanium Software làm OnyX cho mọi người dùng Mac dùng miễn phí và nhận ủng hộ. Chỉ tải từ titanium-software.fr."),
+    ("OnyX chạy trên macOS 27 không?", "Có. OnyX 5.1.4, ra ngày 15/12/2026, là bản cho macOS 27 trên máy Mac chip Apple. macOS 26 dùng OnyX 5.0.6."),
+    ("OnyX có phải virus không?", "Không. Titanium Software ký app và Apple công chứng app. Bản tải từ trang khác thì không chắc như vậy: hãy tải từ trang của nhà phát triển."),
+    ("Tidymint có chạy script bảo trì như OnyX không?", "Không. Tidymint không kiểm tra file hệ thống, không dựng lại chỉ mục, không đổi cài đặt ẩn. Tidymint dọn dẹp và gỡ app, mọi thứ luôn vào Thùng rác trước."),
+    ("Dùng OnyX và Tidymint cùng lúc được không?", "Được, vì hai app làm việc khác nhau. Chạy lần lượt từng app, để OnyX chạy xong rồi mới dọn bằng Tidymint."),
+  ],
+  sources=[
+    ("Titanium Software: OnyX", "https://www.titanium-software.fr/en/onyx.html"),
+    ("Titanium Software: các ứng dụng", "https://www.titanium-software.fr/en/applications.html"),
+    ("Apple: Sửa thiết bị lưu trữ bằng Tiện ích Ổ đĩa (tiếng Anh)", "https://support.apple.com/guide/disk-utility/repair-a-storage-device-dskutl1040/mac"),
+    ("Apple: Về chỉ mục và kết quả tìm kiếm Spotlight (tiếng Anh)", "https://support.apple.com/en-us/102321"),
+  ],
+  related=[],
+  more=[("Vì sao Mac chạy chậm?", "{HOME}mac-chay-cham/", "Thứ làm máy chậm, và cách giúp được thật."),
+        ("Xoá bộ nhớ đệm MacBook", "{HOME}xoa-bo-nho-dem-macbook/", "Bộ nhớ đệm nào xoá được, và xoá thế nào."),
+        ("CleanMyMac có an toàn không?", "{HOME}cleanmymac-co-an-toan-khong/", "MacPaw nói gì, và người dùng hay vấp ở đâu."),
+        ("CleanMyMac miễn phí: các lựa chọn thay thế", "{HOME}cleanmymac-mien-phi/", "Công cụ miễn phí để dọn máy và gỡ app.")],
+  alt="onyx-mac",
+),
+
+# 62. is-cleanmymac-safe (EN)
+dict(
+  lang="en", slug="is-cleanmymac-safe", topic="compare", date="2026-12-18", read="5 min read", layout="A",
+  title="Is CleanMyMac Safe? What to Know in 2026 | Tidymint",
+  desc="Is CleanMyMac safe? The official app is notarized by Apple. What MacPaw says it protects, the risks: cracked copies and deletes that skip the Trash.",
+  crumb="Is CleanMyMac safe?",
+  h1="Is CleanMyMac Safe?",
+  dek="CleanMyMac asks for Full Disk Access, so the question is fair. What MacPaw says about safety, where people get caught out, and how to use any Mac cleaner with a way back.",
+  side="Clean your Mac with everything going to the Trash first.",
+  tldr="",
+  toc=[("says", "What MacPaw says about safety"),
+       ("watch", "What to watch for"),
+       ("habits", "How to use any Mac cleaner safely"),
+       ("versus", "How Tidymint handles the same worries"),
+       ("faq", "FAQ")],
+  body='''
+<p>A cleaner reads your whole disk and removes files, so asking whether it is safe is the right first step.</p>
+<p class="answer"><b>The short answer:</b> yes, the official CleanMyMac from MacPaw's website or the Mac App Store is a legitimate app, signed and notarized by Apple. The real risks are cracked copies from other sites, and removing items you didn't review, some of which skip the Trash. Tidymint, the Mac app we make, is an alternative that sends everything to the Trash first.</p>
+
+<h2 id="says">What MacPaw says about safety</h2>
+<p>From MacPaw's own pages, read on December 18, 2026, for CleanMyMac 5.7.6 (December 10, 2026):</p>
+<ul>
+<li><b>Notarized by Apple:</b> Apple checked it for known malware. That check is about malware, not about what the app cleans.</li>
+<li><b>Safety Database:</b> a built-in list of what to remove or keep, which stops it from removing essential system files and apps.</li>
+<li><b>You review first:</b> you can review scan results before cleaning, and it doesn't remove personal files unless you choose to.</li>
+<li><b>Full Disk Access:</b> it needs it to scan for junk files; without it, it can't see all areas of your system.</li>
+</ul>
+
+<h2 id="watch">What to watch for</h2>
+<ul>
+<li><b>Cracked copies.</b> MacPaw cites a 2024 Moonlock Lab finding: a password stealer spread as a file named "CleanMyMacCrack.dmg". A cleaner gets Full Disk Access, so a tampered copy can reach everything. Get it from macpaw.com or the App Store only.</li>
+<li><b>Some deletes skip the Trash.</b> MacPaw's safety page says duplicates and downloads removed in My Clutter are deleted permanently, bypassing the Trash. Check those lists twice.</li>
+<li><b>Usage data.</b> Per MacPaw, usage analytics are on by default in the website version and off unless you turn them on in the App Store version. Crash reports are sent in both.</li>
+<li><b>Cost.</b> After a 7-day trial it is paid, from $3.33 a month on MacPaw's site. That is about money, not safety, but it is why people look for cracks.</li>
+</ul>
+
+<h2 id="habits">How to use any Mac cleaner safely</h2>
+<ol>
+<li>Download it only from the developer's site or the Mac App Store.</li>
+<li>Make a Time Machine backup before your first big clean.</li>
+<li>Open each list before you click Clean. Untick anything you don't recognise.</li>
+<li>Leave your Photos library, Mail and app databases to their own apps.</li>
+<li>Prefer tools that move files to the Trash first, and empty the Trash a few days later.</li>
+</ol>
+
+<h2 id="versus">How Tidymint handles the same worries</h2>
+<p>Tidymint does not replace all of CleanMyMac: it has no malware scanner or app updater. As a cleaner, it answers these worries this way:</p>
+<div class="tbl"><table><tr><th></th><th>CleanMyMac</th><th>Tidymint</th></tr>
+<tr><td>Where removed files go</td><td>Not stated for every module; My Clutter deletes permanently</td><td class="y">Always the Trash first, with Undo</td></tr>
+<tr><td>Never offered for cleaning</td><td>Essential system files (Safety Database)</td><td class="y">Photos library, Mail, Keychains, iCloud Drive, cloud folders, Apple caches</td></tr>
+<tr><td>Notarized by Apple</td><td class="y">Yes</td><td class="y">Yes, from 1.0.0</td></tr>
+<tr><td>Source code</td><td>Closed</td><td class="y">Cleaning core open (MIT)</td></tr>
+<tr><td>Usage data</td><td>On by default on the website version</td><td class="y">Only if you say yes</td></tr>
+<tr><td>Malware scanner</td><td class="y">Yes</td><td class="n">No, relies on macOS's own protection</td></tr>
+<tr><td>Price</td><td>Paid after 7 days</td><td class="y">Free to clean</td></tr></table></div>
+<figure class="fig-app wide"><img src="../trash.jpg" alt="The Trash page in Tidymint: size, a line per drive, Empty Trash, and the last clean with Undo." width="1600" height="1079" loading="lazy"><figcaption>The Trash page in Tidymint: the last clean stays one click from Undo until you empty the Trash.</figcaption></figure>
+<p>One exception in Tidymint, off by default: Trash rules in the full Plus set delete old Trash items for good once you turn them on. The app asks first.</p>
+<p><b>Pick CleanMyMac</b> if you want one paid suite with malware removal and support. <b>Pick Tidymint</b> if you want free cleaning where every item goes to the Trash first. How we check our own app: <a href="{HOME}safety/">Is Tidymint safe?</a></p>
+''',
+  faq=[
+    ("Is CleanMyMac a virus?", "No. The official CleanMyMac from MacPaw is signed and notarized by Apple. Cracked copies from other sites are a different matter: one was found carrying a password stealer."),
+    ("Is CleanMyMac safe for my files?", "MacPaw says it doesn't remove personal files unless you choose to, and you can review results first. Duplicates and downloads removed in My Clutter skip the Trash, so check those twice."),
+    ("Why does CleanMyMac need Full Disk Access?", "To scan your whole Mac for junk files. MacPaw says that without it, the app can't see all areas of your system."),
+    ("Is CleanMyMac free?", "No. There is a 7-day free trial, then a subscription or a one-time purchase. Tidymint is free to clean, with no account."),
+    ("Is Tidymint safe?", "Everything it cleans goes to the Trash first, with Undo for the last clean. Your Photos library, Mail, Keychains and cloud folders are never offered, and its cleaning code is public."),
+  ],
+  sources=[
+    ("MacPaw: Is CleanMyMac safe?", "https://macpaw.com/how-to/is-cleanmymac-safe"),
+    ("MacPaw: Safety Database", "https://macpaw.com/support/cleanmymac/knowledgebase/safety-database"),
+    ("MacPaw: CleanMyMac", "https://macpaw.com/cleanmymac"),
+    ("CleanMyMac on the Mac App Store", "https://apps.apple.com/app/id1339170533"),
+    ("Apple: Gatekeeper and runtime protection in macOS", "https://support.apple.com/guide/security/gatekeeper-and-runtime-protection-sec5599b66df/web"),
+  ],
+  related=[],
+  more=[("Free CleanMyMac alternative", "{HOME}cleanmymac-alternative/", "Free tools for cleaning and uninstalling."),
+        ("Is Tidymint safe?", "{HOME}safety/", "The evidence, and how to check it yourself."),
+        ("What is OnyX for Mac?", "{HOME}onyx-mac/", "What it does, and how it differs from a cleaner."),
+        ("Mac uninstaller apps compared", "{HOME}mac-uninstaller-apps/", "Pearcleaner, AppCleaner and Tidymint's Uninstaller.")],
+  alt="cleanmymac-co-an-toan-khong",
+),
+
+# 62. cleanmymac-co-an-toan-khong (VI)
+dict(
+  lang="vi", slug="cleanmymac-co-an-toan-khong", topic="compare", date="2026-12-18", read="5 phút đọc", layout="A",
+  title="CleanMyMac có an toàn không? Cần lưu ý gì (2026) | Tidymint",
+  desc="CleanMyMac có an toàn không? Bản chính hãng được Apple công chứng. MacPaw nói app bảo vệ gì, và rủi ro: bản crack, lệnh xoá bỏ qua Thùng rác.",
+  crumb="CleanMyMac có an toàn không?",
+  h1="CleanMyMac có an toàn không?",
+  dek="CleanMyMac xin quyền Truy cập toàn bộ ổ đĩa, nên hỏi câu này là phải. MacPaw nói gì về an toàn, người dùng hay vấp ở đâu, và cách dùng app dọn máy nào cũng có đường lui.",
+  side="Dọn máy, mọi thứ luôn vào Thùng rác trước.",
+  tldr="",
+  toc=[("macpaw", "MacPaw nói gì về an toàn"),
+       ("luu-y", "Những điểm cần lưu ý"),
+       ("thoi-quen", "Dùng app dọn máy sao cho an toàn"),
+       ("so-sanh", "Tidymint xử lý cùng nỗi lo ra sao"),
+       ("faq", "Câu hỏi thường gặp")],
+  body='''
+<p>App dọn máy đọc cả ổ đĩa và gỡ file, nên hỏi có an toàn không là bước đầu đúng.</p>
+<p class="answer"><b>Trả lời ngắn:</b> có, CleanMyMac chính hãng tải từ trang MacPaw hoặc Mac App Store là app đàng hoàng, được ký và được Apple công chứng. Rủi ro thật nằm ở bản crack trên trang khác, và việc gỡ những mục bạn chưa xem, trong đó có mục bị xoá luôn, không qua Thùng rác. Tidymint, app Mac do chúng tôi làm, là lựa chọn khác: mọi thứ luôn vào Thùng rác trước.</p>
+
+<h2 id="macpaw">MacPaw nói gì về an toàn</h2>
+<p>Theo trang của MacPaw, đọc ngày 18/12/2026, cho CleanMyMac 5.7.6 (10/12/2026):</p>
+<ul>
+<li><b>Apple công chứng:</b> Apple đã kiểm app với các mã độc đã biết. Bước này kiểm mã độc, không kiểm app dọn những gì.</li>
+<li><b>Safety Database:</b> danh sách cài sẵn về thứ nên gỡ hay giữ, chặn app gỡ file hệ thống và ứng dụng thiết yếu.</li>
+<li><b>Bạn xem trước:</b> bạn xem được kết quả quét trước khi dọn, app không gỡ file cá nhân trừ khi bạn chọn.</li>
+<li><b>Truy cập toàn bộ ổ đĩa:</b> app cần quyền này để quét file rác; thiếu quyền, app không thấy hết các vùng của hệ thống.</li>
+</ul>
+
+<h2 id="luu-y">Những điểm cần lưu ý</h2>
+<ul>
+<li><b>Bản crack.</b> MacPaw dẫn phát hiện năm 2024 của Moonlock Lab: một mã độc đánh cắp mật khẩu phát tán dưới tên file "CleanMyMacCrack.dmg". App dọn máy được quyền Truy cập toàn bộ ổ đĩa, nên một bản bị sửa với tới được mọi thứ. Chỉ tải từ macpaw.com hoặc App Store.</li>
+<li><b>Có mục xoá không qua Thùng rác.</b> Trang an toàn của MacPaw ghi file trùng và file tải về gỡ trong My Clutter bị xoá hẳn, bỏ qua Thùng rác. Hãy soi hai danh sách này kỹ hơn.</li>
+<li><b>Dữ liệu sử dụng.</b> Theo MacPaw, thống kê sử dụng bật sẵn ở bản tải từ trang web, tắt sẵn ở bản App Store. Báo cáo lỗi gửi đi ở cả hai bản.</li>
+<li><b>Chi phí.</b> Sau 7 ngày dùng thử là trả phí, từ 3,33 USD/tháng trên trang MacPaw. Chuyện này là tiền, không phải an toàn, nhưng là lý do người ta đi tìm bản crack.</li>
+</ul>
+
+<h2 id="thoi-quen">Dùng app dọn máy sao cho an toàn</h2>
+<ol>
+<li>Chỉ tải từ trang của nhà phát triển hoặc Mac App Store.</li>
+<li>Sao lưu bằng Time Machine trước lần dọn lớn đầu tiên.</li>
+<li>Mở từng danh sách trước khi bấm Dọn. Bỏ tick mục bạn không nhận ra.</li>
+<li>Thư viện Ảnh, Mail và cơ sở dữ liệu của app thì để app đó tự lo.</li>
+<li>Ưu tiên công cụ chuyển vào Thùng rác trước, vài hôm sau mới đổ Thùng rác.</li>
+</ol>
+
+<h2 id="so-sanh">Tidymint xử lý cùng nỗi lo ra sao</h2>
+<p>Tidymint không thay được toàn bộ CleanMyMac: không có phần gỡ mã độc hay cập nhật app. Ở phần dọn dẹp, Tidymint trả lời các nỗi lo trên như sau:</p>
+<div class="tbl"><table><tr><th></th><th>CleanMyMac</th><th>Tidymint</th></tr>
+<tr><td>File đã gỡ đi đâu</td><td>Không ghi cho mọi mục; My Clutter xoá hẳn</td><td class="y">Luôn vào Thùng rác trước, có Hoàn tác</td></tr>
+<tr><td>Không bao giờ đưa vào danh sách dọn</td><td>File hệ thống thiết yếu (Safety Database)</td><td class="y">Thư viện Ảnh, Mail, Chuỗi khoá, iCloud Drive, thư mục đám mây, bộ nhớ đệm của Apple</td></tr>
+<tr><td>Apple công chứng</td><td class="y">Có</td><td class="y">Có, từ bản 1.0.0</td></tr>
+<tr><td>Mã nguồn</td><td>Đóng</td><td class="y">Lõi dọn dẹp mở (MIT)</td></tr>
+<tr><td>Dữ liệu sử dụng</td><td>Bật sẵn ở bản tải từ trang web</td><td class="y">Chỉ khi bạn đồng ý</td></tr>
+<tr><td>Gỡ mã độc</td><td class="y">Có</td><td class="n">Không, dựa vào lớp bảo vệ có sẵn của macOS</td></tr>
+<tr><td>Giá</td><td>Trả phí sau 7 ngày</td><td class="y">Dọn dẹp miễn phí</td></tr></table></div>
+<figure class="fig-app wide"><img src="../trash.jpg" alt="Trang Thùng rác của Tidymint: dung lượng, một dòng cho từng ổ, nút Đổ Thùng rác, và lần dọn vừa rồi kèm Hoàn tác." width="1600" height="1079" loading="lazy"><figcaption>Trang Thùng rác của Tidymint: lần dọn vừa rồi luôn cách Hoàn tác một cú bấm, tới khi bạn đổ Thùng rác.</figcaption></figure>
+<p>Một ngoại lệ trong Tidymint, tắt sẵn: luật Thùng rác trong Plus trọn gói xoá hẳn mục cũ trong Thùng rác khi bạn bật lên. App hỏi trước.</p>
+<p><b>Chọn CleanMyMac</b> nếu bạn muốn một bộ trả phí có gỡ mã độc và đội hỗ trợ. <b>Chọn Tidymint</b> nếu bạn muốn dọn máy miễn phí, mục nào cũng vào Thùng rác trước. Cách chúng tôi tự kiểm Tidymint: <a href="{HOME}an-toan/">Tidymint có an toàn không?</a></p>
+''',
+  faq=[
+    ("CleanMyMac có phải virus không?", "Không. CleanMyMac chính hãng của MacPaw được ký và được Apple công chứng. Bản crack trên trang khác thì khác: đã có bản bị phát hiện chứa mã độc đánh cắp mật khẩu."),
+    ("CleanMyMac có xoá nhầm file của tôi không?", "MacPaw ghi app không gỡ file cá nhân trừ khi bạn chọn, và bạn xem được kết quả trước. File trùng và file tải về gỡ trong My Clutter không qua Thùng rác, nên soi kỹ hai mục này."),
+    ("Vì sao CleanMyMac cần quyền Truy cập toàn bộ ổ đĩa?", "Để quét file rác trên toàn máy. MacPaw ghi thiếu quyền này, app không thấy hết các vùng của hệ thống."),
+    ("CleanMyMac có miễn phí không?", "Không. Có 7 ngày dùng thử, sau đó là thuê bao hoặc mua một lần. Tidymint dọn dẹp miễn phí, không cần tài khoản."),
+    ("Tidymint có an toàn không?", "Mọi thứ Tidymint dọn đều vào Thùng rác trước, có Hoàn tác cho lần dọn vừa rồi. Thư viện Ảnh, Mail, Chuỗi khoá và thư mục đám mây không bao giờ bị đưa vào danh sách, mã phần dọn dẹp công khai."),
+  ],
+  sources=[
+    ("MacPaw: Is CleanMyMac safe? (tiếng Anh)", "https://macpaw.com/how-to/is-cleanmymac-safe"),
+    ("MacPaw: Safety Database (tiếng Anh)", "https://macpaw.com/support/cleanmymac/knowledgebase/safety-database"),
+    ("MacPaw: CleanMyMac", "https://macpaw.com/cleanmymac"),
+    ("CleanMyMac trên Mac App Store", "https://apps.apple.com/app/id1339170533"),
+    ("Apple: Gatekeeper và bảo vệ khi chạy trong macOS (tiếng Anh)", "https://support.apple.com/guide/security/gatekeeper-and-runtime-protection-sec5599b66df/web"),
+  ],
+  related=[],
+  more=[("CleanMyMac miễn phí: các lựa chọn thay thế", "{HOME}cleanmymac-mien-phi/", "Công cụ miễn phí để dọn máy và gỡ app."),
+        ("Tidymint có an toàn không?", "{HOME}an-toan/", "Bằng chứng, và cách bạn tự kiểm."),
+        ("OnyX trên Mac là gì?", "{HOME}onyx-tren-mac/", "App làm gì, khác app dọn máy ở đâu."),
+        ("So sánh app gỡ ứng dụng Mac", "{HOME}app-go-ung-dung-mac/", "Pearcleaner, AppCleaner và Gỡ app của Tidymint.")],
+  alt="is-cleanmymac-safe",
+),
 
 ]

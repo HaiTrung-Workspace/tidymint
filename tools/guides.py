@@ -307,13 +307,13 @@ HUB = {
 VS = {
  "vi": ("Làm tay hay dùng Tidymint?", ["Làm tay",
    ("Tốc độ", "Mở từng thư mục ẩn, gõ lệnh trong Terminal", "Một lần quét, kết quả chia nhóm theo dung lượng"),
-   ("Nhìn tổng quát", "Mỗi lần chỉ thấy một thư mục", "Bản đồ ổ đĩa cho thấy cả ổ, thư mục nào nặng nhất"),
+   ("Nhìn tổng quát", "Mỗi lần chỉ thấy một thư mục", "Bản đồ ổ đĩa vẽ cả thư mục người dùng, thư mục nào nặng nhất"),
    ("Hiểu cấu trúc máy", "Tên thư mục khó hiểu như Caches, DerivedData", "Ghi chú dễ hiểu cho các thư mục hay gặp"),
    ("Không lo xoá nhầm", "Xoá nhầm là mất, không có đường lùi", "Chọn sẵn phần an toàn, phần còn lại bạn tự quyết, luôn vào Thùng rác, có thể hoàn tác"),
    ("Chi phí", "Miễn phí, tốn thời gian", "Dọn dẹp miễn phí, lõi mã nguồn mở")]),
  "en": ("Doing it by hand vs. Tidymint", ["By hand",
    ("Speed", "Open hidden folders one by one, type Terminal commands", "One scan, results grouped by size"),
-   ("The big picture", "You see one folder at a time", "Space Lens shows the whole drive and the heaviest folders"),
+   ("The big picture", "You see one folder at a time", "Space Lens maps your whole home folder, heaviest folders first"),
    ("Understanding your Mac", "Cryptic folder names like Caches and DerivedData", "Plain-language notes for common folders"),
    ("No accidental deletes", "A wrong delete is gone for good", "Safe items pre-selected, the rest left to you, always to the Trash first, with Undo"),
    ("Cost", "Free, but it takes time", "Free to clean, open-source core")]),
@@ -339,7 +339,8 @@ SECTIONS = [
       "remove-duplicate-files-mac", "clean-developer-files-mac", "stop-apps-opening-at-startup-mac", "recover-deleted-google-drive-files"]),
     ("apps", "Dọn theo từng app", "App by app",
      ["adobe-storage-mac", "uninstall-chrome-mac", "uninstall-zoom-mac", "clear-outlook-cache-mac", "clear-vscode-cache-mac",
-      "delete-local-ai-models-mac"]),
+      "delete-local-ai-models-mac", "clear-slack-cache-mac",
+      "telegram-whatsapp-storage-mac", "capcut-storage-mac"]),
     ("drop", "Kéo thả và file (Mintdrop)", "Drag and drop, files (Mintdrop)",
      ["mintdrop-drop-shelf-mac", "mintdrop-tips", "convert-heic-to-jpg-mac", "combine-pdf-mac", "compress-pdf-mac", "select-multiple-files-mac",
       "resize-image-mac", "zip-files-mac", "compress-video-mac", "drag-and-drop-not-working-mac"]),
@@ -354,7 +355,8 @@ SECTIONS = [
      ["mintbar-tidy-menu-bar-mac", "mintbar-tips", "customize-menu-bar-mac", "menu-bar-icons-hidden-notch-mac", "show-cpu-memory-menu-bar-mac", "mac-running-slow",
       "free-up-ram-mac"]),
     ("compare", "So sánh app", "Apps compared",
-     ["cleanmymac-alternative", "clipboard-managers-mac", "menu-bar-apps-mac", "window-manager-mac", "drop-shelf-apps-mac"]),
+     ["cleanmymac-alternative", "clipboard-managers-mac", "menu-bar-apps-mac", "window-manager-mac", "drop-shelf-apps-mac",
+      "is-cleanmymac-safe", "disk-space-analyzer-mac", "mac-uninstaller-apps", "onyx-mac"]),
 ]
 def hub_section(g):
     key = g["slug"] if g["lang"] == "en" else g.get("alt", "")

@@ -50,6 +50,13 @@
 - (Vietnamese) Adobe chiếm bao nhiêu GB trên Mac, dọn chỗ nào: https://tidymint.app/vi/adobe-chiem-dung-luong-mac/
 - How to free up space on Mac (incl. clearing cache): https://tidymint.app/free-up-space-mac/
 - How to clear cache on Mac (Safari, Chrome, ~/Library/Caches; what to leave alone): https://tidymint.app/clear-cache-mac/
+- OmniDiskSweeper, GrandPerspective or DaisyDisk? Disk Space Analyzers for Mac: https://tidymint.app/disk-space-analyzer-mac/
+- Pearcleaner vs AppCleaner: Mac Uninstaller Apps Compared: https://tidymint.app/mac-uninstaller-apps/
+- What Is OnyX for Mac, and Is It Safe?: https://tidymint.app/onyx-mac/
+- Is CleanMyMac Safe?: https://tidymint.app/is-cleanmymac-safe/
+- How to Clear Slack Cache on Mac: https://tidymint.app/clear-slack-cache-mac/
+- Telegram and WhatsApp Taking Up Space on Mac? Clear the Cache: https://tidymint.app/telegram-whatsapp-storage-mac/
+- CapCut Taking Up Space on Mac? Clear the Cache, Keep Your Projects: https://tidymint.app/capcut-storage-mac/
 - How to Close or Minimize All Windows on Mac: https://tidymint.app/close-minimize-windows-mac/
 - How to Switch Desktops on Mac: https://tidymint.app/switch-desktops-mac/
 - How to Fix Menu Bar Icons Hidden Behind the Notch on Mac: https://tidymint.app/menu-bar-icons-hidden-notch-mac/
@@ -149,3 +156,9 @@
 - (Vietnamese) Cách hiện file ẩn trên Mac: https://tidymint.app/vi/hien-file-an-mac/
 - (Vietnamese) Cách dọn thư mục Tải về trên Mac: https://tidymint.app/vi/don-thu-muc-tai-ve-mac/
 - (Vietnamese) Các phím tắt trên MacBook hay dùng: https://tidymint.app/vi/phim-tat-macbook/
+- (Vietnamese) Cách xoá cache Slack trên Mac: https://tidymint.app/vi/xoa-cache-slack-mac/
+- (Vietnamese) Telegram, WhatsApp chiếm dung lượng Mac: dọn sao cho không mất tin nhắn: https://tidymint.app/vi/telegram-whatsapp-chiem-dung-luong-mac/
+- (Vietnamese) OmniDiskSweeper, GrandPerspective hay DaisyDisk? So sánh app xem dung lượng ổ đĩa Mac: https://tidymint.app/vi/phan-tich-o-dia-mac/
+- (Vietnamese) Pearcleaner hay AppCleaner? So sánh app gỡ ứng dụng trên Mac: https://tidymint.app/vi/app-go-ung-dung-mac/
+- (Vietnamese) OnyX trên Mac là gì, dùng có an toàn không?: https://tidymint.app/vi/onyx-tren-mac/
+- (Vietnamese) CleanMyMac có an toàn không?: https://tidymint.app/vi/cleanmymac-co-an-toan-khong/
