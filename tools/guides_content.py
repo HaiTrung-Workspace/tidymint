@@ -10997,7 +10997,7 @@ dict(
 <li>Click <b>Quick actions</b> at the bottom of the shelf, or right-click a row.</li>
 <li>Choose <b>Compress PDF</b>, then a level.</li>
 </ol>
-<figure class="fig-app wide"><img src="../mintdrop-merge-pdf.jpg" alt="Quick actions on the Mintdrop shelf: Compress PDF and Merge into one PDF under PDF." width="1600" height="1386" loading="lazy"><figcaption>Quick actions on the Mintdrop shelf: Compress PDF and Merge into one PDF under PDF.</figcaption></figure>
+<figure class="fig-app wide"><img src="../mintdrop-compress-pdf.jpg" alt="The Mintdrop shelf with three scanned PDFs: Quick actions → Compress PDF shows Keep it sharp (150 dpi), Smaller (110 dpi) and For email: under 20 MB." width="1298" height="1422" loading="lazy"><figcaption>The Mintdrop shelf with three scanned PDFs: Quick actions → Compress PDF shows Keep it sharp (150 dpi), Smaller (110 dpi) and For email: under 20 MB.</figcaption></figure>
 <h3>Which level to pick</h3>
 <p><b>Keep it sharp (150 dpi)</b> suits scans you need to read or print. <b>Smaller (110 dpi)</b> goes further when that is not enough. <b>For email: under 20 MB</b> starts at 150 dpi and tries lower steps until the file fits; if one is still over, the shelf says so.</p>
 <h3>What happens to the original</h3>
@@ -11078,7 +11078,7 @@ dict(
 <li>Bấm <b>Làm nhanh</b> ở cuối kệ, hoặc bấm chuột phải vào một dòng.</li>
 <li>Chọn <b>Nén PDF</b>, rồi chọn một mức.</li>
 </ol>
-<figure class="fig-app wide"><img src="../mintdrop-merge-pdf.jpg" alt="Làm nhanh trên kệ Mintdrop: Nén PDF và Gộp thành một PDF ở nhóm PDF." width="1600" height="1386" loading="lazy"><figcaption>Làm nhanh trên kệ Mintdrop: Nén PDF và Gộp thành một PDF ở nhóm PDF.</figcaption></figure>
+<figure class="fig-app wide"><img src="../mintdrop-compress-pdf.jpg" alt="Kệ Mintdrop có ba PDF scan: Làm nhanh → Nén PDF hiện Giữ nét (150 dpi), Nhỏ hơn (110 dpi) và Gửi email: dưới 20 MB." width="1208" height="1422" loading="lazy"><figcaption>Kệ Mintdrop có ba PDF scan: Làm nhanh → Nén PDF hiện Giữ nét (150 dpi), Nhỏ hơn (110 dpi) và Gửi email: dưới 20 MB.</figcaption></figure>
 <h3>Chọn mức nào</h3>
 <p><b>Giữ nét (150 dpi)</b> hợp với bản scan cần đọc hay in. <b>Nhỏ hơn (110 dpi)</b> nén mạnh hơn khi mức trên chưa đủ. <b>Gửi email: dưới 20 MB</b> bắt đầu ở 150 dpi rồi thử các bước thấp hơn tới khi file vừa; file nào vẫn quá, kệ báo rõ.</p>
 <h3>File gốc thì sao</h3>
