@@ -6308,7 +6308,7 @@ GUIDES.extend([{'lang': 'en',
           "<p>Update your apps too. Apple's list for an app that misbehaves includes checking for software updates.</p>\n"
           '\n'
           '<h2 id="restart">Restart your Mac</h2>\n'
-          "<p>When an app has stopped working, Apple's suggestions include restarting.</p>\n"
+          "<p>When an app has stopped working, Apple's suggestions include restarting. If the whole Mac is stuck, see <a href='{HOME}macbook-frozen/'>what to do when your MacBook freezes</a>.</p>\n"
           '<ol>\n'
           '<li>Save your work.</li>\n'
           '<li>Choose <b>Apple menu → Restart</b>.</li>\n'
@@ -6444,7 +6444,7 @@ GUIDES.extend([{'lang': 'en',
           '<p>Cập nhật cả các app. Danh sách của Apple cho app gặp sự cố có bước tìm bản cập nhật phần mềm.</p>\n'
           '\n'
           '<h2 id="khoi-dong-lai">Khởi động lại máy</h2>\n'
-          '<p>Khi một app ngừng hoạt động, các gợi ý của Apple có khởi động lại máy.</p>\n'
+          '<p>Khi một app ngừng hoạt động, các gợi ý của Apple có khởi động lại máy. Cả máy đứng im thì xem bài <a href="{HOME}macbook-bi-treo/">MacBook bị treo, đơ: xử lý thế nào</a>.</p>\n'
           '<ol>\n'
           '<li>Lưu công việc đang làm.</li>\n'
           '<li>Chọn <b>menu Apple → Khởi động lại</b>.</li>\n'
@@ -6521,7 +6521,7 @@ GUIDES.extend([{'lang': 'en',
           '</ol>\n'
           "<p><b>System</b> is the share used by macOS, <b>User</b> the share used by apps you opened, and <b>Idle</b> what's left unused. Apple notes that most of the time the processor uses only a "
           'small part of its power.</p>\n'
-          '<p>To close a busy app, select it, click the stop button at the top left and choose <b>Quit</b>. <b>Force Quit</b> closes it at once and can lose unsaved work.</p>\n'
+          '<p>To close a busy app, select it, click the stop button at the top left and choose <b>Quit</b>. <b>Force Quit</b> closes it at once and can lose unsaved work. Every way to do it: <a href="{HOME}force-quit-mac/">how to force quit on Mac</a>.</p>\n'
           '<p>If the whole Mac feels slow, not just one app, go through <a href="{HOME}mac-running-slow/">what to check when your Mac is running slow</a>.</p>\n'
           '\n'
           '<h2 id="glance">Keep CPU in view: window or Dock</h2>\n'
@@ -6626,7 +6626,7 @@ GUIDES.extend([{'lang': 'en',
           '</ol>\n'
           '<p><b>Hệ thống</b> là phần macOS đang dùng, <b>Người dùng</b> là phần các app bạn mở đang dùng, <b>Nhàn rỗi</b> là phần còn trống. Theo Apple, phần lớn thời gian bộ xử lý chỉ dùng một '
           'phần nhỏ công suất.</p>\n'
-          '<p>Muốn đóng app đang bận, chọn app, bấm nút <b>Dừng</b> ở góc trên bên trái rồi chọn <b>Thoát</b>. <b>Bắt buộc Thoát</b> đóng ngay và có thể làm mất phần chưa lưu.</p>\n'
+          '<p>Muốn đóng app đang bận, chọn app, bấm nút <b>Dừng</b> ở góc trên bên trái rồi chọn <b>Thoát</b>. <b>Bắt buộc Thoát</b> đóng ngay và có thể làm mất phần chưa lưu. Đủ các cách: <a href="{HOME}thoat-app-bi-treo-mac/">cách thoát app bị treo trên Mac</a>.</p>\n'
           '<p>Nếu cả máy đều chậm chứ không riêng một app, xem <a href="{HOME}mac-chay-cham/">Mac chạy chậm thì kiểm tra những gì</a>.</p>\n'
           '\n'
           '<h2 id="lien-tuc">Để CPU luôn trong tầm mắt: cửa sổ hoặc Dock</h2>\n'
@@ -8880,7 +8880,7 @@ dict(
 <p>The app takes the whole screen, and the menu bar and Dock hide. In Mission Control, a full-screen app shows as its own thumbnail in the Spaces bar.</p>
 
 <h2 id="menu">Show the menu bar in full screen</h2>
-<p>Move the pointer to the top of the screen and the menu bar slides in. Move it away and the menu bar hides again. The Dock works the same way at its edge of the screen.</p>
+<p>Move the pointer to the top of the screen and the menu bar slides in. Move it away and the menu bar hides again. The Dock works the same way at its edge of the screen. To hide the Dock outside full screen too, see <a href="{HOME}hide-dock-mac/">how to hide the Dock on Mac</a>.</p>
 <p>Want the menu bar to stay put? Open <b>System Settings → Menu Bar</b> and set <b>Automatically hide and show the menu bar</b> to <b>Never</b>.</p>
 
 <h2 id="exit">Exit full screen</h2>
@@ -8972,7 +8972,7 @@ dict(
 <p>App chiếm trọn màn hình, menu bar và Dock ẩn đi. Trong Mission Control, app toàn màn hình hiện thành một hình nhỏ riêng ở thanh Spaces.</p>
 
 <h2 id="menu">Hiện menu bar khi toàn màn hình</h2>
-<p>Đưa con trỏ lên mép trên màn hình, menu bar hiện ra. Đưa con trỏ đi chỗ khác, menu bar lại ẩn. Dock cũng vậy ở mép màn hình của nó.</p>
+<p>Đưa con trỏ lên mép trên màn hình, menu bar hiện ra. Đưa con trỏ đi chỗ khác, menu bar lại ẩn. Dock cũng vậy ở mép màn hình của nó. Muốn ẩn Dock cả khi không ở toàn màn hình, xem bài <a href="{HOME}an-dock-mac/">cách ẩn Dock trên Mac</a>.</p>
 <p>Muốn menu bar luôn hiện? Mở <b>Cài đặt hệ thống → Thanh menu</b>, đặt <b>Tự động ẩn và hiển thị thanh menu</b> thành <b>Không</b>.</p>
 
 <h2 id="thoat">Thoát toàn màn hình</h2>
@@ -13645,7 +13645,8 @@ dict(
 <li>Click <b>Plan</b> and look at where each file would go.</li>
 <li>Click <b>Apply</b>. For 30 days, Undo puts the files back, as long as they are still where Mintsort put them.</li>
 </ol>
-<p>Files sitting directly in the folder you chose are moved; nothing moves before you click Apply. Mintsort comes with Tidymint Plus, a one-time purchase. <a href="{HOME}plus/">See what Plus adds</a>.</p>
+<figure class="fig-app wide"><img src="../mintsort-screenshots.jpg" alt="Mintsort's plan for the Desktop: seven screen captures go into a new Screenshots folder, each with a clearer name." width="1600" height="1079" loading="lazy"><figcaption>Mintsort's plan for the Desktop: seven screen captures go into a new Screenshots folder, each with a clearer name.</figcaption></figure>
+<p>Mintsort also suggests a clearer name for each screenshot, the date followed by Screenshot; click <b>Keep all old names</b> if you'd rather keep them as they are. Files sitting directly in the folder you chose are moved; nothing moves before you click Apply. Mintsort comes with Tidymint Plus, a one-time purchase. <a href="{HOME}plus/">See what Plus adds</a>.</p>
 ''',
   faq=[("Where do screenshots go on a Mac?",
         "To the desktop. They are .png files whose names start with Screenshot and include the date and time. Screen recordings are .mov files in the same place. If you changed the folder under Save to in the Screenshot options, they go there instead."),
@@ -13728,7 +13729,8 @@ dict(
 <li>Bấm <b>Lập kế hoạch</b>, xem từng file sẽ đi đâu.</li>
 <li>Bấm <b>Áp dụng</b>. Trong 30 ngày, Hoàn tác trả file về chỗ cũ, miễn file vẫn nằm ở chỗ Mintsort đã chuyển tới.</li>
 </ol>
-<p>Chỉ file nằm ngay trong thư mục bạn chọn được chuyển chỗ, và chưa bấm Áp dụng thì chưa có gì di chuyển. Mintsort có trong Tidymint Plus, mua một lần. <a href="{HOME}plus/">Xem Plus có gì</a>.</p>
+<figure class="fig-app wide"><img src="../mintsort-screenshots.jpg" alt="Kế hoạch của Mintsort cho Desktop: bảy file chụp màn hình vào thư mục mới Ảnh màn hình, kèm tên mới dễ đọc." width="1600" height="1079" loading="lazy"><figcaption>Kế hoạch của Mintsort cho Desktop: bảy file chụp màn hình vào thư mục mới Ảnh màn hình, kèm tên mới dễ đọc.</figcaption></figure>
+<p>Mintsort còn gợi ý tên mới dễ đọc cho từng ảnh, gồm ngày và chữ Ảnh màn hình; bấm <b>Giữ tên cũ tất cả</b> nếu muốn để nguyên tên. Chỉ file nằm ngay trong thư mục bạn chọn được chuyển chỗ, và chưa bấm Áp dụng thì chưa có gì di chuyển. Mintsort có trong Tidymint Plus, mua một lần. <a href="{HOME}plus/">Xem Plus có gì</a>.</p>
 ''',
   faq=[("Ảnh chụp màn hình trên Mac lưu ở đâu?",
         "Ở màn hình nền. Đó là file .png, tên bắt đầu bằng Ảnh chụp màn hình kèm ngày giờ. Bản ghi màn hình là file .mov, cũng nằm ở đó. Nếu bạn đã đổi chỗ dưới Lưu vào trong Tùy chọn, ảnh sẽ nằm ở chỗ mới."),
@@ -13808,7 +13810,7 @@ dict(
 <li>Set a warning level in <b>Settings → Alerts → Low disk space alert</b>. It starts at 30 GB; enter 0 to turn it off.</li>
 <li>Click <b>Space Lens</b> under ADVANCED to see each folder of your home folder as a bubble sized by the space it takes.</li>
 </ol>
-<figure class="fig-app wide"><img src="../lens.jpg" alt="Space Lens in Tidymint: each folder is a bubble, sized by the space it takes" width="1600" height="1079" loading="lazy"><figcaption>Space Lens in Tidymint: each folder is a bubble, sized by the space it takes.</figcaption></figure>
+<figure class="fig-app wide"><img src="../lens.jpg" alt="Space Lens in Tidymint: each folder is a bubble, sized by the space it takes." width="1600" height="1079" loading="lazy"><figcaption>Space Lens in Tidymint: each folder is a bubble, sized by the space it takes.</figcaption></figure>
 <p>The leaf turns amber when free space gets close to your warning level and red below it. The <b>Statistics</b> page charts free space per day over 7, 30 or 90 days, noted once a day while Tidymint is open, so you can see when the drop started. Ready to clear some room? <a href="{HOME}free-up-space-mac/">10 safe ways to free up space</a>.</p>
 ''',
   faq=[("How do I check storage on my MacBook?",
@@ -13889,7 +13891,7 @@ dict(
 <li>Đặt mức cảnh báo ở <b>Cài đặt → Cảnh báo → Cảnh báo ổ sắp đầy</b>. Mặc định 30 GB; nhập 0 để tắt.</li>
 <li>Bấm <b>Bản đồ ổ đĩa</b> ở mục NÂNG CAO để thấy từng thư mục trong thư mục người dùng thành một bong bóng, to nhỏ theo dung lượng.</li>
 </ol>
-<figure class="fig-app wide"><img src="../lens.jpg" alt="Bản đồ ổ đĩa trong Tidymint: mỗi thư mục là một bong bóng, to nhỏ theo dung lượng" width="1600" height="1079" loading="lazy"><figcaption>Bản đồ ổ đĩa trong Tidymint: mỗi thư mục là một bong bóng, to nhỏ theo dung lượng.</figcaption></figure>
+<figure class="fig-app wide"><img src="../lens.jpg" alt="Bản đồ ổ đĩa trong Tidymint: mỗi thư mục là một bong bóng, to nhỏ theo dung lượng." width="1600" height="1079" loading="lazy"><figcaption>Bản đồ ổ đĩa trong Tidymint: mỗi thư mục là một bong bóng, to nhỏ theo dung lượng.</figcaption></figure>
 <p>Chiếc lá chuyển màu hổ phách khi chỗ trống gần tới mức cảnh báo, và đỏ khi xuống dưới mức đó. Trang <b>Thống kê</b> vẽ dung lượng trống mỗi ngày trong 7, 30 hay 90 ngày, ghi một lần mỗi ngày khi Tidymint đang mở, nên bạn thấy ổ bắt đầu tụt từ hôm nào. Muốn dọn bớt? Xem <a href="{HOME}giai-phong-dung-luong-macbook/">10 cách giải phóng dung lượng MacBook</a>.</p>
 ''',
   faq=[("Làm sao kiểm tra dung lượng MacBook?",
@@ -13987,6 +13989,7 @@ dict(
 <li>Click <b>iCloud Drive</b> to see its folders, biggest first. Files that live only in the cloud count as 0.</li>
 <li>Click <b>Remove Download</b> next to a folder or file to remove the copy on this Mac.</li>
 </ol>
+<figure class="fig-app wide"><img src="../cloud.jpg" alt="The Cloud page in Tidymint: how much of iCloud Drive is stored on this Mac, folder by folder, with Remove Download." width="1600" height="1079" loading="lazy"><figcaption>The Cloud page in Tidymint: how much of iCloud Drive is stored on this Mac, folder by folder, with Remove Download.</figcaption></figure>
 <p>The files stay in iCloud, so this frees your Mac's disk, not your iCloud storage. For Google Drive, macOS only lets the Drive app do this: click <b>Show in Finder</b>, then right-click and choose <b>Remove Download</b>. What macOS does on its own: <a href="{HOME}optimize-storage-mac/">Optimize Storage on Mac, explained</a>.</p>
 ''',
   faq=[("How do I clear iCloud storage from my Mac?",
@@ -14084,6 +14087,7 @@ dict(
 <li>Bấm <b>iCloud Drive</b> để xem các thư mục, lớn nhất xếp trước. File chỉ nằm trên mây tính là 0.</li>
 <li>Bấm <b>Xoá bản trên máy</b> cạnh một thư mục hay file để gỡ bản đang lưu trên Mac.</li>
 </ol>
+<figure class="fig-app wide"><img src="../cloud.jpg" alt="Trang Dữ liệu đám mây trong Tidymint: iCloud Drive chiếm bao nhiêu trên máy, từng thư mục, kèm nút Xoá bản trên máy." width="1600" height="1079" loading="lazy"><figcaption>Trang Dữ liệu đám mây trong Tidymint: iCloud Drive chiếm bao nhiêu trên máy, từng thư mục, kèm nút Xoá bản trên máy.</figcaption></figure>
 <p>File vẫn nằm trên iCloud, nên cách này dọn ổ Mac chứ không giảm dung lượng iCloud. Với Google Drive, macOS chỉ cho app Drive làm việc này: bấm <b>Mở trong Finder</b>, rồi bấm chuột phải và chọn Remove Download (Xoá bản tải xuống). macOS tự làm được gì: <a href="{HOME}toi-uu-dung-luong-mac/">Tối ưu hoá dung lượng trên Mac</a>.</p>
 ''',
   faq=[("Làm sao dọn dung lượng iCloud trên Mac?",
@@ -14109,7 +14113,7 @@ dict(
 dict(
   lang="en", slug="delete-iphone-backups-mac", topic="disk", date="2026-12-18", read="5 min read", layout="A",
   title="How to Delete iPhone Backups on Mac (2026) | Tidymint",
-  desc="Find where iPhone and iPad backups are stored on Mac, delete old ones in Finder or Storage settings, and decide which backup to keep before you remove any.",
+  desc="Find where iPhone and iPad backups are stored on Mac, delete old ones in Finder or Tidymint, and decide which backup to keep before you remove any.",
   crumb="Delete iPhone backups",
   h1="How to Delete iPhone Backups on Mac",
   dek="Old iPhone and iPad backups stay on your Mac until you remove them. Find where they are, keep the one you need, and delete the rest in Finder or Tidymint.",
@@ -14117,7 +14121,6 @@ dict(
   tldr="",
   toc=[("where", "Where iPhone backups are stored"),
        ("finder", "Delete a backup in Finder"),
-       ("settings", "Check iOS Files in Storage settings"),
        ("tidymint", "Find old backups with Tidymint"),
        ("faq", "FAQ")],
   howto=("Delete an iPhone backup on Mac",
@@ -14130,8 +14133,8 @@ dict(
 <p class="answer"><b>The short answer:</b> connect the iPhone, open <b>Finder</b>, select it in the sidebar, click the <b>General</b> tab, then <b>Manage Backups</b>. Right-click the backup and choose <b>Delete</b>. A deleted backup can't be recovered, so keep the newest one of each device you still use. To look at the folder, press <kbd>⇧</kbd> <kbd>⌘</kbd> <kbd>G</kbd> in Finder.</p>
 <div class="tbl"><table class="ways"><tr><th>Way</th><th>Works on</th><th>Note</th></tr>
 <tr><td>Finder: Manage Backups</td><td>Backups, device connected</td><td>Apple's way: Delete, Archive, Show In Finder</td></tr>
-<tr><td>Storage settings: iOS Files</td><td>iOS backups and firmware</td><td>Built into macOS</td></tr>
-<tr><td>Tidymint: What is in System Data</td><td>Every backup on this Mac</td><td>Free, nothing ticked, goes to the Trash</td></tr></table></div>
+<tr><td>Finder: Go to Folder</td><td>The backup folder itself</td><td>Built into macOS, to look, not to delete</td></tr>
+<tr><td>Tidymint: What is in System Data</td><td>Every backup on this Mac</td><td>Free, needs Full Disk Access, goes to the Trash</td></tr></table></div>
 
 <h2 id="where">Where iPhone backups are stored on Mac</h2>
 <p>Backups made with Finder live in your user Library, one folder per backup. You don't need to open this folder to delete a backup, but it helps to know where the space goes. To see it:</p>
@@ -14152,33 +14155,23 @@ dict(
 <p>Apple is clear that after you delete a backup, you can't recover it. The same menu has <b>Archive</b>, which keeps a backup so later ones don't replace it, and <b>Show In Finder</b>. A lock next to the device name marks an encrypted backup: it also holds saved passwords, Wi-Fi settings, website history, Health data and call history.</p>
 <div class="ptip"><p><b>Pro tip:</b> before you delete the backup of an old phone, ask whether it is the only copy of its photos and messages. If you are not sure, archive the one you want to keep and delete only the older ones.</p></div>
 
-<h2 id="settings">Check iOS Files in Storage settings</h2>
-<p>Good for seeing how much space backups take before you decide.</p>
-<ol>
-<li>Choose <b>Apple menu → System Settings</b>, then click <b>General</b>.</li>
-<li>Click <b>Storage</b>.</li>
-<li>Click the Info button next to <b>iOS Files</b>. It holds iOS backups and firmware.</li>
-<li>Select an item you don't need, then click <b>Delete</b>, or <b>Show in Finder</b> to see where it is.</li>
-</ol>
-<p>Not sure which item belongs to which device? Check in Finder's Manage Backups first, which names each device and shows the date of each backup. The bar in Storage settings updates on its own as you free up space.</p>
-
 <h2 id="tidymint">Find old backups with Tidymint</h2>
-<p>Tidymint lists every iPhone and iPad backup on this Mac by device name and date, without connecting the device. It is free to clean.</p>
+<p>Tidymint lists every iPhone and iPad backup on this Mac by device name and date, without connecting the device. It is free to clean. macOS keeps the backup folder closed to apps without Full Disk Access, so Tidymint needs that permission to see it.</p>
 <ol>
 <li>In Tidymint, open <b>Space Lens</b> under ADVANCED and click <b>Disk full of "System Data"? See what is in it</b>.</li>
 <li>Find the <b>iPhone and iPad backups</b> card. Each backup shows its device name, last backup date and size, biggest first.</li>
 <li>Tick only the backups you are sure you don't need. Nothing is ticked for you.</li>
 <li>Click <b>Move to Trash</b>, check the list in the dialog, and confirm.</li>
 </ol>
-<figure class="fig-app wide"><img src="../sysdata.jpg" alt="What is in System Data in Tidymint: each part shows its size and a note on where to handle it." width="1600" height="1079" loading="lazy"><figcaption>What is in System Data in Tidymint: each part shows its size and a note on where to handle it.</figcaption></figure>
-<p>The backups go to the Trash, not straight off the disk. Until you empty it, you can open the Trash and choose <b>File → Put Back</b>; once it is emptied, they are gone for good. The same page lists iOS update files, which a device downloads again when it needs them. More on the rest: <a href="{HOME}clear-system-data-mac/">how to clear System Data</a>.</p>
+<figure class="fig-app wide"><img src="../sysdata-backups.jpg" alt="What is in System Data in Tidymint: iPhone and iPad backups listed by device and date, nothing ticked." width="1600" height="1079" loading="lazy"><figcaption>What is in System Data in Tidymint: iPhone and iPad backups listed by device and date, nothing ticked.</figcaption></figure>
+<p>No card, though Finder shows backups? Tidymint can't read the folder yet: open <b>System Settings → Privacy &amp; Security → Full Disk Access</b> and turn it on for Tidymint, as in the <a href="{HOME}install/">install guide</a>. The backups go to the Trash, not straight off the disk. Until you empty it, you can open the Trash and choose <b>File → Put Back</b>; once it is emptied, they are gone for good. The same page lists iOS update files, which a device downloads again when it needs them. More on the rest: <a href="{HOME}clear-system-data-mac/">how to clear System Data</a>.</p>
 ''',
   faq=[("Where are iPhone backups stored on Mac?",
         "In ~/Library/Application Support/MobileSync/Backup/, one folder per backup. In Finder, press Shift-Command-G, type that path and press Return to open it. Manage Backups in Finder shows which device each backup belongs to."),
        ("Is it safe to delete old iPhone backups?",
         "Only the ones you are sure you don't need. A deleted backup can't be recovered, and an old phone's backup may be the only copy of its photos and messages. Keep the newest backup of each device you still use."),
        ("Do I need to connect my iPhone to delete its backup?",
-        "Apple's Finder steps start by connecting the device, because Manage Backups sits on the device's General tab. Tidymint's What is in System Data page reads the backup folder itself, so it lists every backup without the device."),
+        "Apple's Finder steps start by connecting the device, because Manage Backups sits on the device's General tab. Tidymint's What is in System Data page reads the backup folder itself, so it lists every backup without the device, once it has Full Disk Access."),
        ("Does deleting a backup on Mac delete my iCloud backup?",
         "No. Backups on your Mac and backups in iCloud are kept and managed in different places. To see iCloud backups on your Mac, open System Settings, click your name, then iCloud, Manage and Backups.")],
   sources=[("Apple: Locate and manage backups of your iPhone, iPad, and iPod touch", "https://support.apple.com/108809"),
@@ -14196,7 +14189,7 @@ dict(
 dict(
   lang="vi", slug="xoa-ban-sao-luu-iphone-mac", topic="disk", date="2026-12-18", read="5 phút đọc", layout="A",
   title="Xoá bản sao lưu iPhone trên Mac an toàn (2026) | Tidymint",
-  desc="Bản sao lưu iPhone, iPad trên Mac nằm ở đâu, cách xoá bản cũ trong Finder hoặc cài đặt Dung lượng, và nên giữ bản nào trước khi xoá để khỏi mất dữ liệu.",
+  desc="Bản sao lưu iPhone, iPad trên Mac nằm ở đâu, cách xoá bản cũ trong Finder hoặc bằng Tidymint, và nên giữ bản nào trước khi xoá để khỏi mất dữ liệu.",
   crumb="Xoá bản sao lưu iPhone",
   h1="Cách xoá bản sao lưu iPhone trên Mac",
   dek="Bản sao lưu iPhone, iPad cũ nằm lại trên Mac cho tới khi bạn bỏ đi. Tìm chúng ở đâu, giữ bản cần giữ, và xoá phần còn lại trong Finder hoặc Tidymint.",
@@ -14204,7 +14197,6 @@ dict(
   tldr="",
   toc=[("o-dau", "Bản sao lưu iPhone nằm ở đâu"),
        ("finder", "Xoá bản sao lưu trong Finder"),
-       ("cai-dat", "Xem Các tệp iOS trong cài đặt Dung lượng"),
        ("tidymint", "Tìm bản sao lưu cũ bằng Tidymint"),
        ("faq", "Câu hỏi thường gặp")],
   howto=("Xoá bản sao lưu iPhone trên Mac",
@@ -14217,8 +14209,8 @@ dict(
 <p class="answer"><b>Trả lời ngắn:</b> cắm iPhone, mở <b>Finder</b>, chọn máy ở thanh bên, bấm tab <b>Cài đặt chung</b>, rồi <b>Quản lý bản sao lưu</b>. Bấm chuột phải vào bản sao lưu và chọn <b>Xóa</b>. Bản đã xoá không khôi phục được, nên giữ bản mới nhất của máy còn dùng. Muốn xem thư mục, nhấn <kbd>⇧</kbd> <kbd>⌘</kbd> <kbd>G</kbd> trong Finder.</p>
 <div class="tbl"><table class="ways"><tr><th>Cách</th><th>Dùng cho</th><th>Ghi chú</th></tr>
 <tr><td>Finder: Quản lý bản sao lưu</td><td>Bản sao lưu, máy đang cắm</td><td>Cách của Apple: Xóa, Lưu trữ, Hiển thị trong Finder</td></tr>
-<tr><td>Cài đặt Dung lượng: Các tệp iOS</td><td>Bản sao lưu iOS và vi chương trình</td><td>Có sẵn trong macOS</td></tr>
-<tr><td>Tidymint: System Data gồm những gì</td><td>Mọi bản sao lưu trên máy</td><td>Miễn phí, không tick sẵn, vào Thùng rác</td></tr></table></div>
+<tr><td>Finder: Đi tới thư mục</td><td>Chính thư mục sao lưu</td><td>Có sẵn trong macOS, để xem, không để xoá</td></tr>
+<tr><td>Tidymint: System Data gồm những gì</td><td>Mọi bản sao lưu trên máy</td><td>Miễn phí, cần quyền Truy cập toàn bộ ổ đĩa, vào Thùng rác</td></tr></table></div>
 
 <h2 id="o-dau">Bản sao lưu iPhone trên Mac nằm ở đâu</h2>
 <p>Bản sao lưu tạo bằng Finder nằm trong thư mục Library của bạn, mỗi bản một thư mục. Không cần mở thư mục này mới xoá được, nhưng biết chỗ thì dễ hiểu dung lượng đi đâu. Để xem:</p>
@@ -14239,33 +14231,23 @@ dict(
 <p>Apple nói rõ: bản sao lưu đã xoá sẽ không thể khôi phục. Cùng menu đó có <b>Lưu trữ</b>, giữ một bản để các bản sau không thay thế nó, và <b>Hiển thị trong Finder</b>. Biểu tượng ổ khoá cạnh tên máy là bản sao lưu mã hoá: bản này còn chứa mật khẩu đã lưu, cài đặt Wi-Fi, lịch sử trang web, dữ liệu Sức khoẻ và lịch sử cuộc gọi.</p>
 <div class="ptip"><p><b>Mẹo:</b> trước khi xoá bản sao lưu của máy cũ, hỏi lại xem đó có phải bản duy nhất còn giữ ảnh và tin nhắn của máy ấy không. Chưa chắc thì Lưu trữ bản muốn giữ, và chỉ xoá các bản cũ hơn.</p></div>
 
-<h2 id="cai-dat">Xem Các tệp iOS trong cài đặt Dung lượng</h2>
-<p>Hợp khi muốn xem bản sao lưu chiếm bao nhiêu trước khi quyết.</p>
-<ol>
-<li>Chọn <b>menu Apple → Cài đặt hệ thống</b>, rồi bấm <b>Cài đặt chung</b>.</li>
-<li>Bấm <b>Dung lượng</b>.</li>
-<li>Bấm nút Thông tin cạnh <b>Các tệp iOS</b>. Nhóm này chứa bản sao lưu iOS và vi chương trình.</li>
-<li>Chọn mục không cần, rồi bấm <b>Xóa</b>, hoặc <b>Hiển thị trong Finder</b> để xem nó nằm đâu.</li>
-</ol>
-<p>Chưa rõ mục nào của máy nào? Xem trước trong Quản lý bản sao lưu của Finder, nơi ghi tên từng máy và ngày của từng bản. Thanh dung lượng tự cập nhật khi bạn giải phóng chỗ.</p>
-
 <h2 id="tidymint">Tìm bản sao lưu cũ bằng Tidymint</h2>
-<p>Tidymint liệt kê mọi bản sao lưu iPhone, iPad trên máy theo tên máy và ngày, không cần cắm máy. Dọn dẹp miễn phí.</p>
+<p>Tidymint liệt kê mọi bản sao lưu iPhone, iPad trên máy theo tên máy và ngày, không cần cắm máy. Dọn dẹp miễn phí. macOS khoá thư mục sao lưu với app chưa có quyền Truy cập toàn bộ ổ đĩa, nên Tidymint cần quyền này mới thấy được.</p>
 <ol>
 <li>Trong Tidymint, mở <b>Bản đồ ổ đĩa</b> ở mục NÂNG CAO, rồi bấm <b>Ổ đầy vì "System Data"? Xem nó gồm những gì</b>.</li>
 <li>Tìm thẻ <b>Bản sao lưu iPhone, iPad</b>. Mỗi bản hiện tên máy, ngày sao lưu gần nhất và dung lượng, bản lớn xếp trước.</li>
 <li>Chỉ tick những bản bạn chắc là không cần. Không có gì được tick sẵn.</li>
 <li>Bấm <b>Chuyển vào Thùng rác</b>, xem lại danh sách trong hộp thoại, rồi xác nhận.</li>
 </ol>
-<figure class="fig-app wide"><img src="../sysdata.jpg" alt="Trang System Data gồm những gì của Tidymint: mỗi phần ghi dung lượng và chỗ để xử lý." width="1600" height="1079" loading="lazy"><figcaption>Trang System Data gồm những gì của Tidymint: mỗi phần ghi dung lượng và chỗ để xử lý.</figcaption></figure>
-<p>Bản sao lưu được chuyển vào Thùng rác, chưa rời khỏi ổ. Trước khi dọn sạch Thùng rác, bạn mở Thùng rác và chọn <b>Tệp → Đưa trở lại</b> là lấy lại được; dọn sạch rồi thì mất hẳn. Cùng trang còn có file cập nhật iOS, loại máy sẽ tải lại khi cần. Phần còn lại: <a href="{HOME}du-lieu-he-thong-mac/">Dữ liệu hệ thống trên Mac là gì</a>.</p>
+<figure class="fig-app wide"><img src="../sysdata-backups.jpg" alt="System Data gồm những gì trong Tidymint: bản sao lưu iPhone, iPad theo tên máy và ngày, không tick sẵn." width="1600" height="1079" loading="lazy"><figcaption>System Data gồm những gì trong Tidymint: bản sao lưu iPhone, iPad theo tên máy và ngày, không tick sẵn.</figcaption></figure>
+<p>Finder có bản sao lưu mà Tidymint không hiện thẻ? Tức là Tidymint chưa đọc được thư mục: mở <b>Cài đặt hệ thống → Quyền riêng tư &amp; Bảo mật → Truy cập toàn bộ ổ đĩa</b> và bật cho Tidymint, như trong <a href="{HOME}cai-dat/">bài cài đặt</a>. Bản sao lưu được chuyển vào Thùng rác, chưa rời khỏi ổ. Trước khi dọn sạch Thùng rác, bạn mở Thùng rác và chọn <b>Tệp → Đưa trở lại</b> là lấy lại được; dọn sạch rồi thì mất hẳn. Cùng trang còn có file cập nhật iOS, loại máy sẽ tải lại khi cần. Phần còn lại: <a href="{HOME}du-lieu-he-thong-mac/">Dữ liệu hệ thống trên Mac là gì</a>.</p>
 ''',
   faq=[("Bản sao lưu iPhone trên Mac nằm ở đâu?",
         "Trong ~/Library/Application Support/MobileSync/Backup/, mỗi bản một thư mục. Trong Finder, nhấn Shift-Command-G, gõ đường dẫn đó rồi nhấn Return. Quản lý bản sao lưu trong Finder cho biết bản nào của máy nào."),
        ("Xoá bản sao lưu iPhone cũ có an toàn không?",
         "Chỉ an toàn với bản bạn chắc là không cần. Bản đã xoá không khôi phục được, và bản của máy cũ có thể là nơi duy nhất còn ảnh, tin nhắn của máy đó. Giữ bản mới nhất của từng máy còn dùng."),
        ("Có cần cắm iPhone mới xoá được bản sao lưu không?",
-        "Các bước Finder của Apple bắt đầu bằng việc cắm máy, vì Quản lý bản sao lưu nằm ở tab Cài đặt chung của máy. Trang System Data gồm những gì của Tidymint đọc thẳng thư mục sao lưu, nên liệt kê được mọi bản mà không cần máy."),
+        "Các bước Finder của Apple bắt đầu bằng việc cắm máy, vì Quản lý bản sao lưu nằm ở tab Cài đặt chung của máy. Trang System Data gồm những gì của Tidymint đọc thẳng thư mục sao lưu, nên liệt kê được mọi bản mà không cần máy, khi đã có quyền Truy cập toàn bộ ổ đĩa."),
        ("Xoá bản sao lưu trên Mac có xoá bản trên iCloud không?",
         "Không. Bản sao lưu trên Mac và trên iCloud được lưu và quản lý ở hai nơi khác nhau. Muốn xem bản trên iCloud ngay trên Mac, mở Cài đặt hệ thống, bấm tên của bạn, rồi iCloud, Quản lý và Bản sao lưu.")],
   sources=[("Apple: Xác định vị trí và quản lý các bản sao lưu của iPhone, iPad và iPod touch", "https://support.apple.com/vi-vn/108809"),
