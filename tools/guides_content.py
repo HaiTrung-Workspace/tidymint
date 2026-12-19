@@ -11745,7 +11745,7 @@ dict(
 <p class="answer"><b>The short answer:</b> in Slack, click <b>Help → Troubleshooting → Clear Cache and Restart</b> in the menu bar. Slack clears its cache and opens again. To clear Slack's caches and logs while its sign-in data stays locked, quit Slack with <kbd>⌘</kbd><kbd>Q</kbd> and use Tidymint.</p>
 <div class="tbl"><table class="ways"><tr><th>Way</th><th>Works with</th><th>Note</th></tr>
 <tr><td>Clear Cache and Restart</td><td>Any Slack desktop app</td><td>Built into Slack, restarts it</td></tr>
-<tr><td>Tidymint Clean by App</td><td>Slack from the Mac App Store</td><td>Logins and workspace data stay locked</td></tr></table></div>
+<tr><td>Tidymint Clean by App</td><td>Slack from the Mac App Store or slack.com</td><td>Logins and workspace data stay locked</td></tr></table></div>
 
 <h2 id="slack">Clear Cache and Restart in Slack</h2>
 <p>Good for you if Slack won't load, shows old content, or behaves oddly after an update. Slack's help center lists this as step one for loading trouble.</p>
@@ -11775,16 +11775,14 @@ dict(
 </ol>
 <figure class="fig-app wide"><img src="../byapp.jpg" alt="Clean by App in Tidymint: the Slack row shows Cache and logs, and Login and workspace data" width="1600" height="1079" loading="lazy"><figcaption>Clean by App in Tidymint: the Slack row shows Cache and logs, and Login and workspace data.</figcaption></figure>
 <p>The cache group holds pages, images and scripts that load again from Slack's servers, plus logs and finished crash reports. If Slack is still open, Tidymint asks you to quit it first, since it may be writing to these files. Everything goes to the Trash, and Undo puts it back while it's still there.</p>
-<p>Tidymint reads the Mac App Store version's folder. If you downloaded Slack from slack.com, Slack doesn't appear in Clean by App: use <b>Clear Cache and Restart</b>. For caches from other apps, see <a href="{HOME}clear-cache-mac/">how to clear cache on Mac</a>.</p>
+<p>From Tidymint 1.0.6, Clean by App reads both folders: the Mac App Store version's and the one from slack.com. If you have both, each folder gets its own row, with its path underneath. For caches from other apps, see <a href="{HOME}clear-cache-mac/">how to clear cache on Mac</a>.</p>
 ''',
   faq=[("Will clearing Slack cache delete my messages?",
         "No. Tidymint's cache group holds pages, images and scripts that load again from Slack's servers, and the folders with logins and workspace data stay locked. Slack suggests Clear Cache and Restart as a first fix for loading problems."),
        ("Where is the Slack cache on Mac?",
         "It depends on your version. The Mac App Store version keeps its data in ~/Library/Containers/com.tinyspeck.slackmacgap/Data/Library/Application Support/Slack. The version from slack.com uses ~/Library/Application Support/Slack. Check yours in Slack → About Slack."),
        ("Can I clear Slack cache while Slack is open?",
-        "With Slack's own Clear Cache and Restart, yes: Slack restarts itself. Tidymint is different. If Slack is open, Tidymint asks you to quit it first, because Slack may be writing to those files."),
-       ("Why doesn't Slack show up in Tidymint?",
-        "Tidymint's Slack rule reads the Mac App Store version's folder. If you downloaded Slack from slack.com, or there's no Slack data on this Mac, it isn't listed. Use Clear Cache and Restart in Slack instead.")],
+        "With Slack's own Clear Cache and Restart, yes: Slack restarts itself. Tidymint is different. If Slack is open, Tidymint asks you to quit it first, because Slack may be writing to those files.")],
   sources=[("Slack Help: Troubleshoot connection issues (Clear Cache and Restart)", "https://slack.com/help/articles/205138367-Troubleshoot-connection-issues"),
            ("Slack Help: Update the Slack desktop app (App Store and direct download folders)", "https://slack.com/help/articles/360048367814-Update-the-Slack-desktop-app")],
   related=[],
@@ -11818,7 +11816,7 @@ dict(
 <p class="answer"><b>Trả lời ngắn:</b> trong Slack, bấm <b>Help → Troubleshooting → Clear Cache and Restart</b> trên thanh menu. Slack xoá bộ nhớ đệm rồi tự mở lại. Muốn dọn bộ nhớ đệm và nhật ký của Slack mà dữ liệu đăng nhập vẫn được khoá, thoát Slack bằng <kbd>⌘</kbd><kbd>Q</kbd> rồi dùng Tidymint.</p>
 <div class="tbl"><table class="ways"><tr><th>Cách</th><th>Dùng được với</th><th>Ghi chú</th></tr>
 <tr><td>Clear Cache and Restart</td><td>Mọi bản Slack cho máy tính</td><td>Có sẵn trong Slack, Slack tự mở lại</td></tr>
-<tr><td>Dọn theo ứng dụng của Tidymint</td><td>Slack tải từ Mac App Store</td><td>Đăng nhập và dữ liệu workspace luôn được khoá</td></tr></table></div>
+<tr><td>Dọn theo ứng dụng của Tidymint</td><td>Slack bản Mac App Store hoặc tải từ slack.com</td><td>Đăng nhập và dữ liệu workspace luôn được khoá</td></tr></table></div>
 
 <h2 id="slack">Clear Cache and Restart trong Slack</h2>
 <p>Hợp khi Slack không tải được, hiện nội dung cũ, hoặc chạy lạ sau khi cập nhật. Trung tâm trợ giúp của Slack ghi đây là bước đầu tiên khi Slack tải lỗi.</p>
@@ -11848,16 +11846,14 @@ dict(
 </ol>
 <figure class="fig-app wide"><img src="../byapp.jpg" alt="Dọn theo ứng dụng trong Tidymint: dòng Slack ghi Bộ nhớ đệm và nhật ký, cùng Đăng nhập và dữ liệu workspace" width="1600" height="1079" loading="lazy"><figcaption>Dọn theo ứng dụng trong Tidymint: dòng Slack ghi Bộ nhớ đệm và nhật ký, cùng Đăng nhập và dữ liệu workspace.</figcaption></figure>
 <p>Nhóm bộ nhớ đệm gồm giao diện, ảnh, script sẽ tải lại từ máy chủ Slack, cùng nhật ký và báo cáo lỗi đã gửi xong. Nếu Slack còn mở, Tidymint nhắc bạn tắt trước, vì app có thể đang ghi vào các file này. Mọi thứ luôn vào Thùng rác trước, và Hoàn tác trả lại khi chúng còn trong Thùng rác.</p>
-<p>Tidymint đọc thư mục của bản Mac App Store. Nếu bạn tải Slack từ slack.com, Slack sẽ không hiện trong Dọn theo ứng dụng: hãy dùng <b>Clear Cache and Restart</b>. Bộ nhớ đệm của các app khác: xem <a href="{HOME}xoa-bo-nho-dem-macbook/">cách xoá bộ nhớ đệm trên MacBook</a>.</p>
+<p>Từ Tidymint 1.0.6, Dọn theo ứng dụng đọc cả hai thư mục: của bản Mac App Store và của bản tải từ slack.com. Máy có cả hai bản thì mỗi thư mục là một dòng riêng, đường dẫn ghi bên dưới. Bộ nhớ đệm của các app khác: xem <a href="{HOME}xoa-bo-nho-dem-macbook/">cách xoá bộ nhớ đệm trên MacBook</a>.</p>
 ''',
   faq=[("Xoá cache Slack có mất tin nhắn không?",
         "Không. Nhóm bộ nhớ đệm của Tidymint chỉ gồm giao diện, ảnh, script tải lại được từ máy chủ Slack; thư mục đăng nhập và dữ liệu workspace luôn được khoá. Slack khuyên Clear Cache and Restart là bước đầu khi app tải lỗi."),
        ("Cache Slack trên Mac nằm ở đâu?",
         "Tuỳ bản. Bản Mac App Store lưu ở ~/Library/Containers/com.tinyspeck.slackmacgap/Data/Library/Application Support/Slack. Bản tải từ slack.com lưu ở ~/Library/Application Support/Slack. Xem bản của bạn ở Slack → About Slack."),
        ("Slack đang mở có xoá cache được không?",
-        "Với Clear Cache and Restart của Slack thì được: Slack tự khởi động lại. Tidymint thì khác. Nếu Slack đang mở, Tidymint nhắc bạn tắt trước, vì Slack có thể đang ghi vào các file đó."),
-       ("Vì sao Tidymint không thấy Slack?",
-        "Luật Slack của Tidymint đọc thư mục của bản Mac App Store. Nếu bạn tải Slack từ slack.com, hoặc máy chưa có dữ liệu Slack, app sẽ không hiện. Khi đó dùng Clear Cache and Restart trong Slack.")],
+        "Với Clear Cache and Restart của Slack thì được: Slack tự khởi động lại. Tidymint thì khác. Nếu Slack đang mở, Tidymint nhắc bạn tắt trước, vì Slack có thể đang ghi vào các file đó.")],
   sources=[("Slack Help: Troubleshoot connection issues (Clear Cache and Restart)", "https://slack.com/help/articles/205138367-Troubleshoot-connection-issues"),
            ("Slack Help: Update the Slack desktop app (thư mục của bản App Store và bản tải trực tiếp)", "https://slack.com/help/articles/360048367814-Update-the-Slack-desktop-app")],
   related=[],
@@ -14181,7 +14177,7 @@ dict(
 <li>Click <b>Move to Trash</b>, check the list in the dialog, and confirm.</li>
 </ol>
 <figure class="fig-app wide"><img src="../sysdata-backups.jpg" alt="What is in System Data in Tidymint: iPhone and iPad backups listed by device and date, nothing ticked." width="1600" height="1079" loading="lazy"><figcaption>What is in System Data in Tidymint: iPhone and iPad backups listed by device and date, nothing ticked.</figcaption></figure>
-<p>No card, though Finder shows backups? Tidymint can't read the folder yet: open <b>System Settings → Privacy &amp; Security → Full Disk Access</b> and turn it on for Tidymint, as in the <a href="{HOME}install/">install guide</a>. The backups go to the Trash, not straight off the disk. Until you empty it, you can open the Trash and choose <b>File → Put Back</b>; once it is emptied, they are gone for good. The same page lists iOS update files, which a device downloads again when it needs them. More on the rest: <a href="{HOME}clear-system-data-mac/">how to clear System Data</a>.</p>
+<p>If Tidymint doesn't have Full Disk Access yet, the page shows a card named <b>iPhone and iPad backups: not read</b> instead (from Tidymint 1.0.6). Click <b>Open System Settings</b> on it and turn on Full Disk Access for Tidymint, as in the <a href="{HOME}install/">install guide</a>. The backups go to the Trash, not straight off the disk. Until you empty it, you can open the Trash and choose <b>File → Put Back</b>; once it is emptied, they are gone for good. The same page lists iOS update files, which a device downloads again when it needs them. More on the rest: <a href="{HOME}clear-system-data-mac/">how to clear System Data</a>.</p>
 ''',
   faq=[("Where are iPhone backups stored on Mac?",
         "In ~/Library/Application Support/MobileSync/Backup/, one folder per backup. In Finder, press Shift-Command-G, type that path and press Return to open it. Manage Backups in Finder shows which device each backup belongs to."),
@@ -14257,7 +14253,7 @@ dict(
 <li>Bấm <b>Chuyển vào Thùng rác</b>, xem lại danh sách trong hộp thoại, rồi xác nhận.</li>
 </ol>
 <figure class="fig-app wide"><img src="../sysdata-backups.jpg" alt="System Data gồm những gì trong Tidymint: bản sao lưu iPhone, iPad theo tên máy và ngày, không tick sẵn." width="1600" height="1079" loading="lazy"><figcaption>System Data gồm những gì trong Tidymint: bản sao lưu iPhone, iPad theo tên máy và ngày, không tick sẵn.</figcaption></figure>
-<p>Finder có bản sao lưu mà Tidymint không hiện thẻ? Tức là Tidymint chưa đọc được thư mục: mở <b>Cài đặt hệ thống → Quyền riêng tư &amp; Bảo mật → Truy cập toàn bộ ổ đĩa</b> và bật cho Tidymint, như trong <a href="{HOME}cai-dat/">bài cài đặt</a>. Bản sao lưu được chuyển vào Thùng rác, chưa rời khỏi ổ. Trước khi dọn sạch Thùng rác, bạn mở Thùng rác và chọn <b>Tệp → Đưa trở lại</b> là lấy lại được; dọn sạch rồi thì mất hẳn. Cùng trang còn có file cập nhật iOS, loại máy sẽ tải lại khi cần. Phần còn lại: <a href="{HOME}du-lieu-he-thong-mac/">Dữ liệu hệ thống trên Mac là gì</a>.</p>
+<p>Tidymint chưa có quyền Truy cập toàn bộ ổ đĩa thì trang hiện thẻ <b>Bản sao lưu iPhone, iPad: chưa đọc được</b> (từ Tidymint 1.0.6). Bấm <b>Mở Cài đặt</b> trên thẻ rồi bật quyền Truy cập toàn bộ ổ đĩa cho Tidymint, như trong <a href="{HOME}cai-dat/">bài cài đặt</a>. Bản sao lưu được chuyển vào Thùng rác, chưa rời khỏi ổ. Trước khi dọn sạch Thùng rác, bạn mở Thùng rác và chọn <b>Tệp → Đưa trở lại</b> là lấy lại được; dọn sạch rồi thì mất hẳn. Cùng trang còn có file cập nhật iOS, loại máy sẽ tải lại khi cần. Phần còn lại: <a href="{HOME}du-lieu-he-thong-mac/">Dữ liệu hệ thống trên Mac là gì</a>.</p>
 ''',
   faq=[("Bản sao lưu iPhone trên Mac nằm ở đâu?",
         "Trong ~/Library/Application Support/MobileSync/Backup/, mỗi bản một thư mục. Trong Finder, nhấn Shift-Command-G, gõ đường dẫn đó rồi nhấn Return. Quản lý bản sao lưu trong Finder cho biết bản nào của máy nào."),
