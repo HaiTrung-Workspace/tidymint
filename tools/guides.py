@@ -332,7 +332,7 @@ TOPICS = [
 HUB_SHOW = 6
 SECTIONS = [
     ("about", "Bắt đầu với Tidymint", "Getting started with Tidymint",
-     ["install", "safety", "tidymint-privacy", "mac-keyboard-shortcuts"]),
+     ["install", "safety", "tidymint-privacy", "mac-keyboard-shortcuts", "how-to-undo-on-mac"]),
     ("disk", "Ổ đĩa và dọn dẹp", "Disk space and cleanup",
      ["free-up-space-mac", "clear-system-data-mac", "clear-cache-mac", "mac-storage-keeps-filling-up", "find-large-files-mac",
       "check-storage-mac", "uninstall-apps-mac", "empty-trash-mac", "show-hidden-files-mac", "clear-downloads-mac",
@@ -343,11 +343,11 @@ SECTIONS = [
       "delete-local-ai-models-mac", "clear-slack-cache-mac",
       "telegram-whatsapp-storage-mac", "capcut-storage-mac"]),
     ("drop", "Kéo thả và file (Mintdrop)", "Drag and drop, files (Mintdrop)",
-     ["mintdrop-drop-shelf-mac", "mintdrop-tips", "drag-and-drop-mac", "convert-heic-to-jpg-mac", "convert-images-to-jpg-mac", "combine-pdf-mac", "compress-pdf-mac", "select-multiple-files-mac",
+     ["mintdrop-drop-shelf-mac", "mintdrop-tips", "drag-and-drop-mac", "convert-heic-to-jpg-mac", "convert-images-to-jpg-mac", "combine-pdf-mac", "compress-pdf-mac", "select-multiple-files-mac", "rename-files-mac",
       "resize-image-mac", "zip-files-mac", "compress-video-mac", "convert-mov-to-mp4-mac", "drag-and-drop-not-working-mac"]),
     ("clip", "Copy, dán (Mintclip)", "Copy and paste (Mintclip)",
-     ["mintclip-clipboard-history-mac", "mintclip-tips", "how-to-copy-and-paste-on-mac", "where-is-the-clipboard-on-mac",
-      "screenshot-to-clipboard-mac", "where-are-screenshots-saved-mac", "copy-text-from-image-mac", "copy-file-path-mac", "paste-without-formatting-mac",
+     ["mintclip-clipboard-history-mac", "mintclip-tips", "how-to-copy-and-paste-on-mac", "how-to-right-click-on-mac", "where-is-the-clipboard-on-mac",
+      "how-to-screenshot-mac", "screenshot-to-clipboard-mac", "where-are-screenshots-saved-mac", "copy-text-from-image-mac", "copy-file-path-mac", "paste-without-formatting-mac",
       "text-replacement-mac", "emoji-keyboard-mac", "universal-clipboard-not-working-mac", "copy-paste-not-working-mac"]),
     ("window", "Cửa sổ (Mintangle)", "Windows (Mintangle)",
      ["mintangle-window-tiling-mac", "mintangle-tips", "switch-between-windows-mac", "full-screen-mac", "switch-desktops-mac", "close-minimize-windows-mac", "hide-dock-mac",

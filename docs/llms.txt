@@ -50,6 +50,10 @@
 - (Vietnamese) Adobe chiếm bao nhiêu GB trên Mac, dọn chỗ nào: https://tidymint.app/vi/adobe-chiem-dung-luong-mac/
 - How to free up space on Mac (incl. clearing cache): https://tidymint.app/free-up-space-mac/
 - How to clear cache on Mac (Safari, Chrome, ~/Library/Caches; what to leave alone): https://tidymint.app/clear-cache-mac/
+- How to Take a Screenshot on Mac: https://tidymint.app/how-to-screenshot-mac/
+- How to Undo on Mac: https://tidymint.app/how-to-undo-on-mac/
+- How to Right-Click on Mac: https://tidymint.app/how-to-right-click-on-mac/
+- How to Rename Files on Mac, One or Many at Once: https://tidymint.app/rename-files-mac/
 - How to Drag and Drop on Mac: https://tidymint.app/drag-and-drop-mac/
 - How to Use the Emoji Keyboard on Mac: https://tidymint.app/emoji-keyboard-mac/
 - How to Delete Old Time Machine Backups on Mac: https://tidymint.app/delete-time-machine-backups-mac/
@@ -188,3 +192,6 @@
 - (Vietnamese) Cách kéo thả trên Mac: https://tidymint.app/vi/cach-keo-tha-tren-mac/
 - (Vietnamese) Cách gõ emoji và ký tự đặc biệt trên Mac: https://tidymint.app/vi/go-emoji-tren-mac/
 - (Vietnamese) Cách xoá bản sao lưu Time Machine cũ trên Mac: https://tidymint.app/vi/xoa-ban-sao-luu-time-machine-mac/
+- (Vietnamese) Cách chuột phải trên MacBook: https://tidymint.app/vi/chuot-phai-tren-macbook/
+- (Vietnamese) Cách đổi tên file, đổi tên nhiều file trên Mac: https://tidymint.app/vi/doi-ten-file-mac/
+- (Vietnamese) Cách hoàn tác trên Mac: https://tidymint.app/vi/hoan-tac-tren-mac/

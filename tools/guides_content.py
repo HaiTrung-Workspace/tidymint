@@ -3258,7 +3258,7 @@ GUIDES.extend([{'lang': 'en',
           '<p>If you prefer the mouse, every command is in two places.</p>\n'
           '<ul>\n'
           '<li><b>Edit menu:</b> choose <b>Edit → Copy</b>, <b>Cut</b> or <b>Paste</b> in the menu bar.</li>\n'
-          '<li><b>Right-click:</b> Control-click (or right-click) the selection and choose <b>Copy</b>, <b>Cut</b> or <b>Paste</b>.</li>\n'
+          '<li><b>Right-click:</b> Control-click (or right-click) the selection and choose <b>Copy</b>, <b>Cut</b> or <b>Paste</b>. No right button on your Mac? See <a href="{HOME}how-to-right-click-on-mac/">how to right-click on Mac</a>.</li>\n'
           '</ul>\n'
           "<p>When a command is dimmed, the app doesn't allow it there. Each app decides what can be cut, copied or pasted.</p>\n"
           '\n'
@@ -3555,7 +3555,7 @@ GUIDES.extend([{'lang': 'en',
           '<p>Quen dùng chuột thì mỗi lệnh có ở hai chỗ.</p>\n'
           '<ul>\n'
           '<li><b>Menu Sửa:</b> chọn <b>Sửa → Sao chép</b>, <b>Cắt</b> hoặc <b>Dán</b> trên menu bar (thanh menu).</li>\n'
-          '<li><b>Chuột phải:</b> giữ Control khi bấm (hoặc bấm chuột phải) vào phần đã chọn, rồi chọn <b>Sao chép</b>, <b>Cắt</b> hoặc <b>Dán</b>.</li>\n'
+          '<li><b>Chuột phải:</b> giữ Control khi bấm (hoặc bấm chuột phải) vào phần đã chọn, rồi chọn <b>Sao chép</b>, <b>Cắt</b> hoặc <b>Dán</b>. MacBook không có nút phải? Xem <a href="{HOME}chuot-phai-tren-macbook/">cách chuột phải trên MacBook</a>.</li>\n'
           '</ul>\n'
           '<p>Lệnh nào bị mờ là app không cho làm ở đó. Mỗi app tự quyết thứ gì được cắt, chép, dán.</p>\n'
           '\n'
@@ -7634,7 +7634,7 @@ dict(
 
 # 32. select-multiple-files-mac (EN)
 dict(
-  lang="en", slug="select-multiple-files-mac", topic="start", date="2026-12-18", read="4 min read", layout="A",
+  lang="en", slug="select-multiple-files-mac", topic="start", date="2026-12-19", read="4 min read", layout="A",
   title="How to Select Multiple Files on Mac (2026) | Tidymint",
   desc="Select multiple files on Mac: Command-click to pick one by one, Shift-click for a range, drag a box, or Command-A for all. Then move, zip or merge them.",
   crumb="Select multiple files",
@@ -7713,7 +7713,8 @@ dict(
 <p>The free shelf holds up to 5 files, and you drag them out one at a time. Press <kbd>Space</kbd> to preview a selected file. <kbd>⌘</kbd> <kbd>⌫</kbd> takes the selected rows off the shelf; the files themselves are not deleted. Mintdrop Plus removes the limit, drags the whole selection out in one move, and runs Quick actions such as zip or merge on it. With nothing selected, Quick actions work on every file on the shelf. More clips: <a href="{HOME}mintdrop-tips/">Mintdrop tips</a>.</p>
 <p>The shelf is free for up to 5 files. Mintdrop Plus is a one-time purchase. <a href="{HOME}plus/">See what Mintdrop Plus adds</a>.</p>
 ''',
-  faq=[("How do I select multiple files on a Mac trackpad?",
+  faq=[("How do I select all on a Mac?", "Press Command-A. In Finder it selects every item in the window; in a document it selects all the text. To drop one item from the selection, Command-click it."),
+       ("How do I select multiple files on a Mac trackpad?",
         "Hold Command and click each file with the trackpad, the same as with a mouse. Or click near the first file, press and hold the trackpad, and drag over the others to draw a selection box."),
        ("How do I select all files in a folder on Mac?",
         "Click the Finder window to make it active, then press Command-A. Every item in that window is selected. Command-click any file you want to leave out of the selection."),
@@ -7728,13 +7729,13 @@ dict(
   related=[],
   more=[("Gather files on one floating shelf", "{HOME}mintdrop-drop-shelf-mac/", "Drag files from several folders, then drop each where it goes."),
         ("How to zip files on Mac", "{HOME}zip-files-mac/", "Send many files as one, and open a .zip you get."),
-        ("Drag and drop not working on Mac", "{HOME}drag-and-drop-not-working-mac/", "What to check when dragging files fails."),
+        ("How to rename files on Mac", "{HOME}rename-files-mac/", "One file, or a whole group at once."),
         ("How to copy and paste on Mac", "{HOME}how-to-copy-and-paste-on-mac/", "Text, files and screenshots, with the keys for each.")],
   alt="chon-nhieu-file-mac"),
 
 # 32. chon-nhieu-file-mac (VI)
 dict(
-  lang="vi", slug="chon-nhieu-file-mac", topic="start", date="2026-12-18", read="4 phút đọc", layout="A",
+  lang="vi", slug="chon-nhieu-file-mac", topic="start", date="2026-12-19", read="4 phút đọc", layout="A",
   title="Cách chọn nhiều file trên Mac, MacBook (2026) | Tidymint",
   desc="Chọn nhiều file trên Mac: giữ Command bấm từng file, giữ Shift chọn cả dải, kéo khung, hoặc Command-A chọn hết. Rồi chuyển, nén hay gộp chúng một lần.",
   crumb="Chọn nhiều file",
@@ -7813,7 +7814,8 @@ dict(
 <p>Kệ miễn phí giữ tối đa 5 file, kéo ra từng file một. Nhấn <kbd>Space</kbd> để xem nhanh file đang chọn. <kbd>⌘</kbd> <kbd>⌫</kbd> bỏ các dòng đã chọn khỏi kệ; file vẫn còn nguyên, không bị xoá. Mintdrop Plus bỏ giới hạn, kéo cả nhóm đã chọn đi một lần, và chạy Làm nhanh như nén hay gộp PDF trên nhóm đó. Không chọn dòng nào thì Làm nhanh áp cho mọi file trên kệ. Xem thêm clip ở <a href="{HOME}meo-mintdrop/">Mẹo Mintdrop</a>.</p>
 <p>Kệ miễn phí tới 5 file. Mintdrop Plus mua một lần. <a href="{HOME}plus/">Xem Mintdrop Plus có gì</a>.</p>
 ''',
-  faq=[("Chọn nhiều file trên MacBook bằng bàn di chuột thế nào?",
+  faq=[("Chọn tất cả trên Mac thế nào?", "Nhấn Command-A. Trong Finder, phím này chọn mọi mục trong cửa sổ; trong tài liệu, nó chọn hết chữ. Muốn bỏ một mục khỏi phần đã chọn, giữ Command rồi bấm vào mục đó."),
+       ("Chọn nhiều file trên MacBook bằng bàn di chuột thế nào?",
         "Giữ Command rồi bấm từng file bằng bàn di chuột, giống hệt khi dùng chuột. Hoặc bấm gần file đầu, nhấn giữ bàn di chuột rồi kéo qua các file khác để khoanh vùng chọn."),
        ("Chọn tất cả file trong thư mục trên Mac thế nào?",
         "Bấm vào cửa sổ Finder cho nó thành cửa sổ đang dùng, rồi nhấn Command-A. Mọi mục trong cửa sổ đó được chọn. Giữ Command bấm vào file nào muốn bỏ ra khỏi phần đã chọn."),
@@ -7828,7 +7830,7 @@ dict(
   related=[],
   more=[("Gom file từ nhiều nơi lên một kệ", "{HOME}mintdrop-ke-tha-file-mac/", "Kéo file từ nhiều thư mục, rồi thả từng file đúng chỗ."),
         ("Cách nén file trên MacBook", "{HOME}nen-file-mac/", "Gửi nhiều file thành một, và mở file .zip nhận được."),
-        ("Kéo thả không được trên Mac", "{HOME}keo-tha-khong-duoc-mac/", "Kiểm tra gì khi kéo thả file không ăn."),
+        ("Cách đổi tên file trên Mac", "{HOME}doi-ten-file-mac/", "Một file, hay cả nhóm một lần."),
         ("Cách copy paste trên MacBook", "{HOME}cach-copy-paste-tren-macbook/", "Chữ, file và ảnh chụp màn hình, phím tắt cho từng loại.")],
   alt="select-multiple-files-mac"),
 
@@ -10285,11 +10287,10 @@ dict(
   sources=[("Apple: Take a screenshot on Mac", "https://support.apple.com/102646"),
            ("Apple: Take screenshots or screen recordings on Mac", "https://support.apple.com/guide/mac-help/mh26782/mac")],
   related=[],
-  more=[('Copy text from an image on Mac', '{HOME}copy-text-from-image-mac/', 'Live Text, and text in images you copied.'), ("Where is the clipboard on Mac?", "{HOME}where-is-the-clipboard-on-mac/", "See your last copy, and recent ones in Spotlight."),
+  more=[("How to take a screenshot on Mac", "{HOME}how-to-screenshot-mac/", "Every way: whole screen, part, window, recording."), ('Copy text from an image on Mac', '{HOME}copy-text-from-image-mac/', 'Live Text, and text in images you copied.'), ("Where is the clipboard on Mac?", "{HOME}where-is-the-clipboard-on-mac/", "See your last copy, and recent ones in Spotlight."),
         ("How to copy and paste on Mac", "{HOME}how-to-copy-and-paste-on-mac/", "The keys, the Edit menu and pasting between devices."),
         ("Mintclip tips, with short clips", "{HOME}mintclip-tips/", "Search inside images, paste with one click, pin."),
-        ("Clipboard history on Mac", "{HOME}mintclip-clipboard-history-mac/", "Turn on Mintclip, what it keeps and what it skips.")],
-  alt="chup-man-hinh-macbook"),
+        ("Clipboard history on Mac", "{HOME}mintclip-clipboard-history-mac/", "Turn on Mintclip, what it keeps and what it skips.")],),
 
 # 49. chup-man-hinh-macbook (VI)
 dict(
@@ -10398,7 +10399,7 @@ dict(
         ("Cách copy, paste trên MacBook", "{HOME}cach-copy-paste-tren-macbook/", "Phím tắt, menu Sửa và dán giữa các thiết bị."),
         ("Mẹo dùng Mintclip, có clip ngắn", "{HOME}meo-mintclip/", "Tìm chữ trong ảnh, bấm là dán, ghim mục hay dùng."),
         ("Lịch sử clipboard trên Mac", "{HOME}mintclip-lich-su-clipboard-mac/", "Bật Mintclip, giữ gì và bỏ qua gì.")],
-  alt="screenshot-to-clipboard-mac"),
+  alt="how-to-screenshot-mac"),
 
 # 50. universal-clipboard-not-working-mac (EN)
 dict(
@@ -11296,7 +11297,7 @@ dict(
 
 # 55. clear-downloads-mac (EN)
 dict(
-  lang="en", slug="clear-downloads-mac", topic="disk", date="2026-12-18", read="5 min read", layout="A",
+  lang="en", slug="clear-downloads-mac", topic="disk", date="2026-12-19", read="5 min read", layout="A",
   title="How to Clear Downloads on Mac: 4 Ways (2026) | Tidymint",
   desc="Clear the Downloads folder on Mac: sort by Date Added and move old files to the Trash, or let Tidymint list downloads older than 14 days for you to review.",
   crumb="Clear Downloads",
@@ -11365,7 +11366,8 @@ dict(
 <p>Turn on <b>Keep Downloads tidy</b> and new downloads move into their type folder inside Downloads about 2 minutes after they finish. Files already there are left alone, and this automatic sorting moves files without asking first. It is off by default. Identical copies go to the Trash rather than being deleted for good, and that switch can be turned off.</p>
 <p>Mintsort comes with Tidymint Plus, a one-time purchase. <a href="{HOME}plus/">See what Plus adds</a>.</p>
 ''',
-  faq=[("Is it safe to delete everything in Downloads?",
+  faq=[("Where are downloads on a Mac?", "In the Downloads folder in your home folder. Open it with Option-Command-L in Finder, by clicking Downloads in the Finder sidebar, or with Go, Downloads."),
+       ("Is it safe to delete everything in Downloads?",
         "Only if you have checked it. Downloads holds whatever you saved from the web, mail or chat apps, and some of it may exist nowhere else. Sort by Date Added, delete what you recognise, and keep the rest until you know."),
        ("Does deleting downloads free up space right away?",
         "No. Files you delete go to the Trash and still take space until you empty it. Empty the Trash with Shift-Command-Delete in Finder, and the space is free. Until then you can still open the Trash and choose File, Put Back."),
@@ -11387,7 +11389,7 @@ dict(
 
 # 55. don-thu-muc-tai-ve-mac (VI)
 dict(
-  lang="vi", slug="don-thu-muc-tai-ve-mac", topic="disk", date="2026-12-18", read="5 phút đọc", layout="A",
+  lang="vi", slug="don-thu-muc-tai-ve-mac", topic="disk", date="2026-12-19", read="5 phút đọc", layout="A",
   title="Cách dọn thư mục Tải về trên Mac (2026) | Tidymint",
   desc="Dọn thư mục Tải về (Downloads) trên Mac: sắp theo Ngày Thêm rồi bỏ file cũ vào Thùng rác, hoặc để Tidymint liệt kê file tải về quá 14 ngày cho bạn xem.",
   crumb="Dọn thư mục Tải về",
@@ -11456,7 +11458,8 @@ dict(
 <p>Bật <b>Tự xếp thư mục Tải về</b> thì file mới tải về được chuyển vào thư mục theo loại ngay trong Tải về, khoảng 2 phút sau khi tải xong. File có sẵn lúc bật không bị động tới, và chế độ tự xếp này chuyển file mà không hỏi trước. Mặc định tắt. Bản trùng y hệt được đưa vào Thùng rác, không bị xoá hẳn, và công tắc này tắt được.</p>
 <p>Mintsort có trong Tidymint Plus, mua một lần. <a href="{HOME}plus/">Xem Plus có gì</a>.</p>
 ''',
-  faq=[("Xoá hết file trong Tải về có sao không?",
+  faq=[("Thư mục Tải về trên Mac ở đâu?", "Trong thư mục Tải về ở thư mục người dùng. Mở bằng Option-Command-L trong Finder, bấm Tải về ở thanh bên Finder, hoặc chọn Đi, Tải về."),
+       ("Xoá hết file trong Tải về có sao không?",
         "Chỉ nên xoá khi đã xem qua. Tải về chứa mọi thứ bạn lưu từ web, mail hay app chat, có file không còn ở đâu khác. Sắp theo Ngày Thêm, xoá cái bạn nhận ra, phần còn lại giữ tới khi chắc."),
        ("Xoá file tải về có lấy lại dung lượng ngay không?",
         "Chưa. File xoá đi nằm trong Thùng rác và vẫn chiếm chỗ cho tới khi dọn sạch. Nhấn Shift-Command-Delete trong Finder để dọn sạch Thùng rác, dung lượng mới trống ra. Trước đó vẫn lấy lại được bằng Tệp, Đưa trở lại."),
@@ -11478,7 +11481,7 @@ dict(
 
 # 56. mac-keyboard-shortcuts (EN)
 dict(
-  lang="en", slug="mac-keyboard-shortcuts", topic="start", date="2026-12-18", read="6 min read", layout="A",
+  lang="en", slug="mac-keyboard-shortcuts", topic="start", date="2026-12-19", read="6 min read", layout="A",
   title="Mac Keyboard Shortcuts You'll Use Daily (2026) | Tidymint",
   desc="The Mac keyboard shortcuts worth learning first: copy and paste, apps and windows, Finder, screenshots, plus the default keys of Tidymint's Mint tools.",
   crumb="Mac keyboard shortcuts",
@@ -11575,7 +11578,8 @@ dict(
 <figure class="fig-app wide"><img src="../smart.jpg" alt="The Tidymint window: each page in the sidebar shows its shortcut, from ⌘1 for Clean Now to ⌘9 for Mintsort." width="1600" height="1079" loading="lazy"><figcaption>The sidebar shows each page's shortcut, from ⌘1 for Clean Now to ⌘9 for Mintsort.</figcaption></figure>
 <p>The free tools cover halves, corners, the shelf and clipboard history. Some extras need Plus, such as window thirds or pasting one of the first nine items in the list with <kbd>⌘</kbd> <kbd>1</kbd> to <kbd>⌘</kbd> <kbd>9</kbd> in Mintclip. <a href="{HOME}plus/">See what Plus adds</a>. More clips: <a href="{HOME}mintangle-tips/">Mintangle tips</a>.</p>
 ''',
-  faq=[("Which key is Command on a Mac?",
+  faq=[("What does Command-F do on a Mac?", "It finds: in a document or web page it opens the search field, and in Finder it opens a Find window. Command-G jumps to the next match."),
+       ("Which key is Command on a Mac?",
         "The key marked ⌘, on each side of the space bar. Option is ⌥, also called Alt, and Control is ⌃. Menus in macOS write shortcuts with these symbols, so ⌥⌘L means Option, Command and L together."),
        ("Are the shortcuts the same on MacBook Air, MacBook Pro and iMac?",
         "Yes. Apple's list of Mac keyboard shortcuts is one list for every Mac. What differs is the top row: on some keyboards you hold Fn or Globe to use F1, F2 and the other function keys."),
@@ -11586,7 +11590,7 @@ dict(
   sources=[("Apple: Mac keyboard shortcuts", "https://support.apple.com/102650"),
            ("Apple: Window tiling keyboard shortcuts on Mac", "https://support.apple.com/guide/mac-help/mchl9674d0b0/mac")],
   related=[],
-  more=[("How to copy and paste on Mac", "{HOME}how-to-copy-and-paste-on-mac/", "Keys, menus and the trackpad, and pasting without formatting."),
+  more=[("How to undo on Mac", "{HOME}how-to-undo-on-mac/", "Command-Z, redo, and undoing a move in Finder."), ("How to copy and paste on Mac", "{HOME}how-to-copy-and-paste-on-mac/", "Keys, menus and the trackpad, and pasting without formatting."),
         ("How to switch between windows on Mac", "{HOME}switch-between-windows-mac/", "Command-Tab, Mission Control and the desktop."),
         ("Mintangle tips, with short clips", "{HOME}mintangle-tips/", "Halves, corners and thirds from the keyboard."),
         ("Mintclip tips, with short clips", "{HOME}mintclip-tips/", "Open the history with a key, search, paste again.")],
@@ -11594,7 +11598,7 @@ dict(
 
 # 56. phim-tat-macbook (VI) - the main version for this item
 dict(
-  lang="vi", slug="phim-tat-macbook", topic="start", date="2026-12-18", read="6 phút đọc", layout="A",
+  lang="vi", slug="phim-tat-macbook", topic="start", date="2026-12-19", read="6 phút đọc", layout="A",
   title="Các phím tắt trên MacBook hay dùng (2026) | Tidymint",
   desc="Các phím tắt MacBook nên nhớ trước: copy dán, chuyển app và cửa sổ, Finder, chụp màn hình, kèm phím mặc định của các công cụ Mint trong Tidymint.",
   crumb="Phím tắt MacBook",
@@ -11691,7 +11695,8 @@ dict(
 <figure class="fig-app wide"><img src="../smart.jpg" alt="Cửa sổ Tidymint: mỗi trang ở thanh bên ghi phím tắt của nó, từ ⌘1 cho Dọn ngay tới ⌘9 cho Mintsort." width="1600" height="1079" loading="lazy"><figcaption>Thanh bên ghi phím tắt của từng trang, từ ⌘1 cho Dọn ngay tới ⌘9 cho Mintsort.</figcaption></figure>
 <p>Bản miễn phí có chia đôi, chia góc, kệ file và lịch sử copy. Vài phần thêm cần Plus, như chia ba cửa sổ, hay dán một trong chín mục đầu danh sách bằng <kbd>⌘</kbd> <kbd>1</kbd> tới <kbd>⌘</kbd> <kbd>9</kbd> trong Mintclip. <a href="{HOME}plus/">Xem Plus có gì</a>. Xem thêm clip ở <a href="{HOME}meo-mintangle/">Mẹo Mintangle</a>.</p>
 ''',
-  faq=[("Phím Command trên Mac là phím nào?",
+  faq=[("Command-F trên Mac để làm gì?", "Để tìm: trong tài liệu hay trang web, phím mở ô tìm kiếm; trong Finder, phím mở cửa sổ Tìm. Command-G nhảy tới kết quả tiếp theo."),
+       ("Phím Command trên Mac là phím nào?",
         "Là phím có ký hiệu ⌘, nằm hai bên phím cách. Option là ⌥, còn gọi là Alt, và Control là ⌃. Menu của macOS ghi phím tắt bằng các ký hiệu này, nên ⌥⌘L nghĩa là nhấn cùng lúc Option, Command và L."),
        ("MacBook Air, MacBook Pro và iMac có dùng chung phím tắt không?",
         "Có. Bảng phím tắt của Apple viết chung cho máy Mac, không chia theo đời máy. Khác nhau ở hàng phím trên cùng: có bàn phím phải giữ Fn hoặc Quả địa cầu mới dùng được F1, F2 và các phím chức năng khác."),
@@ -11702,7 +11707,7 @@ dict(
   sources=[("Apple: Phím tắt trên máy Mac", "https://support.apple.com/vi-vn/102650"),
            ("Apple: Phím tắt xếp cửa sổ trên máy Mac", "https://support.apple.com/vi-vn/guide/mac-help/mchl9674d0b0/mac")],
   related=[],
-  more=[("Cách copy paste trên MacBook", "{HOME}cach-copy-paste-tren-macbook/", "Phím tắt, menu, trackpad, và dán không kèm định dạng."),
+  more=[("Hoàn tác trên Mac", "{HOME}hoan-tac-tren-mac/", "Command-Z, làm lại, và hoàn tác việc dời file trong Finder."), ("Cách copy paste trên MacBook", "{HOME}cach-copy-paste-tren-macbook/", "Phím tắt, menu, trackpad, và dán không kèm định dạng."),
         ("Cách chuyển cửa sổ trên Mac", "{HOME}chuyen-cua-so-mac/", "Command-Tab, Mission Control và màn hình nền."),
         ("Mẹo Mintangle, có clip ngắn", "{HOME}meo-mintangle/", "Chia đôi, chia góc, chia ba bằng bàn phím."),
         ("Mẹo Mintclip, có clip ngắn", "{HOME}meo-mintclip/", "Mở lịch sử bằng phím, tìm, dán lại.")],
@@ -12922,7 +12927,7 @@ GUIDES += [
 
 # 70. force-quit-mac (EN)
 dict(
-  lang="en", slug="force-quit-mac", topic="start", date="2026-12-18", read="5 min read", layout="A",
+  lang="en", slug="force-quit-mac", topic="start", date="2026-12-19", read="5 min read", layout="A",
   title="How to Force Quit an App on Mac: 5 Ways (2026) | Tidymint",
   desc="Force quit a frozen app on Mac with Option-Command-Esc, the Dock or Activity Monitor. Relaunch Finder, and what to do when Force Quit doesn't work.",
   crumb="Force quit an app",
@@ -13013,7 +13018,8 @@ dict(
 </ul>
 <p>Widgets are part of Mintbar Plus, a one-time purchase: see the <a href="{HOME}plus/">Plus page</a>.</p>
 ''',
-  faq=[("What is the shortcut to force quit on Mac?",
+  faq=[("How do I close an app normally on Mac?", "Press Command-Q, or choose Quit from the app's menu in the menu bar. Force quit only when Quit does nothing."),
+       ("What is the shortcut to force quit on Mac?",
         "Press Option-Command-Esc. The Force Quit window opens: select the app that isn't responding and click Force Quit. Option-Shift-Command-Esc quits the app in front at once, without the window, so check which app is in front first."),
        ("What do I do if Force Quit doesn't work on Mac?",
         "Choose Apple menu, then Restart. If your Mac won't restart, press and hold the power button for up to 10 seconds until it turns off, then press it again to turn your Mac back on."),
@@ -13035,7 +13041,7 @@ dict(
 
 # 70. thoat-app-bi-treo-mac (VI)
 dict(
-  lang="vi", slug="thoat-app-bi-treo-mac", topic="start", date="2026-12-18", read="5 phút đọc", layout="A",
+  lang="vi", slug="thoat-app-bi-treo-mac", topic="start", date="2026-12-19", read="5 phút đọc", layout="A",
   title="Cách thoát app bị treo trên Mac: 5 cách (2026) | Tidymint",
   desc="Thoát app bị treo trên Mac bằng Option-Command-Esc, từ Dock hoặc Giám sát hoạt động. Khởi chạy lại Finder, và làm gì khi Bắt buộc thoát không được.",
   crumb="Thoát app bị treo",
@@ -13126,7 +13132,8 @@ dict(
 </ul>
 <p>Tiện ích nằm trong Mintbar Plus, mua một lần: xem <a href="{HOME}plus/">trang Plus</a>.</p>
 ''',
-  faq=[("Phím tắt thoát app bị treo trên Mac là gì?",
+  faq=[("Đóng app bình thường trên Mac thế nào?", "Nhấn Command-Q, hoặc chọn Thoát trong menu của app trên menu bar. Chỉ bắt buộc thoát khi Thoát không có tác dụng."),
+       ("Phím tắt thoát app bị treo trên Mac là gì?",
         "Nhấn Option-Command-Esc. Cửa sổ Bắt buộc thoát mở ra: chọn app không phản hồi rồi bấm Bắt buộc thoát. Option-Shift-Command-Esc thoát ngay app phía trước, không cần cửa sổ, nên kiểm app nào đang nằm phía trước đã."),
        ("Bắt buộc thoát không được thì làm sao?",
         "Chọn menu Apple, rồi Khởi động lại. Máy không khởi động lại được thì nhấn và giữ nút nguồn tối đa 10 giây tới khi máy tắt, sau đó nhấn nút nguồn lần nữa để bật lại."),
@@ -13669,7 +13676,7 @@ dict(
            ("Apple: Create or change a Smart Folder on Mac", "https://support.apple.com/guide/mac-help/mchlp2804/mac"),
            ("Apple: Mac keyboard shortcuts", "https://support.apple.com/102650")],
   related=[],
-  more=[("Screenshot to clipboard on Mac", "{HOME}screenshot-to-clipboard-mac/", "Copy a screenshot and paste it, no file left behind."),
+  more=[("How to take a screenshot on Mac", "{HOME}how-to-screenshot-mac/", "Every way: whole screen, part, window, recording."), ("Screenshot to clipboard on Mac", "{HOME}screenshot-to-clipboard-mac/", "Copy a screenshot and paste it, no file left behind."),
         ("How to clear Downloads on Mac", "{HOME}clear-downloads-mac/", "Clear out old installers and files you saved once."),
         ("How to find large files on Mac", "{HOME}find-large-files-mac/", "See which files take the most space."),
         ("How to empty Trash on Mac", "{HOME}empty-trash-mac/", "Shortcuts, and what happens to the files.")],
@@ -15474,5 +15481,734 @@ dict(
         ("Dữ liệu hệ thống trên Mac là gì", "{HOME}du-lieu-he-thong-mac/", "Bên trong có gì, phần nào xoá được."),
         ("Cách kiểm tra dung lượng MacBook", "{HOME}kiem-tra-dung-luong-macbook/", "Xem gì đang chiếm ổ, bằng ba cách.")],
   alt="delete-time-machine-backups-mac"),
+
+]
+
+
+# --- Wave 10, part B, click and rename: right-click, rename files (items 94 and 95), 19/12/2026, layout A.
+GUIDES += [
+
+# 94. how-to-right-click-on-mac (EN)
+dict(
+  lang="en", slug="how-to-right-click-on-mac", topic="start", date="2026-12-19", read="5 min read", layout="A",
+  title="How to Right-Click on Mac: Trackpad, Mouse (2026) | Tidymint",
+  desc="Right-click on a Mac with Control-click, a two finger click on the trackpad or the right side of the mouse, and change how secondary click works in Settings.",
+  crumb="Right-click",
+  h1="How to Right-Click on Mac",
+  dek="A Mac has no right button you can see, but right-click is there. Four ways to open a shortcut menu, and where to change how it works on a trackpad and a mouse.",
+  side="Right-click a file on the shelf for quick actions.",
+  tldr="",
+  toc=[("control", "Right-click with the Control key"),
+       ("trackpad", "Right-click on a trackpad"),
+       ("mouse", "Right-click with a mouse"),
+       ("key", "Right-click from the keyboard"),
+       ("tidymint", "Right-click in Tidymint"),
+       ("faq", "FAQ")],
+  howto=("Right-click on Mac",
+         ["Point at the item you want, such as a file, an icon or the desktop.",
+          "Press and hold the Control key.",
+          "Click the item with your mouse or trackpad.",
+          "Choose a command from the shortcut menu that opens."]),
+  body='''
+<p>A guide says "right-click the file", but your MacBook has one big trackpad and no second button. The Mac calls it a secondary click, and it works in a few ways.</p>
+<p class="answer"><b>The short answer:</b> hold <kbd>⌃</kbd> Control and click the item. On a trackpad, click or tap with two fingers. On a Magic Mouse, click the right side. To change how it works, choose <b>System Settings → Trackpad</b> (or <b>Mouse</b>), then <b>Secondary click</b>.</p>
+<div class="tbl"><table class="ways"><tr><th>Way</th><th>Works on</th><th>Keys or clicks</th></tr>
+<tr><td>Control-click</td><td>Any mouse or trackpad</td><td>Hold <kbd>⌃</kbd>, then click</td></tr>
+<tr><td>Two fingers</td><td>Trackpad</td><td>Click or tap with two fingers</td></tr>
+<tr><td>Right side</td><td>Magic Mouse</td><td>Click the right side of the mouse</td></tr>
+<tr><td>Contextual Menu key</td><td>Magic Keyboard with Touch ID and Numeric Keypad (USB-C)</td><td>The key below F13</td></tr></table></div>
+
+<h2 id="control">Right-click with the Control key</h2>
+<p>This works with any trackpad or mouse. Good for you when the other ways are turned off, or you're on a Mac you don't know.</p>
+<ol>
+<li>Point at the item, such as a file, an icon or the desktop.</li>
+<li>Press and hold the <kbd>⌃</kbd> Control key.</li>
+<li>Click the item, then let go of Control.</li>
+<li>Choose a command from the menu that opens.</li>
+</ol>
+<p>Apple calls this menu the shortcut menu. What's in it depends on what you clicked: a file offers commands such as Rename and Duplicate. For the copy and paste commands in it, see <a href="{HOME}how-to-copy-and-paste-on-mac/">how to copy and paste on Mac</a>.</p>
+
+<h2 id="trackpad">Right-click on a trackpad</h2>
+<p>On a MacBook or a Magic Trackpad, the usual way is two fingers. Click or tap the trackpad with two fingers, and the shortcut menu opens under the pointer.</p>
+<ol>
+<li>Choose <b>Apple menu → System Settings</b>.</li>
+<li>Click <b>Trackpad</b> in the sidebar. You may need to scroll down.</li>
+<li>Click the <b>Secondary click</b> pop-up menu, then choose the gesture you want.</li>
+</ol>
+<p>If two fingers do nothing, this menu is the first place to look: the gesture may be turned off or set to another one. <b>Tap to click</b> sits in the same list, and lets a one finger tap count as a click.</p>
+
+<h2 id="mouse">Right-click with a mouse</h2>
+<p>A Magic Mouse looks like one smooth button, but its surface knows left from right. Click the right side to right-click.</p>
+<ol>
+<li>Choose <b>Apple menu → System Settings</b>.</li>
+<li>Click <b>Mouse</b> in the sidebar.</li>
+<li>Click the <b>Secondary click</b> pop-up menu, and choose the right side or the left side of the mouse.</li>
+</ol>
+<p>Control-click still works with any mouse, whichever side you choose.</p>
+
+<h2 id="key">Right-click from the keyboard</h2>
+<p>The Magic Keyboard with Touch ID and Numeric Keypad (USB-C) has a Contextual Menu key, below the F13 key. Select an item, press the key, and its menu opens without a click.</p>
+<div class="ptip"><p><b>Pro tip:</b> select several files first, then Control-click one of them. The menu acts on all of them, so <b>Rename</b> renames the whole group at once. See <a href="{HOME}rename-files-mac/">how to rename files on Mac</a>.</p></div>
+
+<h2 id="tidymint">Right-click in Tidymint</h2>
+<p>Tidymint answers a right-click the way Finder does. In its own lists, such as <b>Large Files</b> and <b>Duplicates</b>, right-click a file for <b>Open</b>, <b>Open With</b>, <b>Quick Look</b>, <b>Show in Finder</b> and <b>Copy Path</b>. Nothing in that menu deletes a file: cleaning stays with the tick boxes.</p>
+<p>On the Mintdrop shelf, a right-click opens quick actions for the files you gathered there.</p>
+<ol>
+<li>In Tidymint, choose <b>Tools → Mintdrop</b> and click <b>Turn on</b>.</li>
+<li>Drop files on the shelf: shake the pointer while dragging, or press <kbd>⌃</kbd> <kbd>⌥</kbd> <kbd>S</kbd>.</li>
+<li>Right-click a row. The row joins the selection, and the <b>Quick actions</b> menu opens.</li>
+<li>Choose an action, such as <b>Resize image</b>, <b>Copy text from image</b> or <b>Compress into .zip</b>.</li>
+</ol>
+<figure class="fig-app wide"><img src="../mintdrop-right-click.jpg" alt="A right-click on IMG_2041.jpg on the Mintdrop shelf: the row is selected and Quick actions opens beside it, with the actions for images first." width="1400" height="990" loading="lazy"><figcaption>A right-click on IMG_2041.jpg on the Mintdrop shelf: the row is selected and Quick actions opens beside it, with the actions for images first.</figcaption></figure>
+<p>To work on several files, select them with <kbd>⌘</kbd>-click first, then right-click one of them: the menu acts on the whole selection. The actions for the kind of files selected come first. Each result is a new file next to its original, and Undo on the shelf moves it to the Trash. Quick actions come with Mintdrop Plus, a one-time purchase. <a href="{HOME}plus/">See what Mintdrop Plus adds</a>.</p>
+''',
+  faq=[("How do you right-click on a MacBook?",
+        "Click or tap the trackpad with two fingers. You can also hold the Control key and click with one finger. If two fingers do nothing, check Secondary click in System Settings, Trackpad."),
+       ("How do I right-click on a Mac without a mouse?",
+        "Use the trackpad: click with two fingers, or hold Control and click. On a Magic Keyboard with Touch ID and Numeric Keypad (USB-C), the Contextual Menu key below F13 opens the same menu."),
+       ("Why is right-click not working on my Mac?",
+        "The secondary click gesture may be turned off or set to another gesture. Open System Settings, click Trackpad or Mouse, and choose an option under Secondary click. Control-click works in the meantime."),
+       ("What is Control-click on a Mac?",
+        "Holding the Control key while you click. It does the same as a right-click: it opens the shortcut menu for the item under the pointer, such as a file, an icon or the desktop.")],
+  sources=[("Apple: Right-click on Mac", "https://support.apple.com/guide/mac-help/right-click-mh35853/mac"),
+           ("Apple: Use Multi-Touch gestures on Mac", "https://support.apple.com/102482"),
+           ("Apple: Change Trackpad settings on Mac", "https://support.apple.com/guide/mac-help/mchlp1226/mac"),
+           ("Apple: Change mouse or trackpad tracking, double-click and scrolling speed on Mac", "https://support.apple.com/guide/mac-help/mchlp1138/mac"),
+           ("Apple: Rename files, folders and disks on Mac", "https://support.apple.com/guide/mac-help/mchlp1144/mac")],
+  related=[],
+  more=[("How to Copy, Cut and Paste on Mac", "{HOME}how-to-copy-and-paste-on-mac/", "Every way to copy, cut and paste, files included."),
+        ("Mac Keyboard Shortcuts You'll Use Daily", "{HOME}mac-keyboard-shortcuts/", "The keys worth learning first."),
+        ("How to Rename Files on Mac", "{HOME}rename-files-mac/", "One file, or a whole group at once."),
+        ("Gather files on one floating shelf", "{HOME}mintdrop-drop-shelf-mac/", "Drag files from several folders, then drop each where it goes.")],
+  alt="chuot-phai-tren-macbook"),
+
+# 94. chuot-phai-tren-macbook (VI)
+dict(
+  lang="vi", slug="chuot-phai-tren-macbook", topic="start", date="2026-12-19", read="5 phút đọc", layout="A",
+  title="Cách chuột phải trên MacBook: bàn di chuột, chuột | Tidymint",
+  desc="Cách chuột phải trên MacBook: giữ Control khi bấm, bấm hai ngón trên bàn di chuột hay bấm bên phải chuột, và đổi cách bấm chuột phụ trong Cài đặt hệ thống.",
+  crumb="Chuột phải",
+  h1="Cách chuột phải trên MacBook",
+  dek="Mac không có nút phải nhìn thấy được, nhưng chuột phải vẫn có. Bốn cách mở menu phím tắt, và chỗ đổi cách bấm trên bàn di chuột, trên chuột.",
+  side="Chuột phải một file trên kệ để làm nhanh.",
+  tldr="",
+  toc=[("control", "Chuột phải bằng phím Control"),
+       ("ban-di-chuot", "Chuột phải trên bàn di chuột"),
+       ("chuot", "Chuột phải bằng chuột"),
+       ("ban-phim", "Chuột phải từ bàn phím"),
+       ("tidymint", "Chuột phải trong Tidymint"),
+       ("faq", "Câu hỏi thường gặp")],
+  howto=("Chuột phải trên Mac",
+         ["Đưa con trỏ tới mục cần bấm, như một file, một icon hay màn hình nền.",
+          "Nhấn và giữ phím Control.",
+          "Bấm vào mục đó bằng chuột hoặc bàn di chuột.",
+          "Chọn lệnh trong menu phím tắt vừa mở."]),
+  body='''
+<p>Bài hướng dẫn bảo "chuột phải vào file", mà MacBook chỉ có một bàn di chuột lớn, không có nút thứ hai. Mac gọi việc này là bấm chuột phụ, và có vài cách làm.</p>
+<p class="answer"><b>Trả lời ngắn:</b> giữ <kbd>⌃</kbd> Control rồi bấm vào mục. Trên bàn di chuột, bấm hoặc chạm bằng hai ngón tay. Trên Magic Mouse, bấm vào phía bên phải. Muốn đổi cách bấm, vào <b>Cài đặt hệ thống → Bàn di chuột</b> (hoặc <b>Chuột</b>), mục <b>Bấm chuột phụ</b>.</p>
+<div class="tbl"><table class="ways"><tr><th>Cách</th><th>Dùng được với</th><th>Phím hoặc thao tác</th></tr>
+<tr><td>Giữ Control khi bấm</td><td>Mọi chuột, bàn di chuột</td><td>Giữ <kbd>⌃</kbd>, rồi bấm</td></tr>
+<tr><td>Hai ngón tay</td><td>Bàn di chuột</td><td>Bấm hoặc chạm bằng hai ngón</td></tr>
+<tr><td>Bên phải chuột</td><td>Magic Mouse</td><td>Bấm vào phía bên phải</td></tr>
+<tr><td>Phím Menu ngữ cảnh</td><td>Magic Keyboard có Touch ID và bàn phím số (USB-C)</td><td>Phím nằm dưới F13</td></tr></table></div>
+
+<h2 id="control">Chuột phải bằng phím Control</h2>
+<p>Cách này dùng được với mọi bàn di chuột và chuột. Hợp khi các cách khác đang tắt, hoặc bạn dùng máy Mac của người khác.</p>
+<ol>
+<li>Đưa con trỏ tới mục cần bấm, như một file, một icon hay màn hình nền.</li>
+<li>Nhấn và giữ phím <kbd>⌃</kbd> Control.</li>
+<li>Bấm vào mục đó, rồi thả phím Control.</li>
+<li>Chọn lệnh trong menu vừa mở.</li>
+</ol>
+<p>Apple gọi menu này là menu phím tắt. Nội dung menu tuỳ thứ bạn bấm: với file, có các lệnh như Đổi tên, Nhân bản. Các lệnh copy dán trong menu xem ở <a href="{HOME}cach-copy-paste-tren-macbook/">cách copy, dán trên MacBook</a>.</p>
+
+<h2 id="ban-di-chuot">Chuột phải trên bàn di chuột</h2>
+<p>Trên MacBook hay Magic Trackpad, cách quen nhất là hai ngón tay. Bấm hoặc chạm bàn di chuột bằng hai ngón, menu phím tắt mở ngay dưới con trỏ.</p>
+<ol>
+<li>Chọn <b>menu Apple → Cài đặt hệ thống</b>.</li>
+<li>Bấm <b>Bàn di chuột</b> ở thanh bên. Có thể bạn cần cuộn xuống.</li>
+<li>Bấm menu bật lên <b>Bấm chuột phụ</b>, rồi chọn cử chỉ bạn muốn.</li>
+</ol>
+<p>Hai ngón không ra menu thì xem menu này trước: cử chỉ có thể đang tắt hoặc đặt sang cử chỉ khác. <b>Chạm để bấm</b> nằm cùng danh sách, cho một cú chạm bằng một ngón tính là một lần bấm.</p>
+
+<h2 id="chuot">Chuột phải bằng chuột</h2>
+<p>Magic Mouse trông như một nút liền, nhưng mặt chuột vẫn phân biệt trái phải. Bấm vào phía bên phải là chuột phải.</p>
+<ol>
+<li>Chọn <b>menu Apple → Cài đặt hệ thống</b>.</li>
+<li>Bấm <b>Chuột</b> ở thanh bên.</li>
+<li>Bấm menu bật lên <b>Bấm chuột phụ</b>, chọn bấm bên phải hoặc bên trái mặt chuột.</li>
+</ol>
+<p>Giữ Control khi bấm vẫn dùng được với mọi chuột, chọn bên nào cũng vậy.</p>
+
+<h2 id="ban-phim">Chuột phải từ bàn phím</h2>
+<p>Magic Keyboard có Touch ID và bàn phím số (USB-C) có phím Menu ngữ cảnh, nằm dưới phím F13. Chọn một mục, nhấn phím này, menu của mục mở ra mà không cần bấm chuột.</p>
+<div class="ptip"><p><b>Mẹo:</b> chọn nhiều file trước, rồi giữ Control khi bấm vào một file trong đó. Menu áp cho cả nhóm, nên <b>Đổi tên</b> sẽ đổi tên cả nhóm một lần. Xem <a href="{HOME}doi-ten-file-mac/">cách đổi tên file trên Mac</a>.</p></div>
+
+<h2 id="tidymint">Chuột phải trong Tidymint</h2>
+<p>Tidymint đáp lại cú chuột phải giống Finder. Trong các danh sách của app, như <b>File lớn</b> và <b>File trùng</b>, chuột phải một file để chọn <b>Mở</b>, <b>Mở bằng</b>, <b>Xem nhanh</b>, <b>Hiện trong Finder</b>, <b>Chép đường dẫn</b>. Menu này không có lệnh xoá nào: dọn dẹp vẫn chỉ qua ô đánh dấu.</p>
+<p>Trên kệ Mintdrop, chuột phải mở các việc làm nhanh cho file bạn gom ở đó.</p>
+<ol>
+<li>Trong Tidymint, chọn <b>Công cụ → Mintdrop</b>, bấm <b>Bật Mintdrop</b>.</li>
+<li>Thả file lên kệ: lắc con trỏ trong lúc kéo, hoặc nhấn <kbd>⌃</kbd> <kbd>⌥</kbd> <kbd>S</kbd>.</li>
+<li>Chuột phải một dòng. Dòng đó được chọn, và menu <b>Làm nhanh</b> mở ra.</li>
+<li>Chọn một việc, như <b>Đổi cỡ ảnh</b>, <b>Lấy chữ từ ảnh</b> hay <b>Nén thành .zip</b>.</li>
+</ol>
+<figure class="fig-app wide"><img src="../mintdrop-right-click.jpg" alt="Chuột phải IMG_2041.jpg trên kệ Mintdrop: dòng đó được chọn, menu Làm nhanh mở ngay bên cạnh, các việc cho ảnh nằm trên đầu." width="1400" height="990" loading="lazy"><figcaption>Chuột phải IMG_2041.jpg trên kệ Mintdrop: dòng đó được chọn, menu Làm nhanh mở ngay bên cạnh, các việc cho ảnh nằm trên đầu.</figcaption></figure>
+<p>Muốn làm cho nhiều file, chọn chúng bằng <kbd>⌘</kbd> + bấm trước, rồi chuột phải một file trong đó: menu áp cho cả nhóm đang chọn. Các việc hợp với loại file đang chọn nằm trên đầu. Mỗi kết quả là một file mới nằm cạnh file gốc, bấm Hoàn tác trên kệ thì file mới vào Thùng rác. Làm nhanh có trong Mintdrop Plus, mua một lần. <a href="{HOME}plus/">Xem Mintdrop Plus có gì</a>.</p>
+''',
+  faq=[("Chuột phải trên MacBook thế nào?",
+        "Bấm hoặc chạm bàn di chuột bằng hai ngón tay. Bạn cũng có thể giữ phím Control rồi bấm bằng một ngón. Hai ngón không ra menu thì xem mục Bấm chuột phụ trong Cài đặt hệ thống, Bàn di chuột."),
+       ("Không có chuột thì chuột phải trên Mac bằng cách nào?",
+        "Dùng bàn di chuột: bấm bằng hai ngón, hoặc giữ Control rồi bấm. Magic Keyboard có Touch ID và bàn phím số (USB-C) còn có phím Menu ngữ cảnh dưới F13, mở đúng menu đó."),
+       ("Vì sao chuột phải trên Mac không được?",
+        "Cử chỉ bấm chuột phụ có thể đang tắt hoặc đặt sang cử chỉ khác. Mở Cài đặt hệ thống, bấm Bàn di chuột hoặc Chuột, chọn lại ở mục Bấm chuột phụ. Trong lúc đó, giữ Control khi bấm vẫn dùng được."),
+       ("Giữ Control khi bấm trên Mac là gì?",
+        "Là nhấn giữ phím Control trong lúc bấm chuột. Việc này giống hệt chuột phải: mở menu phím tắt của mục dưới con trỏ, như một file, một icon hay màn hình nền.")],
+  sources=[("Apple: Bấm chuột phải trên máy Mac", "https://support.apple.com/vi-vn/guide/mac-help/mh35853/mac"),
+           ("Apple: Sử dụng cử chỉ Multi-Touch trên máy Mac", "https://support.apple.com/vi-vn/102482"),
+           ("Apple: Thay đổi cài đặt Bàn di chuột trên máy Mac", "https://support.apple.com/vi-vn/guide/mac-help/mchlp1226/mac"),
+           ("Apple: Thay đổi tốc độ di chuyển, bấm hai lần và cuộn của chuột hoặc bàn di chuột", "https://support.apple.com/vi-vn/guide/mac-help/mchlp1138/mac"),
+           ("Apple: Đổi tên tệp, thư mục và ổ đĩa trên máy Mac", "https://support.apple.com/vi-vn/guide/mac-help/mchlp1144/mac")],
+  related=[],
+  more=[("Cách copy, dán trên MacBook", "{HOME}cach-copy-paste-tren-macbook/", "Mọi cách copy, cắt, dán, kể cả với file."),
+        ("Phím tắt MacBook dùng hằng ngày", "{HOME}phim-tat-macbook/", "Những phím nên học trước."),
+        ("Cách đổi tên file trên Mac", "{HOME}doi-ten-file-mac/", "Một file, hay cả nhóm một lần."),
+        ("Gom file lên một kệ nổi", "{HOME}mintdrop-ke-tha-file-mac/", "Kéo file từ nhiều thư mục, rồi thả từng file đúng chỗ.")],
+  alt="how-to-right-click-on-mac"),
+
+# 95. rename-files-mac (EN)
+dict(
+  lang="en", slug="rename-files-mac", topic="start", date="2026-12-19", read="6 min read", layout="A",
+  title="How to Rename Files on Mac, One or Many at Once | Tidymint",
+  desc="Rename a file on Mac with the Return key, rename many at once with Rename Finder Items, show file extensions, and give a folder of IMG_ files clearer names.",
+  crumb="Rename files",
+  h1="How to Rename Files on Mac",
+  dek="One file takes a key press. A whole folder of IMG_ and Screenshot names takes a few clicks. How to rename one file, many files at once, and what not to rename.",
+  side="Give a folder of IMG_ files names that say what they are.",
+  tldr="",
+  toc=[("one", "Rename one file"),
+       ("many", "Rename many files at once"),
+       ("extension", "Show or change the file extension"),
+       ("avoid", "What not to rename"),
+       ("mintsort", "Clearer names for a whole folder with Mintsort"),
+       ("faq", "FAQ")],
+  howto=("Rename a file on Mac",
+         ["In Finder, select the file.",
+          "Press Return. The name becomes editable.",
+          "Type the new name.",
+          "Press Return to keep it."]),
+  body='''
+<p>Your Downloads folder is full of IMG_4821.jpg, Screenshot 2026-11-03 at 09.14.22.png and document (3).pdf. Six months later, none of those names tell you what's inside.</p>
+<p class="answer"><b>The short answer:</b> select the file in Finder, press <kbd>Return</kbd>, type the new name and press <kbd>Return</kbd> again. For many files, select them all, Control-click one, choose <b>Rename</b>, then <b>Replace Text</b>, <b>Add Text</b> or <b>Format</b>, and click <b>Rename</b>.</p>
+<div class="tbl"><table class="ways"><tr><th>Way</th><th>Good for</th><th>How</th></tr>
+<tr><td>Return key</td><td>One file or folder</td><td>Select, press <kbd>Return</kbd>, type</td></tr>
+<tr><td>Rename Finder Items</td><td>Many files, one pattern</td><td>Control-click → Rename</td></tr>
+<tr><td>Mintsort</td><td>A folder of names that say nothing</td><td>Plan, then Apply (Tidymint Plus)</td></tr></table></div>
+
+<h2 id="one">Rename one file</h2>
+<p>This works for files, folders and most disks, the internal Macintosh HD included.</p>
+<ol>
+<li>In Finder or on the desktop, select the item.</li>
+<li>Press <kbd>Return</kbd>, or force click the name. The name becomes editable.</li>
+<li>Type the new name.</li>
+<li>Press <kbd>Return</kbd>.</li>
+</ol>
+<p>Numbers and most symbols are fine. A name can't contain a colon (:) or start with a period (.), and some apps don't accept a slash (/). Renamed the wrong file? Press <kbd>⌘</kbd> <kbd>Z</kbd> right away: Command-Z undoes the last command.</p>
+<div class="ptip"><p><b>Pro tip:</b> to keep the original and rename a copy, press <kbd>⌘</kbd> <kbd>D</kbd> first. Finder duplicates the file, and you rename the duplicate.</p></div>
+
+<h2 id="many">Rename many files at once</h2>
+<p>Finder has a batch rename built in. Good for you when the files share a pattern: holiday photos, scans from one day, invoices from one shop.</p>
+<ol>
+<li>Select the files. To pick them, see <a href="{HOME}select-multiple-files-mac/">how to select multiple files on Mac</a>.</li>
+<li>Control-click one of them and choose <b>Rename</b>.</li>
+<li>In the pop-up menu below <b>Rename Finder Items</b>, choose how the names change.</li>
+<li>Click <b>Rename</b>.</li>
+</ol>
+<h3>The three ways to change names</h3>
+<ul>
+<li><b>Replace Text:</b> type what to remove in <b>Find</b>, and what to put in its place in <b>Replace with</b>. Good for turning "IMG_" into "Hanoi_" across a hundred photos.</li>
+<li><b>Add Text:</b> type the text, then choose to add it before or after the current name.</li>
+<li><b>Format:</b> choose a name format, put an index, a counter or the date before or after the name, then type a name in <b>Custom Format</b> and the number to start with.</li>
+</ul>
+
+<h2 id="extension">Show or change the file extension</h2>
+<p>The extension is the part after the dot, such as .jpg or .pdf. It tells your Mac which app opens the file. Finder may hide it.</p>
+<ul>
+<li><b>For every file:</b> choose <b>Finder → Settings</b>, click <b>Advanced</b>, then select <b>Show all filename extensions</b>.</li>
+<li><b>For one file:</b> select it, choose <b>File → Get Info</b>, open <b>Name &amp; Extension</b> and deselect <b>Hide extension</b>.</li>
+</ul>
+<p>Changing the extension doesn't convert the file. It may stop opening in the app that made it. In the same Advanced settings, <b>Show warning before changing an extension</b> asks you first; when it does, choose the new extension, such as <b>Use .mp4</b>, only if you mean it. To really change a video's format, see <a href="{HOME}convert-mov-to-mp4-mac/">how to convert MOV to MP4</a>.</p>
+
+<h2 id="avoid">What not to rename</h2>
+<p>Most names are yours to change. A few are better left alone:</p>
+<ul>
+<li>App folders, and items that came with macOS, such as the Library folder.</li>
+<li>Your home folder, the one with your name on it.</li>
+<li>File extensions, unless you know the new one fits.</li>
+</ul>
+<p>If something stops working after a rename, change the name back.</p>
+
+<h2 id="mintsort">Clearer names for a whole folder with Mintsort</h2>
+<p>Finder renames by pattern, but it can't tell a receipt from a screenshot. Mintsort, part of Tidymint Plus, looks at each file and suggests a name that says what it is: the date, then a short description, such as "2026-11-03 Screenshot.png".</p>
+<ol>
+<li>Open <b>Mintsort</b> under TOOLS in the sidebar, click <b>Choose folder</b> and pick the folder. It starts on Downloads.</li>
+<li>Click <b>Plan</b>, then <b>Rename only</b> to keep every file where it is.</li>
+<li>Check the names. Pick a style in the <b>Names</b> menu, or click <b>Customize</b> to build your own.</li>
+<li>Click <b>Apply</b>. Nothing changes before that.</li>
+</ol>
+<figure class="fig-app wide"><img src="../mintsort-rename-only.jpg" alt="Mintsort's plan for the Desktop with Rename only on: each screenshot stays where it is and gets a new name, the date and Screenshot." width="1600" height="1321" loading="lazy"><figcaption>Mintsort's plan for the Desktop with Rename only on: each screenshot stays where it is and gets a new name, the date and Screenshot.</figcaption></figure>
+<p>By default, only names that say nothing get a new one: IMG_, Screenshot, scan, random strings. Every suggestion has a tick box and can be edited, and <b>Keep all old names</b> turns them all off. The styles are <b>Date + description</b>, <b>Date and time taken</b>, <b>Folder + date + number</b> and a web style with no accents and lower case. In <b>Customize</b> you put parts such as date, number, old name or your own text in any order.</p>
+<p>Nothing is overwritten: a name that is taken gets " 2". Dates come from the camera when the photo has one, and a Live Photo or a RAW + JPG pair keeps one shared name. For 30 days, Undo puts the old names back, as long as the files are still where Mintsort left them. Mintsort comes with Tidymint Plus, a one-time purchase. <a href="{HOME}plus/">See what Plus adds</a>.</p>
+''',
+  faq=[("How do I rename a file on Mac?",
+        "Select the file in Finder and press Return. Type the new name and press Return again. You can also force click the name. A name can't contain a colon or start with a period."),
+       ("How do I rename multiple files at once on Mac?",
+        "Select the files, Control-click one of them and choose Rename. Pick Replace Text, Add Text or Format in the pop-up menu, fill in the fields, then click Rename. Finder renames them all in one step."),
+       ("Why can't I rename a file on my Mac?",
+        "A name can't contain a colon or start with a period, and some apps refuse a slash. App folders and items that came with macOS, such as the Library folder, are better not renamed at all."),
+       ("How do I change a file extension on Mac?",
+        "Turn on Show all filename extensions in Finder, Settings, Advanced. Select the file, press Return and type the new extension after the dot. This doesn't convert the file, so it may no longer open.")],
+  sources=[("Apple: Rename files, folders and disks on Mac", "https://support.apple.com/guide/mac-help/mchlp1144/mac"),
+           ("Apple: Show or hide filename extensions on Mac", "https://support.apple.com/guide/mac-help/mchlp2304/mac"),
+           ("Apple: Mac keyboard shortcuts", "https://support.apple.com/102650"),
+           ("Apple: Convert a MOV file to MP4 on Mac", "https://support.apple.com/120755")],
+  related=[],
+  more=[("How to Select Multiple Files on Mac", "{HOME}select-multiple-files-mac/", "Command-click, Shift-click, drag a box, select all."),
+        ("Where Are Screenshots Saved on Mac?", "{HOME}where-are-screenshots-saved-mac/", "Find them, move them, sort a desktop full of them."),
+        ("How to Right-Click on Mac", "{HOME}how-to-right-click-on-mac/", "Control-click, two fingers, and where to change it."),
+        ("How to Convert MOV to MP4 on Mac", "{HOME}convert-mov-to-mp4-mac/", "When renaming the extension works, and when it doesn't.")],
+  alt="doi-ten-file-mac"),
+
+# 95. doi-ten-file-mac (VI)
+dict(
+  lang="vi", slug="doi-ten-file-mac", topic="start", date="2026-12-19", read="6 phút đọc", layout="A",
+  title="Cách đổi tên file, đổi tên nhiều file trên Mac | Tidymint",
+  desc="Đổi tên file trên Mac bằng phím Return, đổi tên nhiều file một lúc bằng Đổi tên Mục Finder, hiện đuôi file, và đặt tên rõ ràng cho cả thư mục ảnh IMG_.",
+  crumb="Đổi tên file",
+  h1="Cách đổi tên file trên Mac",
+  dek="Một file chỉ cần một phím. Cả thư mục tên IMG_, Screenshot thì vài cú bấm. Cách đổi tên một file, nhiều file một lúc, và những thứ không nên đổi tên.",
+  side="Đặt tên rõ ràng cho cả thư mục file IMG_.",
+  tldr="",
+  toc=[("mot-file", "Đổi tên một file"),
+       ("nhieu-file", "Đổi tên nhiều file một lúc"),
+       ("duoi-file", "Hiện hoặc đổi đuôi file"),
+       ("khong-nen", "Những thứ không nên đổi tên"),
+       ("mintsort", "Đặt tên rõ ràng cho cả thư mục bằng Mintsort"),
+       ("faq", "Câu hỏi thường gặp")],
+  howto=("Đổi tên file trên Mac",
+         ["Trong Finder, chọn file.",
+          "Nhấn Return. Tên file chuyển sang ô sửa.",
+          "Gõ tên mới.",
+          "Nhấn Return để giữ tên đó."]),
+  body='''
+<p>Thư mục Tải về đầy IMG_4821.jpg, Ảnh màn hình 2026-11-03 lúc 09.14.22.png và document (3).pdf. Sáu tháng sau, không tên nào cho bạn biết bên trong là gì.</p>
+<p class="answer"><b>Trả lời ngắn:</b> chọn file trong Finder, nhấn <kbd>Return</kbd>, gõ tên mới rồi nhấn <kbd>Return</kbd> lần nữa. Nhiều file thì chọn hết, giữ Control khi bấm vào một file, chọn <b>Đổi tên</b>, rồi chọn <b>Thay thế văn bản</b>, <b>Thêm văn bản</b> hay <b>Định dạng</b>, bấm <b>Đổi tên</b>.</p>
+<div class="tbl"><table class="ways"><tr><th>Cách</th><th>Hợp với</th><th>Làm thế nào</th></tr>
+<tr><td>Phím Return</td><td>Một file hay thư mục</td><td>Chọn, nhấn <kbd>Return</kbd>, gõ</td></tr>
+<tr><td>Đổi tên Mục Finder</td><td>Nhiều file, cùng một kiểu</td><td>Giữ Control khi bấm → Đổi tên</td></tr>
+<tr><td>Mintsort</td><td>Thư mục đầy tên vô nghĩa</td><td>Lập kế hoạch, rồi Áp dụng (Tidymint Plus)</td></tr></table></div>
+
+<h2 id="mot-file">Đổi tên một file</h2>
+<p>Cách này dùng cho file, thư mục và phần lớn ổ đĩa, kể cả ổ trong Macintosh HD.</p>
+<ol>
+<li>Trong Finder hay trên màn hình nền, chọn mục cần đổi tên.</li>
+<li>Nhấn <kbd>Return</kbd>, hoặc bấm mạnh vào tên. Tên chuyển sang ô sửa.</li>
+<li>Gõ tên mới.</li>
+<li>Nhấn <kbd>Return</kbd>.</li>
+</ol>
+<p>Tên dùng được số và hầu hết ký hiệu. Tên không được có dấu hai chấm (:) hay bắt đầu bằng dấu chấm (.), và một số app không nhận dấu gạch chéo (/). Lỡ đổi nhầm? Nhấn <kbd>⌘</kbd> <kbd>Z</kbd> ngay: Command-Z hoàn tác lệnh vừa làm.</p>
+<div class="ptip"><p><b>Mẹo:</b> muốn giữ file gốc và đổi tên một bản sao, nhấn <kbd>⌘</kbd> <kbd>D</kbd> trước. Finder nhân bản file, bạn đổi tên bản mới.</p></div>
+
+<h2 id="nhieu-file">Đổi tên nhiều file một lúc</h2>
+<p>Finder có sẵn đổi tên hàng loạt. Hợp khi các file theo cùng một kiểu: ảnh một chuyến đi, file scan trong một ngày, hoá đơn của một cửa hàng.</p>
+<ol>
+<li>Chọn các file. Cách chọn xem ở <a href="{HOME}chon-nhieu-file-mac/">cách chọn nhiều file trên Mac</a>.</li>
+<li>Giữ Control khi bấm vào một file trong đó, chọn <b>Đổi tên</b>.</li>
+<li>Trong menu bật lên dưới <b>Đổi tên Mục Finder</b>, chọn cách đổi tên.</li>
+<li>Bấm <b>Đổi tên</b>.</li>
+</ol>
+<h3>Ba cách đổi tên</h3>
+<ul>
+<li><b>Thay thế văn bản:</b> gõ chữ cần bỏ vào ô <b>Tìm</b>, chữ thay vào ô <b>Thay thế bằng</b>. Hợp để đổi "IMG_" thành "DaLat_" cho cả trăm ảnh.</li>
+<li><b>Thêm văn bản:</b> gõ chữ cần thêm, rồi chọn thêm vào trước hay sau tên hiện tại.</li>
+<li><b>Định dạng:</b> chọn một định dạng tên, đặt chỉ mục, bộ đếm hoặc ngày vào trước hay sau tên, rồi gõ tên ở ô <b>Định dạng Tùy chỉnh</b> và số bắt đầu.</li>
+</ul>
+
+<h2 id="duoi-file">Hiện hoặc đổi đuôi file</h2>
+<p>Đuôi file là phần sau dấu chấm, như .jpg hay .pdf. Mac dựa vào đuôi để biết mở file bằng app nào. Finder có thể đang ẩn phần này.</p>
+<ul>
+<li><b>Cho mọi file:</b> chọn <b>Finder → Cài đặt</b>, bấm <b>Nâng cao</b>, chọn <b>Hiển thị tất cả phần mở rộng tên tệp</b>.</li>
+<li><b>Cho một file:</b> chọn file, chọn <b>Tệp → Lấy thông tin</b>, mở <b>Tên &amp; phần mở rộng</b>, bỏ chọn <b>Ẩn phần mở rộng</b>.</li>
+</ul>
+<p>Đổi đuôi không chuyển định dạng file. File có thể không mở được bằng app đã tạo ra nó nữa. Cũng trong mục Nâng cao, <b>Hiển thị cảnh báo trước khi thay đổi phần mở rộng</b> sẽ hỏi bạn trước; khi được hỏi, chỉ chọn đuôi mới, như <b>Sử dụng .mp4</b>, nếu bạn chắc chắn. Muốn đổi định dạng video thật sự, xem <a href="{HOME}chuyen-mov-sang-mp4-mac/">cách đổi MOV sang MP4</a>.</p>
+
+<h2 id="khong-nen">Những thứ không nên đổi tên</h2>
+<p>Phần lớn tên file là của bạn, đổi thoải mái. Vài thứ nên để nguyên:</p>
+<ul>
+<li>Thư mục app, và các mục đi kèm macOS, như thư mục Thư viện.</li>
+<li>Thư mục nhà, thư mục mang tên bạn.</li>
+<li>Đuôi file, trừ khi bạn biết đuôi mới hợp với file.</li>
+</ul>
+<p>Đổi tên xong mà có thứ không chạy nữa, hãy đổi lại tên cũ.</p>
+
+<h2 id="mintsort">Đặt tên rõ ràng cho cả thư mục bằng Mintsort</h2>
+<p>Finder đổi tên theo kiểu, nhưng không phân biệt được hoá đơn với ảnh chụp màn hình. Mintsort, phần của Tidymint Plus, xem từng file rồi gợi ý tên nói rõ file là gì: ngày, rồi một mô tả ngắn, như "2026-11-03 Ảnh màn hình.png".</p>
+<ol>
+<li>Mở <b>Mintsort</b> ở mục CÔNG CỤ trên thanh bên, bấm <b>Chọn thư mục</b> rồi chọn thư mục. Thư mục mở sẵn là Tải về.</li>
+<li>Bấm <b>Lập kế hoạch</b>, rồi chọn <b>Chỉ đổi tên</b> để file nào cũng ở nguyên chỗ.</li>
+<li>Xem các tên mới. Chọn kiểu ở menu <b>Đặt tên</b>, hoặc bấm <b>Tuỳ chỉnh</b> để tự ghép.</li>
+<li>Bấm <b>Áp dụng</b>. Chưa bấm thì chưa có gì thay đổi.</li>
+</ol>
+<figure class="fig-app wide"><img src="../mintsort-rename-only.jpg" alt="Kế hoạch của Mintsort cho Desktop khi bật Chỉ đổi tên: ảnh chụp màn hình nằm nguyên chỗ, mỗi ảnh có tên mới gồm ngày và chữ Ảnh màn hình." width="1600" height="1321" loading="lazy"><figcaption>Kế hoạch của Mintsort cho Desktop khi bật Chỉ đổi tên: ảnh chụp màn hình nằm nguyên chỗ, mỗi ảnh có tên mới gồm ngày và chữ Ảnh màn hình.</figcaption></figure>
+<p>Mặc định chỉ file có tên vô nghĩa mới được đổi: IMG_, Screenshot, scan, chuỗi ngẫu nhiên. Mỗi tên gợi ý có ô đánh dấu và sửa được, còn <b>Giữ tên cũ tất cả</b> bỏ hết một lần. Các kiểu có sẵn: <b>Ngày + mô tả</b>, <b>Ngày giờ chụp</b>, <b>Thư mục mẹ + ngày + số</b> và kiểu web không dấu, viết thường. Trong <b>Tuỳ chỉnh</b>, bạn xếp các phần như ngày, số thứ tự, tên cũ hay chữ tự gõ theo thứ tự mình muốn, và bật <b>Bỏ dấu tiếng Việt</b> nếu cần.</p>
+<p>Không file nào bị ghi đè: trùng tên thì thêm " 2". Ngày lấy theo ngày chụp nếu ảnh có ghi, còn Live Photo hay cặp RAW + JPG luôn giữ chung một tên. Trong 30 ngày, Hoàn tác trả lại tên cũ, miễn file vẫn nằm ở chỗ Mintsort để lại. Mintsort có trong Tidymint Plus, mua một lần. <a href="{HOME}plus/">Xem Plus có gì</a>.</p>
+''',
+  faq=[("Làm sao đổi tên file trên Mac?",
+        "Chọn file trong Finder, nhấn Return, gõ tên mới rồi nhấn Return lần nữa. Bạn cũng có thể bấm mạnh vào tên. Tên không được có dấu hai chấm hay bắt đầu bằng dấu chấm."),
+       ("Đổi tên nhiều file cùng lúc trên Mac thế nào?",
+        "Chọn các file, giữ Control khi bấm vào một file, chọn Đổi tên. Trong menu bật lên, chọn Thay thế văn bản, Thêm văn bản hay Định dạng, điền các ô, rồi bấm Đổi tên. Finder đổi tên cả nhóm một lần."),
+       ("Vì sao không đổi tên được file trên Mac?",
+        "Tên không được có dấu hai chấm hay bắt đầu bằng dấu chấm, và một số app không nhận dấu gạch chéo. Thư mục app và các mục đi kèm macOS, như thư mục Thư viện, nên để nguyên tên."),
+       ("Đổi đuôi file trên Mac thế nào?",
+        "Bật Hiển thị tất cả phần mở rộng tên tệp trong Finder, Cài đặt, Nâng cao. Chọn file, nhấn Return, gõ đuôi mới sau dấu chấm. Việc này không chuyển định dạng, nên file có thể không mở được nữa.")],
+  sources=[("Apple: Đổi tên tệp, thư mục và ổ đĩa trên máy Mac", "https://support.apple.com/vi-vn/guide/mac-help/mchlp1144/mac"),
+           ("Apple: Hiển thị hoặc ẩn phần mở rộng tên tệp trên máy Mac", "https://support.apple.com/vi-vn/guide/mac-help/mchlp2304/mac"),
+           ("Apple: Phím tắt của máy Mac", "https://support.apple.com/vi-vn/102650"),
+           ("Apple: Chuyển đổi tệp MOV sang MP4 trên máy Mac", "https://support.apple.com/vi-vn/120755")],
+  related=[],
+  more=[("Cách chọn nhiều file trên Mac", "{HOME}chon-nhieu-file-mac/", "Giữ Command, giữ Shift, kéo khung, chọn tất cả."),
+        ("Ảnh chụp màn hình trên Mac lưu ở đâu?", "{HOME}anh-chup-man-hinh-luu-o-dau-mac/", "Tìm, dời chỗ, xếp gọn màn hình nền đầy ảnh chụp."),
+        ("Cách chuột phải trên MacBook", "{HOME}chuot-phai-tren-macbook/", "Giữ Control khi bấm, hai ngón, và chỗ đổi cách bấm."),
+        ("Cách đổi MOV sang MP4 trên Mac", "{HOME}chuyen-mov-sang-mp4-mac/", "Khi nào đổi đuôi là đủ, khi nào không.")],
+  alt="rename-files-mac"),
+
+]
+
+
+# --- Wave 10, part B, screenshot (EN) and undo (items 92, 93), 19/12/2026, layout A.
+GUIDES += [
+
+# 92. how-to-screenshot-mac (EN)
+dict(
+  lang="en", slug="how-to-screenshot-mac", topic="start", date="2026-12-19", read="6 min read", layout="A",
+  title="How to Take a Screenshot on Mac, Every Way (2026) | Tidymint",
+  desc="Take a screenshot on Mac with Shift-Command-3, 4 or 5: the whole screen, a part, a window or the clipboard, and record the screen. No Print Screen key needed.",
+  crumb="Take a screenshot",
+  h1="How to Take a Screenshot on Mac",
+  dek="The whole screen, part of it, one window, straight to the clipboard, or a video of the screen: all of it is built into macOS. Here are the keys and the steps.",
+  side="Keep every screenshot you copy, and find it by the words in it.",
+  tldr="",
+  toc=[("whole", "Capture the whole screen"),
+       ("part", "Capture part of the screen or a window"),
+       ("app", "Use the Screenshot app"),
+       ("clipboard", "Screenshot to the clipboard"),
+       ("record", "Record your screen"),
+       ("where", "Where screenshots are saved"),
+       ("tidymint", "Keep copied screenshots with Mintclip"),
+       ("faq", "FAQ")],
+  howto=("Take a screenshot on Mac",
+         ["Press Shift-Command-3 to capture the whole screen.",
+          "Or press Shift-Command-4 and drag to capture part of the screen.",
+          "The screenshot is saved to the desktop. Add Control to the keys to copy it to the clipboard instead."]),
+  body='''
+<p>You need to send a picture of an error message, a receipt or a chat. On a Windows PC you'd press Print Screen. On a Mac, a few key combinations do that job.</p>
+<p class="answer"><b>The short answer:</b> press <kbd>⇧</kbd> <kbd>⌘</kbd> <kbd>3</kbd> to capture the whole screen, or <kbd>⇧</kbd> <kbd>⌘</kbd> <kbd>4</kbd> and drag to capture part of it. The screenshot is saved to the desktop. Add <kbd>⌃</kbd> to copy it to the clipboard instead. To record the screen, press <kbd>⇧</kbd> <kbd>⌘</kbd> <kbd>5</kbd> and choose Record Entire Screen.</p>
+<div class="tbl"><table class="ways"><tr><th>Way</th><th>Keys</th><th>Note</th></tr>
+<tr><td>Whole screen</td><td>⇧⌘3</td><td>Built into macOS, saved to the desktop</td></tr>
+<tr><td>Part of the screen or a window</td><td>⇧⌘4, add the Space bar for a window</td><td>Built into macOS, Esc cancels</td></tr>
+<tr><td>Screenshot app</td><td>⇧⌘5</td><td>Built into macOS, timer, save place, screen recording</td></tr>
+<tr><td>Mintclip</td><td>⌃⌥V</td><td>Tidymint, keeps copied screenshots, free for your last 100 items</td></tr></table></div>
+
+<h2 id="whole">Capture the whole screen</h2>
+<p>Good when you want everything that's on the screen right now.</p>
+<ol>
+<li>Press <kbd>⇧</kbd> <kbd>⌘</kbd> <kbd>3</kbd>.</li>
+<li>A thumbnail might appear in the corner of the screen. Click it to edit the screenshot, or wait for it to save to the desktop.</li>
+</ol>
+<p>The screenshot is a .png file on your desktop.</p>
+
+<h2 id="part">Capture part of the screen or a window</h2>
+<p>Good when you only need one area, so there's nothing to crop later.</p>
+<ol>
+<li>Press <kbd>⇧</kbd> <kbd>⌘</kbd> <kbd>4</kbd>. The pointer turns into a crosshair.</li>
+<li>Drag to select the area. Hold the Space bar while you drag to move the selection without changing its size.</li>
+<li>Let go of the mouse or trackpad button to take the screenshot. Press <kbd>Esc</kbd> to cancel.</li>
+</ol>
+<h3>A window or a menu</h3>
+<p>Open the window or menu, press <kbd>⇧</kbd> <kbd>⌘</kbd> <kbd>4</kbd>, then press the Space bar. The pointer turns into a camera: click the window or menu. Hold <kbd>⌥</kbd> as you click to leave out the window's shadow.</p>
+
+<h2 id="app">Use the Screenshot app</h2>
+<p>Good when you want a timer, another save place, or buttons instead of keys to remember.</p>
+<ol>
+<li>Press <kbd>⇧</kbd> <kbd>⌘</kbd> <kbd>5</kbd>, or open <b>Screenshot</b> in the Utilities folder inside Applications.</li>
+<li>In the toolbar, click the tool for the entire screen, a window or a selected portion.</li>
+<li>Click <b>Options</b> to choose <b>Save to</b>, set a <b>Timer</b>, or turn off <b>Show Floating Thumbnail</b>.</li>
+<li>Click <b>Capture</b>. For a window, click the window.</li>
+</ol>
+<p>The screenshot is saved where you chose under Save to. The Screenshot app has been part of macOS since Mojave 10.14.</p>
+
+<h2 id="clipboard">Screenshot to the clipboard</h2>
+<p>Good when you only want to paste the picture into a chat or a document, not keep a file.</p>
+<ol>
+<li>Hold <kbd>⌃</kbd> as well: <kbd>⌃</kbd> <kbd>⇧</kbd> <kbd>⌘</kbd> <kbd>3</kbd> for the whole screen, <kbd>⌃</kbd> <kbd>⇧</kbd> <kbd>⌘</kbd> <kbd>4</kbd> for part of it.</li>
+<li>Click where the picture should go, then press <kbd>⌘</kbd> <kbd>V</kbd>.</li>
+</ol>
+<p>Already took a normal one? Control-click the thumbnail in the corner and choose <b>Save to Clipboard</b>. The clipboard holds one copy, so the picture is replaced the next time you copy. More on this: <a href="{HOME}screenshot-to-clipboard-mac/">how to screenshot to the clipboard on Mac</a>.</p>
+<div class="ptip"><p><b>Pro tip:</b> drag the thumbnail from the corner of the screen straight into a document, an email, a note or a Finder window. No need to wait for the file on the desktop.</p></div>
+
+<h2 id="record">Record your screen</h2>
+<p>macOS records the screen with the same Screenshot app, with nothing to install.</p>
+<ol>
+<li>Press <kbd>⇧</kbd> <kbd>⌘</kbd> <kbd>5</kbd>.</li>
+<li>Choose <b>Record Entire Screen</b> or <b>Record Selected Portion</b>. On macOS Tahoe 26 or later there's also <b>Record Selected Window</b>.</li>
+<li>To record your voice, click <b>Options</b> and choose a microphone. Then click <b>Record</b>.</li>
+<li>To stop, click the <b>Stop</b> button in the menu bar, or press <kbd>⌘</kbd> <kbd>⌃</kbd> <kbd>Esc</kbd>.</li>
+</ol>
+<p>The recording is a .mov file, saved to the desktop by default. It opens in QuickTime Player or iMovie. Need it smaller to send? See <a href="{HOME}compress-video-mac/">how to compress a video on Mac</a>.</p>
+<h3>Record with QuickTime Player</h3>
+<p>Open QuickTime Player and choose <b>File → New Screen Recording</b>, or press <kbd>⌃</kbd> <kbd>⌘</kbd> <kbd>N</kbd>. If the Screenshot toolbar appears, follow the steps above. Some apps, such as the Apple TV app, might not let you record their windows.</p>
+
+<h2 id="where">Where screenshots are saved</h2>
+<p>Screenshots you take with the keys go to the desktop as .png files, and screen recordings as .mov files. To save them somewhere else, press <kbd>⇧</kbd> <kbd>⌘</kbd> <kbd>5</kbd>, click <b>Options</b>, then pick a place under <b>Save to</b> or click <b>Other Location</b>.</p>
+<p>Can't find one? If you held <kbd>⌃</kbd> with the keys, it went to the clipboard, not to a file. To find old screenshots and clear them off a crowded desktop, see <a href="{HOME}where-are-screenshots-saved-mac/">where screenshots are saved on Mac</a>.</p>
+
+<h2 id="tidymint">Keep every copied screenshot with Mintclip</h2>
+<p>Copying a screenshot is quick, but the next copy replaces it. Mintclip, the clipboard history in Tidymint, keeps the screenshots you copy, so you can paste an older one again. Turn it on under <b>TOOLS › Mintclip</b>.</p>
+<ol>
+<li>Copy screenshots as usual, with <kbd>⌃</kbd> <kbd>⇧</kbd> <kbd>⌘</kbd> <kbd>4</kbd> or Save to Clipboard.</li>
+<li>Press <kbd>⌃</kbd> <kbd>⌥</kbd> <kbd>V</kbd>, or click the paperclip icon in the menu bar.</li>
+<li>Type a word that appears in the screenshot. The picture shows up.</li>
+<li>Click it to paste it into the app you're using.</li>
+</ol>
+<figure class="fig-app wide"><video src="../videos/mintclip/text-in-image-en.mp4" autoplay muted loop playsinline preload="metadata" width="1280" height="720" aria-label="Type a word from a screenshot and Mintclip finds the picture."></video><figcaption>Type a word from a screenshot and Mintclip finds the picture.</figcaption></figure>
+<p>macOS reads the text in each picture right on your Mac, in English and Vietnamese. Nothing is sent anywhere. Pasting straight in needs Accessibility permission for Tidymint; without it, the picture goes on the clipboard and you press <kbd>⌘</kbd> <kbd>V</kbd>. Drag a picture out of the list and it becomes a PNG file. More short clips: <a href="{HOME}mintclip-tips/">Mintclip tips</a>.</p>
+<p>Keeping and finding screenshots is free, for your last 100 items. Rather not keep pictures? Turn off <b>Keep copied images</b> on the Mintclip page.</p>
+''',
+  faq=[("How do you print screen on a Mac?",
+        "Press Shift-Command-3 to capture the whole screen, or Shift-Command-4 to capture part of it. The screenshot is saved to the desktop as a .png file. Add Control to the keys and the picture goes to the clipboard, ready to paste."),
+       ("Why can't I take a screenshot of some app windows?",
+        "Apple notes that some apps, such as the Apple TV app, might not let you take screenshots or recordings of their windows. That is the app's choice, not a fault on your Mac, and other keys won't get around it."),
+       ("Does screen recording on Mac record sound?",
+        "It can record your voice or other sound through a microphone. Before you click Record, open Options in the Screenshot toolbar and choose a microphone. The same menu sets a timer and where the recording is saved."),
+       ("Can I change the screenshot shortcuts?",
+        "Yes. Open System Settings, click Keyboard, then Keyboard Shortcuts, and choose Screenshots. There you can set other keys for each kind of screenshot, handy when the defaults clash with another app.")],
+  sources=[("Apple: Take a screenshot on Mac", "https://support.apple.com/102646"),
+           ("Apple: Windows keys on a Mac keyboard", "https://support.apple.com/guide/mac-help/cpmh0152/mac"),
+           ("Apple: How to record the screen on Mac", "https://support.apple.com/102618"),
+           ("Apple: Take screenshots or screen recordings on Mac", "https://support.apple.com/guide/mac-help/mh26782/mac")],
+  related=[],
+  more=[("How to screenshot to clipboard on Mac", "{HOME}screenshot-to-clipboard-mac/", "Add Control to the keys, or Control-click the thumbnail."),
+        ("Where are screenshots saved on Mac?", "{HOME}where-are-screenshots-saved-mac/", "Find them, change the folder, clear old ones."),
+        ("Copy text from an image on Mac", "{HOME}copy-text-from-image-mac/", "Live Text, and text in images you copied."),
+        ("Mac keyboard shortcuts", "{HOME}mac-keyboard-shortcuts/", "The keys worth learning first, by task.")],
+  alt="chup-man-hinh-macbook"),
+
+# 93. how-to-undo-on-mac (EN)
+dict(
+  lang="en", slug="how-to-undo-on-mac", topic="start", date="2026-12-19", read="5 min read", layout="A",
+  title="How to Undo on Mac: Keys, Edit Menu, Trash (2026) | Tidymint",
+  desc="Undo on Mac with Command-Z, redo with Shift-Command-Z, or use the Edit menu. Get a file back from the Trash with Put Back, and undo a clean in Tidymint.",
+  crumb="Undo on Mac",
+  h1="How to Undo on Mac",
+  dek="One key undoes the last thing you did, and one more brings it back. Here is the Edit menu, the Trash's Put Back, and Undo in Tidymint after a clean.",
+  side="Every clean goes to the Trash first, with Undo one click away.",
+  tldr="",
+  toc=[("keys", "Undo with Command-Z"),
+       ("menu", "Undo from the Edit menu"),
+       ("finder", "Undo a move, a rename or the Trash in Finder"),
+       ("trash", "Get a file back from the Trash"),
+       ("tidymint", "Undo a clean or a drop in Tidymint"),
+       ("faq", "FAQ")],
+  howto=("Undo on Mac",
+         ["Press Command-Z right after the change you want to reverse.",
+          "Or click Edit in the menu bar and choose Undo.",
+          "To bring the change back, press Shift-Command-Z or choose Edit > Redo.",
+          "For a file in the Trash, select it and choose File > Put Back."]),
+  body='''
+<p>You deleted a paragraph you still needed, pasted into the wrong place, or sent a file to the Trash by mistake. A Mac can reverse each of these, if you know where to look.</p>
+<p class="answer"><b>The short answer:</b> press <kbd>⌘</kbd> <kbd>Z</kbd> to undo the last thing you did, or choose <b>Edit → Undo</b>. Press <kbd>⇧</kbd> <kbd>⌘</kbd> <kbd>Z</kbd> to redo. In Finder, the same keys undo a move or a rename. A file in the Trash comes back with <b>File → Put Back</b>. After a clean in Tidymint, click <b>Undo</b>.</p>
+<div class="tbl"><table class="ways"><tr><th>Way</th><th>Works on</th><th>Note</th></tr>
+<tr><td>⌘Z, then ⇧⌘Z to redo</td><td>The last command in the app you're using, Finder included</td><td>Built into macOS, some apps undo several steps</td></tr>
+<tr><td>Edit → Undo, Edit → Redo</td><td>The same, from the menu bar</td><td>Built into macOS, no keys to remember</td></tr>
+<tr><td>Trash: File → Put Back</td><td>Files you moved to the Trash</td><td>Built into macOS, until you empty the Trash</td></tr>
+<tr><td>Tidymint: Undo</td><td>The last clean, files moved from the Mintdrop shelf</td><td>Free; Plus keeps more shelf steps</td></tr></table></div>
+
+<h2 id="keys">Undo with Command-Z</h2>
+<p>Good for nearly any mistake you notice right away: typing, deleting, pasting, formatting.</p>
+<ol>
+<li>Press <kbd>⌘</kbd> <kbd>Z</kbd> right after the change you want to reverse.</li>
+<li>Press it again to step further back, in apps that undo several commands.</li>
+<li>Went one step too far? Press <kbd>⇧</kbd> <kbd>⌘</kbd> <kbd>Z</kbd> to redo it.</li>
+</ol>
+<p>The app reverses its last command. Pasted in the wrong place? <kbd>⌘</kbd> <kbd>Z</kbd> takes the paste back out. More shortcuts worth knowing: <a href="{HOME}mac-keyboard-shortcuts/">Mac keyboard shortcuts</a>.</p>
+
+<h2 id="menu">Undo from the Edit menu</h2>
+<p>Good when your hand is on the mouse, or you'd rather click than remember keys.</p>
+<ol>
+<li>Click <b>Edit</b> in the menu bar at the top of the screen.</li>
+<li>Choose <b>Undo</b>.</li>
+<li>To bring the change back, choose <b>Edit → Redo</b>.</li>
+</ol>
+<p>It does the same as the keys: Undo matches <kbd>⌘</kbd> <kbd>Z</kbd>, and Redo matches <kbd>⇧</kbd> <kbd>⌘</kbd> <kbd>Z</kbd>.</p>
+
+<h2 id="finder">Undo a move, a rename or the Trash in Finder</h2>
+<p>Good when you just dragged a file into the wrong folder, renamed it by mistake, or sent it to the Trash a moment ago.</p>
+<ol>
+<li>Switch to Finder.</li>
+<li>Open the <b>Edit</b> menu and read the first item. It names what Undo will reverse: a rename, or a move with the file's name.</li>
+<li>Choose it, or press <kbd>⌘</kbd> <kbd>Z</kbd>.</li>
+</ol>
+<p>The file gets its old name back, or goes back to its old folder. A file you just sent to the Trash returns to the folder it came from. Choose <b>Edit → Redo</b> to do the step again.</p>
+<p>Finder remembers earlier steps too, including ones from other Finder windows. Read the Edit menu before you undo a second time, so you don't move back a file you meant to leave.</p>
+
+<h2 id="trash">Get a file back from the Trash</h2>
+<p>Good when you moved a file to the Trash a while ago, with <kbd>⌘</kbd> <kbd>⌫</kbd> or by dragging, and want it back. A file in the Trash isn't deleted yet.</p>
+<ol>
+<li>Click the <b>Trash</b> in the Dock.</li>
+<li>Select the file.</li>
+<li>Choose <b>File → Put Back</b>. Or drag the file out of the Trash to a folder.</li>
+</ol>
+<p>The file is out of the Trash and ready to use again. Once you empty the Trash, the items in it are permanently deleted.</p>
+<h3>A Trash that empties itself</h3>
+<p>If <b>Remove items from the Trash after 30 days</b> is on in <b>Finder → Settings → Advanced</b>, older items leave on their own. Items from iCloud Drive are removed after 30 days whatever the setting. More on this: <a href="{HOME}empty-trash-mac/">how to empty the Trash on Mac</a>.</p>
+<div class="ptip"><p><b>Pro tip:</b> open the Trash and look before you empty it. Put Back works only until then, and nothing on the Mac undoes an emptied Trash.</p></div>
+
+<h2 id="tidymint">Undo a clean or a drop in Tidymint</h2>
+<p>Tidymint moves everything it cleans to the Trash first, so a clean can be taken back. The Mintdrop shelf keeps an Undo for files you drag out of it, too.</p>
+<h3>After a clean</h3>
+<ol>
+<li>Right after the clean, click <b>Undo</b> on the result screen.</li>
+<li>Later, open the <b>Trash</b> page in Tidymint. Under <b>Last clean</b>, click <b>Undo</b>.</li>
+<li>Click <b>Put Back</b> to confirm.</li>
+</ol>
+<p>The items from that clean go back where they were. Undo covers the last clean only, and stays after you quit Tidymint until the next clean or until you empty the Trash. It never writes over a file that now sits in the old place. Items owned by the system, such as some apps, need an administrator password to go back. Undo of a clean is part of the free app. If you turned on <b>Empty itself</b> on the Trash page, a Plus option, the items it deletes are gone for good.</p>
+<h3>On the Mintdrop shelf</h3>
+<p>Dragged files from the shelf into the wrong folder on the same disk? Click <b>Undo</b> on the status line at the bottom of the shelf. The files go back where they were, and back on the shelf.</p>
+<figure class="fig-app wide"><video src="../videos/mintdrop/undo-en.mp4" autoplay muted loop playsinline preload="metadata" width="1280" height="720" aria-label="Three photos dragged into the wrong folder: Undo on the Mintdrop shelf moves them back."></video><figcaption>Three photos dragged into the wrong folder: Undo on the Mintdrop shelf moves them back.</figcaption></figure>
+<p>Click Undo again to step further back. The free shelf remembers until you quit Tidymint or empty the shelf with ✕. Mintdrop Plus keeps one history for every shelf, 20 steps for 7 days, after you quit too. It also undoes Quick actions, such as putting back an original that a compressed copy replaced. Each step is listed under <b>Recent Undo</b> on the Mintdrop page, with its own Undo. Mintdrop Plus is a one-time purchase. <a href="{HOME}plus/">See what Mintdrop Plus adds</a>.</p>
+''',
+  faq=[("What is the shortcut for undo on Mac?",
+        "Command-Z undoes the last command, and Shift-Command-Z redoes it. You can also choose Edit, then Undo or Redo, in the menu bar. In some apps you can undo and redo several commands in a row."),
+       ("Can I undo emptying the Trash on Mac?",
+        "No. Apple notes that items are permanently deleted once you empty the Trash, so Put Back no longer works. Tidymint's Undo also needs the items to still be in the Trash. Look through the Trash before you empty it."),
+       ("How many times can you undo on a Mac?",
+        "It depends on the app. Apple notes that in some apps you can undo and redo multiple commands, while others reverse only the last one. Press Command-Z again and see whether an earlier change comes back."),
+       ("How long can I undo a clean in Tidymint?",
+        "Until your next clean, or until you empty the Trash, even after you quit the app. Undo puts back the items from that clean that are still in the Trash, and skips any whose old place now holds another file.")],
+  sources=[("Apple: Mac keyboard shortcuts", "https://support.apple.com/102650"),
+           ("Apple: Copy and paste on Mac", "https://support.apple.com/guide/mac-help/mchl5252f3de/mac"),
+           ("Apple: Undo or redo changes in Pages on Mac", "https://support.apple.com/guide/pages/tana7e101d4c/mac"),
+           ("Apple: Delete files and folders on Mac", "https://support.apple.com/guide/mac-help/mchlp1093/mac"),
+           ("Apple: Change Advanced settings in the Finder on Mac", "https://support.apple.com/guide/mac-help/mchlp2803/mac")],
+  related=[],
+  more=[("Mac keyboard shortcuts", "{HOME}mac-keyboard-shortcuts/", "The keys you'll use every day, by task."),
+        ("How to empty the Trash on Mac", "{HOME}empty-trash-mac/", "Shortcuts, the 30-day option, and what can't come back."),
+        ("Mintdrop tips, with short clips", "{HOME}mintdrop-tips/", "Shake to open the shelf, drag all out, undo a drop."),
+        ("Is Tidymint safe?", "{HOME}safety/", "Everything goes to the Trash first, and how to check.")],
+  alt="hoan-tac-tren-mac"),
+
+# 93. hoan-tac-tren-mac (VI)
+dict(
+  lang="vi", slug="hoan-tac-tren-mac", topic="start", date="2026-12-19", read="5 phút đọc", layout="A",
+  title="Cách hoàn tác trên Mac: phím tắt, menu Sửa (2026) | Tidymint",
+  desc="Hoàn tác trên Mac bằng Command-Z, làm lại bằng Shift-Command-Z hoặc menu Sửa. Lấy file khỏi Thùng rác bằng Đưa trở lại, hoàn tác lần dọn trong Tidymint.",
+  crumb="Hoàn tác trên Mac",
+  h1="Cách hoàn tác trên Mac",
+  dek="Một phím hoàn tác việc vừa làm, thêm một phím để làm lại. Bài này có thêm menu Sửa, lệnh Đưa trở lại của Thùng rác, và Hoàn tác trong Tidymint sau khi dọn.",
+  side="Mọi thứ dọn đều vào Thùng rác trước, Hoàn tác chỉ một cú bấm.",
+  tldr="",
+  toc=[("phim-tat", "Hoàn tác bằng Command-Z"),
+       ("menu", "Hoàn tác từ menu Sửa"),
+       ("finder", "Hoàn tác chuyển, đổi tên, vào Thùng rác trong Finder"),
+       ("thung-rac", "Lấy file lại từ Thùng rác"),
+       ("tidymint", "Hoàn tác lần dọn và kệ Mintdrop"),
+       ("faq", "Câu hỏi thường gặp")],
+  howto=("Hoàn tác trên Mac",
+         ["Nhấn Command-Z ngay sau thay đổi muốn bỏ.",
+          "Hoặc bấm Sửa trên thanh menu, chọn Hoàn tác.",
+          "Muốn lấy lại thay đổi, nhấn Shift-Command-Z hoặc chọn Sửa > Làm lại.",
+          "File trong Thùng rác: chọn file, rồi chọn Tệp > Đưa trở lại."]),
+  body='''
+<p>Bạn lỡ xoá một đoạn văn còn cần, dán nhầm chỗ, hay đưa nhầm file vào Thùng rác. Mac lấy lại được từng việc đó, miễn là bạn biết tìm ở đâu.</p>
+<p class="answer"><b>Trả lời ngắn:</b> nhấn <kbd>⌘</kbd> <kbd>Z</kbd> để hoàn tác việc vừa làm, hoặc chọn <b>Sửa → Hoàn tác</b>. Nhấn <kbd>⇧</kbd> <kbd>⌘</kbd> <kbd>Z</kbd> để làm lại. Trong Finder, cùng phím đó hoàn tác việc chuyển hay đổi tên. File trong Thùng rác lấy lại bằng <b>Tệp → Đưa trở lại</b>. Sau khi dọn bằng Tidymint, bấm <b>Hoàn tác</b>.</p>
+<div class="tbl"><table class="ways"><tr><th>Cách</th><th>Dùng cho</th><th>Ghi chú</th></tr>
+<tr><td>⌘Z, rồi ⇧⌘Z để làm lại</td><td>Lệnh vừa làm trong app đang dùng, cả Finder</td><td>Có sẵn trong macOS, vài app lùi được nhiều bước</td></tr>
+<tr><td>Sửa → Hoàn tác, Sửa → Làm lại</td><td>Như trên, bấm từ thanh menu</td><td>Có sẵn trong macOS, khỏi nhớ phím</td></tr>
+<tr><td>Thùng rác: Tệp → Đưa trở lại</td><td>File đã chuyển vào Thùng rác</td><td>Có sẵn trong macOS, tới khi đổ Thùng rác</td></tr>
+<tr><td>Tidymint: Hoàn tác</td><td>Lần dọn vừa rồi, file kéo ra từ kệ Mintdrop</td><td>Miễn phí; Plus nhớ nhiều bước của kệ hơn</td></tr></table></div>
+
+<h2 id="phim-tat">Hoàn tác bằng Command-Z</h2>
+<p>Hợp với hầu hết lỗi bạn thấy ngay: gõ nhầm, xoá nhầm, dán nhầm, định dạng nhầm.</p>
+<ol>
+<li>Nhấn <kbd>⌘</kbd> <kbd>Z</kbd> ngay sau thay đổi muốn bỏ.</li>
+<li>Nhấn tiếp để lùi thêm, với app hoàn tác được nhiều lệnh.</li>
+<li>Lùi quá một bước? Nhấn <kbd>⇧</kbd> <kbd>⌘</kbd> <kbd>Z</kbd> để làm lại.</li>
+</ol>
+<p>App sẽ đảo lệnh vừa làm. Dán nhầm chỗ? <kbd>⌘</kbd> <kbd>Z</kbd> gỡ phần vừa dán ra. Thêm các phím đáng nhớ: <a href="{HOME}phim-tat-macbook/">các phím tắt trên MacBook hay dùng</a>.</p>
+
+<h2 id="menu">Hoàn tác từ menu Sửa</h2>
+<p>Hợp khi tay đang cầm chuột, hoặc bạn thích bấm hơn nhớ phím.</p>
+<ol>
+<li>Bấm <b>Sửa</b> trên thanh menu ở đầu màn hình.</li>
+<li>Chọn <b>Hoàn tác</b>.</li>
+<li>Muốn lấy lại thay đổi, chọn <b>Sửa → Làm lại</b>.</li>
+</ol>
+<p>Kết quả giống hệt phím tắt: Hoàn tác là <kbd>⌘</kbd> <kbd>Z</kbd>, Làm lại là <kbd>⇧</kbd> <kbd>⌘</kbd> <kbd>Z</kbd>.</p>
+
+<h2 id="finder">Hoàn tác chuyển, đổi tên, vào Thùng rác trong Finder</h2>
+<p>Hợp khi bạn vừa kéo file nhầm thư mục, đổi tên nhầm, hay lỡ tay đưa file vào Thùng rác.</p>
+<ol>
+<li>Chuyển sang Finder.</li>
+<li>Mở menu <b>Sửa</b>, đọc dòng đầu. Dòng đó ghi việc sẽ được hoàn tác, ví dụ <b>Hoàn tác thao tác đổi tên</b>, hay <b>Hoàn tác thao tác di chuyển</b> kèm tên file.</li>
+<li>Chọn dòng đó, hoặc nhấn <kbd>⌘</kbd> <kbd>Z</kbd>.</li>
+</ol>
+<p>File về lại tên cũ, hoặc về lại thư mục cũ. File vừa đưa vào Thùng rác cũng về đúng thư mục của nó. Chọn <b>Sửa → Làm lại</b> để làm lại bước đó.</p>
+<p>Finder nhớ cả các bước trước, kể cả bước làm ở cửa sổ Finder khác. Đọc menu Sửa trước khi hoàn tác lần nữa, để khỏi dời nhầm một file bạn muốn để yên.</p>
+
+<h2 id="thung-rac">Lấy file lại từ Thùng rác</h2>
+<p>Hợp khi bạn đã chuyển nhầm file vào Thùng rác từ trước, bằng <kbd>⌘</kbd> <kbd>⌫</kbd> hay kéo thả, và muốn lấy lại. File trong Thùng rác chưa bị xoá.</p>
+<ol>
+<li>Bấm <b>Thùng rác</b> ở Dock.</li>
+<li>Chọn file.</li>
+<li>Chọn <b>Tệp → Đưa trở lại</b>. Hoặc kéo file ra khỏi Thùng rác, thả vào một thư mục.</li>
+</ol>
+<p>File đã ra khỏi Thùng rác, dùng lại được như cũ. Đổ Thùng rác rồi thì các mục trong đó bị xoá vĩnh viễn.</p>
+<h3>Thùng rác tự đổ</h3>
+<p>Nếu bật <b>Xóa các mục khỏi Thùng rác sau 30 ngày</b> trong <b>Finder → Cài đặt → Nâng cao</b>, mục cũ sẽ tự rời Thùng rác. Mục từ iCloud Drive bị xoá sau 30 ngày dù bạn chọn gì. Xem thêm: <a href="{HOME}do-thung-rac-mac/">cách đổ Thùng rác trên Mac</a>.</p>
+<div class="ptip"><p><b>Mẹo:</b> mở Thùng rác xem lại trước khi đổ. Đưa trở lại chỉ dùng được tới lúc đó, và trên Mac không có gì hoàn tác được Thùng rác đã đổ.</p></div>
+
+<h2 id="tidymint">Hoàn tác lần dọn và kệ Mintdrop trong Tidymint</h2>
+<p>Tidymint chuyển mọi thứ nó dọn vào Thùng rác trước, nên lần dọn nào cũng lấy lại được. Kệ Mintdrop cũng có Hoàn tác cho file bạn kéo ra khỏi kệ.</p>
+<h3>Sau khi dọn</h3>
+<ol>
+<li>Ngay sau khi dọn, bấm <b>Hoàn tác</b> trên màn hình kết quả.</li>
+<li>Để sau, mở trang <b>Thùng rác</b> trong Tidymint. Ở mục <b>Lần dọn vừa rồi</b>, bấm <b>Hoàn tác</b>.</li>
+<li>Bấm <b>Trả về chỗ cũ</b> để xác nhận.</li>
+</ol>
+<p>Các mục của lần dọn đó về lại chỗ cũ. Hoàn tác chỉ giữ lần dọn gần nhất, và vẫn còn sau khi thoát Tidymint, tới lần dọn sau hoặc tới khi bạn đổ Thùng rác. Hoàn tác không ghi đè file đang nằm ở chỗ cũ. Mục thuộc về hệ thống, như vài app, cần mật khẩu quản trị để trả về. Hoàn tác lần dọn có trong bản miễn phí. Nếu bạn bật <b>Tự dọn</b> ở trang Thùng rác, một tuỳ chọn của Plus, món nó xoá là mất hẳn.</p>
+<h3>Trên kệ Mintdrop</h3>
+<p>Kéo file từ kệ thả nhầm thư mục trên cùng ổ? Bấm <b>Hoàn tác</b> ở dòng trạng thái cuối kệ. File về lại chỗ cũ, và trở lại kệ.</p>
+<figure class="fig-app wide"><video src="../../videos/mintdrop/undo-vi.mp4" autoplay muted loop playsinline preload="metadata" width="1280" height="720" aria-label="Ba ảnh kéo nhầm thư mục: bấm Hoàn tác trên kệ Mintdrop là ảnh về chỗ cũ."></video><figcaption>Ba ảnh kéo nhầm thư mục: bấm Hoàn tác trên kệ Mintdrop là ảnh về chỗ cũ.</figcaption></figure>
+<p>Bấm Hoàn tác tiếp để lùi thêm. Kệ miễn phí nhớ tới khi bạn thoát Tidymint hoặc bấm ✕ cho trống kệ. Mintdrop Plus giữ một lịch sử chung cho mọi kệ, 20 bước trong 7 ngày, cả sau khi thoát app. Plus còn hoàn tác cả Làm nhanh, ví dụ trả lại file gốc đã bị bản nén thay chỗ. Từng bước nằm ở <b>Hoàn tác gần đây</b> trên trang Mintdrop, mỗi bước có nút Hoàn tác riêng. Mintdrop Plus mua một lần. <a href="{HOME}plus/">Xem Mintdrop Plus có gì</a>.</p>
+''',
+  faq=[("Phím tắt hoàn tác trên Mac là gì?",
+        "Command-Z hoàn tác lệnh vừa làm, Shift-Command-Z làm lại. Bạn cũng có thể chọn Sửa, rồi Hoàn tác hoặc Làm lại, trên thanh menu. Trong một số app, bạn hoàn tác và làm lại được nhiều lệnh liền nhau."),
+       ("Đổ Thùng rác rồi có hoàn tác được không?",
+        "Không. Apple ghi rằng đổ Thùng rác rồi thì các mục bị xoá vĩnh viễn, nên Đưa trở lại không dùng được nữa. Hoàn tác của Tidymint cũng cần các mục còn trong Thùng rác. Hãy xem lại Thùng rác trước khi đổ."),
+       ("Trên Mac hoàn tác được bao nhiêu lần?",
+        "Tuỳ app. Apple ghi rằng một số app cho hoàn tác và làm lại nhiều lệnh, app khác chỉ đảo được lệnh cuối. Nhấn Command-Z thêm lần nữa, xem thay đổi trước đó có quay lại không."),
+       ("Hoàn tác lần dọn trong Tidymint giữ được bao lâu?",
+        "Tới lần dọn sau, hoặc tới khi bạn đổ Thùng rác, kể cả khi đã thoát app. Hoàn tác trả về các mục của lần dọn đó còn trong Thùng rác, và bỏ qua mục nào mà chỗ cũ đã có file khác.")],
+  sources=[("Apple: Phím tắt của Mac", "https://support.apple.com/vi-vn/102650"),
+           ("Apple: Sao chép và dán trên máy Mac", "https://support.apple.com/vi-vn/guide/mac-help/mchl5252f3de/mac"),
+           ("Apple: Hoàn tác hoặc làm lại thay đổi trong Pages trên máy Mac", "https://support.apple.com/vi-vn/guide/pages/tana7e101d4c/mac"),
+           ("Apple: Xóa tệp và thư mục trên máy Mac", "https://support.apple.com/vi-vn/guide/mac-help/mchlp1093/mac"),
+           ("Apple: Thay đổi cài đặt Nâng cao trong Finder trên máy Mac", "https://support.apple.com/vi-vn/guide/mac-help/mchlp2803/mac")],
+  related=[],
+  more=[("Các phím tắt trên MacBook hay dùng", "{HOME}phim-tat-macbook/", "Những phím dùng mỗi ngày, xếp theo việc."),
+        ("Cách đổ Thùng rác trên Mac", "{HOME}do-thung-rac-mac/", "Phím tắt, tuỳ chọn 30 ngày, và cái gì không lấy lại được."),
+        ("Mẹo Mintdrop, có clip ngắn", "{HOME}meo-mintdrop/", "Lắc chuột mở kệ, kéo cả kệ, hoàn tác khi thả nhầm."),
+        ("Tidymint có an toàn không?", "{HOME}an-toan/", "Mọi thứ vào Thùng rác trước, và cách tự kiểm.")],
+  alt="how-to-undo-on-mac"),
 
 ]
