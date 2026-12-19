@@ -618,6 +618,19 @@ enum CleanTest {
                 ok(vm.trashLeftNote == nil, "5 done: no note about what is left yet")
             }
 
+            // 6. Demo mode (sample Trash numbers): Empty Trash asks nothing and empties nothing. Until the 1.0.6 review
+            // the question showed the sample numbers and a yes emptied this Mac's real Trash. Cancel is queued, so a
+            // build without the guard shows the question here and gets Cancel: nothing is emptied either way.
+            answer("Cancel", "Huỷ")
+            n = alertTexts.count
+            Demo.active = true
+            vm.emptyTrash()
+            Demo.active = false
+            try? await Task.sleep(nanoseconds: 600_000_000)
+            ok(alertTexts.count == n, "6 demo mode: Empty Trash shows no question and empties nothing\(alertTexts.count == n ? "" : ": " + (alertTexts.last ?? ""))")
+            _ = allAnswered()
+            ok(!probe.isEmpty && fm.fileExists(atPath: probe), "6 demo mode: the probe file is still in the Trash")
+
             vm.trashLeftNote = nil
             await undo(vm, 1, vm.undoable?.size ?? 0, "probe", back: [f], trashBase: base - (vm.undoable?.size ?? 0))
             end(d)

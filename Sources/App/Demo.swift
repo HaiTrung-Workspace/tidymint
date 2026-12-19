@@ -93,7 +93,25 @@ import AVFoundation
             if en { vm.appSel = "chrome" } else { vm.appSel = "zalo"; vm.selectOlder("zalo", months: 6) }
         }
         if CommandLine.arguments.contains("--demo-month") { vm.appSel = "zalo"; vm.openMonth("zalo", "picture", "p1") }
+        // `--demo-app <id> [--demo-age <months>]`: open one app's detail page, for the picture in that app's guide
+        // (telegram-whatsapp-storage-mac, 18/12/2026). Months as the age picker offers: 3, 6 or 12.
+        let args = CommandLine.arguments
+        if let i = args.firstIndex(of: "--demo-app"), i + 1 < args.count, vm.appReports.contains(where: { $0.id == args[i + 1] }) {
+            vm.appSel = args[i + 1]
+            if let j = args.firstIndex(of: "--demo-age"), j + 1 < args.count, let m = Int(args[j + 1]) { vm.selectOlder(args[i + 1], months: m) }
+        }
     }
+    /// The Trash page in demo shots: sample numbers instead of this Mac's Trash (18/12/2026, picture for the guide
+    /// empty-trash-mac). --demo-trash-undo also shows a last clean with Undo, in memory only (Undo in demo moves nothing).
+    static func trash(_ vm: VM) {
+        vm.trashSize = gb(6.4); vm.trashCount = 182; vm.trashOnDrives = [("Photos SSD", 23, gb(1.8))]
+        vm.trashUnreadable = false
+        if CommandLine.arguments.contains("--demo-trash-undo") {
+            vm.undoable = Journal.Session(date: Date().addingTimeInterval(-2 * 3600), label: "cleanup",
+                                          entries: (1...12).map { Journal.Entry(from: H + "/Library/Caches/demo-\($0)", to: "/nonexistent/demo", size: mb(350)) })
+        }
+    }
+
     static func load(_ vm: VM) {
         active = true
         vm.cats = [
@@ -189,5 +207,43 @@ import AVFoundation
         let pickApp = appLang == "en" ? slack : zalo
         vm.apps = [pickApp] + rest + [appLang == "en" ? zalo : slack]
         vm.selApp = pickApp.id
+    }
+
+    /// System Data page for the guide delete-iphone-backups-mac (19/12/2026): sample iPhone and iPad backups and iOS update
+    /// files on top, then only the "Caches and logs" and Time Machine cards of a real read-only scan (the other cards show
+    /// names and sizes from the capture Mac). Nothing is written; Move to Trash finds no files.
+    /// Cards of the System Data page shown open (only set by the demo).
+    static var sysOpen = Set<String>()
+    static func sysdata(_ vm: VM) {
+        sysOpen = ["backups"]
+        vm.sysOpen = true; vm.sysBusy = true
+        func ago(_ days: Double) -> String { " · " + shortDate(Date().addingTimeInterval(-days * 86400)) }
+        let bk = "Library/Application Support/MobileSync/Backup/"
+        var backups = [item(bk + "00008101-001A2C3E0E78801E", gb(48.6), false), item(bk + "00008030-0019455A3C91402E", gb(21.3), false), item(bk + "00008110-000C21D03A68801E", gb(9.7), false)]
+        for (i, l) in ["iPhone 12" + ago(640), "iPad Air" + ago(410), "iPhone 15" + ago(6)].enumerated() { backups[i].label = l }
+        var ipsw = item("Library/iTunes/iPhone Software Updates/iPhone_Restore.ipsw", gb(7.9), true)
+        ipsw.label = "iPhone_Restore.ipsw"
+        let ipswPart = SysPart(id: "ipsw", icon: "arrow.down.circle", title: t("iOS update files", "File cập nhật iOS"),
+                               note: t("Firmware downloaded to update or restore a device. Downloaded again when needed.", "Bản cài iOS tải về để cập nhật hay khôi phục máy. Cần thì tải lại."),
+                               size: ipsw.size, kind: .clean, items: [ipsw])
+        let sample = [SysData.backupsPart(backups), ipswPart]
+        Task.detached {
+            let (real, purge) = SysData.scan()
+            let keep = real.filter { ["caches", "snapshots"].contains($0.id) }
+            await MainActor.run { vm.sysParts = sample + keep; vm.sysPurgeable = purge; vm.sysBusy = false }
+        }
+    }
+
+    /// Cloud page for the guide clear-icloud-storage-mac (19/12/2026): `--demo --page cloud --demo-cloud <dir>`. The folders
+    /// are the sub-folders of <dir>, made by the capture script so Finder gives them a folder icon; the sizes are samples.
+    static func cloud(_ vm: VM, dir: URL) {
+        let sizes = [gb(14.2), gb(6.8), gb(3.1), mb(940), mb(310)]
+        let kids = Scanner.children(dir).sorted { $0.lastPathComponent.localizedStandardCompare($1.lastPathComponent) == .orderedAscending }
+        let nodes = kids.prefix(sizes.count).enumerated().map { Node(url: $0.element, size: sizes[$0.offset], isDir: true) }
+        var ic = CloudProvider(name: "iCloud Drive", account: "", root: dir, isICloud: true)
+        ic.items = nodes; ic.local = nodes.reduce(0) { $0 + $1.size }; ic.expanded = true
+        var gd = CloudProvider(name: "Google Drive", account: "", root: dir, isICloud: false)
+        gd.local = gb(2.6)
+        vm.clouds = [ic, gd]
     }
 }

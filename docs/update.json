@@ -1,18 +1,18 @@
 {
-  "version": "1.0.5",
-  "zip": "https://github.com/HaiTrung-Workspace/tidymint/releases/download/v1.0.5/Tidymint.zip",
-  "sha256": "9513bbaf290815fc5970c8cd3ac75bed988201617db6815dc9993f60b19ab70d",
-  "size": 10543382,
+  "version": "1.0.6",
+  "zip": "https://github.com/HaiTrung-Workspace/tidymint/releases/download/v1.0.6/Tidymint.zip",
+  "sha256": "588e10989c69a791048881cfa147b6b8357f2c83d050039b0863000beca49010",
+  "size": 10592946,
   "min_macos": "14.0",
   "inapp": true,
   "notes_en": [
-    "New: try every Plus feature for 14 days from the first time you open Tidymint. No card, nothing renews",
-    "A reminder two days before the trial ends, so nothing locks by surprise",
-    "Fix: Mintbar: Siri in a group opens its search bar again on macOS 27.3, and no longer takes Time Machine's icon"
+    "Clean by App finds Slack downloaded from slack.com, not only the App Store version",
+    "System Data says when macOS keeps the iPhone and iPad backups folder from Tidymint, with a button to the setting, instead of showing no backups",
+    "Fix: Mintdrop: Undo and Quick actions on the shelf switch language with the app"
   ],
   "notes_vi": [
-    "Mới: dùng thử đủ tính năng Plus 14 ngày ngay từ lần đầu mở Tidymint. Không cần thẻ, không tự gia hạn",
-    "Nhắc trước 2 ngày khi dùng thử sắp hết, không bất ngờ",
-    "Sửa lỗi: Mintbar: Siri trong nhóm lại mở thanh tìm kiếm trên macOS 27.3, không còn lấy nhầm icon Time Machine"
+    "Dọn theo ứng dụng tìm thấy cả Slack tải từ slack.com, không chỉ bản App Store",
+    "Dữ liệu hệ thống báo rõ khi macOS không cho Tidymint đọc thư mục bản sao lưu iPhone, iPad, kèm nút mở cài đặt, thay vì trông như không có bản sao lưu",
+    "Sửa lỗi: Mintdrop: Hoàn tác và Làm nhanh trên kệ đổi theo ngôn ngữ của app"
   ]
 }

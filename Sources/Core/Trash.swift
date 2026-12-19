@@ -86,6 +86,8 @@ extension VM {
     func refreshTrash(done: (() -> Void)? = nil) {
         let t = Scanner.trashURL
         trashGen += 1; let gen = trashGen
+        // Demo shots show sample numbers, never this Mac's Trash (18/12/2026). The new gen drops a read started before.
+        if Demo.active { Demo.trash(self); done?(); return }
         Task.detached {
             // Finder's Empty Trash also empties the Trash on each mounted drive (.Trashes/<uid>), so count those too.
             let vols = FileManager.default.mountedVolumeURLs(includingResourceValuesForKeys: [.volumeIsLocalKey], options: [.skipHiddenVolumes]) ?? []
@@ -272,6 +274,8 @@ extension VM {
     }
 
     func emptyTrash() {
+        // The demo shows sample Trash numbers (refreshTrash): emptying would empty this Mac's real Trash (code review of 1.0.6).
+        if Demo.active { lastErr = t("demo mode, nothing is emptied", "chế độ demo, không đổ gì"); return }
         guard confirm(t("Empty Trash?", "Đổ Thùng rác?"), t("\(plural(trashCount, "item")), \(fmt(trashSize)). This cannot be undone.", "\(trashCount) mục, \(fmt(trashSize)). Đổ rồi không lấy lại được."), t("Empty Trash", "Đổ Thùng rác")) else { return }
         // Off the main thread with a long timeout: a large Trash can take Finder minutes, and a 60 s Apple event timeout (-1712)
         // used to be shown as a missing Automation permission while Finder kept emptying.

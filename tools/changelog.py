@@ -4,6 +4,15 @@
 # A line that starts with a known label ("New:", "Fix:", "Mới:", "Sửa lỗi:"...) gets that label as a tag on the website.
 # `python3 tools/changelog.py` writes CHANGELOG.md; tools/guides.py renders /changelog/ and /vi/lich-su-cap-nhat/.
 RELEASES = [
+    dict(ver="1.0.6", date="2026-12-19", status="released",
+         intro=dict(en="1.0.6 finds Slack downloaded from slack.com, says when macOS keeps your iPhone backups from Tidymint, and keeps Mintdrop in your language.",
+                    vi="1.0.6 tìm thấy cả Slack tải từ slack.com, báo rõ khi macOS không cho Tidymint xem bản sao lưu iPhone, và giữ Mintdrop đúng ngôn ngữ bạn chọn."),
+         en=["Clean by App finds Slack downloaded from slack.com, not only the App Store version",
+             "System Data says when macOS keeps the iPhone and iPad backups folder from Tidymint, with a button to the setting, instead of showing no backups",
+             "Fix: Mintdrop: Undo and Quick actions on the shelf switch language with the app"],
+         vi=["Dọn theo ứng dụng tìm thấy cả Slack tải từ slack.com, không chỉ bản App Store",
+             "Dữ liệu hệ thống báo rõ khi macOS không cho Tidymint đọc thư mục bản sao lưu iPhone, iPad, kèm nút mở cài đặt, thay vì trông như không có bản sao lưu",
+             "Sửa lỗi: Mintdrop: Hoàn tác và Làm nhanh trên kệ đổi theo ngôn ngữ của app"]),
     dict(ver="1.0.5", date="2026-12-17", status="released",
          vt=dict(score="0/64", date="2026-12-17", sha="9513bbaf290815fc5970c8cd3ac75bed988201617db6815dc9993f60b19ab70d"),
          intro=dict(en="1.0.5 lets you try every Plus feature from the first time you open Tidymint, and fixes Siri in Mintbar on macOS 27.3.",

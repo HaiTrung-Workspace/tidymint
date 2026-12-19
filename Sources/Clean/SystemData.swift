@@ -132,6 +132,14 @@ enum SysData {
         return max(0, important - plain)
     }
 
+    /// The iPhone and iPad backups card (also used by the demo, so its text is the app's own).
+    static func backupsPart(_ backups: [CleanItem]) -> SysPart {
+        SysPart(id: "backups", icon: "iphone", title: t("iPhone and iPad backups", "Bản sao lưu iPhone, iPad"),
+                note: t("Made by Finder when the phone was plugged in. Keep the newest one of each device you still use. Remove an old device's backup only if you are sure you no longer need what is in it: it may be the only copy. Apple's way: Finder > select the device > Manage Backups.",
+                        "Finder tạo khi cắm điện thoại vào máy. Giữ bản mới nhất của máy còn dùng. Bản của máy cũ chỉ bỏ khi chắc không cần dữ liệu trong đó: có thể đó là bản duy nhất. Cách của Apple: Finder > chọn máy > Quản lý bản sao lưu."),
+                size: backups.reduce(0) { $0 + $1.size }, kind: .clean, items: backups)
+    }
+
     static func scan() -> ([SysPart], Int64) {
         var clean: [SysPart] = [], other: [SysPart] = []
 
@@ -143,11 +151,15 @@ enum SysData {
             let date = (info?["Last Backup Date"] as? Date) ?? modDate(d)
             return item(d, on: false, label: name + (date.map { " · " + shortDate($0) } ?? ""))
         }.sorted { $0.size > $1.size }
-        if !backups.isEmpty {
-            clean.append(SysPart(id: "backups", icon: "iphone", title: t("iPhone and iPad backups", "Bản sao lưu iPhone, iPad"),
-                                 note: t("Made by Finder when the phone was plugged in. Keep the newest one of each device you still use. Remove an old device's backup only if you are sure you no longer need what is in it: it may be the only copy. Apple's way: Finder > select the device > Manage Backups.",
-                                         "Finder tạo khi cắm điện thoại vào máy. Giữ bản mới nhất của máy còn dùng. Bản của máy cũ chỉ bỏ khi chắc không cần dữ liệu trong đó: có thể đó là bản duy nhất. Cách của Apple: Finder > chọn máy > Quản lý bản sao lưu."),
-                                 size: backups.reduce(0) { $0 + $1.size }, kind: .clean, items: backups))
+        if !backups.isEmpty { clean.append(backupsPart(backups)) }
+        // macOS keeps this folder shut without Full Disk Access, and a shut folder reads as empty: say so, or the page
+        // reads as "no backups on this Mac" (wave 8 guide delete-iphone-backups-mac, 19/12/2026). Only when macOS refused,
+        // not when the folder is simply missing (DiskAccess.readAt: nil = not there, false = refused).
+        if backups.isEmpty && DiskAccess.readAt(bk.path) == false {
+            other.append(SysPart(id: "backups-unread", icon: "iphone", title: t("iPhone and iPad backups: not read", "Bản sao lưu iPhone, iPad: chưa đọc được"),
+                                 note: t("macOS did not let Tidymint open the folder where Finder keeps these backups, so they are not counted here. Turn on Full Disk Access for Tidymint to see them, or check in Finder > select the device > Manage Backups.",
+                                         "macOS chưa cho Tidymint mở thư mục Finder lưu các bản sao lưu này, nên trang chưa tính chúng. Bật quyền Truy cập toàn bộ ổ đĩa cho Tidymint để xem, hoặc xem trong Finder > chọn máy > Quản lý bản sao lưu."),
+                                 size: -1, kind: .elsewhere, actionTitle: t("Open System Settings", "Mở Cài đặt"), action: .url(URL(string: "x-apple.systempreferences:com.apple.preference.security?Privacy_AllFiles")!)))
         }
 
         // iOS update files (downloaded again when needed)
@@ -276,7 +288,7 @@ enum SysData {
     }
 }
 
-final class OpenSet: ObservableObject { @Published var v = Set<String>() }
+final class OpenSet: ObservableObject { @Published var v: Set<String>; init(_ v: Set<String> = []) { self.v = v } }
 
 struct SysPartCard: View {
     @Binding var part: SysPart
@@ -344,7 +356,7 @@ struct SysPartCard: View {
 
 struct SysDataView: View {
     @ObservedObject var vm: VM
-    @StateObject private var open = OpenSet()
+    @StateObject private var open = OpenSet(Demo.sysOpen)   // empty except in a --demo screenshot run
     var body: some View {
         VStack(spacing: 0) {
             HStack(spacing: 10) {

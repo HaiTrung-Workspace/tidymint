@@ -2,6 +2,12 @@
 
 All notable changes to Tidymint. Dates are release dates.
 
+## 1.0.6 (2026-12-19)
+
+- Clean by App finds Slack downloaded from slack.com, not only the App Store version
+- System Data says when macOS keeps the iPhone and iPad backups folder from Tidymint, with a button to the setting, instead of showing no backups
+- Fix: Mintdrop: Undo and Quick actions on the shelf switch language with the app
+
 ## 1.0.5 (2026-12-17)
 
 - New: try every Plus feature for 14 days from the first time you open Tidymint. No card, nothing renews

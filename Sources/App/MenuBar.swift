@@ -346,7 +346,8 @@ final class AppDelegate: NSObject, NSApplicationDelegate {
             if pg == .cleanup && a.contains("--demo") { sharedVM.phase = (a.contains("--done") || a.contains("--demo-done")) ? .done : .review }
             if pg == .byapp && a.contains("--demo") { Demo.apps(sharedVM, detail: a.contains("--detail")) }
             if pg == .byapp && !a.contains("--demo") && a.contains("--scan") { sharedVM.scanByApp() }   // test helper
-            if pg == .lens && a.contains("--sysdata") { sharedVM.openSys() }
+            if pg == .lens && a.contains("--sysdata") { if a.contains("--demo") { Demo.sysdata(sharedVM) } else { sharedVM.openSys() } }
+            if pg == .cloud && a.contains("--demo"), let j = a.firstIndex(of: "--demo-cloud"), j + 1 < a.count { Demo.cloud(sharedVM, dir: URL(fileURLWithPath: a[j + 1])) }
             // `--scan` starts the scan of Duplicates or Large & Old Files right away (test helper).
             if pg == .dupes && a.contains("--scan") {
                 sharedVM.scanDupes()

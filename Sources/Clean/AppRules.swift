@@ -124,6 +124,11 @@ enum AppRules {
         return AppRule(id: id, nameEN: nameEN, nameVI: nameVI, bundleIDs: [bundle], marker: "Library/Application Support/\(support)", sections: secs)
     }
 
+    /// Slack's two data folders: Mac App Store (container) and the download from slack.com.
+    static let slackBases = ["Library/Containers/com.tinyspeck.slackmacgap/Data/Library/Application Support/Slack",
+                             "Library/Application Support/Slack"]
+    static func slackPaths(_ sub: String) -> [String] { slackBases.map { "\($0)/\(sub)" } }
+
     static let all: [AppRule] = [
         AppRule(id: "zalo", nameEN: "Zalo", nameVI: "Zalo", bundleIDs: ["com.vng.zalo"], marker: "Library/Application Support/ZaloData", sections: [
             AppSection(id: "cache", titleEN: "Cache, thumbnails, old installers", titleVI: "Bộ nhớ đệm, ảnh thu nhỏ, bản cài cũ",
@@ -220,18 +225,21 @@ enum AppRules {
                        paths: ["Library/Group Containers/group.net.whatsapp.WhatsApp.shared/ChatStorage.sqlite"],
                        safety: .locked, whyEN: "Your chat history. Tidymint never touches it.", whyVI: "Lịch sử trò chuyện. Tidymint không bao giờ đụng vào.", dbGuard: false),
         ]),
+        // Slack has two builds with the same bundle id: the Mac App Store one keeps its data in its container, the one from
+        // slack.com in ~/Library/Application Support/Slack (Slack Help 360048367814). Same subfolders in both (measured on
+        // 4.53.304 from slack.com, 18/12/2026), so every path is listed under both bases; only the ones that exist are scanned.
         AppRule(id: "slack", nameEN: "Slack", nameVI: "Slack", bundleIDs: ["com.tinyspeck.slackmacgap"],
                 marker: "Library/Containers/com.tinyspeck.slackmacgap/Data/Library/Application Support/Slack", sections: [
             AppSection(id: "cache", titleEN: "Cache and logs", titleVI: "Bộ nhớ đệm và nhật ký",
                        paths: ["Cache", "Code Cache", "GPUCache", "GPUPersistentCache", "DawnGraphiteCache", "DawnWebGPUCache", "GraphiteDawnCache",
-                               "Service Worker/CacheStorage", "logs", "Crashpad/completed"].map { "Library/Containers/com.tinyspeck.slackmacgap/Data/Library/Application Support/Slack/\($0)" },
+                               "Service Worker/CacheStorage", "logs", "Crashpad/completed"].flatMap { slackPaths($0) },
                        safety: .safe,
                        whyEN: "Pages, images and scripts load again from Slack's servers. Logins and messages are not touched.",
                        whyVI: "Giao diện, ảnh, script sẽ tải lại từ máy chủ Slack. Đăng nhập và tin nhắn không bị đụng."),
             AppSection(id: "profile", titleEN: "Login and workspace data", titleVI: "Đăng nhập và dữ liệu workspace",
-                       paths: ["IndexedDB", "Local Storage", "Cookies", "storage"].map { "Library/Containers/com.tinyspeck.slackmacgap/Data/Library/Application Support/Slack/\($0)" },
+                       paths: ["IndexedDB", "Local Storage", "Cookies", "storage"].flatMap { slackPaths($0) },
                        safety: .locked, whyEN: "Tidymint never touches these.", whyVI: "Tidymint không bao giờ đụng vào.", dbGuard: false),
-        ]),
+        ], exists: { slackBases.contains { Scanner.fm.fileExists(atPath: Scanner.home.appendingPathComponent($0).path) } }),
         AppRule(id: "vscode", nameEN: "Visual Studio Code", nameVI: "Visual Studio Code", bundleIDs: ["com.microsoft.VSCode"],
                 marker: "Library/Application Support/Code", sections: [
             AppSection(id: "cache", titleEN: "Cache and logs", titleVI: "Bộ nhớ đệm và nhật ký",

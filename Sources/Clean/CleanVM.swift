@@ -39,7 +39,8 @@ extension VM {
         }
     }
     func evictICloud(_ u: URL) {
-        guard !cloudBusy else { return }
+        // The demo Cloud page lists real sub-folders with sample sizes: nothing is removed there (code review of 1.0.6).
+        guard !cloudBusy, !Demo.active else { return }
         cloudBusy = true   // a folder with many files took seconds on the main thread
         Task.detached {
             let (ok, fail) = Cloud.evict(u)

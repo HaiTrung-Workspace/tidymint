@@ -98,6 +98,26 @@ enum SelfTest {
                     }
                 }
             }
+        case "byapp-list":   // byapp-list <app id> <out>: read only; what Clean by App lists for one app: each group, each row and its folders
+            let home = NSHomeDirectory()
+            let reps = AppRules.scan().filter { $0.rule.id == a[1] }
+            say("\(a[1]): \(reps.isEmpty ? "not listed" : "listed")")
+            for r in reps {
+                for g in r.groups {
+                    say("  \(g.section.id) (\(g.section.safety)): \(g.rows.count) rows")
+                    for row in g.rows { say("    \(row.title), \(row.size) bytes, selected \(row.selected): " + row.urls.map { $0.path.replacingOccurrences(of: home, with: "~") }.joined(separator: ", ")) }
+                }
+            }
+            say("done"); exit(0)
+        case "sysdata-list":   // sysdata-list <out>: read only; the cards of the System Data page on this Mac, with kind, size and rows
+            Task.detached {
+                let (parts, purge) = SysData.scan()
+                await MainActor.run {
+                    say("purgeable \(purge)")
+                    for p in parts { say("\(p.id) [\(p.kind)] \(p.title): size \(p.size), \(p.items.count) rows\(p.actionTitle.isEmpty ? "" : ", button " + p.actionTitle)") }
+                    say("done"); exit(0)
+                }
+            }
         case "appstale":  // appstale <seconds> <out>: scan Clean by App, say whether code-built rows read the same again, now and after a wait
             vm.scanByApp()
             Task { @MainActor in
