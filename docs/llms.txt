@@ -50,6 +50,12 @@
 - (Vietnamese) Adobe chiếm bao nhiêu GB trên Mac, dọn chỗ nào: https://tidymint.app/vi/adobe-chiem-dung-luong-mac/
 - How to free up space on Mac (incl. clearing cache): https://tidymint.app/free-up-space-mac/
 - How to clear cache on Mac (Safari, Chrome, ~/Library/Caches; what to leave alone): https://tidymint.app/clear-cache-mac/
+- How to Drag and Drop on Mac: https://tidymint.app/drag-and-drop-mac/
+- How to Use the Emoji Keyboard on Mac: https://tidymint.app/emoji-keyboard-mac/
+- How to Delete Old Time Machine Backups on Mac: https://tidymint.app/delete-time-machine-backups-mac/
+- How to Convert WebP and PNG to JPG on Mac: https://tidymint.app/convert-images-to-jpg-mac/
+- How to Convert MOV to MP4 on Mac: https://tidymint.app/convert-mov-to-mp4-mac/
+- How to Copy Text from an Image on Mac: https://tidymint.app/copy-text-from-image-mac/
 - How to Force Quit an App on Mac: https://tidymint.app/force-quit-mac/
 - MacBook Frozen? How to Unfreeze Your Mac: https://tidymint.app/macbook-frozen/
 - How to Hide the Dock on Mac: https://tidymint.app/hide-dock-mac/
@@ -176,3 +182,9 @@
 - (Vietnamese) Cách kiểm tra dung lượng MacBook: https://tidymint.app/vi/kiem-tra-dung-luong-macbook/
 - (Vietnamese) Cách dọn dung lượng iCloud trên Mac: https://tidymint.app/vi/don-dung-luong-icloud-mac/
 - (Vietnamese) Cách xoá bản sao lưu iPhone trên Mac: https://tidymint.app/vi/xoa-ban-sao-luu-iphone-mac/
+- (Vietnamese) Cách chuyển WebP, PNG sang JPG trên Mac: https://tidymint.app/vi/chuyen-webp-png-sang-jpg-mac/
+- (Vietnamese) Cách chuyển MOV sang MP4 trên Mac: https://tidymint.app/vi/chuyen-mov-sang-mp4-mac/
+- (Vietnamese) Cách lấy chữ từ ảnh trên Mac: https://tidymint.app/vi/lay-chu-tu-anh-mac/
+- (Vietnamese) Cách kéo thả trên Mac: https://tidymint.app/vi/cach-keo-tha-tren-mac/
+- (Vietnamese) Cách gõ emoji và ký tự đặc biệt trên Mac: https://tidymint.app/vi/go-emoji-tren-mac/
+- (Vietnamese) Cách xoá bản sao lưu Time Machine cũ trên Mac: https://tidymint.app/vi/xoa-ban-sao-luu-time-machine-mac/

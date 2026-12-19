@@ -897,7 +897,7 @@ sudo tmutil deletelocalsnapshots 2026-10-20-101500</pre>
 ),
 
 dict(
-  lang="en", slug="free-up-space-mac", topic="disk", date="2026-10-26", read="7 min read",
+  lang="en", slug="free-up-space-mac", topic="disk", date="2026-12-19", read="7 min read",
   title="How to Free Up Space on Mac: 10 Safe Ways | Tidymint",
   desc="Mac storage almost full? 10 safe ways to free up space on macOS: clear cache, find large and duplicate files, remove unused apps and leftovers.",
   crumb="Free up space on Mac",
@@ -936,6 +936,7 @@ dict(
 {CTA}
 """,
   faq=[
+    ("How do I free up space on a MacBook Air?", "The same way as on any Mac: open System Settings, General, Storage to see the biggest categories, empty the Trash, then work through the steps above."),
     ("What takes up the most space on a Mac?", "Usually videos and photos, apps and their data, iPhone backups, and System Data such as caches and Time Machine snapshots. System Settings › General › Storage shows the breakdown for your Mac."),
     ("Is it safe to clear cache on Mac?", "Yes, for your user caches in ~/Library/Caches and browser caches. Apps rebuild them as needed. Avoid system cache folders under /System or /Library."),
     ("How much free space should a Mac have?", "There is no official number, but keeping at least 10 to 15 percent of the drive free gives macOS room for updates, swap and snapshots."),
@@ -1117,7 +1118,7 @@ dict(
   alt="clear-system-data-mac",
 ),
 dict(
-  lang="vi", slug="giai-phong-dung-luong-macbook", topic="disk", date="2026-10-29", read="7 phút đọc",
+  lang="vi", slug="giai-phong-dung-luong-macbook", topic="disk", date="2026-12-19", read="7 phút đọc",
   title="10 cách giải phóng dung lượng MacBook an toàn | Tidymint",
   desc="MacBook báo sắp đầy ổ? 10 cách giải phóng dung lượng an toàn: xoá bộ nhớ đệm, tìm file lớn và file trùng, gỡ app không dùng kèm phần sót lại, dọn Zalo.",
   crumb="Giải phóng dung lượng MacBook",
@@ -1164,6 +1165,7 @@ dict(
 {CTA}
 """,
   faq=[
+    ("Giải phóng dung lượng MacBook Air thế nào?", "Như mọi máy Mac: mở Cài đặt hệ thống, Cài đặt chung, Dung lượng để xem nhóm nào lớn nhất, đổ Thùng rác, rồi làm lần lượt các bước ở trên."),
     ("Thứ gì chiếm nhiều chỗ nhất trên Mac?", "Thường là video và ảnh, app và dữ liệu của app, bản sao lưu iPhone, và Dữ liệu hệ thống như bộ nhớ đệm. Với người dùng Việt Nam, Zalo hay nằm trong nhóm lớn nhất. Mục Cài đặt chung › Dung lượng cho thấy con số trên máy bạn."),
     ("Xoá bộ nhớ đệm trên Mac có an toàn không?", "Có, với bộ nhớ đệm của bạn trong ~/Library/Caches và bộ nhớ đệm trình duyệt. App tự tạo lại khi cần. Tránh các thư mục bộ nhớ đệm hệ thống trong /System hay /Library."),
     ("Mac nên chừa trống bao nhiêu?", "Apple không đưa con số chính thức. Kinh nghiệm thường gặp là chừa khoảng 10–15% dung lượng ổ để macOS có chỗ cập nhật và chạy bộ nhớ hoán đổi."),
@@ -1452,11 +1454,11 @@ dict(
     ("Apple Mac User Guide: About Time Machine local snapshots on Mac", "https://support.apple.com/guide/mac-help/about-time-machine-local-snapshots-mh35933/mac"),
     ("Apple Community: How to delete Time Machine local snapshots", "https://discussions.apple.com/docs/DOC-12803"),
   ],
-  related=[("How to clear System Data on Mac", "{HOME}clear-system-data-mac/"), ("Why your Mac storage keeps filling up", "{HOME}mac-storage-keeps-filling-up/"), ("How to free up space on Mac", "{HOME}free-up-space-mac/")],
+  related=[('Delete old Time Machine backups', '{HOME}delete-time-machine-backups-mac/'), ("How to clear System Data on Mac", "{HOME}clear-system-data-mac/"), ("Why your Mac storage keeps filling up", "{HOME}mac-storage-keeps-filling-up/"), ("How to free up space on Mac", "{HOME}free-up-space-mac/")],
 ),
 
 dict(
-  lang="en", slug="clean-developer-files-mac", topic="disk", date="2026-10-29", read="8 min read",
+  lang="en", slug="clean-developer-files-mac", topic="disk", date="2026-12-19", read="8 min read",
   title="Xcode, Docker, node_modules: Free Up Space on Mac | Tidymint",
   desc="Developer files can quietly take 50 GB or more. What Xcode, Docker, npm, Homebrew, pip and local AI models keep on your Mac, and what is safe to remove.",
   crumb="Clean developer files on Mac",
@@ -1536,6 +1538,7 @@ docker system df</pre>
 {CTA}
 """,
   faq=[
+    ("How do I clean the npm cache on Mac?", "Run npm cache verify to tidy it, or npm cache clean --force to empty it. The cache lives in ~/.npm; npm's docs say clearing it is usually unnecessary, so do it only to get the space back."),
     ("Is it safe to delete DerivedData?", "Yes. Xcode rebuilds it. Your next build takes longer, and deleting it is also a common fix for odd build errors."),
     ("Does docker system prune delete my volumes?", "No. Volumes are kept unless you add --volumes. By default it removes stopped containers, unused networks, dangling images and unused build cache."),
     ("Can I delete node_modules?", "Yes, in projects you are not working on. Running npm install in the project brings the folder back."),
@@ -1557,7 +1560,7 @@ docker system df</pre>
   alt="don-du-lieu-lap-trinh-mac",
 ),
 dict(
-  lang="vi", slug="don-du-lieu-lap-trinh-mac", topic="disk", date="2026-10-29", read="8 phút đọc",
+  lang="vi", slug="don-du-lieu-lap-trinh-mac", topic="disk", date="2026-12-19", read="8 phút đọc",
   title="Xcode, Docker, node_modules ngốn ổ Mac: dọn sao | Tidymint",
   desc="Dữ liệu lập trình có thể âm thầm chiếm 50 GB hay hơn. Xcode, Docker, npm, Homebrew, pip và mô hình AI giữ gì trên Mac, phần nào xoá được an toàn.",
   crumb="Dọn dữ liệu lập trình trên Mac",
@@ -1637,6 +1640,7 @@ docker system df</pre>
 {CTA}
 """,
   faq=[
+    ("Xoá bộ nhớ đệm npm trên Mac thế nào?", "Chạy npm cache verify để dọn gọn, hoặc npm cache clean --force để xoá hết. Bộ nhớ đệm nằm ở ~/.npm; tài liệu của npm nói thường không cần xoá, nên chỉ làm khi cần lấy lại chỗ."),
     ("Xoá DerivedData có an toàn không?", "Có. Xcode tự tạo lại. Lần build sau lâu hơn, và xoá DerivedData cũng là cách hay dùng để chữa lỗi build lạ."),
     ("docker system prune có xoá volume không?", "Không. Volume được giữ trừ khi thêm --volumes. Mặc định lệnh xoá container đã dừng, network không dùng, image lơ lửng và bộ nhớ build không dùng."),
     ("Xoá node_modules được không?", "Được, với dự án bạn không làm nữa. Chạy npm install trong dự án là có lại."),
@@ -2617,7 +2621,7 @@ GUIDES.append(dict(
            ("Apple: NSPasteboard accessBehavior (macOS 15.4 asks before reading the clipboard)", "https://developer.apple.com/documentation/appkit/nspasteboard/accessbehavior-86972"),
            ("nspasteboard.org: marking secret and temporary content", "http://nspasteboard.org/"),
            ("Tidymint privacy policy (PRIVACY.md)", "https://github.com/HaiTrung-Workspace/tidymint/blob/main/PRIVACY.md")],
-  related=[("Mintclip tips, with short clips", "{HOME}mintclip-tips/"), ('Clipboard managers for Mac compared', '{HOME}clipboard-managers-mac/'), ("Mintdrop: a drop shelf", "{HOME}mintdrop-drop-shelf-mac/"), ("Does Tidymint send your data anywhere?", "{HOME}tidymint-privacy/"), ("Tidymint home", "{HOME}")],
+  related=[('Copy text from an image on Mac', '{HOME}copy-text-from-image-mac/'), ("Mintclip tips, with short clips", "{HOME}mintclip-tips/"), ('Clipboard managers for Mac compared', '{HOME}clipboard-managers-mac/'), ("Mintdrop: a drop shelf", "{HOME}mintdrop-drop-shelf-mac/"), ("Does Tidymint send your data anywhere?", "{HOME}tidymint-privacy/"), ("Tidymint home", "{HOME}")],
   alt="mintclip-lich-su-clipboard-mac",
 ))
 
@@ -3972,7 +3976,7 @@ GUIDES.extend([{'lang': 'en',
               ('Apple: Mac keyboard shortcuts', 'https://support.apple.com/102650'),
               ('Apple: How to copy and paste on Mac', 'https://support.apple.com/102553')],
   'related': [],
-  'more': [('Gather files on one floating shelf', '{HOME}mintdrop-drop-shelf-mac/', 'Drag files from several folders, then drop each where it goes.'),
+  'more': [('How to drag and drop on Mac', '{HOME}drag-and-drop-mac/', 'Mouse, trackpad, three-finger drag, Option to copy.'), ('Gather files on one floating shelf', '{HOME}mintdrop-drop-shelf-mac/', 'Drag files from several folders, then drop each where it goes.'),
            ('How to copy and paste on Mac', '{HOME}how-to-copy-and-paste-on-mac/', 'Every way to copy, cut and paste, including files.'),
            ('Copy and paste not working on Mac?', '{HOME}copy-paste-not-working-mac/', 'What to check, in order, when ⌘C or ⌘V does nothing.'),
            ('How to split screen on Mac', '{HOME}mintangle-window-tiling-mac/', 'Two windows side by side, so you can drag between them.')],
@@ -4241,7 +4245,7 @@ GUIDES.extend([{'lang': 'en',
               ('Apple: Phím tắt trên máy Mac', 'https://support.apple.com/vi-vn/102650'),
               ('Apple: Cách sao chép và dán trên máy Mac', 'https://support.apple.com/vi-vn/102553')],
   'related': [],
-  'more': [('Gom file từ nhiều nơi về một kệ nổi', '{HOME}mintdrop-ke-tha-file-mac/', 'Kéo file từ nhiều thư mục, rồi thả từng file đúng chỗ.'),
+  'more': [('Cách kéo thả trên Mac', '{HOME}cach-keo-tha-tren-mac/', 'Chuột, bàn di chuột, kéo ba ngón, giữ Option để chép.'), ('Gom file từ nhiều nơi về một kệ nổi', '{HOME}mintdrop-ke-tha-file-mac/', 'Kéo file từ nhiều thư mục, rồi thả từng file đúng chỗ.'),
            ('Cách copy, paste trên MacBook', '{HOME}cach-copy-paste-tren-macbook/', 'Đủ mọi cách chép, cắt, dán, cả với file.'),
            ('Copy, paste không được trên Mac', '{HOME}copy-paste-khong-duoc-mac/', 'Kiểm gì trước, khi ⌘C hay ⌘V không chạy.'),
            ('Chia đôi màn hình MacBook bằng một phím', '{HOME}mintangle-xep-cua-so-mac/', 'Hai cửa sổ cạnh nhau, kéo qua lại dễ hơn.')],
@@ -7364,7 +7368,7 @@ dict(
            ("Apple: Convert image file types using Preview on Mac", "https://support.apple.com/guide/preview/prvw1012/mac"),
            ("Apple: Export photos, videos, slideshows, and memories on Mac", "https://support.apple.com/guide/photos/pht6e157c5f/mac")],
   related=[],
-  more=[("Mintdrop tips, with short clips", "{HOME}mintdrop-tips/", "Shake to open the shelf, drag all out, convert images."),
+  more=[('Convert WebP and PNG to JPG on Mac', '{HOME}convert-images-to-jpg-mac/', 'Other formats, the same ways.'), ("Mintdrop tips, with short clips", "{HOME}mintdrop-tips/", "Shake to open the shelf, drag all out, convert images."),
         ("How to resize an image on Mac", "{HOME}resize-image-mac/", "Preview, Finder, Photos, or a batch on the shelf."),
         ("How to combine PDF files on Mac", "{HOME}combine-pdf-mac/", "Merge PDFs and photos into one file, in order."),
         ("Gather files on one floating shelf", "{HOME}mintdrop-drop-shelf-mac/", "Drag files from several folders, then drop each where it goes.")],
@@ -7456,7 +7460,7 @@ dict(
            ("Apple: Chuyển đổi loại tệp hình ảnh bằng ứng dụng Xem trước", "https://support.apple.com/vi-vn/guide/preview/prvw1012/mac"),
            ("Apple: Xuất ảnh, video, bản trình chiếu và kỷ niệm trên máy Mac", "https://support.apple.com/vi-vn/guide/photos/pht6e157c5f/mac")],
   related=[],
-  more=[("Mẹo Mintdrop, có clip ngắn", "{HOME}meo-mintdrop/", "Lắc chuột mở kệ, kéo cả kệ, đổi định dạng ảnh."),
+  more=[('Đổi WebP, PNG sang JPG trên Mac', '{HOME}chuyen-webp-png-sang-jpg-mac/', 'Định dạng khác, cùng cách làm.'), ("Mẹo Mintdrop, có clip ngắn", "{HOME}meo-mintdrop/", "Lắc chuột mở kệ, kéo cả kệ, đổi định dạng ảnh."),
         ("Cách đổi kích thước ảnh trên Mac", "{HOME}doi-kich-thuoc-anh-mac/", "Xem trước, Finder, Ảnh, hoặc cả loạt trên kệ."),
         ("Cách gộp file PDF trên Mac", "{HOME}gop-file-pdf-mac/", "Gộp PDF và ảnh thành một file, đúng thứ tự."),
         ("Gom file từ nhiều nơi lên một kệ", "{HOME}mintdrop-ke-tha-file-mac/", "Kéo file từ nhiều thư mục, rồi thả từng file đúng chỗ.")],
@@ -7830,7 +7834,7 @@ dict(
 
 # 33. resize-image-mac (EN)
 dict(
-  lang="en", slug="resize-image-mac", topic="start", date="2026-12-18", read="5 min read", layout="A",
+  lang="en", slug="resize-image-mac", topic="start", date="2026-12-19", read="5 min read", layout="A",
   title="How to Resize an Image on Mac, One or Many (2026) | Tidymint",
   desc="Resize an image on Mac with Preview's Adjust Size, Finder Quick Actions or a Photos export, or resize a whole batch to 1920 px on the Mintdrop shelf.",
   crumb="Resize an image",
@@ -7901,7 +7905,8 @@ dict(
 <p>Each result is a new file next to the original, named like "photo (1920px).jpg", in the same format when your Mac can write it. The originals stay as they were. Photos already smaller than the size you chose are left alone, and the shelf says how many. <b>Other size…</b> asks for the long side in pixels, and <b>Save new files</b> on the Mintdrop page can send every result to one folder. Undo moves the new files to the Trash. More clips: <a href="{HOME}mintdrop-tips/">Mintdrop tips</a>.</p>
 <p>Quick actions come with Mintdrop Plus, a one-time purchase. <a href="{HOME}plus/">See what Mintdrop Plus adds</a>.</p>
 ''',
-  faq=[("How do I resize an image on Mac without losing quality?",
+  faq=[("How do I reduce an image's file size on Mac?", "Open it in Preview, choose Tools, Adjust Size, select Resample image and enter a smaller Resolution or width. The new file size shows at the bottom. Choose File, Duplicate first to keep the original."),
+       ("How do I resize an image on Mac without losing quality?",
         "In Preview, choose Tools, Adjust Size and deselect Resample image before you change the width or height. Apple says the dimensions then shrink without losing any detail. Keep a duplicate of the original either way."),
        ("How do I resize many images at once on Mac?",
         "Open them in one Preview window, select them all in the sidebar and choose Tools, Adjust Size. In Photos, select them and export at a smaller size. Mintdrop resizes every photo on its shelf in one step."),
@@ -7922,7 +7927,7 @@ dict(
 
 # 33. doi-kich-thuoc-anh-mac (VI)
 dict(
-  lang="vi", slug="doi-kich-thuoc-anh-mac", topic="start", date="2026-12-18", read="5 phút đọc", layout="A",
+  lang="vi", slug="doi-kich-thuoc-anh-mac", topic="start", date="2026-12-19", read="5 phút đọc", layout="A",
   title="Cách đổi kích thước, giảm dung lượng ảnh trên Mac | Tidymint",
   desc="Đổi kích thước, giảm dung lượng ảnh trên Mac bằng Xem trước, Tác vụ nhanh của Finder hay xuất từ Ảnh, hoặc thu nhỏ cả loạt ảnh về 1920 px trên kệ Mintdrop.",
   crumb="Đổi kích thước ảnh",
@@ -7993,7 +7998,8 @@ dict(
 <p>Mỗi kết quả là một file mới cạnh file gốc, tên kiểu "anh (1920px).jpg", cùng định dạng nếu máy ghi được. File gốc giữ nguyên. Ảnh vốn nhỏ hơn cỡ đã chọn thì để nguyên, kệ báo có mấy ảnh như vậy. <b>Tự nhập…</b> hỏi cạnh dài bao nhiêu px, còn <b>Lưu file mới</b> trên trang Mintdrop gom mọi kết quả vào một thư mục. Hoàn tác chuyển các file mới vào Thùng rác. Xem thêm clip ở <a href="{HOME}meo-mintdrop/">Mẹo Mintdrop</a>.</p>
 <p>Làm nhanh có trong Mintdrop Plus, mua một lần. <a href="{HOME}plus/">Xem Mintdrop Plus có gì</a>.</p>
 ''',
-  faq=[("Đổi kích thước ảnh trên Mac mà không giảm chất lượng được không?",
+  faq=[("Giảm dung lượng ảnh trên Mac thế nào?", "Mở ảnh bằng Xem trước, chọn Công cụ, Điều chỉnh kích cỡ, chọn Lấy mẫu lại hình ảnh rồi nhập Độ phân giải hoặc chiều rộng nhỏ hơn. Kích cỡ mới hiện ở dưới. Muốn giữ ảnh gốc, chọn Tệp, Nhân bản trước."),
+       ("Đổi kích thước ảnh trên Mac mà không giảm chất lượng được không?",
         "Trong Xem trước, chọn Công cụ, Điều chỉnh kích cỡ và bỏ chọn Lấy mẫu lại hình ảnh trước khi đổi chiều rộng, chiều cao. Theo Apple, kích thước nhỏ đi mà không mất chi tiết. Dù sao vẫn nên giữ một bản gốc."),
        ("Đổi cỡ nhiều ảnh cùng lúc trên Mac thế nào?",
         "Mở các ảnh trong một cửa sổ Xem trước, chọn hết ở thanh bên rồi chọn Công cụ, Điều chỉnh kích cỡ. Trong Ảnh, chọn các ảnh rồi xuất với cỡ nhỏ hơn. Mintdrop đổi cỡ mọi ảnh trên kệ trong một bước."),
@@ -8014,7 +8020,7 @@ dict(
 
 # 34. zip-files-mac (EN)
 dict(
-  lang="en", slug="zip-files-mac", topic="start", date="2026-12-18", read="4 min read", layout="A",
+  lang="en", slug="zip-files-mac", topic="start", date="2026-12-19", read="4 min read", layout="A",
   title="How to Zip Files on Mac, and Unzip Them (2026) | Tidymint",
   desc="Zip files on Mac: Control-click and choose Compress, for one file or many. Unzip with a double-click, or zip files from different folders on Mintdrop.",
   crumb="Zip files",
@@ -8082,7 +8088,8 @@ dict(
 <p>When the files come from different folders, Mintdrop asks where to save the .zip and suggests Downloads. Files from one folder are zipped right there. Names follow Finder: one item becomes "name.zip", several become "Archive.zip". Folders go in with everything inside them. Each item keeps its own name inside the archive, and the .zip is checked before it's put in place. A file with the same name is never overwritten: Mintdrop picks a new name, or the save panel asks first. It lands on the shelf, ready to drag into an email; Undo moves it to the Trash. More clips: <a href="{HOME}mintdrop-tips/">Mintdrop tips</a>.</p>
 <p>Quick actions come with Mintdrop Plus, a one-time purchase. <a href="{HOME}plus/">See what Mintdrop Plus adds</a>.</p>
 ''',
-  faq=[("How do I zip multiple files on a Mac?",
+  faq=[("How do I zip a folder on a Mac?", "In Finder or on the desktop, Control-click the folder and choose Compress. The .zip takes the folder's name and carries everything inside it."),
+       ("How do I zip multiple files on a Mac?",
         "Select the files in Finder with Command-click or Command-A, Control-click the selection and choose Compress. macOS makes one file called Archive.zip. Rename it before you send it so the name says what's inside."),
        ("How do I unzip a file on Mac?",
         "Double-click the .zip file. The unzipped item appears in the same folder as the .zip, and you can delete the .zip afterwards if you like. If it won't open, first check that your Mac has enough free space."),
@@ -8101,7 +8108,7 @@ dict(
 
 # 34. nen-file-mac (VI)
 dict(
-  lang="vi", slug="nen-file-mac", topic="start", date="2026-12-18", read="4 phút đọc", layout="A",
+  lang="vi", slug="nen-file-mac", topic="start", date="2026-12-19", read="4 phút đọc", layout="A",
   title="Cách nén file trên MacBook thành .zip và giải nén | Tidymint",
   desc="Nén file trên MacBook: giữ Control khi bấm rồi chọn Nén, cho một file hay nhiều file. Giải nén bằng bấm hai lần, hoặc nén file ở nhiều thư mục bằng Mintdrop.",
   crumb="Nén file",
@@ -8169,7 +8176,8 @@ dict(
 <p>File đến từ nhiều thư mục thì Mintdrop hỏi lưu .zip ở đâu, gợi ý thư mục Downloads. File cùng một thư mục thì nén ngay tại đó. Một mục thành "tên.zip", nhiều mục thành "Lưu trữ.zip". Thư mục được nén cùng mọi thứ bên trong. Mỗi mục giữ đúng tên của nó trong file nén, và file .zip được kiểm tra trước khi đặt vào chỗ. File trùng tên không bao giờ bị ghi đè: Mintdrop đặt tên mới, hoặc hộp lưu hỏi bạn trước. File .zip hiện lên kệ, kéo thẳng vào email được; Hoàn tác chuyển nó vào Thùng rác. Xem thêm clip ở <a href="{HOME}meo-mintdrop/">Mẹo Mintdrop</a>.</p>
 <p>Làm nhanh có trong Mintdrop Plus, mua một lần. <a href="{HOME}plus/">Xem Mintdrop Plus có gì</a>.</p>
 ''',
-  faq=[("Nén nhiều file trên MacBook thế nào?",
+  faq=[("Nén một thư mục trên Mac thế nào?", "Trong Finder hoặc trên màn hình nền, giữ Control khi bấm vào thư mục rồi chọn Nén. File .zip lấy tên thư mục và chứa mọi thứ bên trong."),
+       ("Nén nhiều file trên MacBook thế nào?",
         "Chọn các file trong Finder bằng Command + bấm hoặc Command-A, giữ Control khi bấm vào phần đã chọn rồi chọn Nén. macOS tạo một file tên Archive.zip. Đổi tên trước khi gửi để tên nói rõ bên trong có gì."),
        ("Giải nén file trên Mac thế nào?",
         "Bấm hai lần vào file .zip. Mục đã giải nén hiện ra trong cùng thư mục với file .zip, xong rồi muốn thì xoá file .zip đi. Nếu không mở được, trước hết kiểm tra máy còn đủ chỗ trống."),
@@ -8268,7 +8276,7 @@ dict(
            ("Apple: Automation tips in QuickTime Player on Mac (Encode Selected Video Files)", "https://support.apple.com/guide/quicktime-player/qtp797f6599f/mac"),
            ("Apple: Export photos, videos, slideshows, and memories on Mac", "https://support.apple.com/guide/photos/pht6e157c5f/mac")],
   related=[],
-  more=[("How to resize an image on Mac", "{HOME}resize-image-mac/", "Preview, Finder, Photos, or a batch on the shelf."),
+  more=[('Convert MOV to MP4 on Mac', '{HOME}convert-mov-to-mp4-mac/', 'QuickTime, iMovie or one drop on the shelf.'), ("How to resize an image on Mac", "{HOME}resize-image-mac/", "Preview, Finder, Photos, or a batch on the shelf."),
         ("How to zip files on Mac", "{HOME}zip-files-mac/", "Send many files as one, and open a .zip you get."),
         ("Mintdrop tips, with short clips", "{HOME}mintdrop-tips/", "Shake to open the shelf, drag all out, convert images."),
         ("How to find large files on Mac", "{HOME}find-large-files-mac/", "See which files and folders take the most space.")],
@@ -8356,7 +8364,7 @@ dict(
            ("Apple: Mẹo tự động hóa trong QuickTime Player (Mã hóa Tệp Video Đã chọn)", "https://support.apple.com/vi-vn/guide/quicktime-player/qtp797f6599f/mac"),
            ("Apple: Xuất ảnh, video, bản trình chiếu và kỷ niệm trên máy Mac", "https://support.apple.com/vi-vn/guide/photos/pht6e157c5f/mac")],
   related=[],
-  more=[("Cách đổi kích thước ảnh trên Mac", "{HOME}doi-kich-thuoc-anh-mac/", "Xem trước, Finder, Ảnh, hoặc cả loạt trên kệ."),
+  more=[('Chuyển MOV sang MP4 trên Mac', '{HOME}chuyen-mov-sang-mp4-mac/', 'QuickTime, iMovie hoặc một lần thả lên kệ.'), ("Cách đổi kích thước ảnh trên Mac", "{HOME}doi-kich-thuoc-anh-mac/", "Xem trước, Finder, Ảnh, hoặc cả loạt trên kệ."),
         ("Cách nén file trên MacBook", "{HOME}nen-file-mac/", "Gửi nhiều file thành một, và mở file .zip nhận được."),
         ("Mẹo Mintdrop, có clip ngắn", "{HOME}meo-mintdrop/", "Lắc chuột mở kệ, kéo cả kệ, đổi định dạng ảnh."),
         ("Cách tìm file lớn trên Mac", "{HOME}tim-file-lon-tren-mac/", "Xem file và thư mục nào chiếm nhiều chỗ nhất.")],
@@ -10277,7 +10285,7 @@ dict(
   sources=[("Apple: Take a screenshot on Mac", "https://support.apple.com/102646"),
            ("Apple: Take screenshots or screen recordings on Mac", "https://support.apple.com/guide/mac-help/mh26782/mac")],
   related=[],
-  more=[("Where is the clipboard on Mac?", "{HOME}where-is-the-clipboard-on-mac/", "See your last copy, and recent ones in Spotlight."),
+  more=[('Copy text from an image on Mac', '{HOME}copy-text-from-image-mac/', 'Live Text, and text in images you copied.'), ("Where is the clipboard on Mac?", "{HOME}where-is-the-clipboard-on-mac/", "See your last copy, and recent ones in Spotlight."),
         ("How to copy and paste on Mac", "{HOME}how-to-copy-and-paste-on-mac/", "The keys, the Edit menu and pasting between devices."),
         ("Mintclip tips, with short clips", "{HOME}mintclip-tips/", "Search inside images, paste with one click, pin."),
         ("Clipboard history on Mac", "{HOME}mintclip-clipboard-history-mac/", "Turn on Mintclip, what it keeps and what it skips.")],
@@ -10386,7 +10394,7 @@ dict(
            ("Apple: Cách ghi màn hình trên máy Mac", "https://support.apple.com/vi-vn/102618"),
            ("Apple: Lấy ảnh chụp màn hình hoặc bản ghi màn hình trên máy Mac", "https://support.apple.com/vi-vn/guide/mac-help/mh26782/mac")],
   related=[],
-  more=[("Bảng nhớ tạm trên Mac nằm ở đâu?", "{HOME}clipboard-o-dau-tren-mac/", "Xem thứ vừa copy, và các mục gần đây trong Spotlight."),
+  more=[('Lấy chữ từ ảnh trên Mac', '{HOME}lay-chu-tu-anh-mac/', 'Văn bản trực tiếp, và chữ trong ảnh đã chép.'), ("Bảng nhớ tạm trên Mac nằm ở đâu?", "{HOME}clipboard-o-dau-tren-mac/", "Xem thứ vừa copy, và các mục gần đây trong Spotlight."),
         ("Cách copy, paste trên MacBook", "{HOME}cach-copy-paste-tren-macbook/", "Phím tắt, menu Sửa và dán giữa các thiết bị."),
         ("Mẹo dùng Mintclip, có clip ngắn", "{HOME}meo-mintclip/", "Tìm chữ trong ảnh, bấm là dán, ghim mục hay dùng."),
         ("Lịch sử clipboard trên Mac", "{HOME}mintclip-lich-su-clipboard-mac/", "Bật Mintclip, giữ gì và bỏ qua gì.")],
@@ -10851,7 +10859,7 @@ dict(
            ("Apple: Use emoji and symbols on Mac", "https://support.apple.com/guide/mac-help/mchlp1560/mac"),
            ("Apple: Enter characters with accent marks on Mac", "https://support.apple.com/guide/mac-help/mh27474/mac")],
   related=[],
-  more=[("Mac keyboard shortcuts", "{HOME}mac-keyboard-shortcuts/", "The macOS keys worth knowing, with Tidymint's own."),
+  more=[('Emoji keyboard on Mac', '{HOME}emoji-keyboard-mac/', 'Emoji and symbols with one key.'), ("Mac keyboard shortcuts", "{HOME}mac-keyboard-shortcuts/", "The macOS keys worth knowing, with Tidymint's own."),
         ("How to paste without formatting on Mac", "{HOME}paste-without-formatting-mac/", "The built-in ways, app by app."),
         ("Mintclip tips, with short clips", "{HOME}mintclip-tips/", "Search inside images, paste with one click, pin."),
         ("How to copy and paste on Mac", "{HOME}how-to-copy-and-paste-on-mac/", "The keys, the Edit menu and pasting between devices.")],
@@ -10940,7 +10948,7 @@ dict(
            ("Apple: Sử dụng biểu tượng và ký hiệu trên máy Mac", "https://support.apple.com/vi-vn/guide/mac-help/mchlp1560/mac"),
            ("Apple: Nhập các ký tự có dấu nhấn trên máy Mac", "https://support.apple.com/vi-vn/guide/mac-help/mh27474/mac")],
   related=[],
-  more=[("Phím tắt MacBook", "{HOME}phim-tat-macbook/", "Các phím macOS nên biết, kèm phím của Tidymint."),
+  more=[('Gõ emoji trên Mac', '{HOME}go-emoji-tren-mac/', 'Emoji và ký hiệu bằng một phím.'), ("Phím tắt MacBook", "{HOME}phim-tat-macbook/", "Các phím macOS nên biết, kèm phím của Tidymint."),
         ("Dán không định dạng trên Mac", "{HOME}dan-khong-dinh-dang-mac/", "Các cách có sẵn, theo từng app."),
         ("Mẹo dùng Mintclip, có clip ngắn", "{HOME}meo-mintclip/", "Tìm chữ trong ảnh, bấm là dán, ghim mục hay dùng."),
         ("Cách copy, paste trên MacBook", "{HOME}cach-copy-paste-tren-macbook/", "Phím tắt, menu Sửa và dán giữa các thiết bị.")],
@@ -14260,5 +14268,1211 @@ dict(
         ("Cách kiểm tra dung lượng MacBook", "{HOME}kiem-tra-dung-luong-macbook/", "Xem thứ gì chiếm ổ, ba cách."),
         ("Vì sao Mac tự đầy ổ", "{HOME}mac-tu-day-o/", "Tìm thứ tự phình ra, và cách chặn.")],
   alt="delete-iphone-backups-mac"),
+
+]
+
+
+# --- Wave 9, part B, media: images to JPG, MOV to MP4, text from images (items 82 to 84), 19/12/2026, layout A.
+GUIDES += [
+
+# 82. convert-images-to-jpg-mac (EN)
+dict(
+  lang="en", slug="convert-images-to-jpg-mac", topic="start", date="2026-12-19", read="5 min read", layout="A",
+  title="How to Convert WebP and PNG to JPG on Mac (2026) | Tidymint",
+  desc="Convert WebP, PNG and other images to JPG on Mac with Preview or Finder Quick Actions, nothing to upload, or convert a whole batch on the Mintdrop shelf.",
+  crumb="Convert images to JPG",
+  h1="How to Convert WebP and PNG to JPG on Mac",
+  dek="A form wants a JPG, and your picture is a .webp or a .png. Two built-in ways convert it on your Mac, and one more converts a whole batch at once.",
+  side="Convert a batch of images to JPEG right on the shelf.",
+  tldr="",
+  toc=[("preview", "Convert in Preview"),
+       ("finder", "Convert one image in Finder"),
+       ("tidymint", "Convert a batch with Mintdrop"),
+       ("faq", "FAQ")],
+  howto=("Convert an image to JPG on Mac",
+         ["Open the image in Preview, then choose File > Export.",
+          "Click the Format pop-up menu and choose JPEG.",
+          "Adjust the quality if you want a smaller file.",
+          "Type a name or choose a folder, then click Save."]),
+  body='''
+<p>You saved a picture from a website and it came down as a .webp. Or a screenshot is a .png. The upload box says JPG only, and you'd rather not send your picture to a converter site.</p>
+<p class="answer"><b>The short answer:</b> open the image in <b>Preview</b>, choose <b>File → Export</b>, pick <b>JPEG</b> in the Format menu and click <b>Save</b>. For one file in Finder, Control-click it and choose <b>Quick Actions → Convert Image</b>. For a batch, press <kbd>⌃</kbd> <kbd>⌥</kbd> <kbd>S</kbd> and convert them all on the Mintdrop shelf. All three work on your Mac, with nothing to upload.</p>
+<div class="tbl"><table class="ways"><tr><th>Way</th><th>Works on</th><th>Note</th></tr>
+<tr><td>Preview: File → Export</td><td>One or several open images, WebP included</td><td>Built into macOS, sets the JPEG quality</td></tr>
+<tr><td>Finder: Quick Actions → Convert Image</td><td>One image in Finder or on the desktop</td><td>Built into macOS, also picks a size</td></tr>
+<tr><td>Mintdrop: Quick actions → Convert image to</td><td>Every image on the shelf</td><td>Tidymint Plus, also PNG and WebP</td></tr></table></div>
+
+<h2 id="preview">Convert in Preview</h2>
+<p>Good for most pictures, and for choosing how much the JPEG is compressed. On current macOS, Preview opens WebP files too.</p>
+<ol>
+<li>Open the image in <b>Preview</b>, then choose <b>File → Export</b>.</li>
+<li>Click the <b>Format</b> pop-up menu and choose <b>JPEG</b>.</li>
+<li>Adjust the quality if you want a smaller file.</li>
+<li>Type a name or choose a folder, then click <b>Save</b>.</li>
+</ol>
+<p>The JPEG is saved under the name and in the folder you chose, and the original stays as it was. Hold <kbd>⌥</kbd> while you click the Format menu to see older or specialized formats.</p>
+<h3>Several images at once</h3>
+<p>Open all the images in one Preview window and select them in the sidebar. Then follow the same steps.</p>
+<h3>A PNG with a transparent background</h3>
+<p>JPEG has no transparency. A logo or icon on a clear background won't stay clear as a JPG. When the background has to stay see-through, keep the PNG.</p>
+
+<h2 id="finder">Convert one image in Finder</h2>
+<p>Good for a quick change, with no app to open.</p>
+<ol>
+<li>Control-click the image, then choose <b>Quick Actions</b>.</li>
+<li>Click <b>More</b>, then choose <b>Convert Image</b>.</li>
+<li>Choose <b>JPEG</b> as the format, then a size.</li>
+</ol>
+<p>Convert Image can also make the picture smaller in the same step. Apple's example for it is an iPhone .heic photo turned into a .jpeg or .png. The actions in the menu depend on the type of file you click. Don't see Convert Image for your file? Use Preview.</p>
+<div class="ptip"><p><b>Pro tip:</b> in a Finder window, choose <b>View → Show Preview</b>. Quick Actions buttons then sit at the bottom of the Preview pane, one click from any image you select.</p></div>
+
+<h2 id="tidymint">Convert a batch on the Mintdrop shelf</h2>
+<p>Mintdrop is the floating file shelf in Tidymint. Its Quick actions, part of Mintdrop Plus, convert every image on the shelf in one step: WebP, PNG, HEIC, TIFF and most other pictures your Mac can open. Turn it on under <b>TOOLS › Mintdrop</b>.</p>
+<ol>
+<li>Drop the images on the shelf: shake the pointer while dragging, or press <kbd>⌃</kbd> <kbd>⌥</kbd> <kbd>S</kbd> first.</li>
+<li>Select the images to convert, or select none to convert them all.</li>
+<li>Click <b>Quick actions</b> at the bottom of the shelf, or right-click a row.</li>
+<li>Choose <b>Convert image to → JPEG</b>.</li>
+</ol>
+<figure class="fig-app wide"><video src="../videos/mintdrop/convert-webp-png-jpeg-en.mp4" autoplay muted loop playsinline preload="metadata" width="1280" height="720" aria-label="Two WebP images and a PNG on the Mintdrop shelf become JPEG files in one step."></video><figcaption>Two WebP images and a PNG on the Mintdrop shelf become JPEG files in one step.</figcaption></figure>
+<p>Each JPEG is a new file next to its original, which stays as it was. The work happens on your Mac: nothing is uploaded. The new files land on the shelf already selected, ready to drag into an email or an upload box. Undo moves them to the Trash.</p>
+<ul>
+<li><b>Already a JPEG?</b> It's left as it was.</li>
+<li><b>An animated GIF</b> becomes a still JPEG of its first frame.</li>
+<li><b>Other way round?</b> The same menu writes PNG and WebP, and HEIC and AVIF when your macOS can.</li>
+</ul>
+<p>To collect every new file in one folder, choose it under <b>Save new files</b> on the Mintdrop page. Quick actions come with Mintdrop Plus, a one-time purchase. <a href="{HOME}plus/">See what Mintdrop Plus adds</a>.</p>
+''',
+  faq=[("What is the difference between JPG and PNG?",
+        "JPEG compresses with some loss of detail and has no transparency. PNG keeps every pixel and supports a transparent background. Convert to JPG when a site or app asks for it, and keep PNG for logos and images with clear areas."),
+       ("Can Preview open WebP files on Mac?",
+        "Yes, on current macOS. Open the WebP in Preview, then export it as JPEG or PNG. The Format menu Apple lists for Preview has no WebP, so to turn a JPG into WebP, use Mintdrop's Convert image to, WebP."),
+       ("Does converting PNG to JPG lose quality?",
+        "A little, because JPEG is a lossy format. Preview lets you set the JPEG quality when you export, so pick a high setting for pictures you plan to print or edit. The original PNG stays as it was."),
+       ("Can I convert many images to JPG at once?",
+        "Yes. In Preview, open them in one window, select them all in the sidebar and choose File, Export. Mintdrop converts every image on its shelf in one step. Apple describes Convert Image in Finder for one file you select.")],
+  sources=[("Apple: Convert image file types using Preview on Mac", "https://support.apple.com/guide/preview/prvw1012/mac"),
+           ("Apple: Perform quick actions in the Finder on Mac", "https://support.apple.com/guide/mac-help/mchl97ff9142/mac"),
+           ("MDN: Image file type and format guide", "https://developer.mozilla.org/en-US/docs/Web/Media/Guides/Formats/Image_types")],
+  related=[],
+  more=[("How to convert HEIC to JPG on Mac", "{HOME}convert-heic-to-jpg-mac/", "iPhone photos to JPG in Finder, Preview or Photos."),
+        ("How to resize an image on Mac", "{HOME}resize-image-mac/", "Preview, Finder, Photos, or a batch on the shelf."),
+        ("How to convert MOV to MP4 on Mac", "{HOME}convert-mov-to-mp4-mac/", "Rename an H.264 file, export from iMovie, or the shelf."),
+        ("Mintdrop tips, with short clips", "{HOME}mintdrop-tips/", "Shake to open the shelf, drag all out, convert images.")],
+  alt="chuyen-webp-png-sang-jpg-mac"),
+
+# 82. chuyen-webp-png-sang-jpg-mac (VI)
+dict(
+  lang="vi", slug="chuyen-webp-png-sang-jpg-mac", topic="start", date="2026-12-19", read="5 phút đọc", layout="A",
+  title="Cách chuyển WebP, PNG sang JPG trên Mac (2026) | Tidymint",
+  desc="Chuyển ảnh WebP, PNG sang JPG ngay trên Mac bằng Xem trước hoặc Tác vụ nhanh của Finder, không cần tải ảnh lên web, hoặc đổi cả loạt trên kệ Mintdrop.",
+  crumb="Chuyển ảnh sang JPG",
+  h1="Cách chuyển WebP, PNG sang JPG trên Mac",
+  dek="Biểu mẫu đòi ảnh JPG, còn ảnh của bạn là .webp hay .png. Hai cách có sẵn của macOS đổi ngay trên máy, thêm một cách đổi cả loạt một lần.",
+  side="Đổi cả loạt ảnh sang JPEG ngay trên kệ.",
+  tldr="",
+  toc=[("xem-truoc", "Đổi bằng Xem trước"),
+       ("finder", "Đổi một ảnh trong Finder"),
+       ("tidymint", "Đổi cả loạt bằng Mintdrop"),
+       ("faq", "Câu hỏi thường gặp")],
+  howto=("Chuyển ảnh sang JPG trên Mac",
+         ["Mở ảnh bằng Xem trước, rồi chọn Tệp > Xuất.",
+          "Bấm menu bật lên Định dạng, chọn JPEG.",
+          "Chỉnh chất lượng nếu muốn file nhẹ hơn.",
+          "Đặt tên hoặc chọn thư mục, rồi bấm Lưu."]),
+  body='''
+<p>Bạn lưu một ảnh trên web về thì được file .webp. Hoặc ảnh chụp màn hình là .png. Ô tải lên chỉ nhận JPG, và bạn không muốn gửi ảnh của mình lên một trang chuyển đổi.</p>
+<p class="answer"><b>Trả lời ngắn:</b> mở ảnh bằng <b>Xem trước</b>, chọn <b>Tệp → Xuất</b>, chọn <b>JPEG</b> ở menu Định dạng rồi bấm <b>Lưu</b>. Một file trong Finder thì giữ Control khi bấm vào nó, chọn <b>Tác vụ nhanh → Chuyển đổi hình ảnh</b>. Nhiều ảnh thì nhấn <kbd>⌃</kbd> <kbd>⌥</kbd> <kbd>S</kbd> và đổi cả loạt trên kệ Mintdrop. Cả ba cách đều làm trên máy, không cần tải ảnh lên web.</p>
+<div class="tbl"><table class="ways"><tr><th>Cách</th><th>Dùng cho</th><th>Ghi chú</th></tr>
+<tr><td>Xem trước: Tệp → Xuất</td><td>Một hoặc nhiều ảnh đang mở, cả WebP</td><td>Có sẵn trong macOS, chỉnh được chất lượng JPEG</td></tr>
+<tr><td>Finder: Tác vụ nhanh → Chuyển đổi hình ảnh</td><td>Một ảnh trong Finder hoặc trên màn hình nền</td><td>Có sẵn trong macOS, chọn được cả kích cỡ</td></tr>
+<tr><td>Mintdrop: Làm nhanh → Đổi định dạng ảnh</td><td>Mọi ảnh trên kệ</td><td>Tidymint Plus, có cả PNG và WebP</td></tr></table></div>
+
+<h2 id="xem-truoc">Đổi bằng Xem trước</h2>
+<p>Hợp với hầu hết ảnh, và khi bạn muốn chọn mức nén JPEG. Trên macOS hiện nay, Xem trước mở được cả file WebP.</p>
+<ol>
+<li>Mở ảnh bằng <b>Xem trước</b>, rồi chọn <b>Tệp → Xuất</b>.</li>
+<li>Bấm menu bật lên <b>Định dạng</b>, chọn <b>JPEG</b>.</li>
+<li>Chỉnh chất lượng nếu muốn file nhẹ hơn.</li>
+<li>Đặt tên hoặc chọn thư mục, rồi bấm <b>Lưu</b>.</li>
+</ol>
+<p>Ảnh JPEG được lưu với tên và ở thư mục bạn chọn, file gốc giữ nguyên. Giữ <kbd>⌥</kbd> khi bấm vào menu Định dạng để thấy các định dạng chuyên dụng hoặc cũ hơn.</p>
+<h3>Nhiều ảnh một lúc</h3>
+<p>Mở tất cả ảnh trong cùng một cửa sổ Xem trước, chọn chúng ở thanh bên. Sau đó làm đúng các bước trên.</p>
+<h3>Ảnh PNG có nền trong suốt</h3>
+<p>JPEG không có độ trong suốt. Logo hay icon trên nền trong suốt đổi sang JPG sẽ không còn nền trong nữa. Cần giữ nền trong suốt thì giữ file PNG.</p>
+
+<h2 id="finder">Đổi một ảnh trong Finder</h2>
+<p>Hợp khi cần đổi nhanh, không phải mở app nào.</p>
+<ol>
+<li>Giữ Control khi bấm vào ảnh, rồi chọn <b>Tác vụ nhanh</b>.</li>
+<li>Bấm <b>Thêm</b>, rồi chọn <b>Chuyển đổi hình ảnh</b>.</li>
+<li>Chọn định dạng <b>JPEG</b>, rồi chọn kích cỡ.</li>
+</ol>
+<p>Ví dụ Apple đưa ra cho Chuyển đổi hình ảnh là ảnh .heic từ iPhone đổi sang .jpeg hoặc .png. Các tác vụ trong menu thay đổi tuỳ loại file bạn bấm vào. Không thấy Chuyển đổi hình ảnh cho file của bạn? Dùng Xem trước.</p>
+<div class="ptip"><p><b>Mẹo:</b> trong cửa sổ Finder, chọn <b>Xem → Hiển thị bản xem trước</b>. Các nút Tác vụ nhanh sẽ nằm ở cuối khung Xem trước, chọn ảnh nào là bấm được ngay.</p></div>
+
+<h2 id="tidymint">Đổi cả loạt ảnh trên kệ Mintdrop</h2>
+<p>Mintdrop là kệ thả file nổi của Tidymint. Làm nhanh, phần của Mintdrop Plus, đổi mọi ảnh trên kệ trong một bước: WebP, PNG, HEIC, TIFF và hầu hết ảnh khác mà Mac mở được. Bật kệ ở <b>CÔNG CỤ › Mintdrop</b>.</p>
+<ol>
+<li>Thả các ảnh lên kệ: lắc chuột khi đang kéo, hoặc nhấn <kbd>⌃</kbd> <kbd>⌥</kbd> <kbd>S</kbd> trước.</li>
+<li>Chọn những ảnh cần đổi, hoặc không chọn gì để đổi hết.</li>
+<li>Bấm <b>Làm nhanh</b> ở cuối kệ, hoặc bấm chuột phải vào một dòng.</li>
+<li>Chọn <b>Đổi định dạng ảnh → JPEG</b>.</li>
+</ol>
+<figure class="fig-app wide"><video src="../../videos/mintdrop/convert-webp-png-jpeg-vi.mp4" autoplay muted loop playsinline preload="metadata" width="1280" height="720" aria-label="Hai ảnh WebP và một ảnh PNG trên kệ Mintdrop thành file JPEG trong một bước."></video><figcaption>Hai ảnh WebP và một ảnh PNG trên kệ Mintdrop thành file JPEG trong một bước.</figcaption></figure>
+<p>Mỗi ảnh JPEG là một file mới nằm cạnh file gốc, file gốc giữ nguyên. Việc đổi chạy ngay trên Mac, không tải ảnh lên đâu cả. File mới hiện lên kệ, đã được chọn sẵn, kéo thẳng vào email hay ô tải lên là xong. Hoàn tác chuyển các file mới vào Thùng rác.</p>
+<ul>
+<li><b>Ảnh đã là JPEG?</b> Để nguyên.</li>
+<li><b>Ảnh GIF động</b> thành một ảnh JPEG tĩnh, lấy khung hình đầu.</li>
+<li><b>Muốn đổi ngược lại?</b> Cùng menu có PNG và WebP, thêm HEIC, AVIF khi bản macOS của bạn ghi được.</li>
+</ul>
+<p>Muốn gom mọi file mới vào một thư mục, chọn thư mục đó ở <b>Lưu file mới</b> trên trang Mintdrop. Làm nhanh có trong Mintdrop Plus, mua một lần. <a href="{HOME}plus/">Xem Mintdrop Plus có gì</a>.</p>
+''',
+  faq=[("JPG và PNG khác nhau thế nào?",
+        "JPEG nén ảnh và mất một ít chi tiết, không có độ trong suốt. PNG giữ nguyên từng điểm ảnh và có nền trong suốt. Đổi sang JPG khi trang web hay app đòi, còn logo và ảnh có vùng trong suốt thì giữ PNG."),
+       ("Xem trước trên Mac mở được file WebP không?",
+        "Được, trên macOS hiện nay. Mở file WebP bằng Xem trước, rồi xuất ra JPEG hoặc PNG. Danh sách Định dạng Apple ghi cho Xem trước không có WebP, nên muốn đổi JPG sang WebP thì dùng Đổi định dạng ảnh, WebP của Mintdrop."),
+       ("Đổi PNG sang JPG có làm ảnh xấu đi không?",
+        "Có giảm một chút, vì JPEG là định dạng nén mất dữ liệu. Xem trước cho bạn chỉnh chất lượng JPEG lúc xuất, nên chọn mức cao cho ảnh định in hoặc chỉnh sửa tiếp. File PNG gốc vẫn giữ nguyên."),
+       ("Đổi nhiều ảnh sang JPG một lúc được không?",
+        "Được. Trong Xem trước, mở các ảnh trong một cửa sổ, chọn hết ở thanh bên rồi chọn Tệp, Xuất. Mintdrop đổi mọi ảnh trên kệ trong một bước. Apple mô tả Chuyển đổi hình ảnh trong Finder cho một file bạn chọn.")],
+  sources=[("Apple: Chuyển đổi loại tệp hình ảnh bằng ứng dụng Xem trước", "https://support.apple.com/vi-vn/guide/preview/prvw1012/mac"),
+           ("Apple: Thực hiện các tác vụ nhanh trong Finder trên máy Mac", "https://support.apple.com/vi-vn/guide/mac-help/mchl97ff9142/mac"),
+           ("MDN: Image file type and format guide", "https://developer.mozilla.org/en-US/docs/Web/Media/Guides/Formats/Image_types")],
+  related=[],
+  more=[("Cách đổi đuôi HEIC sang JPG trên Mac", "{HOME}doi-heic-sang-jpg-mac/", "Ảnh iPhone sang JPG bằng Finder, Xem trước hay Ảnh."),
+        ("Cách đổi kích thước ảnh trên Mac", "{HOME}doi-kich-thuoc-anh-mac/", "Xem trước, Finder, Ảnh, hoặc cả loạt trên kệ."),
+        ("Cách chuyển MOV sang MP4 trên Mac", "{HOME}chuyen-mov-sang-mp4-mac/", "Đổi đuôi file H.264, xuất từ iMovie, hoặc dùng kệ."),
+        ("Mẹo Mintdrop, có clip ngắn", "{HOME}meo-mintdrop/", "Lắc chuột mở kệ, kéo cả kệ, đổi định dạng ảnh.")],
+  alt="convert-images-to-jpg-mac"),
+
+# 83. convert-mov-to-mp4-mac (EN)
+dict(
+  lang="en", slug="convert-mov-to-mp4-mac", topic="start", date="2026-12-19", read="5 min read", layout="A",
+  title="How to Convert MOV to MP4 on Mac: 3 Ways (2026) | Tidymint",
+  desc="Convert MOV to MP4 on Mac: rename an H.264 file, export from iMovie, or make a smaller MP4 on the Mintdrop shelf. Plus why QuickTime can't save MP4.",
+  crumb="Convert MOV to MP4",
+  h1="How to Convert MOV to MP4 on Mac",
+  dek="A site or app wants MP4, and your video is a .mov. Apple's own ways are a rename or iMovie, and one more makes a smaller MP4 in one step.",
+  side="Turn a .mov into a smaller MP4, right on the shelf.",
+  tldr="",
+  toc=[("rename", "Rename an H.264 MOV to MP4"),
+       ("imovie", "Export an MP4 from iMovie"),
+       ("tidymint", "Make a smaller MP4 with Mintdrop"),
+       ("faq", "FAQ")],
+  howto=("Convert MOV to MP4 on Mac",
+         ["In Finder, select the MOV file, choose File > Get Info and check that one of the Codecs is H.264.",
+          "To keep the original, Control-click the file and choose Duplicate.",
+          "Control-click the file, choose Rename, type mp4 after the period and press Return.",
+          "Choose Use .mp4."]),
+  body='''
+<p>You try to upload a clip and the site only takes MP4. Your video is a .mov, and QuickTime Player offers no MP4 when you export.</p>
+<p class="answer"><b>The short answer:</b> if the MOV uses H.264, rename it: Control-click it, choose <b>Rename</b>, type <b>mp4</b> after the dot and choose <b>Use .mp4</b>. Otherwise, open it in <b>iMovie</b> and choose <b>Share → Export File</b>. QuickTime Player only exports .mov. For a smaller MP4 in one step, use <b>Compress video (MP4)</b> on the Mintdrop shelf (<kbd>⌃</kbd> <kbd>⌥</kbd> <kbd>S</kbd>).</p>
+<div class="tbl"><table class="ways"><tr><th>Way</th><th>Works on</th><th>Note</th></tr>
+<tr><td>Finder: rename to .mp4</td><td>MOV files that use H.264</td><td>Built into macOS, same size and resolution</td></tr>
+<tr><td>iMovie: Share → Export File</td><td>MOV files, H.264 or not</td><td>Apple's video app, sets quality and resolution</td></tr>
+<tr><td>Mintdrop: Quick actions → Compress video (MP4)</td><td>Videos on the shelf</td><td>Tidymint Plus, a smaller MP4</td></tr>
+<tr><td>QuickTime Player: File → Export As</td><td>One open video</td><td>Saves .mov only, not MP4</td></tr></table></div>
+
+<h2 id="rename">Rename an H.264 MOV to MP4</h2>
+<p>Good when the video already uses H.264. It's Apple's quickest way, and nothing is re-encoded.</p>
+<ol>
+<li>In Finder, select the MOV file and choose <b>File → Get Info</b>. Under <b>More Info</b>, check that one of the <b>Codecs</b> is H.264.</li>
+<li>To keep the original, Control-click the file and choose <b>Duplicate</b> first.</li>
+<li>Control-click the file, choose <b>Rename</b>, select <b>mov</b> after the dot, type <b>mp4</b> and press <kbd>Return</kbd>.</li>
+<li>Choose <b>Use .mp4</b> in the window that appears.</li>
+</ol>
+<p>The file type changes, while the resolution and size stay the same as the MOV. If the codec isn't H.264, or the site still won't take the file, convert the original with iMovie.</p>
+
+<h2 id="imovie">Export an MP4 from iMovie</h2>
+<p>Good when the codec isn't H.264, or when you want a smaller file.</p>
+<ol>
+<li>In <b>iMovie</b>, click <b>Create New</b> in the Projects view, then choose <b>Movie</b>.</li>
+<li>Click <b>Import</b> at the top of the window, select the MOV file, then click <b>Import Selected</b>.</li>
+<li>Choose <b>Edit → Add to Movie</b>, or press <kbd>E</kbd>.</li>
+<li>Click the <b>Share</b> button, choose <b>Export File</b> and set <b>Quality</b> to <b>Medium</b> or <b>Low</b>. Click <b>Next</b>, choose where to save the MP4, then click <b>Save</b>.</li>
+</ol>
+<p>The estimated size shows below the thumbnail before you save. A lower resolution makes the file smaller still. Apple also points to Final Cut Pro and Compressor, from the Mac App Store, for more control.</p>
+<div class="ptip"><p><b>Pro tip:</b> no iMovie, and the video is 4K or 1080p but not H.264? In QuickTime Player, choose <b>File → Export As</b> and pick <b>Greater Compatibility</b> in the Format menu, which saves as H.264. Then rename that .mov copy to .mp4 as above.</p></div>
+
+<h2 id="tidymint">Make a smaller MP4 on the Mintdrop shelf</h2>
+<p>Mintdrop is the floating file shelf in Tidymint. Its Quick actions, part of Mintdrop Plus, turn a .mov into an .mp4 and make it lighter in the same step. Good for a phone clip you're about to send. Turn it on under <b>TOOLS › Mintdrop</b>.</p>
+<ol>
+<li>Drop the video on the shelf: shake the pointer while dragging, or press <kbd>⌃</kbd> <kbd>⌥</kbd> <kbd>S</kbd> first.</li>
+<li>Click <b>Quick actions</b> at the bottom of the shelf, or right-click the row.</li>
+<li>Choose <b>Compress video (MP4)</b>.</li>
+<li>Pick <b>For messages and email (under 25 MB)</b>, <b>For online stores (under 30 MB)</b> or <b>Smaller, still sharp (720p)</b>.</li>
+</ol>
+<figure class="fig-app wide"><img src="../mintdrop-compress-video.jpg" alt="A 180 MB video on the shelf: Quick actions → Compress video (MP4), three size levels." width="1600" height="1362" loading="lazy"><figcaption>A 180 MB video on the shelf: Quick actions → Compress video (MP4), three size levels.</figcaption></figure>
+<p>The MP4 uses H.264 video and AAC sound. It keeps the sound, and a phone video stays upright. By default it takes the original's place under the same name, and the .mov goes to the Trash; Undo puts it back. To keep both, turn on <b>Keep originals when compressing</b> on the Mintdrop page.</p>
+<p>This compresses as it converts: the picture is at most 1920 pixels on its long side. A video that is already small for the level you pick is left as it is, still a .mov. For an MP4 at full size, rename it or use iMovie. Quick actions come with Mintdrop Plus, a one-time purchase. <a href="{HOME}plus/">See what Mintdrop Plus adds</a>.</p>
+''',
+  faq=[("Can QuickTime Player convert MOV to MP4?",
+        "No. Apple says QuickTime Player exports movies as .mov files using H.264 or HEVC, and doesn't export MP4. Rename an H.264 file to .mp4, export from iMovie, or use Mintdrop's Compress video (MP4)."),
+       ("Is it OK to just rename a .mov file to .mp4?",
+        "Apple suggests it for MOV files that use the H.264 codec: check Codecs in File, Get Info. The file type changes, and the size and resolution stay the same. If the site still refuses it, convert the original in iMovie."),
+       ("Does converting MOV to MP4 lose quality?",
+        "Renaming changes nothing in the video. iMovie at Medium or Low quality, and Mintdrop's levels, make a smaller file, so the picture is softer than the original. Keep the original until you've checked the MP4."),
+       ("Is there a free app to convert MOV to MP4 on Mac?",
+        "HandBrake is free and open source, runs on macOS 10.13 and later, reads MOV and writes MP4. Apple's own page also points to Final Cut Pro and Compressor in the Mac App Store.")],
+  sources=[("Apple: Convert a MOV file to MP4 on Mac", "https://support.apple.com/en-us/120755"),
+           ("Apple: Share or export your iMovie video", "https://support.apple.com/en-us/102371"),
+           ("Apple: Export movies to other file formats and resolutions using QuickTime Player on Mac", "https://support.apple.com/guide/quicktime-player/qtp20e395859/mac"),
+           ("HandBrake: open source video transcoder", "https://handbrake.fr/")],
+  related=[],
+  more=[("How to compress a video on Mac", "{HOME}compress-video-mac/", "QuickTime, Finder, Photos, or an MP4 under 25 MB."),
+        ("How to convert WebP and PNG to JPG on Mac", "{HOME}convert-images-to-jpg-mac/", "Preview, Finder, or a whole batch on the shelf."),
+        ("How to zip files on Mac", "{HOME}zip-files-mac/", "Send many files as one, and open a .zip you get."),
+        ("Mintdrop tips, with short clips", "{HOME}mintdrop-tips/", "Shake to open the shelf, drag all out, convert images.")],
+  alt="chuyen-mov-sang-mp4-mac"),
+
+# 83. chuyen-mov-sang-mp4-mac (VI)
+dict(
+  lang="vi", slug="chuyen-mov-sang-mp4-mac", topic="start", date="2026-12-19", read="5 phút đọc", layout="A",
+  title="Cách chuyển MOV sang MP4 trên Mac: 3 cách (2026) | Tidymint",
+  desc="Chuyển MOV sang MP4 trên Mac: đổi đuôi file H.264, xuất từ iMovie, hoặc ra MP4 nhẹ hơn trên kệ Mintdrop. Kèm lý do QuickTime không lưu được MP4.",
+  crumb="Chuyển MOV sang MP4",
+  h1="Cách chuyển MOV sang MP4 trên Mac",
+  dek="Trang web hay app đòi MP4, còn video của bạn là .mov. Apple có hai cách: đổi đuôi hoặc dùng iMovie. Thêm một cách ra MP4 nhẹ hơn trong một bước.",
+  side="Đổi .mov thành MP4 nhẹ hơn, ngay trên kệ.",
+  tldr="",
+  toc=[("doi-duoi", "Đổi đuôi MOV H.264 thành MP4"),
+       ("imovie", "Xuất MP4 từ iMovie"),
+       ("tidymint", "Ra MP4 nhẹ hơn bằng Mintdrop"),
+       ("faq", "Câu hỏi thường gặp")],
+  howto=("Chuyển MOV sang MP4 trên Mac",
+         ["Trong Finder, chọn file MOV, chọn Tệp > Lấy thông tin và kiểm tra một trong các Codec là H.264.",
+          "Muốn giữ bản gốc, giữ Control khi bấm vào file rồi chọn Nhân bản.",
+          "Giữ Control khi bấm vào file, chọn Đổi tên, nhập mp4 sau dấu chấm rồi nhấn Return.",
+          "Chọn Sử dụng .mp4."]),
+  body='''
+<p>Bạn tải một clip lên thì trang web chỉ nhận MP4. Video của bạn là .mov, mà QuickTime Player không có MP4 khi xuất.</p>
+<p class="answer"><b>Trả lời ngắn:</b> nếu file MOV dùng H.264, đổi đuôi: giữ Control khi bấm vào file, chọn <b>Đổi tên</b>, nhập <b>mp4</b> sau dấu chấm rồi chọn <b>Sử dụng .mp4</b>. Nếu không, mở bằng <b>iMovie</b> và chọn <b>Chia sẻ → Xuất tệp</b>. QuickTime Player chỉ xuất .mov. Muốn ra MP4 nhẹ hơn trong một bước, dùng <b>Nén video (MP4)</b> trên kệ Mintdrop (<kbd>⌃</kbd> <kbd>⌥</kbd> <kbd>S</kbd>).</p>
+<div class="tbl"><table class="ways"><tr><th>Cách</th><th>Dùng cho</th><th>Ghi chú</th></tr>
+<tr><td>Finder: đổi đuôi thành .mp4</td><td>File MOV dùng H.264</td><td>Có sẵn trong macOS, giữ nguyên dung lượng và độ phân giải</td></tr>
+<tr><td>iMovie: Chia sẻ → Xuất tệp</td><td>File MOV, H.264 hay không</td><td>App video của Apple, chỉnh chất lượng và độ phân giải</td></tr>
+<tr><td>Mintdrop: Làm nhanh → Nén video (MP4)</td><td>Video trên kệ</td><td>Tidymint Plus, ra MP4 nhẹ hơn</td></tr>
+<tr><td>QuickTime Player: Tệp → Xuất thành</td><td>Một video đang mở</td><td>Chỉ lưu .mov, không ra MP4</td></tr></table></div>
+
+<h2 id="doi-duoi">Đổi đuôi MOV H.264 thành MP4</h2>
+<p>Hợp khi video đã dùng H.264. Đây là cách nhanh nhất Apple chỉ, video không bị mã hoá lại.</p>
+<ol>
+<li>Trong Finder, chọn file MOV rồi chọn <b>Tệp → Lấy thông tin</b>. Ở phần <b>Thông tin khác</b>, kiểm tra một trong các <b>Codec</b> là H.264.</li>
+<li>Muốn giữ bản gốc, giữ Control khi bấm vào file rồi chọn <b>Nhân bản</b> trước.</li>
+<li>Giữ Control khi bấm vào file, chọn <b>Đổi tên</b>, chọn phần <b>mov</b> sau dấu chấm, nhập <b>mp4</b> rồi nhấn <kbd>Return</kbd>.</li>
+<li>Chọn <b>Sử dụng .mp4</b> trong cửa sổ hiện ra.</li>
+</ol>
+<p>Loại file đổi sang MP4, còn độ phân giải và dung lượng giữ như file MOV. Nếu codec không phải H.264, hoặc trang web vẫn không nhận, hãy chuyển file gốc bằng iMovie.</p>
+
+<h2 id="imovie">Xuất MP4 từ iMovie</h2>
+<p>Hợp khi codec không phải H.264, hoặc khi bạn muốn file nhẹ hơn.</p>
+<ol>
+<li>Trong <b>iMovie</b>, bấm <b>Tạo mới</b> ở chế độ xem Dự án, rồi chọn <b>Phim</b>.</li>
+<li>Bấm nút <b>Nhập</b> ở đầu cửa sổ, chọn file MOV, rồi bấm <b>Nhập mục được chọn</b>.</li>
+<li>Chọn <b>Sửa → Thêm vào phim</b>, hoặc nhấn phím <kbd>E</kbd>.</li>
+<li>Bấm nút <b>Chia sẻ</b>, chọn <b>Xuất tệp</b>, đặt <b>Chất lượng</b> là <b>Trung bình</b> hoặc <b>Thấp</b>. Bấm <b>Tiếp theo</b>, chọn nơi lưu file MP4, rồi bấm <b>Lưu</b>.</li>
+</ol>
+<p>Dung lượng ước tính hiện dưới hình thu nhỏ trước khi lưu. Chọn độ phân giải thấp hơn thì file còn nhẹ hơn nữa. Apple cũng gợi ý Final Cut Pro và Compressor trên Mac App Store khi cần chỉnh kỹ hơn.</p>
+<div class="ptip"><p><b>Mẹo:</b> không có iMovie, video 4K hoặc 1080p nhưng không phải H.264? Trong QuickTime Player, chọn <b>Tệp → Xuất thành</b> và chọn <b>Độ tương thích cao hơn</b> ở menu Định dạng, bản xuất ra dùng H.264. Sau đó đổi đuôi bản .mov đó thành .mp4 như trên.</p></div>
+
+<h2 id="tidymint">Ra MP4 nhẹ hơn trên kệ Mintdrop</h2>
+<p>Mintdrop là kệ thả file nổi của Tidymint. Làm nhanh, phần của Mintdrop Plus, đổi .mov thành .mp4 và làm file nhẹ đi trong cùng một bước. Hợp với clip điện thoại sắp gửi qua Zalo hay email. Bật kệ ở <b>CÔNG CỤ › Mintdrop</b>.</p>
+<ol>
+<li>Thả video lên kệ: lắc chuột khi đang kéo, hoặc nhấn <kbd>⌃</kbd> <kbd>⌥</kbd> <kbd>S</kbd> trước.</li>
+<li>Bấm <b>Làm nhanh</b> ở cuối kệ, hoặc bấm chuột phải vào dòng video.</li>
+<li>Chọn <b>Nén video (MP4)</b>.</li>
+<li>Chọn <b>Gửi tin nhắn, email (dưới 25 MB)</b>, <b>Đăng bán hàng online (dưới 30 MB)</b> hoặc <b>Gọn mà vẫn nét (720p)</b>.</li>
+</ol>
+<figure class="fig-app wide"><img src="../mintdrop-compress-video.jpg" alt="Video 180 MB trên kệ: Làm nhanh → Nén video (MP4), ba mức dung lượng." width="1600" height="1362" loading="lazy"><figcaption>Video 180 MB trên kệ: Làm nhanh → Nén video (MP4), ba mức dung lượng.</figcaption></figure>
+<p>File MP4 dùng hình H.264 và tiếng AAC. Tiếng được giữ, video quay dọc trên điện thoại vẫn đứng đúng chiều. Mặc định file mới thay chỗ file gốc, cùng tên, file .mov vào Thùng rác; Hoàn tác trả lại. Muốn giữ cả hai, bật <b>Giữ file gốc khi nén</b> ở trang Mintdrop.</p>
+<p>Cách này vừa đổi vừa nén: cạnh dài của hình tối đa 1920 điểm ảnh. Video đã đủ nhỏ so với mức bạn chọn thì để nguyên, vẫn là .mov. Cần MP4 giữ nguyên cỡ thì đổi đuôi hoặc dùng iMovie. Làm nhanh có trong Mintdrop Plus, mua một lần. <a href="{HOME}plus/">Xem Mintdrop Plus có gì</a>.</p>
+''',
+  faq=[("QuickTime Player có chuyển MOV sang MP4 được không?",
+        "Không. Apple ghi QuickTime Player xuất phim thành file .mov dùng H.264 hoặc HEVC, không xuất MP4. Hãy đổi đuôi file H.264 thành .mp4, xuất từ iMovie, hoặc dùng Nén video (MP4) của Mintdrop."),
+       ("Đổi đuôi .mov thành .mp4 có được không?",
+        "Apple chỉ cách này cho file MOV dùng codec H.264: kiểm tra Codec ở Tệp, Lấy thông tin. Loại file đổi, dung lượng và độ phân giải giữ nguyên. Trang web vẫn không nhận thì chuyển file gốc bằng iMovie."),
+       ("Chuyển MOV sang MP4 có làm video xấu đi không?",
+        "Đổi đuôi không đụng gì tới video. iMovie ở chất lượng Trung bình hay Thấp, và các mức của Mintdrop, cho file nhẹ hơn nên hình kém nét hơn bản gốc. Giữ bản gốc tới khi kiểm tra xong file MP4."),
+       ("Có app miễn phí nào chuyển MOV sang MP4 trên Mac?",
+        "HandBrake miễn phí, mã nguồn mở, chạy trên macOS 10.13 trở lên, đọc được MOV và ghi ra MP4. Trang của Apple cũng gợi ý Final Cut Pro và Compressor trên Mac App Store.")],
+  sources=[("Apple: Chuyển đổi tệp MOV thành MP4 trên máy Mac", "https://support.apple.com/vi-vn/120755"),
+           ("Apple: Chia sẻ hoặc xuất video iMovie", "https://support.apple.com/vi-vn/102371"),
+           ("Apple: Xuất phim sang định dạng tệp và độ phân giải khác bằng QuickTime Player", "https://support.apple.com/vi-vn/guide/quicktime-player/qtp20e395859/mac"),
+           ("HandBrake: open source video transcoder", "https://handbrake.fr/")],
+  related=[],
+  more=[("Cách nén video trên Mac", "{HOME}nen-video-mac/", "QuickTime, Finder, Ảnh, hoặc MP4 dưới 25 MB."),
+        ("Cách chuyển WebP, PNG sang JPG trên Mac", "{HOME}chuyen-webp-png-sang-jpg-mac/", "Xem trước, Finder, hoặc cả loạt trên kệ."),
+        ("Cách nén file trên Mac", "{HOME}nen-file-mac/", "Gửi nhiều file thành một, mở file .zip nhận được."),
+        ("Mẹo Mintdrop, có clip ngắn", "{HOME}meo-mintdrop/", "Lắc chuột mở kệ, kéo cả kệ, đổi định dạng ảnh.")],
+  alt="convert-mov-to-mp4-mac"),
+
+# 84. copy-text-from-image-mac (EN)
+dict(
+  lang="en", slug="copy-text-from-image-mac", topic="start", date="2026-12-19", read="5 min read", layout="A",
+  title="How to Copy Text from an Image on Mac (2026) | Tidymint",
+  desc="Copy text from a photo or screenshot on Mac with Live Text in Preview, Photos and Safari, or pull the text out of many images at once on the Mintdrop shelf.",
+  crumb="Copy text from an image",
+  h1="How to Copy Text from an Image on Mac",
+  dek="Live Text in macOS lets you select the words in a picture and copy them. Here's how in Preview, Photos and Safari, and how to read many images at once.",
+  side="Copy the text from many images in one go, on the shelf.",
+  tldr="",
+  toc=[("preview", "Copy text in Preview"),
+       ("photos", "Copy text in Photos"),
+       ("safari", "Copy text from a picture in Safari"),
+       ("cant", "When you can't select the text"),
+       ("tidymint", "Copy text from many images with Mintdrop"),
+       ("faq", "FAQ")],
+  howto=("Copy text from an image on Mac",
+         ["Open the image in Preview.",
+          "Drag across the text to select it.",
+          "Control-click the selection and choose Copy Text.",
+          "Paste the text where you need it with Command-V."]),
+  body='''
+<p>A friend sends a screenshot of an address, or you have a photo of a receipt. You need the words as text, and retyping them is slow and easy to get wrong.</p>
+<p class="answer"><b>The short answer:</b> open the image in <b>Preview</b>, drag across the text, Control-click it and choose <b>Copy Text</b>. In <b>Photos</b>, Control-click the text and choose <b>Copy Text</b>, or press <kbd>⌘</kbd> <kbd>C</kbd>. This is Live Text, which isn't available in every language. For many images at once, or a language Live Text doesn't cover such as Vietnamese, use <b>Copy text from image</b> on the Mintdrop shelf.</p>
+<div class="tbl"><table class="ways"><tr><th>Way</th><th>Works on</th><th>Note</th></tr>
+<tr><td>Preview: select, then Copy Text</td><td>An image or screenshot open in Preview</td><td>Live Text, built into macOS</td></tr>
+<tr><td>Photos: Copy Text</td><td>Photos in your library</td><td>Live Text, <kbd>⌘</kbd> <kbd>C</kbd> works too</td></tr>
+<tr><td>Safari: select, then Copy</td><td>Pictures on web pages</td><td>Live Text, built into macOS</td></tr>
+<tr><td>Mintdrop: Quick actions → Copy text from image</td><td>Every image on the shelf</td><td>Tidymint Plus, reads Vietnamese too</td></tr></table></div>
+
+<h2 id="preview">Copy text from an image in Preview</h2>
+<p>Good for a screenshot or any picture saved on your Mac.</p>
+<ol>
+<li>Open the image in <b>Preview</b>.</li>
+<li>Drag across the text to select it.</li>
+<li>Control-click the selection and choose <b>Copy Text</b>.</li>
+<li>Paste it where you need it with <kbd>⌘</kbd> <kbd>V</kbd>.</li>
+</ol>
+<p>The text is on the clipboard, ready to paste into a note, an email or a form.</p>
+
+<h2 id="photos">Copy text in Photos</h2>
+<p>Good when the picture is in your Photos library, such as a photo of a sign or a page.</p>
+<ol>
+<li>In <b>Photos</b>, open a photo with text in it.</li>
+<li>Point at the text, Control-click it and choose <b>Copy Text</b>. Or press <kbd>⌘</kbd> <kbd>C</kbd>.</li>
+</ol>
+<p>The same menu can also look up, translate or share the text, and open a link in the picture.</p>
+
+<h2 id="safari">Copy text from a picture in Safari</h2>
+<p>Good for a picture on a web page, with nothing to download.</p>
+<ol>
+<li>Drag over the text in the picture.</li>
+<li>Control-click it and choose <b>Copy</b>.</li>
+</ol>
+
+<h2 id="cant">When you can't select the text</h2>
+<ul>
+<li><b>In Preview,</b> choose <b>Tools → Text Selection</b>, then drag again.</li>
+<li><b>Check the setting.</b> Apple lists Live Text under <code>System Settings › General › Language &amp; Region</code>, as "Select text in images to copy or take action."</li>
+<li><b>Check the language.</b> Live Text isn't available in all regions or languages. Apple's list for macOS covers languages such as English, Chinese, French, German, Italian and Portuguese, but not Vietnamese, as of December 2026.</li>
+</ul>
+<div class="ptip"><p><b>Pro tip:</b> to grab words from your screen, press <kbd>⇧</kbd> <kbd>⌘</kbd> <kbd>4</kbd> and drag around them. The screenshot is saved to the desktop: open it in Preview and copy the text.</p></div>
+
+<h2 id="tidymint">Copy text from many images on the Mintdrop shelf</h2>
+<p>Mintdrop is the floating file shelf in Tidymint. Its Quick actions, part of Mintdrop Plus, read every image you select and put all the text on the clipboard in one go. Mintdrop reads Vietnamese and English first, then the other languages of your Mac that macOS can read. Turn it on under <b>TOOLS › Mintdrop</b>.</p>
+<ol>
+<li>Drop the images on the shelf: shake the pointer while dragging, or press <kbd>⌃</kbd> <kbd>⌥</kbd> <kbd>S</kbd> first.</li>
+<li>Select the images, or select none to read them all.</li>
+<li>Click <b>Quick actions</b> at the bottom of the shelf, or right-click a row.</li>
+<li>Choose <b>Copy text from image</b>, then paste with <kbd>⌘</kbd> <kbd>V</kbd>.</li>
+</ol>
+<figure class="fig-app wide"><video src="../videos/mintdrop/copy-text-from-image-en.mp4" autoplay muted loop playsinline preload="metadata" width="1280" height="720" aria-label="Copy text from image on the Mintdrop shelf, then the text of both pictures pasted into a note."></video><figcaption>Copy text from image on the Mintdrop shelf, then the text of both pictures pasted into a note.</figcaption></figure>
+<p>The text is read on your Mac, and nothing is uploaded. With several images, each one's text comes under its file name, with a blank line between. The shelf says how many characters it copied, or that it found no text. The images stay as they were.</p>
+<h3>Find a copied screenshot by its words</h3>
+<p>Mintclip, the clipboard history in Tidymint, reads the text in pictures you copy. It doesn't copy the text out: type a word and it finds the picture. Turn it on under <b>TOOLS › Mintclip</b>, press <kbd>⌃</kbd> <kbd>⌥</kbd> <kbd>V</kbd>, and type a word you remember.</p>
+<p>Searching copied pictures is free, for your last 100 items. Copy text from image comes with Mintdrop Plus, a one-time purchase. <a href="{HOME}plus/">See what Mintdrop Plus adds</a>.</p>
+''',
+  faq=[("How do I copy text from a screenshot on Mac?",
+        "Open the screenshot in Preview, drag across the text, Control-click it and choose Copy Text. Screenshots taken with the keyboard shortcuts are saved to the desktop as PNG files, so double-click one there to open it."),
+       ("Why can't I select text in an image on Mac?",
+        "In Preview, choose Tools, then Text Selection. Live Text isn't available in all regions or languages, so check the language of the text. Apple lists the Live Text setting under System Settings, General, Language and Region."),
+       ("Does Live Text work with Vietnamese?",
+        "Apple's list of Live Text languages for macOS doesn't include Vietnamese, as of December 2026. Mintdrop's Copy text from image reads Vietnamese with the text recognition built into macOS, on your Mac."),
+       ("Does Mintdrop upload my images to read them?",
+        "No. Mintdrop reads the text with macOS's own text recognition, on your Mac, and the text goes only to your clipboard. Mintclip reads copied pictures the same way, for its search, and sends nothing anywhere.")],
+  sources=[("Apple: Interact with text in a photo using Live Text in Preview on Mac", "https://support.apple.com/guide/preview/prvw625a5b2c/mac"),
+           ("Apple: Use Live Text to interact with text in a photo on Mac", "https://support.apple.com/guide/photos/pht6bc6bd5f5/mac"),
+           ("Apple: Interact with text in a picture in Safari on Mac", "https://support.apple.com/guide/safari/ibrw20183ad7/mac"),
+           ("Apple: Change Language & Region settings on Mac", "https://support.apple.com/guide/mac-help/intl163/mac"),
+           ("Apple: macOS feature availability", "https://www.apple.com/macos/feature-availability/"),
+           ("Apple: Take screenshots or screen recordings on Mac", "https://support.apple.com/guide/mac-help/mh26782/mac")],
+  related=[],
+  more=[("Screenshot to clipboard on Mac", "{HOME}screenshot-to-clipboard-mac/", "Add Control to the shortcut, keep every copy."),
+        ("Where are screenshots saved on Mac?", "{HOME}where-are-screenshots-saved-mac/", "Find them, and choose another folder."),
+        ("Mintclip tips, with short clips", "{HOME}mintclip-tips/", "Search inside images, paste with one click, pin."),
+        ("How to convert WebP and PNG to JPG on Mac", "{HOME}convert-images-to-jpg-mac/", "Preview, Finder, or a whole batch on the shelf.")],
+  alt="lay-chu-tu-anh-mac"),
+
+# 84. lay-chu-tu-anh-mac (VI)
+dict(
+  lang="vi", slug="lay-chu-tu-anh-mac", topic="start", date="2026-12-19", read="5 phút đọc", layout="A",
+  title="Lấy chữ từ ảnh trên Mac, cả tiếng Việt (2026) | Tidymint",
+  desc="Lấy chữ từ ảnh, ảnh chụp màn hình trên Mac bằng Văn bản trực tiếp trong Xem trước, Ảnh, Safari, hoặc copy chữ tiếng Việt từ nhiều ảnh một lúc bằng Mintdrop.",
+  crumb="Lấy chữ từ ảnh",
+  h1="Cách lấy chữ từ ảnh trên Mac",
+  dek="Văn bản trực tiếp của macOS cho bạn chọn chữ trong ảnh để copy. Đây là cách làm trong Xem trước, Ảnh, Safari, và cách lấy chữ tiếng Việt từ nhiều ảnh một lúc.",
+  side="Lấy chữ từ nhiều ảnh một lần, ngay trên kệ.",
+  tldr="",
+  toc=[("xem-truoc", "Lấy chữ bằng Xem trước"),
+       ("anh", "Lấy chữ trong app Ảnh"),
+       ("safari", "Lấy chữ từ hình trong Safari"),
+       ("khong-chon-duoc", "Khi không chọn được chữ"),
+       ("tidymint", "Lấy chữ từ nhiều ảnh bằng Mintdrop"),
+       ("faq", "Câu hỏi thường gặp")],
+  howto=("Lấy chữ từ ảnh trên Mac",
+         ["Mở ảnh bằng Xem trước.",
+          "Kéo chuột qua phần chữ để chọn.",
+          "Giữ Control khi bấm vào phần đã chọn, chọn Sao chép văn bản.",
+          "Dán chữ vào chỗ cần bằng Command-V."]),
+  body='''
+<p>Bạn bè gửi ảnh chụp màn hình một địa chỉ, hoặc bạn có ảnh chụp hoá đơn. Bạn cần phần chữ trong đó, gõ lại thì lâu và dễ sai.</p>
+<p class="answer"><b>Trả lời ngắn:</b> mở ảnh bằng <b>Xem trước</b>, kéo chuột qua phần chữ, giữ Control khi bấm vào rồi chọn <b>Sao chép văn bản</b>. Trong app <b>Ảnh</b>, giữ Control khi bấm vào chữ, chọn <b>Sao chép văn bản</b>, hoặc nhấn <kbd>⌘</kbd> <kbd>C</kbd>. Đây là tính năng Văn bản trực tiếp, chưa có cho mọi ngôn ngữ. Chữ tiếng Việt, hoặc nhiều ảnh một lúc, thì dùng <b>Lấy chữ từ ảnh</b> trên kệ Mintdrop.</p>
+<div class="tbl"><table class="ways"><tr><th>Cách</th><th>Dùng cho</th><th>Ghi chú</th></tr>
+<tr><td>Xem trước: chọn chữ, Sao chép văn bản</td><td>Ảnh hay ảnh chụp màn hình mở bằng Xem trước</td><td>Văn bản trực tiếp, có sẵn trong macOS</td></tr>
+<tr><td>Ảnh: Sao chép văn bản</td><td>Ảnh trong thư viện Ảnh</td><td>Văn bản trực tiếp, nhấn <kbd>⌘</kbd> <kbd>C</kbd> cũng được</td></tr>
+<tr><td>Safari: chọn chữ, Sao chép</td><td>Hình trên trang web</td><td>Văn bản trực tiếp, có sẵn trong macOS</td></tr>
+<tr><td>Mintdrop: Làm nhanh → Lấy chữ từ ảnh</td><td>Mọi ảnh trên kệ</td><td>Tidymint Plus, đọc được tiếng Việt</td></tr></table></div>
+
+<h2 id="xem-truoc">Lấy chữ từ ảnh bằng Xem trước</h2>
+<p>Hợp với ảnh chụp màn hình hay ảnh bất kỳ đã lưu trên Mac.</p>
+<ol>
+<li>Mở ảnh bằng <b>Xem trước</b>.</li>
+<li>Kéo chuột qua phần chữ để chọn.</li>
+<li>Giữ Control khi bấm vào phần đã chọn, rồi chọn <b>Sao chép văn bản</b>.</li>
+<li>Dán vào chỗ cần bằng <kbd>⌘</kbd> <kbd>V</kbd>.</li>
+</ol>
+<p>Chữ đã nằm trong Bảng nhớ tạm, dán vào ghi chú, email hay biểu mẫu đều được.</p>
+
+<h2 id="anh">Lấy chữ trong app Ảnh</h2>
+<p>Hợp khi ảnh nằm trong thư viện Ảnh, như ảnh chụp biển hiệu hay một trang sách.</p>
+<ol>
+<li>Trong app <b>Ảnh</b>, mở một ảnh có chữ.</li>
+<li>Đưa con trỏ lên phần chữ, giữ Control khi bấm, rồi chọn <b>Sao chép văn bản</b>. Hoặc nhấn <kbd>⌘</kbd> <kbd>C</kbd>.</li>
+</ol>
+<p>Cùng menu đó còn có <b>Tra cứu</b>, <b>Dịch</b>, <b>Chia sẻ văn bản</b> và <b>Mở liên kết</b> khi trong ảnh có link.</p>
+
+<h2 id="safari">Lấy chữ từ hình trong Safari</h2>
+<p>Hợp với hình trên trang web, không cần tải về.</p>
+<ol>
+<li>Kéo chuột qua phần chữ trong hình.</li>
+<li>Giữ Control khi bấm vào, rồi chọn <b>Sao chép</b>.</li>
+</ol>
+
+<h2 id="khong-chon-duoc">Khi không chọn được chữ</h2>
+<ul>
+<li><b>Trong Xem trước,</b> chọn <b>Công cụ → Lựa chọn văn bản</b>, rồi kéo chọn lại.</li>
+<li><b>Xem cài đặt.</b> Apple ghi Văn bản trực tiếp ở <code>Cài đặt hệ thống › Cài đặt chung › Ngôn ngữ &amp; Vùng</code>, với dòng "Chọn văn bản trong hình ảnh để sao chép hoặc thực hiện hành động."</li>
+<li><b>Xem ngôn ngữ.</b> Văn bản trực tiếp chưa có ở mọi vùng, mọi ngôn ngữ. Danh sách của Apple cho macOS có tiếng Anh, Trung, Pháp, Đức, Ý, Bồ Đào Nha, nhưng chưa có tiếng Việt (tính tới tháng 12/2026).</li>
+</ul>
+<div class="ptip"><p><b>Mẹo:</b> muốn lấy chữ đang hiện trên màn hình, nhấn <kbd>⇧</kbd> <kbd>⌘</kbd> <kbd>4</kbd> rồi kéo quanh phần chữ. Ảnh chụp lưu ra màn hình nền: mở bằng Xem trước và copy chữ.</p></div>
+
+<h2 id="tidymint">Lấy chữ từ nhiều ảnh trên kệ Mintdrop</h2>
+<p>Mintdrop là kệ thả file nổi của Tidymint. Làm nhanh, phần của Mintdrop Plus, đọc mọi ảnh bạn chọn và đưa toàn bộ chữ vào Bảng nhớ tạm trong một lần. Mintdrop đọc tiếng Việt và tiếng Anh trước, rồi tới các ngôn ngữ khác của Mac mà macOS đọc được. Bật kệ ở <b>CÔNG CỤ › Mintdrop</b>.</p>
+<ol>
+<li>Thả các ảnh lên kệ: lắc chuột khi đang kéo, hoặc nhấn <kbd>⌃</kbd> <kbd>⌥</kbd> <kbd>S</kbd> trước.</li>
+<li>Chọn những ảnh cần lấy chữ, hoặc không chọn gì để đọc hết.</li>
+<li>Bấm <b>Làm nhanh</b> ở cuối kệ, hoặc bấm chuột phải vào một dòng.</li>
+<li>Chọn <b>Lấy chữ từ ảnh</b>, rồi dán bằng <kbd>⌘</kbd> <kbd>V</kbd>.</li>
+</ol>
+<figure class="fig-app wide"><video src="../../videos/mintdrop/copy-text-from-image-vi.mp4" autoplay muted loop playsinline preload="metadata" width="1280" height="720" aria-label="Lấy chữ từ ảnh trên kệ Mintdrop, rồi dán chữ của cả hai ảnh vào một ghi chú."></video><figcaption>Lấy chữ từ ảnh trên kệ Mintdrop, rồi dán chữ của cả hai ảnh vào một ghi chú.</figcaption></figure>
+<p>Chữ được đọc ngay trên Mac, không tải ảnh lên đâu cả. Nhiều ảnh thì chữ của mỗi ảnh nằm dưới tên file của nó, cách nhau một dòng trống. Kệ báo đã chép bao nhiêu ký tự, hoặc báo không thấy chữ trong ảnh. Ảnh giữ nguyên.</p>
+<h3>Tìm lại ảnh đã copy bằng chữ trong ảnh</h3>
+<p>Mintclip, phần lịch sử copy trong Tidymint, đọc chữ trong các ảnh bạn copy. Mintclip không chép chữ ra: bạn gõ một chữ, nó tìm ra ảnh. Bật ở <b>CÔNG CỤ › Mintclip</b>, nhấn <kbd>⌃</kbd> <kbd>⌥</kbd> <kbd>V</kbd>, rồi gõ một chữ bạn nhớ.</p>
+<p>Tìm trong ảnh đã copy là miễn phí, cho 100 mục gần nhất. Lấy chữ từ ảnh có trong Mintdrop Plus, mua một lần. <a href="{HOME}plus/">Xem Mintdrop Plus có gì</a>.</p>
+''',
+  faq=[("Lấy chữ từ ảnh chụp màn hình trên Mac thế nào?",
+        "Mở ảnh chụp bằng Xem trước, kéo chuột qua phần chữ, giữ Control khi bấm rồi chọn Sao chép văn bản. Ảnh chụp bằng phím tắt được lưu ra màn hình nền dạng PNG, bấm hai lần vào ảnh ở đó để mở."),
+       ("Vì sao không chọn được chữ trong ảnh trên Mac?",
+        "Trong Xem trước, chọn Công cụ, rồi Lựa chọn văn bản. Văn bản trực tiếp chưa có cho mọi ngôn ngữ, nên xem chữ trong ảnh là tiếng gì. Apple ghi mục này ở Cài đặt hệ thống, Cài đặt chung, Ngôn ngữ & Vùng."),
+       ("Văn bản trực tiếp có đọc được tiếng Việt không?",
+        "Danh sách ngôn ngữ Văn bản trực tiếp của Apple cho macOS chưa có tiếng Việt, tính tới tháng 12/2026. Lấy chữ từ ảnh của Mintdrop đọc được tiếng Việt, bằng phần nhận dạng chữ có sẵn của macOS, ngay trên máy."),
+       ("Mintdrop có tải ảnh của tôi lên mạng để đọc không?",
+        "Không. Mintdrop đọc chữ bằng phần nhận dạng chữ của chính macOS, ngay trên Mac, và chữ chỉ được đưa vào Bảng nhớ tạm. Mintclip cũng đọc ảnh đã copy theo cách đó để tìm kiếm, không gửi gì ra ngoài.")],
+  sources=[("Apple: Tương tác với văn bản trong ảnh bằng Văn bản trực tiếp trong Xem trước", "https://support.apple.com/vi-vn/guide/preview/prvw625a5b2c/mac"),
+           ("Apple: Sử dụng Văn bản trực tiếp để tương tác với văn bản trong ảnh trên máy Mac", "https://support.apple.com/vi-vn/guide/photos/pht6bc6bd5f5/mac"),
+           ("Apple: Tương tác với văn bản trong hình ảnh trong Safari trên máy Mac", "https://support.apple.com/vi-vn/guide/safari/ibrw20183ad7/mac"),
+           ("Apple: Thay đổi cài đặt Ngôn ngữ & Vùng trên máy Mac", "https://support.apple.com/vi-vn/guide/mac-help/intl163/mac"),
+           ("Apple: macOS, Tính năng khả dụng", "https://www.apple.com/vn/macos/feature-availability/"),
+           ("Apple: Chụp ảnh màn hình hoặc ghi màn hình trên máy Mac", "https://support.apple.com/vi-vn/guide/mac-help/mh26782/mac")],
+  related=[],
+  more=[("Cách chụp màn hình MacBook", "{HOME}chup-man-hinh-macbook/", "Phím tắt, chụp vào Bảng nhớ tạm, giữ lại mọi ảnh."),
+        ("Ảnh chụp màn hình lưu ở đâu trên Mac?", "{HOME}anh-chup-man-hinh-luu-o-dau-mac/", "Tìm ảnh đã chụp, và đổi thư mục lưu."),
+        ("Mẹo dùng Mintclip, có clip ngắn", "{HOME}meo-mintclip/", "Tìm cả chữ trong ảnh, bấm một lần để dán, ghim."),
+        ("Cách chuyển WebP, PNG sang JPG trên Mac", "{HOME}chuyen-webp-png-sang-jpg-mac/", "Xem trước, Finder, hoặc cả loạt trên kệ.")],
+  alt="copy-text-from-image-mac"),
+
+]
+
+
+# --- Wave 9, part B, input and backups: drag and drop, emoji, Time Machine backups (items 85 to 87), 19/12/2026, layout A.
+GUIDES += [
+
+# 85. drag-and-drop-mac (EN)
+dict(
+  lang="en", slug="drag-and-drop-mac", topic="start", date="2026-12-19", read="5 min read", layout="A",
+  title="How to Drag and Drop on Mac: Mouse and Trackpad | Tidymint",
+  desc="Drag and drop on Mac with a mouse or trackpad, turn on three finger drag or drag lock, hold Option to copy, and collect files from many folders on a shelf.",
+  crumb="Drag and drop",
+  h1="How to Drag and Drop on Mac",
+  dek="Move files, copy them, or drop a picture into an email. How dragging works with a mouse and a trackpad, which keys change what a drop does, and how to drag without holding the click.",
+  side="Collect files from several folders on one shelf.",
+  tldr="",
+  toc=[("basics", "Drag and drop with a mouse or trackpad"),
+       ("trackpad", "Drag on a trackpad without holding the click"),
+       ("keys", "Copy, move or make an alias as you drag"),
+       ("shelf", "Collect files on a shelf with Mintdrop"),
+       ("faq", "FAQ")],
+  howto=("Drag and drop an item on Mac",
+         ["Select the item you want to drag, such as a file, an image or some text.",
+          "Press and hold the mouse button or the trackpad.",
+          "Move the item to its new place. Hold Option to copy it instead of moving it.",
+          "Let go to drop it."]),
+  body='''
+<p>A photo sits in Downloads and you want it in a folder on the desktop, or in the email you're writing. Dragging it there takes one move, no menu needed.</p>
+<p class="answer"><b>The short answer:</b> select the item, press and hold the mouse or trackpad, move it to the new place and let go. Hold <kbd>⌥</kbd> Option while you drag to copy it instead of moving it. On a trackpad, you can turn on three finger drag in <b>Accessibility → Pointer Control → Trackpad Options</b>.</p>
+<div class="tbl"><table class="ways"><tr><th>Way</th><th>Works on</th><th>Keys or clicks</th></tr>
+<tr><td>Click and hold</td><td>Any mouse or trackpad</td><td>Hold the button, move, let go</td></tr>
+<tr><td>Three finger drag</td><td>Trackpads with Force Touch</td><td>Turn on in Pointer Control</td></tr>
+<tr><td>Copy while dragging</td><td>Files, folders, text</td><td>Hold <kbd>⌥</kbd> as you drag</td></tr>
+<tr><td>Mintdrop shelf</td><td>Files from several places</td><td>Shake the pointer, or <kbd>⌃</kbd> <kbd>⌥</kbd> <kbd>S</kbd></td></tr></table></div>
+
+<h2 id="basics">Drag and drop with a mouse or trackpad</h2>
+<p>This works almost everywhere on a Mac: files and folders in Finder, an image into an email, a block of text inside a document. The steps are the same with a mouse and with a trackpad.</p>
+<ol>
+<li>Select the item you want to drag, such as a file, an image or some text.</li>
+<li>Press and hold the mouse button or the trackpad.</li>
+<li>Keep holding while you move the item to its new place.</li>
+<li>Let go to drop it there.</li>
+</ol>
+<p>A file dropped on a folder of the same disk moves into that folder. Text dragged inside a document moves to the new spot, and an image dropped into an email is added to it. To take several files at once, select them first: see <a href="{HOME}select-multiple-files-mac/">how to select multiple files on Mac</a>.</p>
+<div class="ptip"><p><b>Pro tip:</b> drag a file over an app's icon in the Dock to open it in that app. For example, drop a document on the Pages icon to open it in Pages.</p></div>
+
+<h2 id="trackpad">Drag on a trackpad without holding the click</h2>
+<p>Holding the trackpad down while you move gets tiring on a long drag. macOS has other dragging styles for the trackpad, in Accessibility settings.</p>
+<ol>
+<li>Choose <b>Apple menu → System Settings</b>, click <b>Accessibility</b>, then click <b>Pointer Control</b>.</li>
+<li>Click <b>Trackpad Options</b>.</li>
+<li>Turn on <b>Use trackpad for dragging</b>, then choose a <b>Dragging style</b>.</li>
+<li>Click <b>OK</b>.</li>
+</ol>
+<p>On older versions of macOS, look for <b>Mouse &amp; Trackpad</b> and <b>Enable dragging</b> instead. The three styles:</p>
+<ul>
+<li><b>Three Finger Drag:</b> put three fingers on the item and move them. Lift your fingers to drop it. It needs a trackpad that supports Force Touch.</li>
+<li><b>With Drag Lock:</b> double-tap the item, then drag without lifting your finger after the second tap. The drag goes on when you lift your finger, and stops when you tap once.</li>
+<li><b>Without Drag Lock:</b> the same double-tap, but the item stops moving when you lift your finger. It can still move for a fraction of a second, so you can put your finger back if it reached the edge. Tap once to stop it at once.</li>
+</ul>
+
+<h2 id="keys">Copy, move or make an alias as you drag</h2>
+<p>What a drop does depends on where it lands and which key you hold. Press the key while you drag, before you let go.</p>
+<ul>
+<li><b>No key, same disk:</b> the item moves.</li>
+<li><b>No key, another disk:</b> the item is copied, and the original stays.</li>
+<li><b>Hold <kbd>⌥</kbd> Option:</b> the item is copied. The pointer changes to show it.</li>
+<li><b>Hold <kbd>⌘</kbd> Command, to another disk:</b> the item moves instead of being copied.</li>
+<li><b>Hold <kbd>⌥</kbd> <kbd>⌘</kbd>:</b> macOS makes an alias of the item, and the original stays where it is.</li>
+</ul>
+<h3>Open a folder while you drag</h3>
+<p>The folder you need may be inside another one. With <b>Spring-loading</b> on, drag the item to a folder and hold it there: the folder opens, so you can drop the item inside. You find Spring-loading in <b>Accessibility → Pointer Control</b>, with <b>Spring-loading speed</b> to set how long you hold before a folder opens.</p>
+
+<h2 id="shelf">Collect files on a shelf with Mintdrop</h2>
+<p>Good for you when the files sit in different folders, or the place they go isn't open yet. Mintdrop, the drop shelf in Tidymint, holds them while you get there. The files stay where they are: the shelf only keeps a list.</p>
+<ol>
+<li>In Tidymint, choose <b>Tools → Mintdrop</b> and click <b>Turn on</b>. No permission is needed.</li>
+<li>Drag files and shake the pointer, or press <kbd>⌃</kbd> <kbd>⌥</kbd> <kbd>S</kbd>. The shelf opens: drop the files on it.</li>
+<li>Gather more files from other folders the same way.</li>
+<li>Open the destination, then drag the files off the shelf to where they belong.</li>
+</ol>
+<figure class="fig-app fig-vid wide"><video src="../videos/mintdrop/shake-open-shelf-en.mp4" autoplay loop muted playsinline preload="metadata" width="1280" height="720" aria-label="Drag files in Finder and shake the pointer: the Mintdrop shelf opens right under it."></video><figcaption>Drag files in Finder and shake the pointer: the Mintdrop shelf opens right under it.</figcaption></figure>
+<p>Dragging off the shelf works as in Finder: the same disk moves, another disk copies, and Option copies. Dropped in the wrong folder? <b>Undo</b> on the shelf puts the files back. More in <a href="{HOME}mintdrop-drop-shelf-mac/">gather files on one floating shelf</a>.</p>
+<p>The free shelf holds up to 5 items, and you drag them out one at a time. Mintdrop Plus has no item limit and drags the whole group in one move, a one-time purchase: see the <a href="{HOME}plus/">Plus page</a>.</p>
+''',
+  faq=[("How do you drag and drop on a Mac trackpad?",
+        "Select the item, press and hold the trackpad, move your finger to the new place and let go. To drag without pressing down, turn on three finger drag in System Settings, Accessibility, Pointer Control, Trackpad Options."),
+       ("How do I copy a file instead of moving it when I drag?",
+        "Hold the Option key while you drag, then let go. The pointer changes to show a copy. Dragging to another disk copies on its own; hold Command as you drag to move the file there instead."),
+       ("What is drag lock on a Mac trackpad?",
+        "A dragging style in Pointer Control, Trackpad Options. Double-tap an item and drag without lifting after the second tap. The drag goes on when you lift your finger, and stops when you tap the trackpad once."),
+       ("Why can't I drag and drop on my Mac?",
+        "Finder may have stopped responding: press Option-Command-Esc, select Finder and click Relaunch. If dragging fails in every app, restart your Mac. On a trackpad, check the dragging style in Pointer Control, Trackpad Options.")],
+  sources=[("Apple: Drag and drop items on Mac", "https://support.apple.com/guide/mac-help/mh35852/mac"),
+           ("Apple: Turn on three finger drag for your Mac trackpad", "https://support.apple.com/102341"),
+           ("Apple: Change Pointer Control settings for accessibility on Mac", "https://support.apple.com/guide/mac-help/unac899/mac"),
+           ("Apple: Use Multi-Touch gestures on Mac", "https://support.apple.com/102482"),
+           ("Apple: Mac keyboard shortcuts", "https://support.apple.com/102650"),
+           ("Apple: Use the Dock on Mac", "https://support.apple.com/guide/mac-help/mh35859/mac")],
+  related=[],
+  more=[("Drag and Drop Not Working on Mac?", "{HOME}drag-and-drop-not-working-mac/", "What to check when files won't drag."),
+        ("Gather files on one floating shelf", "{HOME}mintdrop-drop-shelf-mac/", "Drag files from several folders, then drop each where it goes."),
+        ("How to Select Multiple Files on Mac", "{HOME}select-multiple-files-mac/", "Command-click, Shift-click, drag a box, select all."),
+        ("How to Copy, Cut and Paste on Mac", "{HOME}how-to-copy-and-paste-on-mac/", "Every way to copy, cut and paste, files included.")],
+  alt="cach-keo-tha-tren-mac"),
+
+# 85. cach-keo-tha-tren-mac (VI)
+dict(
+  lang="vi", slug="cach-keo-tha-tren-mac", topic="start", date="2026-12-19", read="5 phút đọc", layout="A",
+  title="Cách kéo thả trên Mac: chuột, bàn di chuột (2026) | Tidymint",
+  desc="Cách kéo thả trên Mac bằng chuột hay bàn di chuột, bật kéo bằng ba ngón tay hoặc khoá kéo, giữ Option để sao chép, và gom file từ nhiều thư mục lên một kệ.",
+  crumb="Kéo thả",
+  h1="Cách kéo thả trên Mac",
+  dek="Chuyển file, sao chép file, hay thả ảnh vào email. Cách kéo bằng chuột và bàn di chuột, phím nào đổi việc một lần thả, và cách kéo mà không giữ nút bấm.",
+  side="Gom file từ nhiều thư mục lên một kệ.",
+  tldr="",
+  toc=[("co-ban", "Kéo thả bằng chuột hoặc bàn di chuột"),
+       ("ban-di-chuot", "Kéo trên bàn di chuột mà không giữ nút bấm"),
+       ("phim", "Sao chép, chuyển hay tạo bí danh khi kéo"),
+       ("ke", "Gom file lên kệ bằng Mintdrop"),
+       ("faq", "Câu hỏi thường gặp")],
+  howto=("Kéo thả một mục trên Mac",
+         ["Chọn mục muốn kéo, như một file, một ảnh hay một đoạn chữ.",
+          "Nhấn và giữ nút chuột hoặc bàn di chuột.",
+          "Đưa mục tới chỗ mới. Giữ Option để sao chép thay vì chuyển.",
+          "Thả tay để thả mục vào đó."]),
+  body='''
+<p>Một tấm ảnh nằm trong Tải về, bạn muốn bỏ nó vào một thư mục ngoài màn hình nền, hay vào email đang viết. Kéo nó tới đó chỉ mất một thao tác, không cần menu nào.</p>
+<p class="answer"><b>Trả lời ngắn:</b> chọn mục, nhấn và giữ chuột hoặc bàn di chuột, đưa tới chỗ mới rồi thả tay. Giữ <kbd>⌥</kbd> Option trong lúc kéo để sao chép thay vì chuyển. Trên bàn di chuột, bạn có thể bật kéo bằng ba ngón tay ở <b>Trợ năng → Điều khiển con trỏ → Tùy chọn bàn di chuột</b>.</p>
+<div class="tbl"><table class="ways"><tr><th>Cách</th><th>Dùng được với</th><th>Phím hoặc thao tác</th></tr>
+<tr><td>Bấm và giữ</td><td>Mọi chuột, bàn di chuột</td><td>Giữ nút, đưa đi, thả tay</td></tr>
+<tr><td>Kéo bằng ba ngón tay</td><td>Bàn di chuột có Force Touch</td><td>Bật trong Điều khiển con trỏ</td></tr>
+<tr><td>Sao chép khi kéo</td><td>File, thư mục, chữ</td><td>Giữ <kbd>⌥</kbd> khi kéo</td></tr>
+<tr><td>Kệ Mintdrop</td><td>File từ nhiều nơi</td><td>Lắc con trỏ, hoặc <kbd>⌃</kbd> <kbd>⌥</kbd> <kbd>S</kbd></td></tr></table></div>
+
+<h2 id="co-ban">Kéo thả bằng chuột hoặc bàn di chuột</h2>
+<p>Cách này dùng được gần như khắp nơi trên Mac: file và thư mục trong Finder, ảnh vào email, một đoạn chữ trong tài liệu. Chuột hay bàn di chuột đều làm cùng các bước.</p>
+<ol>
+<li>Chọn mục muốn kéo, như một file, một ảnh hay một đoạn chữ.</li>
+<li>Nhấn và giữ nút chuột hoặc bàn di chuột.</li>
+<li>Vẫn giữ, đưa mục tới chỗ mới.</li>
+<li>Thả tay để thả mục vào đó.</li>
+</ol>
+<p>File thả lên một thư mục trên cùng ổ sẽ được chuyển vào thư mục đó. Chữ kéo trong tài liệu sẽ chuyển tới chỗ mới, còn ảnh thả vào email sẽ được thêm vào thư. Muốn mang nhiều file một lần, chọn chúng trước: xem <a href="{HOME}chon-nhieu-file-mac/">cách chọn nhiều file trên Mac</a>.</p>
+<div class="ptip"><p><b>Mẹo:</b> kéo một file lên icon của app trong Dock để mở file bằng app đó. Ví dụ, thả một tài liệu lên icon Pages để mở nó trong Pages.</p></div>
+
+<h2 id="ban-di-chuot">Kéo trên bàn di chuột mà không giữ nút bấm</h2>
+<p>Vừa giữ bàn di chuột vừa di ngón tay thì mỏi khi kéo xa. macOS có thêm vài kiểu kéo cho bàn di chuột, nằm trong cài đặt Trợ năng.</p>
+<ol>
+<li>Chọn <b>menu Apple → Cài đặt hệ thống</b>, bấm <b>Trợ năng</b>, rồi bấm <b>Điều khiển con trỏ</b>.</li>
+<li>Bấm <b>Tùy chọn bàn di chuột</b>.</li>
+<li>Bật <b>Sử dụng bàn di chuột để kéo</b>, rồi chọn <b>Kiểu kéo</b>.</li>
+<li>Bấm <b>OK</b>.</li>
+</ol>
+<p>Ở bản macOS cũ, tên mục là <b>Chuột &amp; Bàn di chuột</b> và <b>Bật chức năng kéo</b>. Ba kiểu kéo:</p>
+<ul>
+<li><b>Kéo bằng ba ngón tay:</b> đặt ba ngón lên mục rồi di ngón tay. Nhấc ngón tay lên là thả. Cần bàn di chuột hỗ trợ Force Touch.</li>
+<li><b>Có Khóa kéo:</b> chạm hai lần vào mục, rồi kéo mà không nhấc ngón tay sau lần chạm thứ hai. Nhấc ngón tay lên thì vẫn đang kéo; chạm một lần thì dừng.</li>
+<li><b>Không có Khóa kéo:</b> cũng chạm hai lần, nhưng mục dừng khi bạn nhấc ngón tay. Mục vẫn di được thêm một tích tắc, để bạn kịp đặt lại ngón tay nếu đã chạm mép. Chạm một lần để dừng ngay.</li>
+</ul>
+
+<h2 id="phim">Sao chép, chuyển hay tạo bí danh khi kéo</h2>
+<p>Một lần thả làm gì tuỳ vào chỗ thả và phím bạn giữ. Nhấn phím trong lúc kéo, trước khi thả tay.</p>
+<ul>
+<li><b>Không giữ phím, cùng ổ:</b> mục được chuyển đi.</li>
+<li><b>Không giữ phím, sang ổ khác:</b> mục được sao chép, bản gốc vẫn ở chỗ cũ.</li>
+<li><b>Giữ <kbd>⌥</kbd> Option:</b> mục được sao chép. Con trỏ đổi hình để báo.</li>
+<li><b>Giữ <kbd>⌘</kbd> Command, sang ổ khác:</b> mục được chuyển đi thay vì sao chép.</li>
+<li><b>Giữ <kbd>⌥</kbd> <kbd>⌘</kbd>:</b> macOS tạo bí danh của mục, bản gốc vẫn ở chỗ cũ.</li>
+</ul>
+<h3>Mở thư mục trong lúc kéo</h3>
+<p>Thư mục cần tới có khi nằm trong thư mục khác. Khi bật <b>Nảy ra</b> (Spring-loading), kéo mục tới một thư mục rồi giữ yên: thư mục tự mở để bạn thả mục vào trong. Mục này nằm ở <b>Trợ năng → Điều khiển con trỏ</b>, kèm <b>Tốc độ khi tải lò xo</b> để chỉnh phải giữ bao lâu thì thư mục mở.</p>
+
+<h2 id="ke">Gom file lên kệ bằng Mintdrop</h2>
+<p>Hợp với bạn khi file nằm rải rác nhiều thư mục, hoặc nơi cần tới chưa mở. Mintdrop, kệ thả file của Tidymint, giữ file giúp bạn trong lúc đó. File vẫn nằm nguyên chỗ cũ: kệ chỉ giữ danh sách.</p>
+<ol>
+<li>Trong Tidymint, chọn <b>Công cụ → Mintdrop</b>, bấm <b>Bật Mintdrop</b>. Không cần cấp quyền gì.</li>
+<li>Kéo file rồi lắc con trỏ, hoặc nhấn <kbd>⌃</kbd> <kbd>⌥</kbd> <kbd>S</kbd>. Kệ hiện ra: thả file lên kệ.</li>
+<li>Gom thêm file từ thư mục khác theo cách đó.</li>
+<li>Mở nơi cần tới, rồi kéo file trên kệ thả vào đúng chỗ.</li>
+</ol>
+<figure class="fig-app fig-vid wide"><video src="../../videos/mintdrop/shake-open-shelf-vi.mp4" autoplay loop muted playsinline preload="metadata" width="1280" height="720" aria-label="Kéo file trong Finder rồi lắc chuột: kệ Mintdrop mở ngay dưới con trỏ."></video><figcaption>Kéo file trong Finder rồi lắc chuột: kệ Mintdrop mở ngay dưới con trỏ.</figcaption></figure>
+<p>Kéo file ra khỏi kệ cũng như trong Finder: cùng ổ thì chuyển, sang ổ khác thì sao chép, giữ Option thì sao chép. Thả nhầm thư mục? Bấm <b>Hoàn tác</b> trên kệ để đưa file về chỗ cũ. Xem thêm <a href="{HOME}mintdrop-ke-tha-file-mac/">cách gom file từ nhiều nơi về một kệ</a>.</p>
+<p>Kệ miễn phí chứa tối đa 5 món, và bạn kéo ra từng file một. Mintdrop Plus không giới hạn số món và kéo cả nhóm đi trong một lần, mua một lần: xem <a href="{HOME}plus/">trang Plus</a>.</p>
+''',
+  faq=[("Kéo thả trên bàn di chuột Mac thế nào?",
+        "Chọn mục, nhấn và giữ bàn di chuột, di ngón tay tới chỗ mới rồi thả. Muốn kéo mà không phải nhấn, bật kéo bằng ba ngón tay ở Cài đặt hệ thống, Trợ năng, Điều khiển con trỏ, Tùy chọn bàn di chuột."),
+       ("Làm sao sao chép file thay vì chuyển khi kéo?",
+        "Giữ phím Option trong lúc kéo rồi thả tay. Con trỏ đổi hình để báo là sao chép. Kéo sang ổ khác thì tự sao chép; giữ Command khi kéo nếu muốn chuyển hẳn file sang ổ đó."),
+       ("Khóa kéo trên bàn di chuột Mac là gì?",
+        "Là một kiểu kéo trong Điều khiển con trỏ, Tùy chọn bàn di chuột. Chạm hai lần vào mục rồi kéo, không nhấc ngón tay sau lần chạm thứ hai. Nhấc ngón tay thì vẫn kéo tiếp, chạm một lần thì dừng."),
+       ("Vì sao Mac không kéo thả được?",
+        "Có thể Finder không phản hồi: nhấn Option-Command-Esc, chọn Finder rồi bấm Khởi chạy lại. Nếu app nào cũng không kéo được, khởi động lại máy. Trên bàn di chuột, kiểm kiểu kéo ở Điều khiển con trỏ, Tùy chọn bàn di chuột.")],
+  sources=[("Apple: Kéo và thả các mục trên máy Mac", "https://support.apple.com/vi-vn/guide/mac-help/mh35852/mac"),
+           ("Apple: Bật tính năng kéo bằng ba ngón tay cho bàn di chuột Mac", "https://support.apple.com/vi-vn/102341"),
+           ("Apple: Thay đổi cài đặt Điều khiển con trỏ cho trợ năng trên máy Mac", "https://support.apple.com/vi-vn/guide/mac-help/unac899/mac"),
+           ("Apple: Sử dụng cử chỉ Multi-Touch trên máy Mac", "https://support.apple.com/vi-vn/102482"),
+           ("Apple: Phím tắt trên máy Mac", "https://support.apple.com/vi-vn/102650"),
+           ("Apple: Sử dụng Dock trên máy Mac", "https://support.apple.com/vi-vn/guide/mac-help/mh35859/mac")],
+  related=[],
+  more=[("Kéo thả file không được trên MacBook", "{HOME}keo-tha-khong-duoc-mac/", "Kiểm gì khi file không kéo được."),
+        ("Gom file từ nhiều nơi về một kệ", "{HOME}mintdrop-ke-tha-file-mac/", "Kéo file từ nhiều thư mục, rồi thả từng file đúng chỗ."),
+        ("Cách chọn nhiều file trên Mac", "{HOME}chon-nhieu-file-mac/", "Command, Shift, khoanh vùng, chọn tất cả."),
+        ("Cách copy, paste trên MacBook", "{HOME}cach-copy-paste-tren-macbook/", "Đủ mọi cách copy, cắt, dán, kể cả file.")],
+  alt="drag-and-drop-mac"),
+
+# 86. emoji-keyboard-mac (EN)
+dict(
+  lang="en", slug="emoji-keyboard-mac", topic="start", date="2026-12-19", read="5 min read", layout="A",
+  title="Emoji Keyboard on Mac: Shortcut, Symbols, Accents | Tidymint",
+  desc="Open the emoji keyboard on Mac with Fn-E or Control-Command-Space, search emoji, pick a skin tone, keep favorites, and type symbols like © with Option keys.",
+  crumb="Emoji keyboard",
+  h1="How to Use the Emoji Keyboard on Mac",
+  dek="Emoji, arrows, currency signs and accented letters are all one shortcut away on a Mac. Here is how to open the emoji keyboard, find what you need fast, and keep your favorites close.",
+  side="Pin the emoji and symbols you paste often.",
+  tldr="",
+  toc=[("open", "Open the emoji keyboard"),
+       ("suggest", "Turn a word into an emoji as you type"),
+       ("viewer", "Find symbols in the full Character Viewer"),
+       ("favorites", "Keep the ones you use at the top"),
+       ("onekey", "Open it with one key"),
+       ("keys", "See which keys type a special character"),
+       ("mintclip", "Keep symbols you copy with Mintclip"),
+       ("faq", "FAQ")],
+  howto=("Insert an emoji on Mac",
+         ["Click where the emoji should go.",
+          "Press Fn-E (Globe-E), Control-Command-Space, or choose Edit > Emoji & Symbols.",
+          "Type a word in the search field, or browse the emoji.",
+          "Click the emoji to insert it. In the expanded viewer, double-click it."]),
+  body='''
+<p>You want a 👍 in a message, or the © sign in a document. There's no key for either, but macOS keeps a whole keyboard of emoji and symbols one shortcut away.</p>
+<p class="answer"><b>The short answer:</b> press <kbd>Fn</kbd> <kbd>E</kbd> (Globe-E) or <kbd>⌃</kbd> <kbd>⌘</kbd> <kbd>Space</kbd>, or choose <b>Edit → Emoji &amp; Symbols</b>. Type a word like "heart" in the search field, then click the emoji to insert it. Select one you use often and click <b>Add to Favorites</b>.</p>
+<div class="tbl"><table class="ways"><tr><th>Way</th><th>Good for</th><th>Keys or clicks</th></tr>
+<tr><td>Emoji &amp; Symbols</td><td>Emoji, arrows, symbols</td><td><kbd>Fn</kbd> <kbd>E</kbd> or <kbd>⌃</kbd> <kbd>⌘</kbd> <kbd>Space</kbd></td></tr>
+<tr><td>Emoji suggestions</td><td>Turning a word into an emoji</td><td>Type the word, then <kbd>Fn</kbd> <kbd>E</kbd></td></tr>
+<tr><td>Keyboard Viewer</td><td>Seeing which keys make © or é</td><td>Input menu → Show Keyboard Viewer</td></tr>
+<tr><td>Mintclip pins</td><td>A symbol you copied and paste often</td><td>Mintclip Plus</td></tr></table></div>
+
+<h2 id="open">Open the emoji keyboard</h2>
+<p>The emoji keyboard is called the Character Viewer. Besides emoji, it has symbols, accented letters and characters from other languages.</p>
+<ol>
+<li>Click where the emoji should go.</li>
+<li>Press <kbd>Fn</kbd> <kbd>E</kbd> (Globe-E) or <kbd>⌃</kbd> <kbd>⌘</kbd> <kbd>Space</kbd>. You can also choose <b>Edit → Emoji &amp; Symbols</b> in the app.</li>
+<li>To find an emoji fast, type a word or phrase, such as "laughing face", in the search field.</li>
+<li>Click the emoji to add it to your text.</li>
+</ol>
+<p>The emoji lands where your cursor was. In Mail and Messages, there's also an emoji button right in the window.</p>
+<h3>Pick another skin tone</h3>
+<p>Click and hold an emoji in the viewer to see its variations, such as different skin tones. Then click the one you want.</p>
+
+<h2 id="suggest">Turn a word into an emoji as you type</h2>
+<p>Good for you when you already know the word, and would rather not leave the keyboard.</p>
+<ol>
+<li>Type a common word or phrase, like "heart" or "thumbs up".</li>
+<li>Press <kbd>Fn</kbd> <kbd>E</kbd>.</li>
+<li>Press <kbd>Return</kbd> to replace the word with the suggested emoji, or choose another suggestion.</li>
+</ol>
+<p>If macOS has no emoji for that word, the Character Viewer opens instead, so you can search.</p>
+
+<h2 id="viewer">Find symbols in the full Character Viewer</h2>
+<p>For arrows, currency signs, maths symbols or bullets, the expanded viewer is quicker: it lists every category in a sidebar.</p>
+<ol>
+<li>Press <kbd>Fn</kbd> <kbd>E</kbd>.</li>
+<li>Click the Expand button in the upper-right corner of the viewer.</li>
+<li>Choose a category in the sidebar, or search for the symbol.</li>
+<li>Double-click a character to insert it.</li>
+</ol>
+<p>The Action pop-up menu in the expanded viewer has a few useful settings. <b>Customize List</b> picks which categories show. <b>Small</b>, <b>Medium</b> and <b>Large</b> change the size of the characters. <b>Clear Frequently Used Characters</b> empties the list of recent ones.</p>
+
+<h2 id="favorites">Keep the ones you use at the top</h2>
+<ol>
+<li>Press <kbd>Fn</kbd> <kbd>E</kbd>, or choose <b>Edit → Emoji &amp; Symbols</b>.</li>
+<li>If the viewer is collapsed, click the Expand button.</li>
+<li>Select an emoji or symbol, then click <b>Add to Favorites</b>.</li>
+</ol>
+<p>In the collapsed viewer, favorites sit at the top, below the emoji you used recently. In the expanded viewer, they have their own <b>Favorites</b> category in the sidebar.</p>
+<div class="ptip"><p><b>Pro tip:</b> type the same emoji many times a day? Make a text replacement for it, so that typing XD writes 😆. See <a href="{HOME}text-replacement-mac/">how to use text replacement on Mac</a>.</p></div>
+
+<h2 id="onekey">Open it with one key</h2>
+<p>You can set the Fn or Globe key to open emoji on its own, with no E.</p>
+<ol>
+<li>Choose <b>Apple menu → System Settings</b>, then click <b>Keyboard</b> in the sidebar. You may need to scroll down.</li>
+<li>Click the <b>Press fn key to</b> (or <b>Press 🌐 key to</b>) pop-up menu.</li>
+<li>Choose <b>Show Emoji &amp; Symbols</b>.</li>
+</ol>
+<p>Now one press of Fn shows emoji suggestions as you type, or opens the Character Viewer. To open the viewer from the menu bar as well, go to <b>Keyboard → Text Input</b>, click <b>Edit</b> and turn on <b>Show Input menu in menu bar</b>.</p>
+
+<h2 id="keys">See which keys type a special character</h2>
+<p>Many symbols are already on your keyboard, behind Option or Shift. The Keyboard Viewer shows you which key makes which character.</p>
+<ol>
+<li>Turn on the Input menu as above, if it isn't in the menu bar yet.</li>
+<li>Click the Input menu, then choose <b>Show Keyboard Viewer</b>.</li>
+<li>Press <kbd>⌥</kbd> Option, <kbd>⇧</kbd> Shift or both: the keys on screen show the characters they type.</li>
+<li>Press that key on your keyboard, or click it in the viewer.</li>
+</ol>
+<p>A key with an orange outline adds an accent to the next letter you type. For letters with accents, you can also press and hold a letter key, such as <kbd>a</kbd>, until the accent menu appears.</p>
+
+<h2 id="mintclip">Keep symbols you copy with Mintclip</h2>
+<p>Some characters you copy rather than pick: an arrow from a web page, a symbol from a colleague's message, a row of emoji you add to every reply. Mintclip, the clipboard history in Tidymint, keeps what you copy. Pin one and it stays at the top. Turn it on under <b>TOOLS › Mintclip</b>.</p>
+<ol>
+<li>Copy the symbol or emoji once.</li>
+<li>Press <kbd>⌃</kbd> <kbd>⌥</kbd> <kbd>V</kbd> to open the list.</li>
+<li>Click the pin beside the item. It moves to the top.</li>
+<li>Next time, open the list and click it to paste, or press <kbd>⌘</kbd> <kbd>1</kbd> for the first item.</li>
+</ol>
+<figure class="fig-app fig-vid wide"><video src="../videos/mintclip/pin-en.mp4" autoplay loop muted playsinline preload="metadata" width="1280" height="720" aria-label="Pin an item and it stays at the top of the Mintclip list."></video><figcaption>Pin an item and it stays at the top of the Mintclip list.</figcaption></figure>
+<p>Mintclip keeps what you copy, not what you insert from the Character Viewer, so copy the symbol once first. A pinned item stays when older items go and when you clear the history. Pins and ⌘1 to ⌘9 come with Mintclip Plus, a one-time purchase: see the <a href="{HOME}plus/">Plus page</a>.</p>
+''',
+  faq=[("What is the shortcut for the emoji keyboard on Mac?",
+        "Press Fn-E, or Globe-E on newer keyboards. Control-Command-Space opens the same Character Viewer. In most apps you can also choose Edit, then Emoji & Symbols. Click an emoji to insert it where your cursor is."),
+       ("How do I change an emoji's skin tone on Mac?",
+        "Open the Character Viewer with Fn-E, then click and hold the emoji. Its variations appear, such as different skin tones. Click the one you want, and it goes where your cursor is."),
+       ("How do I type special characters like © or é on Mac?",
+        "Open the Character Viewer with Fn-E, click Expand and search for the symbol, then double-click it. To see which keys type a symbol, open the Keyboard Viewer and hold Option. For accents, press and hold a letter key."),
+       ("Can the Globe key open emoji on its own?",
+        "Yes. In System Settings, Keyboard, set the Press fn key to (or Press Globe key to) menu to Show Emoji & Symbols. One press of the key then opens emoji suggestions or the Character Viewer.")],
+  sources=[("Apple: Use emoji and symbols on Mac", "https://support.apple.com/guide/mac-help/mchlp1560/mac"),
+           ("Apple: Use the Keyboard Viewer on Mac", "https://support.apple.com/guide/mac-help/mchlp1015/mac"),
+           ("Apple: Enter characters with accent marks on Mac", "https://support.apple.com/guide/mac-help/mh27474/mac"),
+           ("Apple: Mac keyboard shortcuts", "https://support.apple.com/102650"),
+           ("Apple: Replace text and punctuation in documents on Mac", "https://support.apple.com/guide/mac-help/mh35735/mac")],
+  related=[],
+  more=[("Text Replacement on Mac", "{HOME}text-replacement-mac/", "Type a short code and macOS writes the whole phrase."),
+        ("Mac Keyboard Shortcuts You'll Use Daily", "{HOME}mac-keyboard-shortcuts/", "The macOS keys worth knowing, with Tidymint's own."),
+        ("Mintclip tips, with short clips", "{HOME}mintclip-tips/", "Search inside images, paste with one click, pin."),
+        ("How to Copy, Cut and Paste on Mac", "{HOME}how-to-copy-and-paste-on-mac/", "The keys, the Edit menu and pasting between devices.")],
+  alt="go-emoji-tren-mac"),
+
+# 86. go-emoji-tren-mac (VI)
+dict(
+  lang="vi", slug="go-emoji-tren-mac", topic="start", date="2026-12-19", read="5 phút đọc", layout="A",
+  title="Cách gõ emoji, ký tự đặc biệt trên Mac (2026) | Tidymint",
+  desc="Mở bàn phím emoji trên Mac bằng Fn-E hoặc Control-Command-Space, tìm emoji, đổi tông màu da, lưu mục ưa thích, và gõ ký hiệu như © bằng Trình xem bàn phím.",
+  crumb="Gõ emoji",
+  h1="Cách gõ emoji và ký tự đặc biệt trên Mac",
+  dek="Emoji, mũi tên, ký hiệu tiền tệ hay chữ có dấu đều cách bạn một phím tắt. Cách mở bàn phím emoji trên Mac, tìm nhanh thứ cần, và giữ cái hay dùng ở gần.",
+  side="Ghim emoji, ký hiệu bạn hay dán.",
+  tldr="",
+  toc=[("mo", "Mở bàn phím emoji"),
+       ("goi-y", "Đổi một từ thành emoji khi đang gõ"),
+       ("trinh-xem", "Tìm ký hiệu trong Trình xem ký tự đầy đủ"),
+       ("ua-thich", "Giữ những cái hay dùng ở trên cùng"),
+       ("mot-phim", "Mở bằng một phím"),
+       ("phim", "Xem phím nào gõ ra ký tự đặc biệt"),
+       ("mintclip", "Giữ ký hiệu đã copy bằng Mintclip"),
+       ("faq", "Câu hỏi thường gặp")],
+  howto=("Chèn emoji trên Mac",
+         ["Bấm vào chỗ cần đặt emoji.",
+          "Nhấn Fn-E (Quả địa cầu-E), Control-Command-Space, hoặc chọn Sửa > Biểu tượng & Ký hiệu.",
+          "Gõ một từ vào ô tìm kiếm, hoặc lướt xem các emoji.",
+          "Bấm vào emoji để chèn. Khi trình xem đang mở rộng, bấm hai lần."]),
+  body='''
+<p>Bạn muốn chèn 👍 vào tin nhắn, hay dấu © vào tài liệu. Bàn phím không có phím nào cho chúng, nhưng macOS có sẵn cả một bàn phím emoji và ký hiệu, chỉ cách một phím tắt.</p>
+<p class="answer"><b>Trả lời ngắn:</b> nhấn <kbd>Fn</kbd> <kbd>E</kbd> (Quả địa cầu-E) hoặc <kbd>⌃</kbd> <kbd>⌘</kbd> <kbd>Space</kbd>, hoặc chọn <b>Sửa → Biểu tượng &amp; Ký hiệu</b>. Gõ một từ như "trái tim" vào ô tìm kiếm, rồi bấm vào emoji để chèn. Cái nào hay dùng thì chọn nó rồi bấm <b>Thêm vào Mục ưa thích</b>.</p>
+<div class="tbl"><table class="ways"><tr><th>Cách</th><th>Hợp với</th><th>Phím hoặc thao tác</th></tr>
+<tr><td>Biểu tượng &amp; Ký hiệu</td><td>Emoji, mũi tên, ký hiệu</td><td><kbd>Fn</kbd> <kbd>E</kbd> hoặc <kbd>⌃</kbd> <kbd>⌘</kbd> <kbd>Space</kbd></td></tr>
+<tr><td>Gợi ý emoji</td><td>Đổi một từ thành emoji</td><td>Gõ từ, rồi <kbd>Fn</kbd> <kbd>E</kbd></td></tr>
+<tr><td>Trình xem bàn phím</td><td>Xem phím nào ra © hay é</td><td>Menu Đầu vào → Hiển thị Trình xem bàn phím</td></tr>
+<tr><td>Ghim trong Mintclip</td><td>Ký hiệu đã copy, hay phải dán</td><td>Mintclip Plus</td></tr></table></div>
+
+<h2 id="mo">Mở bàn phím emoji</h2>
+<p>Bàn phím emoji trên Mac có tên là Trình xem ký tự. Ngoài emoji, nó có cả ký hiệu, chữ có dấu và ký tự của ngôn ngữ khác.</p>
+<ol>
+<li>Bấm vào chỗ cần đặt emoji.</li>
+<li>Nhấn <kbd>Fn</kbd> <kbd>E</kbd> (Quả địa cầu-E) hoặc <kbd>⌃</kbd> <kbd>⌘</kbd> <kbd>Space</kbd>. Bạn cũng có thể chọn <b>Sửa → Biểu tượng &amp; Ký hiệu</b> trong app.</li>
+<li>Muốn tìm nhanh, gõ một từ hay cụm từ, như "khuôn mặt đang cười", vào ô tìm kiếm.</li>
+<li>Bấm vào emoji để thêm vào chữ.</li>
+</ol>
+<p>Emoji hiện đúng chỗ con trỏ đang đứng. Trong Mail và Tin nhắn còn có sẵn nút emoji ngay trên cửa sổ.</p>
+<h3>Đổi tông màu da</h3>
+<p>Bấm và giữ một emoji trong trình xem để thấy các biến thể của nó, như các tông màu da khác nhau. Rồi bấm vào cái bạn muốn.</p>
+
+<h2 id="goi-y">Đổi một từ thành emoji khi đang gõ</h2>
+<p>Hợp với bạn khi đã biết từ cần gõ, và không muốn rời bàn phím.</p>
+<ol>
+<li>Gõ một từ hay cụm từ quen thuộc, như "trái tim" hay "ngón cái trỏ lên".</li>
+<li>Nhấn <kbd>Fn</kbd> <kbd>E</kbd>.</li>
+<li>Nhấn <kbd>Return</kbd> để thay từ bằng emoji được gợi ý, hoặc chọn một gợi ý khác.</li>
+</ol>
+<p>Nếu không có emoji nào cho từ đó, Trình xem ký tự sẽ mở ra để bạn tìm.</p>
+
+<h2 id="trinh-xem">Tìm ký hiệu trong Trình xem ký tự đầy đủ</h2>
+<p>Với mũi tên, ký hiệu tiền tệ, ký hiệu toán hay dấu đầu dòng, trình xem mở rộng nhanh hơn: nó liệt kê mọi nhóm ở thanh bên.</p>
+<ol>
+<li>Nhấn <kbd>Fn</kbd> <kbd>E</kbd>.</li>
+<li>Bấm nút Mở rộng ở góc trên bên phải của trình xem.</li>
+<li>Chọn một nhóm ở thanh bên, hoặc tìm ký hiệu cần dùng.</li>
+<li>Bấm hai lần vào ký tự để chèn.</li>
+</ol>
+<p>Menu bật lên Tác vụ trong trình xem mở rộng có vài cài đặt có ích. <b>Tùy chỉnh danh sách</b> chọn nhóm nào được hiện. <b>Nhỏ</b>, <b>Trung bình</b>, <b>Lớn</b> đổi cỡ ký tự. <b>Xóa Ký tự Thường xuyên Sử dụng</b> làm trống danh sách vừa dùng.</p>
+
+<h2 id="ua-thich">Giữ những cái hay dùng ở trên cùng</h2>
+<ol>
+<li>Nhấn <kbd>Fn</kbd> <kbd>E</kbd>, hoặc chọn <b>Sửa → Biểu tượng &amp; Ký hiệu</b>.</li>
+<li>Nếu trình xem đang thu gọn, bấm nút Mở rộng.</li>
+<li>Chọn một emoji hay ký hiệu, rồi bấm <b>Thêm vào Mục ưa thích</b>.</li>
+</ol>
+<p>Ở trình xem thu gọn, mục ưa thích nằm trên cùng, ngay dưới các emoji bạn vừa dùng. Ở trình xem mở rộng, chúng có nhóm <b>Mục ưa thích</b> riêng ở thanh bên.</p>
+<div class="ptip"><p><b>Mẹo:</b> ngày nào cũng gõ một emoji nhiều lần? Tạo một mục thay thế văn bản cho nó, để gõ XD là ra 😆. Xem <a href="{HOME}thay-the-van-ban-mac/">cách dùng thay thế văn bản trên Mac</a>.</p></div>
+
+<h2 id="mot-phim">Mở bằng một phím</h2>
+<p>Bạn có thể đặt phím Fn hay phím Quả địa cầu tự mở emoji, không cần nhấn thêm E.</p>
+<ol>
+<li>Chọn <b>menu Apple → Cài đặt hệ thống</b>, rồi bấm <b>Bàn phím</b> ở thanh bên. Có thể bạn phải cuộn xuống.</li>
+<li>Bấm menu bật lên <b>Nhấn phím fn để</b> (hoặc <b>Nhấn phím 🌐 để</b>).</li>
+<li>Chọn <b>Hiển thị Biểu tượng &amp; Ký hiệu</b>.</li>
+</ol>
+<p>Giờ chỉ cần nhấn Fn một lần là hiện gợi ý emoji khi đang gõ, hoặc mở Trình xem ký tự. Muốn mở trình xem từ menu bar nữa, vào <b>Bàn phím → Nhập văn bản</b>, bấm <b>Sửa</b> rồi bật <b>Hiển thị menu Đầu vào trong thanh menu</b>.</p>
+
+<h2 id="phim">Xem phím nào gõ ra ký tự đặc biệt</h2>
+<p>Nhiều ký hiệu đã có sẵn trên bàn phím, nấp sau phím Option hay Shift. Trình xem bàn phím chỉ cho bạn phím nào ra ký tự nào.</p>
+<ol>
+<li>Bật menu Đầu vào như trên, nếu menu bar chưa có.</li>
+<li>Bấm menu Đầu vào, rồi chọn <b>Hiển thị Trình xem bàn phím</b>.</li>
+<li>Nhấn <kbd>⌥</kbd> Option, <kbd>⇧</kbd> Shift hoặc cả hai: các phím trên màn hình hiện ký tự mà chúng gõ ra.</li>
+<li>Nhấn phím đó trên bàn phím, hoặc bấm vào nó trong trình xem.</li>
+</ol>
+<p>Phím có viền màu cam sẽ thêm dấu nhấn cho chữ cái gõ ngay sau. Với chữ có dấu nhấn, bạn cũng có thể nhấn và giữ một phím chữ, như <kbd>a</kbd>, tới khi menu dấu nhấn hiện ra.</p>
+
+<h2 id="mintclip">Giữ ký hiệu đã copy bằng Mintclip</h2>
+<p>Có những ký tự bạn copy chứ không chọn: một mũi tên trên trang web, một ký hiệu trong tin nhắn của đồng nghiệp, một dãy emoji bạn thêm vào mọi câu trả lời. Mintclip, phần lịch sử copy trong Tidymint, giữ lại những gì bạn copy. Ghim một mục là nó nằm yên trên cùng. Bật ở <b>CÔNG CỤ › Mintclip</b>.</p>
+<ol>
+<li>Copy ký hiệu hay emoji một lần.</li>
+<li>Nhấn <kbd>⌃</kbd> <kbd>⌥</kbd> <kbd>V</kbd> để mở danh sách.</li>
+<li>Bấm nút ghim cạnh mục đó. Mục nhảy lên đầu.</li>
+<li>Lần sau, mở danh sách và bấm vào để dán, hoặc nhấn <kbd>⌘</kbd> <kbd>1</kbd> để dán mục đầu tiên.</li>
+</ol>
+<figure class="fig-app fig-vid wide"><video src="../../videos/mintclip/pin-vi.mp4" autoplay loop muted playsinline preload="metadata" width="1280" height="720" aria-label="Ghim một mục, nó nằm yên ở đầu danh sách Mintclip."></video><figcaption>Ghim một mục, nó nằm yên ở đầu danh sách Mintclip.</figcaption></figure>
+<p>Mintclip giữ những gì bạn copy, không giữ thứ bạn chèn từ Trình xem ký tự, nên hãy copy ký hiệu đó một lần trước. Mục đã ghim ở lại khi các mục cũ bị đẩy ra và khi bạn xoá lịch sử. Ghim và ⌘1 đến ⌘9 có trong Mintclip Plus, mua một lần: xem <a href="{HOME}plus/">trang Plus</a>.</p>
+''',
+  faq=[("Phím tắt mở bàn phím emoji trên Mac là gì?",
+        "Nhấn Fn-E, hoặc Quả địa cầu-E trên bàn phím đời mới. Control-Command-Space cũng mở đúng Trình xem ký tự đó. Trong phần lớn app, bạn còn chọn được Sửa, rồi Biểu tượng & Ký hiệu. Bấm vào emoji để chèn vào chỗ con trỏ."),
+       ("Đổi tông màu da của emoji trên Mac thế nào?",
+        "Mở Trình xem ký tự bằng Fn-E, rồi bấm và giữ emoji đó. Các biến thể của nó hiện ra, như các tông màu da khác nhau. Bấm vào cái bạn muốn để chèn."),
+       ("Gõ ký tự đặc biệt như © hay é trên Mac thế nào?",
+        "Mở Trình xem ký tự bằng Fn-E, bấm Mở rộng, tìm ký hiệu rồi bấm hai lần vào nó. Muốn biết phím nào ra ký hiệu, mở Trình xem bàn phím và giữ Option. Chữ có dấu nhấn thì nhấn và giữ phím chữ."),
+       ("Phím Quả địa cầu có tự mở emoji được không?",
+        "Được. Trong Cài đặt hệ thống, Bàn phím, đặt menu Nhấn phím fn để (hoặc Nhấn phím Quả địa cầu để) thành Hiển thị Biểu tượng & Ký hiệu. Từ đó nhấn phím một lần là mở gợi ý emoji hoặc Trình xem ký tự.")],
+  sources=[("Apple: Sử dụng biểu tượng và ký hiệu trên máy Mac", "https://support.apple.com/vi-vn/guide/mac-help/mchlp1560/mac"),
+           ("Apple: Sử dụng Trình xem bàn phím trên máy Mac", "https://support.apple.com/vi-vn/guide/mac-help/mchlp1015/mac"),
+           ("Apple: Nhập các ký tự có dấu nhấn trên máy Mac", "https://support.apple.com/vi-vn/guide/mac-help/mh27474/mac"),
+           ("Apple: Phím tắt trên máy Mac", "https://support.apple.com/vi-vn/102650"),
+           ("Apple: Thay thế văn bản và dấu câu trong tài liệu trên máy Mac", "https://support.apple.com/vi-vn/guide/mac-help/mh35735/mac")],
+  related=[],
+  more=[("Thay thế văn bản trên Mac", "{HOME}thay-the-van-ban-mac/", "Gõ chữ tắt, macOS viết ra cả câu."),
+        ("Các phím tắt trên MacBook hay dùng", "{HOME}phim-tat-macbook/", "Phím tắt macOS nên biết, kèm phím của Tidymint."),
+        ("Mẹo dùng Mintclip, có clip ngắn", "{HOME}meo-mintclip/", "Tìm chữ trong ảnh, bấm là dán, ghim mục hay dùng."),
+        ("Cách copy, paste trên MacBook", "{HOME}cach-copy-paste-tren-macbook/", "Phím tắt, menu Sửa và dán giữa các thiết bị.")],
+  alt="emoji-keyboard-mac"),
+
+# 87. delete-time-machine-backups-mac (EN)
+dict(
+  lang="en", slug="delete-time-machine-backups-mac", topic="disk", date="2026-12-19", read="6 min read", layout="A",
+  title="How to Delete Old Time Machine Backups on Mac | Tidymint",
+  desc="Time Machine deletes its oldest backups when the disk is full. How it works, how to make room by excluding items or with a bigger disk, and how to start over.",
+  crumb="Delete Time Machine backups",
+  h1="How to Delete Old Time Machine Backups on Mac",
+  dek="Your Time Machine disk is almost full, or you want the space back. Time Machine already clears old backups by itself. Here is how, how to make room without deleting, and how to start over.",
+  side="See what fills your Mac, then clean it safely.",
+  tldr="",
+  toc=[("auto", "Let Time Machine delete old backups"),
+       ("exclude", "Make room by excluding items"),
+       ("newdisk", "Move to a bigger backup disk"),
+       ("erase", "Start over: erase the backup disk"),
+       ("single", "Delete a single backup"),
+       ("snapshots", "Backups on your Mac's own disk"),
+       ("tidymint", "What Tidymint leaves alone"),
+       ("faq", "FAQ")],
+  howto=("Make room on a Time Machine backup disk",
+         ["Choose Apple menu > System Settings, click General, then click Time Machine.",
+          "Click Options.",
+          "Click the Add button and choose the folders to leave out of backups.",
+          "Click Done. If the disk still runs out of space, connect a bigger backup disk."]),
+  body='''
+<p>Your Time Machine disk says it's almost full, or you'd like to use it for something else. Before you delete anything, know that Time Machine already does most of this for you.</p>
+<p class="answer"><b>The short answer:</b> usually you don't need to. When the backup disk is full, Time Machine deletes the oldest backups by itself, and never the last one. To make room, exclude big folders in <b>Time Machine settings → Options</b>, or move to a bigger disk. To start over, erase the disk in Disk Utility. A deleted backup is no longer there to restore from.</p>
+<div class="tbl"><table class="ways"><tr><th>Way</th><th>Good for</th><th>Note</th></tr>
+<tr><td>Let Time Machine do it</td><td>A disk that keeps filling up</td><td>Oldest backups go first, never the last one</td></tr>
+<tr><td>Exclude items</td><td>Folders you don't need backed up</td><td>Options in Time Machine settings</td></tr>
+<tr><td>A bigger disk</td><td>Running out of space</td><td>Apple's advice, twice your Mac's storage</td></tr>
+<tr><td>Erase the disk</td><td>Starting over</td><td>Deletes every backup on it</td></tr></table></div>
+
+<h2 id="auto">Let Time Machine delete old backups</h2>
+<p>Time Machine keeps hourly backups for the past 24 hours, daily backups for the past month, and weekly backups for all the months before that. The first backup holds everything on your Mac. After that, Time Machine saves only new and changed items, so later backups are smaller.</p>
+<p>As the backup disk fills up, Time Machine deletes older backups to make room for new ones. It never deletes the last remaining backup. That's why the same disk can last a long time before it runs out of space.</p>
+<p>To check that backups are still running, open the Time Machine menu in the menu bar. It shows the date and time of the latest backup, and <b>Back Up Now</b> starts one.</p>
+
+<h2 id="exclude">Make room by excluding items</h2>
+<p>Good for you when a big folder doesn't need to be in the backup, for example a video project you keep a copy of somewhere else.</p>
+<ol>
+<li>Choose <b>Apple menu → System Settings</b>, click <b>General</b>, then click <b>Time Machine</b>.</li>
+<li>Click <b>Options</b>.</li>
+<li>Click the Add button, then choose the items to leave out. You can also drag them to the list.</li>
+<li>Click <b>Done</b>.</li>
+</ol>
+<p>Time Machine then leaves those items out when it backs up. To back one up again, select it in the same list and click the Remove button.</p>
+
+<h2 id="newdisk">Move to a bigger backup disk</h2>
+<p>When the disk truly runs out of space, Apple's advice is to connect a new backup disk. Ideally it has at least twice your Mac's storage: for a Mac with 1 TB, a 2 TB disk.</p>
+<ol>
+<li>Connect the new disk to your Mac.</li>
+<li>Open <b>Time Machine settings</b> and click the Add button, or <b>Add Backup Disk</b>.</li>
+<li>Select the new disk and click <b>Set Up Disk</b>. Your Mac may ask to erase it first.</li>
+</ol>
+<p>Your Mac starts backing up to the new disk right after setup. To stop using the old one, click the Remove button in Time Machine settings, then <b>Forget Destination</b>. Keep the old disk until the new one has finished its first backup.</p>
+<div class="ptip"><p><b>Pro tip:</b> Apple suggests using your backup disk for Time Machine backups only, not for storing other files. Keep your other files on a different disk.</p></div>
+
+<h2 id="erase">Start over: erase the backup disk</h2>
+<p>Good for you when you are sure you don't need any old backup, or want the disk for something else. Erasing deletes everything on the disk, every backup included. Don't do it if a backup may hold the only copy of a file you deleted from your Mac.</p>
+<ol>
+<li>Open <b>Disk Utility</b>, in <b>Applications → Utilities</b>.</li>
+<li>Choose <b>View → Show All Devices</b>.</li>
+<li>Select the backup disk in the sidebar, then click <b>Erase</b>.</li>
+<li>Set <b>Scheme</b> to <b>GUID Partition Map</b>, choose a format, enter a name, click <b>Erase</b>, then <b>Done</b>.</li>
+</ol>
+<p>To use the disk for Time Machine again, add it in Time Machine settings, as for a new disk.</p>
+
+<h2 id="single">Delete a single backup</h2>
+<p>Apple's guide for current versions of macOS has no steps for deleting one backup in Finder or in Time Machine. So we don't suggest deleting backup folders by hand in Finder.</p>
+<p>The <code>tmutil</code> tool in Terminal has a <code>delete</code> command that removes backups by date. Its manual, which you open with <code>man tmutil</code>, says it needs administrator rights and Full Disk Access for Terminal. The right command depends on your disk and the backup's date, so we don't give one to paste. If you don't use Terminal often, stay with the ways above.</p>
+<h3>On macOS Catalina or earlier</h3>
+<p>Click the Time Machine icon in the menu bar and choose <b>Enter Time Machine</b>. Find the item, select it, click the Action pop-up menu and choose <b>Delete All Backups of</b> the item. Apple warns not to use Terminal or any app other than Finder to change the Backups.backupdb folder.</p>
+
+<h2 id="snapshots">Backups on your Mac's own disk</h2>
+<p>Time Machine also keeps local snapshots on your Mac's internal disk while automatic backups are on. They are not the backups on your external disk, and macOS removes them as they age, or sooner when it needs space. More in <a href="{HOME}time-machine-local-snapshots-mac/">Time Machine local snapshots</a>.</p>
+
+<h2 id="tidymint">What Tidymint leaves alone</h2>
+<p>Tidymint doesn't delete Time Machine backups, on the backup disk or on your Mac: what to keep is a backup decision, not a cleaning one. If you add a Time Machine disk under <b>External drives and extra folders</b> in Settings, Tidymint says <b>This is a Time Machine backup</b> and doesn't scan it.</p>
+<p>To see the Time Machine snapshots kept on the Mac itself:</p>
+<ol>
+<li>In Tidymint, open <b>Space Lens</b> under ADVANCED.</li>
+<li>Click <b>Disk full of "System Data"? See what is in it</b>.</li>
+<li>Find the <b>Time Machine snapshots on this Mac</b> card. It shows how many there are and the newest date.</li>
+<li>Click <b>Time Machine Settings</b> if you want to change how Time Machine backs up.</li>
+</ol>
+<figure class="fig-app wide"><img src="../sysdata-time-machine.jpg" alt="What is in System Data in Tidymint: the Time Machine snapshots card counts the snapshots on this Mac and links to Time Machine Settings." width="1600" height="1397" loading="lazy"><figcaption>What is in System Data in Tidymint: the Time Machine snapshots card counts the snapshots on this Mac and links to Time Machine Settings.</figcaption></figure>
+<p>The card only counts: Tidymint leaves the snapshots to macOS. For space on your Mac rather than the backup disk, see <a href="{HOME}free-up-space-mac/">how to free up space on Mac</a>.</p>
+''',
+  faq=[("Does Time Machine delete old backups automatically?",
+        "Yes. When the backup disk is full, Time Machine deletes the oldest backups to make room for new ones. It never deletes the last remaining backup. It keeps hourly backups for a day, daily ones for a month, then weekly ones."),
+       ("Is it safe to delete Time Machine backups?",
+        "Only the ones you are sure you won't need. A deleted backup is no longer there to restore from, and an old one may hold the only copy of a file you deleted. Letting Time Machine clear old backups itself is the safer way."),
+       ("Can I delete one file from all my Time Machine backups?",
+        "On macOS Catalina and earlier, yes: enter Time Machine, select the item, open the Action menu and choose Delete All Backups of it. Apple's guide for later versions of macOS doesn't include this step."),
+       ("How big should a Time Machine backup disk be?",
+        "Apple suggests at least twice your Mac's storage. For a Mac with 1 TB, use a 2 TB disk. A smaller disk still works: you can keep backing up, and Time Machine tells you if it needs more space.")],
+  sources=[("Apple: Back up your Mac with Time Machine", "https://support.apple.com/104984"),
+           ("Apple: If the Time Machine backup disk for your Mac is full", "https://support.apple.com/guide/mac-help/mh15137/mac"),
+           ("Apple: If Time Machine on your Mac recommends a larger backup disk", "https://support.apple.com/guide/mac-help/mchl72b408e0/mac"),
+           ("Apple: Exclude files from a Time Machine backup on Mac", "https://support.apple.com/guide/mac-help/mh15622/mac"),
+           ("Apple: Time Machine settings on Mac", "https://support.apple.com/guide/mac-help/mh14037/mac"),
+           ("Apple: Erase and reformat a storage device in Disk Utility", "https://support.apple.com/guide/disk-utility/dskutl14079/mac"),
+           ("Apple: Delete a file from your Time Machine backup disk (macOS Catalina)", "https://support.apple.com/guide/mac-help/mh26863/10.15/mac/10.15"),
+           ("Apple: About Time Machine local snapshots", "https://support.apple.com/102154")],
+  related=[],
+  more=[("Time Machine local snapshots", "{HOME}time-machine-local-snapshots-mac/", "How snapshots use space, and how to remove them."),
+        ("How to Delete iPhone Backups on Mac", "{HOME}delete-iphone-backups-mac/", "Find old iPhone and iPad backups and remove them safely."),
+        ("How to Clear System Data on Mac", "{HOME}clear-system-data-mac/", "What is in it, and what is safe to remove."),
+        ("How to Check Storage on Mac", "{HOME}check-storage-mac/", "See what fills the disk, in three ways.")],
+  alt="xoa-ban-sao-luu-time-machine-mac"),
+
+# 87. xoa-ban-sao-luu-time-machine-mac (VI)
+dict(
+  lang="vi", slug="xoa-ban-sao-luu-time-machine-mac", topic="disk", date="2026-12-19", read="6 phút đọc", layout="A",
+  title="Cách xoá bản sao lưu Time Machine cũ trên Mac | Tidymint",
+  desc="Time Machine tự xoá bản sao lưu cũ nhất khi ổ đầy. Cách nó làm, cách lấy thêm chỗ bằng loại trừ mục hay đổi ổ lớn hơn, và cách làm lại từ đầu an toàn.",
+  crumb="Xoá bản sao lưu Time Machine",
+  h1="Cách xoá bản sao lưu Time Machine cũ trên Mac",
+  dek="Ổ Time Machine sắp đầy, hay bạn muốn lấy lại chỗ. Time Machine vốn tự dọn bản sao lưu cũ. Cách nó làm, cách lấy chỗ mà không xoá, và cách làm lại từ đầu.",
+  side="Xem gì đang chiếm chỗ trên Mac, rồi dọn an toàn.",
+  tldr="",
+  toc=[("tu-dong", "Để Time Machine tự xoá bản cũ"),
+       ("loai-tru", "Lấy thêm chỗ bằng cách loại trừ mục"),
+       ("o-moi", "Chuyển sang ổ sao lưu lớn hơn"),
+       ("xoa-o", "Làm lại từ đầu: xoá ổ sao lưu"),
+       ("mot-ban", "Xoá riêng một bản sao lưu"),
+       ("tren-may", "Bản sao lưu nằm ngay trên máy"),
+       ("tidymint", "Tidymint không đụng tới phần nào"),
+       ("faq", "Câu hỏi thường gặp")],
+  howto=("Lấy thêm chỗ trên ổ sao lưu Time Machine",
+         ["Chọn menu Apple > Cài đặt hệ thống, bấm Cài đặt chung, rồi bấm Time Machine.",
+          "Bấm Tùy chọn.",
+          "Bấm nút Thêm và chọn các thư mục không cần sao lưu.",
+          "Bấm Xong. Nếu ổ vẫn hết chỗ, cắm một ổ sao lưu lớn hơn."]),
+  body='''
+<p>Ổ Time Machine báo sắp đầy, hoặc bạn muốn dùng ổ đó vào việc khác. Trước khi xoá gì, nên biết Time Machine đã tự làm phần lớn việc này cho bạn.</p>
+<p class="answer"><b>Trả lời ngắn:</b> thường bạn không cần xoá. Khi ổ sao lưu đầy, Time Machine tự xoá các bản sao lưu cũ nhất, và không bao giờ xoá bản cuối cùng. Muốn có thêm chỗ, loại trừ các thư mục lớn ở <b>cài đặt Time Machine → Tùy chọn</b>, hoặc chuyển sang ổ lớn hơn. Muốn làm lại từ đầu, xoá ổ bằng Tiện ích ổ đĩa. Bản sao lưu đã xoá thì không còn để khôi phục.</p>
+<div class="tbl"><table class="ways"><tr><th>Cách</th><th>Hợp với</th><th>Ghi chú</th></tr>
+<tr><td>Để Time Machine tự làm</td><td>Ổ cứ đầy dần</td><td>Bản cũ nhất đi trước, không bao giờ xoá bản cuối</td></tr>
+<tr><td>Loại trừ mục</td><td>Thư mục không cần sao lưu</td><td>Tùy chọn trong cài đặt Time Machine</td></tr>
+<tr><td>Ổ lớn hơn</td><td>Hết chỗ thật</td><td>Apple khuyên, gấp đôi dung lượng máy</td></tr>
+<tr><td>Xoá ổ</td><td>Làm lại từ đầu</td><td>Mất mọi bản sao lưu trên ổ</td></tr></table></div>
+
+<h2 id="tu-dong">Để Time Machine tự xoá bản cũ</h2>
+<p>Time Machine giữ bản sao lưu hàng giờ trong 24 giờ qua, hàng ngày trong tháng qua, và hàng tuần cho tất cả các tháng trước đó. Bản sao lưu đầu tiên chứa mọi thứ trên máy. Sau đó Time Machine chỉ lưu mục mới và mục đã đổi, nên các bản sau nhỏ hơn.</p>
+<p>Khi ổ sao lưu đầy dần, Time Machine xoá các bản cũ hơn để lấy chỗ cho bản mới. Nó không bao giờ xoá bản sao lưu còn lại cuối cùng. Vì vậy một ổ có thể dùng được rất lâu mới hết chỗ.</p>
+<p>Muốn biết việc sao lưu vẫn đang chạy, mở menu Time Machine trên menu bar. Menu ghi ngày giờ của bản sao lưu mới nhất, và <b>Sao lưu bây giờ</b> để sao lưu ngay.</p>
+
+<h2 id="loai-tru">Lấy thêm chỗ bằng cách loại trừ mục</h2>
+<p>Hợp với bạn khi có một thư mục lớn không cần nằm trong bản sao lưu, ví dụ một dự án video bạn đã cất bản khác ở nơi khác.</p>
+<ol>
+<li>Chọn <b>menu Apple → Cài đặt hệ thống</b>, bấm <b>Cài đặt chung</b>, rồi bấm <b>Time Machine</b>.</li>
+<li>Bấm <b>Tùy chọn</b>.</li>
+<li>Bấm nút Thêm, rồi chọn các mục cần bỏ ra. Bạn cũng có thể kéo chúng vào danh sách.</li>
+<li>Bấm <b>Xong</b>.</li>
+</ol>
+<p>Từ đó Time Machine bỏ qua các mục này khi sao lưu. Muốn sao lưu lại một mục, chọn nó trong cùng danh sách rồi bấm nút Xoá.</p>
+
+<h2 id="o-moi">Chuyển sang ổ sao lưu lớn hơn</h2>
+<p>Khi ổ hết chỗ thật, Apple khuyên cắm một ổ sao lưu mới. Lý tưởng là ổ đó có dung lượng ít nhất gấp đôi dung lượng máy Mac: máy 1 TB thì ổ 2 TB.</p>
+<ol>
+<li>Cắm ổ mới vào máy Mac.</li>
+<li>Mở <b>cài đặt Time Machine</b>, bấm nút Thêm, hoặc <b>Thêm ổ đĩa sao lưu</b>.</li>
+<li>Chọn ổ mới rồi bấm <b>Thiết lập ổ đĩa</b>. Máy có thể hỏi xoá ổ trước.</li>
+</ol>
+<p>Máy bắt đầu sao lưu sang ổ mới ngay sau khi thiết lập. Muốn thôi dùng ổ cũ, bấm nút Xoá trong cài đặt Time Machine, rồi bấm <b>Quên đích</b>. Cứ giữ ổ cũ tới khi ổ mới sao lưu xong lần đầu.</p>
+<div class="ptip"><p><b>Mẹo:</b> Apple khuyên chỉ dùng ổ sao lưu cho bản sao lưu Time Machine, không cất file khác lên đó. File khác thì để ở một ổ khác.</p></div>
+
+<h2 id="xoa-o">Làm lại từ đầu: xoá ổ sao lưu</h2>
+<p>Hợp với bạn khi chắc chắn không cần bản sao lưu cũ nào, hoặc muốn dùng ổ vào việc khác. Xoá ổ là xoá mọi thứ trên ổ, kể cả mọi bản sao lưu. Đừng làm nếu một bản sao lưu có thể đang giữ bản duy nhất của một file bạn đã xoá khỏi máy.</p>
+<ol>
+<li>Mở <b>Tiện ích ổ đĩa</b>, trong <b>Ứng dụng → Tiện ích</b>.</li>
+<li>Chọn <b>Xem → Hiển thị tất cả thiết bị</b>.</li>
+<li>Chọn ổ sao lưu ở thanh bên, rồi bấm nút Xoá.</li>
+<li>Đặt <b>Sơ đồ</b> là <b>Sơ đồ phân vùng GUID</b>, chọn định dạng, nhập tên, bấm <b>Xóa</b>, rồi <b>Xong</b>.</li>
+</ol>
+<p>Muốn dùng lại ổ cho Time Machine, thêm nó trong cài đặt Time Machine như một ổ mới.</p>
+
+<h2 id="mot-ban">Xoá riêng một bản sao lưu</h2>
+<p>Hướng dẫn của Apple cho các bản macOS hiện nay không có bước nào để xoá riêng một bản sao lưu trong Finder hay trong Time Machine. Vì vậy chúng tôi không khuyên tự xoá thư mục sao lưu bằng tay trong Finder.</p>
+<p>Công cụ <code>tmutil</code> trong Terminal có lệnh <code>delete</code> để xoá bản sao lưu theo ngày. Tài liệu của nó, mở bằng <code>man tmutil</code>, ghi rằng lệnh cần quyền quản trị và quyền Truy cập toàn bộ ổ đĩa cho Terminal. Lệnh đúng tuỳ vào ổ và ngày của bản sao lưu, nên chúng tôi không đưa lệnh để dán. Nếu bạn ít dùng Terminal, hãy dùng các cách ở trên.</p>
+<h3>Trên macOS Catalina hoặc cũ hơn</h3>
+<p>Bấm biểu tượng Time Machine trên menu bar, chọn <b>Truy cập Time Machine</b>. Tìm mục cần xoá, chọn nó, bấm menu bật lên Tác vụ rồi chọn <b>Xóa tất cả bản sao lưu của</b> mục đó. Apple dặn không dùng Terminal hay app nào ngoài Finder để đổi thư mục Backups.backupdb.</p>
+
+<h2 id="tren-may">Bản sao lưu nằm ngay trên máy</h2>
+<p>Khi bật sao lưu tự động, Time Machine còn giữ bản chụp (snapshot) ngay trên ổ trong của máy. Chúng không phải bản sao lưu trên ổ ngoài, và macOS tự xoá chúng khi đã cũ, hoặc sớm hơn khi cần chỗ. Xem thêm mục snapshot trong <a href="{HOME}mac-tu-day-o/">vì sao Mac tự đầy ổ</a>.</p>
+
+<h2 id="tidymint">Tidymint không đụng tới phần nào</h2>
+<p>Tidymint không xoá bản sao lưu Time Machine, cả trên ổ sao lưu lẫn trên máy: giữ bản nào là chuyện sao lưu, không phải chuyện dọn dẹp. Nếu bạn thêm một ổ Time Machine vào <b>Ổ cứng rời và thư mục quét thêm</b> trong Cài đặt, Tidymint báo <b>Đây là ổ sao lưu Time Machine</b> và không quét ổ đó.</p>
+<p>Muốn xem bản chụp Time Machine đang nằm ngay trên máy:</p>
+<ol>
+<li>Trong Tidymint, mở <b>Bản đồ ổ đĩa</b> ở mục NÂNG CAO.</li>
+<li>Bấm <b>Ổ đầy vì "System Data"? Xem nó gồm những gì</b>.</li>
+<li>Tìm thẻ <b>Bản sao lưu Time Machine nằm trên máy</b>. Thẻ cho biết có bao nhiêu bản và ngày của bản mới nhất.</li>
+<li>Bấm <b>Mở cài đặt Time Machine</b> nếu muốn đổi cách Time Machine sao lưu.</li>
+</ol>
+<figure class="fig-app wide"><img src="../sysdata-time-machine.jpg" alt="System Data gồm những gì trong Tidymint: thẻ Bản sao lưu Time Machine nằm trên máy đếm số bản chụp và có nút mở cài đặt Time Machine." width="1600" height="1397" loading="lazy"><figcaption>System Data gồm những gì trong Tidymint: thẻ Bản sao lưu Time Machine nằm trên máy đếm số bản chụp và có nút mở cài đặt Time Machine.</figcaption></figure>
+<p>Thẻ chỉ đếm: Tidymint để macOS tự lo phần này. Muốn lấy chỗ trên máy chứ không phải trên ổ sao lưu, xem <a href="{HOME}giai-phong-dung-luong-macbook/">cách giải phóng dung lượng MacBook</a>.</p>
+''',
+  faq=[("Time Machine có tự xoá bản sao lưu cũ không?",
+        "Có. Khi ổ sao lưu đầy, Time Machine xoá các bản cũ nhất để lấy chỗ cho bản mới, nhưng không bao giờ xoá bản cuối cùng. Nó giữ bản hàng giờ trong một ngày, hàng ngày trong một tháng, rồi hàng tuần."),
+       ("Xoá bản sao lưu Time Machine có an toàn không?",
+        "Chỉ với những bản bạn chắc không cần nữa. Bản đã xoá thì không còn để khôi phục, và bản cũ có thể đang giữ bản duy nhất của file bạn đã xoá. Để Time Machine tự dọn bản cũ an toàn hơn."),
+       ("Xoá một file khỏi mọi bản sao lưu Time Machine được không?",
+        "Trên macOS Catalina và cũ hơn thì được: vào Time Machine, chọn mục đó, mở menu Tác vụ rồi chọn Xóa tất cả bản sao lưu của mục đó. Hướng dẫn của Apple cho các bản macOS sau không có bước này."),
+       ("Ổ sao lưu Time Machine nên lớn cỡ nào?",
+        "Apple khuyên ít nhất gấp đôi dung lượng máy Mac. Máy 1 TB thì dùng ổ 2 TB. Ổ nhỏ hơn vẫn dùng được: bạn vẫn sao lưu tiếp, và Time Machine sẽ báo khi cần thêm chỗ.")],
+  sources=[("Apple: Sao lưu máy Mac bằng Time Machine", "https://support.apple.com/vi-vn/104984"),
+           ("Apple: Nếu ổ đĩa sao lưu Time Machine cho máy Mac của bạn đã đầy", "https://support.apple.com/vi-vn/guide/mac-help/mh15137/mac"),
+           ("Apple: Nếu Time Machine trên máy Mac đề xuất ổ đĩa sao lưu lớn hơn", "https://support.apple.com/vi-vn/guide/mac-help/mchl72b408e0/mac"),
+           ("Apple: Loại trừ các tệp khỏi bản sao lưu Time Machine trên máy Mac", "https://support.apple.com/vi-vn/guide/mac-help/mh15622/mac"),
+           ("Apple: Cài đặt Time Machine trên máy Mac", "https://support.apple.com/vi-vn/guide/mac-help/mh14037/mac"),
+           ("Apple: Xóa và định dạng lại thiết bị lưu trữ trong Tiện ích ổ đĩa", "https://support.apple.com/vi-vn/guide/disk-utility/dskutl14079/mac"),
+           ("Apple: Xóa tệp khỏi ổ đĩa sao lưu Time Machine (macOS Catalina)", "https://support.apple.com/vi-vn/guide/mac-help/mh26863/10.15/mac/10.15"),
+           ("Apple: Giới thiệu về ảnh chụp nhanh cục bộ của Time Machine", "https://support.apple.com/vi-vn/102154")],
+  related=[],
+  more=[("Vì sao Mac tự đầy ổ dù không tải gì", "{HOME}mac-tu-day-o/", "Snapshot Time Machine, bộ nhớ đệm, và cách chặn."),
+        ("Xoá bản sao lưu iPhone trên Mac", "{HOME}xoa-ban-sao-luu-iphone-mac/", "Tìm bản sao lưu iPhone, iPad cũ và xoá an toàn."),
+        ("Dữ liệu hệ thống trên Mac là gì", "{HOME}du-lieu-he-thong-mac/", "Bên trong có gì, phần nào xoá được."),
+        ("Cách kiểm tra dung lượng MacBook", "{HOME}kiem-tra-dung-luong-macbook/", "Xem gì đang chiếm ổ, bằng ba cách.")],
+  alt="delete-time-machine-backups-mac"),
 
 ]
