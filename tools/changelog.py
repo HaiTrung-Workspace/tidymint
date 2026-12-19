@@ -5,6 +5,7 @@
 # `python3 tools/changelog.py` writes CHANGELOG.md; tools/guides.py renders /changelog/ and /vi/lich-su-cap-nhat/.
 RELEASES = [
     dict(ver="1.0.6", date="2026-12-19", status="released",
+         vt=dict(score="0/66", date="2026-12-19", sha="588e10989c69a791048881cfa147b6b8357f2c83d050039b0863000beca49010"),
          intro=dict(en="1.0.6 finds Slack downloaded from slack.com, says when macOS keeps your iPhone backups from Tidymint, and keeps Mintdrop in your language.",
                     vi="1.0.6 tìm thấy cả Slack tải từ slack.com, báo rõ khi macOS không cho Tidymint xem bản sao lưu iPhone, và giữ Mintdrop đúng ngôn ngữ bạn chọn."),
          en=["Clean by App finds Slack downloaded from slack.com, not only the App Store version",

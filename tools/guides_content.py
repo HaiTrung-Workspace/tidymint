@@ -2190,7 +2190,7 @@ GUIDES.append(dict(
 <p>Đây là những nơi độc lập, không do Tidymint điều hành. Bấm vào để xem tận nơi.</p>
 <div class="tbl"><table>
 <tr><th>Nơi</th><th>Họ làm gì</th><th>Kết quả</th></tr>
-<tr><td><a href="https://www.virustotal.com/gui/file/9513bbaf290815fc5970c8cd3ac75bed988201617db6815dc9993f60b19ab70d">VirusTotal</a></td><td>Dịch vụ của Google, cho hơn 60 phần mềm diệt virus cùng quét một file</td><td>File cài bản 1.0.5: <b>0/64</b>, không phần mềm nào phát hiện bất kì thứ gì gây hại cho Mac của bạn (quét 17/12/2026)</td></tr>
+<tr><td><a href="https://www.virustotal.com/gui/file/588e10989c69a791048881cfa147b6b8357f2c83d050039b0863000beca49010">VirusTotal</a></td><td>Dịch vụ của Google, cho hơn 60 phần mềm diệt virus cùng quét một file</td><td>File cài bản 1.0.6: <b>0/66</b>, không phần mềm nào phát hiện bất kì thứ gì gây hại cho Mac của bạn (quét 19/12/2026)</td></tr>
 <tr><td><a href="https://arewecleanyet.org/apps/tidymint/">AreWeCleanYet</a></td><td>Trang độc lập chấm các app dọn dẹp theo từng tiêu chí</td><td>Chạy quyền cao: Never. Mã công khai: Yes</td></tr>
 <tr><td><a href="https://support.apple.com/vi-vn/102445">Apple công chứng</a></td><td>Apple quét tự động tìm mã độc. Đây không phải Apple duyệt hay bảo chứng tính năng</td><td>Từ 1.0.0, app được ký Developer ID và được Apple công chứng</td></tr>
 <tr><td><a href="https://github.com/jaywcjlove/awesome-mac">awesome-mac</a></td><td>Danh sách app Mac chọn lọc trên GitHub, người duyệt xem từng đề cử</td><td>Đã nhận Tidymint (26/10/2026)</td></tr>
@@ -2226,6 +2226,7 @@ GUIDES.append(dict(
 <h2 id="nhat-ky">Nhật ký minh bạch</h2>
 <p>Mỗi bước làm Tidymint đáng tin hơn đều được ghi ở đây, mới nhất trên cùng.</p>
 <ul>
+<li><b>19/12/2026</b>: Phát hành 1.0.6, VirusTotal quét 0/66. Ký Developer ID, được Apple công chứng, build trên máy của nhà phát triển.</li>
 <li><b>17/12/2026</b>: Phát hành 1.0.5, VirusTotal quét 0/64. Ký Developer ID, được Apple công chứng, build trên máy của nhà phát triển.</li>
 <li><b>14/12/2026</b>: Phát hành 1.0.4, VirusTotal quét 0/66. Ký Developer ID, được Apple công chứng, build trên máy của nhà phát triển.</li>
 <li><b>14/12/2026</b>: Phát hành 1.0.3, VirusTotal quét 0/65. Ký Developer ID, được Apple công chứng, build trên máy của nhà phát triển.</li>
@@ -2256,7 +2257,7 @@ GUIDES.append(dict(
        ("Tidymint có đọc nội dung file của tôi không?", "Khi dọn, phần lớn chỉ đọc tên, kích thước, ngày. Nội dung chỉ được đọc khi tìm file trùng và khi kiểm script trong thư mục dự án bạn tự khai. Các công cụ Mint đọc nội dung khi làm việc bạn giao, ví dụ tìm chữ trong ảnh hay đổi định dạng. Việc đọc đều diễn ra trên máy."),
        ("Mintangle xin quyền Trợ năng để làm gì?", "Để dời và đổi cỡ cửa sổ khi bạn bấm phím tắt hoặc kéo cửa sổ vào mép màn hình. Mintangle tắt sẵn, chỉ khi bạn bật thì macOS mới hỏi quyền. Tidymint không đọc nội dung cửa sổ, không ghi phím bạn gõ. Vị trí và cỡ cửa sổ không rời máy. Tắt Mintangle, hoặc tắt Tidymint trong Quyền riêng tư & Bảo mật › Trợ năng, lúc nào cũng được."),
        ("Mintbar xin quyền Trợ năng và Ghi màn hình để làm gì?", "Chỉ trên macOS 27, và chỉ khi bạn bật Mintbar. Trợ năng để biết app nào có icon trên menu bar và mở icon bạn chọn trong nhóm. Ghi màn hình để chụp đúng ô icon menu bar của các app trong nhóm; hình lưu trên máy, bị xoá khi app rời nhóm hoặc khi bạn tắt Mintbar. Hình icon không rời máy.")],
-  sources=[("VirusTotal: kết quả quét Tidymint.zip 1.0.5", "https://www.virustotal.com/gui/file/9513bbaf290815fc5970c8cd3ac75bed988201617db6815dc9993f60b19ab70d"),
+  sources=[("VirusTotal: kết quả quét Tidymint.zip 1.0.6", "https://www.virustotal.com/gui/file/588e10989c69a791048881cfa147b6b8357f2c83d050039b0863000beca49010"),
            ("AreWeCleanYet: trang đánh giá Tidymint", "https://arewecleanyet.org/apps/tidymint/"),
            ("Chính sách bảo mật của Tidymint (SECURITY.md)", "https://github.com/HaiTrung-Workspace/tidymint/security/policy"),
            ("Apple: Mở app an toàn trên máy Mac", "https://support.apple.com/vi-vn/102445"),
@@ -2289,7 +2290,7 @@ GUIDES.append(dict(
 <p>These are independent places, not run by Tidymint. Click through and see for yourself.</p>
 <div class="tbl"><table>
 <tr><th>Where</th><th>What they do</th><th>Result</th></tr>
-<tr><td><a href="https://www.virustotal.com/gui/file/9513bbaf290815fc5970c8cd3ac75bed988201617db6815dc9993f60b19ab70d">VirusTotal</a></td><td>A Google service that runs a file through more than 60 antivirus engines at once</td><td>Tidymint 1.0.5 installer: <b>0/64</b>, none of the engines found anything harmful to your Mac (scanned 17 Dec 2026)</td></tr>
+<tr><td><a href="https://www.virustotal.com/gui/file/588e10989c69a791048881cfa147b6b8357f2c83d050039b0863000beca49010">VirusTotal</a></td><td>A Google service that runs a file through more than 60 antivirus engines at once</td><td>Tidymint 1.0.6 installer: <b>0/66</b>, none of the engines found anything harmful to your Mac (scanned 19 Dec 2026)</td></tr>
 <tr><td><a href="https://arewecleanyet.org/apps/tidymint/">AreWeCleanYet</a></td><td>An independent site that rates disk cleaners on a set of checks</td><td>Runs elevated: Never. Source published: Yes</td></tr>
 <tr><td><a href="https://support.apple.com/102445">Apple notarization</a></td><td>An automatic malware scan by Apple. It is not a review or endorsement of features</td><td>From 1.0.0 the app is signed with Developer ID and notarized by Apple</td></tr>
 <tr><td><a href="https://github.com/jaywcjlove/awesome-mac">awesome-mac</a></td><td>A curated list of Mac apps on GitHub, where maintainers review each submission</td><td>Accepted Tidymint (26 Oct 2026)</td></tr>
@@ -2325,6 +2326,7 @@ GUIDES.append(dict(
 <h2 id="log">Transparency log</h2>
 <p>Every step that makes Tidymint more trustworthy is recorded here, newest first.</p>
 <ul>
+<li><b>19 Dec 2026</b>: Released 1.0.6, VirusTotal scan 0/66. Signed with Developer ID, notarized by Apple, built on the developer's Mac.</li>
 <li><b>17 Dec 2026</b>: Released 1.0.5, VirusTotal scan 0/64. Signed with Developer ID, notarized by Apple, built on the developer's Mac.</li>
 <li><b>14 Dec 2026</b>: Released 1.0.4, VirusTotal scan 0/66. Signed with Developer ID, notarized by Apple, built on the developer's Mac.</li>
 <li><b>14 Dec 2026</b>: Released 1.0.3, VirusTotal scan 0/65. Signed with Developer ID, notarized by Apple, built on the developer's Mac.</li>
@@ -2355,7 +2357,7 @@ GUIDES.append(dict(
        ("Does Tidymint read the contents of my files?", "When cleaning, mostly it reads only names, sizes and dates, and contents only when finding duplicates and when checking scripts in project folders you add yourself. The Mint tools read contents to do what you ask, like finding text in an image or converting it. All of that reading happens on your Mac."),
        ("Why does Mintangle ask for Accessibility permission?", "To move and resize windows when you press a shortcut or drag a window to a screen edge. Mintangle is off by default, and macOS asks only when you turn it on. Tidymint does not read what is inside windows and does not record the keys you type. Window positions and sizes never leave your Mac. Turn Mintangle off, or switch Tidymint off in Privacy & Security › Accessibility, at any time."),
        ("Why does Mintbar ask for Accessibility and Screen Recording?", "Only on macOS 27, and only when you turn Mintbar on. Accessibility is used to see which apps have a menu bar icon and to open the one you pick from a group. Screen Recording is used to capture just the menu bar slot of each app in a group; the pictures stay on your Mac and are deleted when the app leaves the group or when you turn Mintbar off. They are never sent.")],
-  sources=[("VirusTotal: scan of Tidymint.zip 1.0.5", "https://www.virustotal.com/gui/file/9513bbaf290815fc5970c8cd3ac75bed988201617db6815dc9993f60b19ab70d"),
+  sources=[("VirusTotal: scan of Tidymint.zip 1.0.6", "https://www.virustotal.com/gui/file/588e10989c69a791048881cfa147b6b8357f2c83d050039b0863000beca49010"),
            ("AreWeCleanYet: Tidymint review page", "https://arewecleanyet.org/apps/tidymint/"),
            ("Tidymint security policy (SECURITY.md)", "https://github.com/HaiTrung-Workspace/tidymint/security/policy"),
            ("Apple: Safely open apps on your Mac", "https://support.apple.com/102445"),
