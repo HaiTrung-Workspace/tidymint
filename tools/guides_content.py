@@ -106,7 +106,7 @@ dict(
 ),
 
 dict(
-  lang="vi", slug="xoa-ung-dung-macbook", topic="disk", date="2026-10-26", read="6 phút đọc",
+  lang="vi", slug="xoa-ung-dung-macbook", topic="disk", date="2026-12-18", read="6 phút đọc",
   title="Cách xoá ứng dụng trên MacBook sạch hoàn toàn | Tidymint",
   desc="Kéo app vào Thùng rác chưa xoá hết: cài đặt, bộ nhớ đệm vẫn còn. Hướng dẫn gỡ app trên MacBook đúng cách, kể cả macOS 26 Tahoe, và cách dọn phần sót lại.",
   crumb="Xoá ứng dụng trên MacBook",
@@ -163,6 +163,7 @@ dict(
 </ul>
 """,
   faq=[
+    ("Xoá app trên MacBook Air thế nào?", "Như mọi máy Mac: thoát app, mở Finder, bấm Ứng dụng, kéo app vào Thùng rác rồi đổ Thùng rác. Từ macOS 26 Tahoe, Launchpad không còn nút xoá."),
     ("Kéo app vào Thùng rác đã xoá hết chưa?", "Chưa. Cách này chỉ xoá file app chính. Cài đặt, bộ nhớ đệm và dữ liệu của app vẫn nằm trong thư mục Thư viện (~/Library) cho đến khi bạn tự dọn hoặc dùng app gỡ cài đặt."),
     ("Xoá app trên Launchpad được không?", "Trên macOS 15 trở về trước thì được với app tải từ App Store. Từ macOS 26 Tahoe, Launchpad gộp vào Spotlight và không còn nút xoá, nên hãy xoá trong Finder."),
     ("Xoá app có mất tài liệu không?", "Không. Tài liệu bạn tạo bằng app vẫn giữ nguyên. Chỉ dữ liệu riêng của app (trong Thư viện) mới bị xoá nếu bạn dọn phần sót lại."),
@@ -807,7 +808,7 @@ dict(
 
 
 dict(
-  lang="en", slug="clear-system-data-mac", topic="disk", date="2026-10-26", read="8 min read",
+  lang="en", slug="clear-system-data-mac", topic="disk", date="2026-12-18", read="8 min read",
   title="How to Clear System Data on Mac (Safely) | Tidymint",
   desc="System Data taking 50 GB or more? What it actually contains and 7 safe ways to shrink it: caches, Time Machine snapshots, Xcode, Docker.",
   crumb="Clear System Data on Mac",
@@ -880,6 +881,7 @@ sudo tmutil deletelocalsnapshots 2026-10-20-101500</pre>
 {CTA}
 """,
   faq=[
+    ("How do I delete System Data on Mac?", "You can't delete it as one item. Open System Settings, General, Storage to see the total, then remove the parts inside it one by one: caches, old iPhone backups, iOS update files, local Time Machine snapshots. The steps above cover each."),
     ("Is it safe to delete System Data on Mac?", "Parts of it, yes: caches, old downloads, local Time Machine snapshots, old device backups and developer build data are safe to remove. Files macOS needs to run, such as virtual memory, are not. Never delete anything inside /System or /private/var."),
     ("Why is my System Data so large?", "The usual causes are local Time Machine snapshots, app and browser caches, old iPhone backups, Xcode and Docker data, and downloaded AI models. On developer and AI machines it can pass 100 GB."),
     ("Will System Data shrink on its own?", "Partly. macOS removes local snapshots and some caches when space runs low, and a restart clears temporary files. It will not remove developer files, models or old backups for you."),
@@ -1030,7 +1032,7 @@ dict(
 ),
 
 dict(
-  lang="vi", slug="du-lieu-he-thong-mac", topic="disk", date="2026-10-29", read="7 phút đọc",
+  lang="vi", slug="du-lieu-he-thong-mac", topic="disk", date="2026-12-18", read="7 phút đọc",
   title="Dữ liệu hệ thống trên Mac là gì, dọn sao an toàn | Tidymint",
   desc="Dữ liệu hệ thống chiếm vài chục GB mà không rõ là gì? Giải thích trong đó có gì, phần nào xoá được, phần nào không, và 7 cách dọn an toàn trên macOS.",
   crumb="Dữ liệu hệ thống trên Mac",
@@ -1100,6 +1102,7 @@ dict(
 {CTA}
 """,
   faq=[
+    ("Xoá Dữ liệu hệ thống trên Mac thế nào?", "Không xoá được cả khối. Mở Cài đặt hệ thống, Cài đặt chung, Dung lượng để xem tổng, rồi dọn từng phần bên trong: bộ nhớ đệm, bản sao lưu iPhone cũ, file cập nhật iOS, bản chụp Time Machine trên máy. Các bước ở trên đi qua từng phần."),
     ("Xoá Dữ liệu hệ thống trên Mac có an toàn không?", "Một phần thì có: bộ nhớ đệm của bạn, file tải về cũ, bản sao lưu iPhone cũ, dữ liệu build lập trình đều xoá được. File macOS cần để chạy như bộ nhớ ảo thì không. Không bao giờ xoá gì trong /System hay /private/var."),
     ("Vì sao Dữ liệu hệ thống to vậy?", "Thường do bộ nhớ đệm của app và trình duyệt, bản sao lưu iPhone cũ, dữ liệu Xcode, Docker và mô hình AI tải về. Trên máy lập trình hay làm AI, con số có thể vượt 100 GB."),
     ("Dữ liệu hệ thống có tự giảm không?", "Một phần. macOS tự xoá bản chụp Time Machine và một số bộ nhớ đệm khi thiếu chỗ, khởi động lại thì xoá file tạm. Dữ liệu lập trình, mô hình AI và bản sao lưu iPhone cũ thì máy không tự xoá."),
@@ -1315,8 +1318,8 @@ dict(
   alt="xoa-bo-nho-dem-macbook",
 ),
 dict(
-  lang="en", slug="uninstall-apps-mac", topic="disk", date="2026-10-29", read="6 min read",
-  title="How to Uninstall Apps on Mac Completely | Tidymint",
+  lang="en", slug="uninstall-apps-mac", topic="disk", date="2026-12-18", read="6 min read",
+  title="How to Delete Apps on Mac Completely (2026) | Tidymint",
   desc="Dragging an app to the Trash leaves settings and caches behind. How to uninstall apps on Mac the right way, including macOS 26 Tahoe, and clean up leftovers.",
   crumb="Uninstall apps on Mac",
   h1="How to uninstall apps on Mac completely",
@@ -1372,6 +1375,7 @@ dict(
 </ul>
 """,
   faq=[
+    ("How do I delete apps on a MacBook Air?", "The same way as on any Mac: quit the app, open Finder, click Applications, drag the app to the Trash, then empty the Trash. On macOS 26 Tahoe, Launchpad no longer has a delete button."),
     ("Does dragging an app to the Trash delete everything?", "No. It removes only the app itself. Its settings, caches and data stay in your Library folder (~/Library) until you clean them up yourself or use an uninstaller."),
     ("Can I delete apps from Launchpad?", "On macOS 15 and earlier, yes, for apps from the App Store. In macOS 26 Tahoe, Launchpad is part of Spotlight and has no delete button, so use Finder instead."),
     ("Will I lose my documents if I delete an app?", "No. Documents you made with the app stay where they are. Only the app's own data in your Library folder goes away, and only if you clean up the leftovers."),
@@ -1654,7 +1658,7 @@ docker system df</pre>
   alt="clean-developer-files-mac",
 ),
 dict(
-  lang="en", slug="remove-duplicate-files-mac", topic="disk", date="2026-10-29", read="7 min read",
+  lang="en", slug="remove-duplicate-files-mac", topic="disk", date="2026-12-18", read="7 min read",
   title="How to Remove Duplicate Files on Mac Safely | Tidymint",
   desc="Duplicate downloads, photos and exports waste gigabytes. How to find and remove them on Mac without breaking a project that still uses one copy.",
   crumb="Remove duplicate files on Mac",
@@ -1713,6 +1717,7 @@ dict(
 {CTA}
 """,
   faq=[
+    ("How do I delete duplicate photos on Mac?", "Use the Photos app: click Duplicates under Utilities in the sidebar, select the copies, click Merge. One original stays; the rest go to Recently Deleted for 30 days. Never delete files inside the Photos library in Finder."),
     ("Is it safe to delete duplicate files on Mac?", "Yes, if you keep one copy, match files by content rather than name, and move them to the Trash so you can undo. Check first that no script or project points to the copy you remove."),
     ("Does macOS have a duplicate file finder?", "For photos and videos, yes: Photos › Utilities › Duplicates lets you merge them. For other files, macOS has no built-in duplicate finder."),
     ("Can two files with the same name be different?", "Yes. Name and size are only hints. Comparing the content (a checksum) is the reliable way to know two files are identical."),
@@ -1726,7 +1731,7 @@ dict(
   alt="xoa-file-trung-mac",
 ),
 dict(
-  lang="vi", slug="xoa-file-trung-mac", topic="disk", date="2026-10-29", read="7 phút đọc",
+  lang="vi", slug="xoa-file-trung-mac", topic="disk", date="2026-12-18", read="7 phút đọc",
   title="Cách xoá file trùng trên Mac an toàn | Tidymint",
   desc="File tải về hai lần, ảnh lưu nhiều bản, file xuất lặp lại chiếm hàng GB. Cách tìm và xoá file trùng trên Mac mà không làm hỏng dự án vẫn đang dùng một bản.",
   crumb="Xoá file trùng trên Mac",
@@ -1785,6 +1790,7 @@ dict(
 {CTA}
 """,
   faq=[
+    ("Xoá ảnh trùng trên Mac thế nào?", "Dùng app Ảnh: bấm Bản trùng lặp ở mục Tiện ích trên thanh bên, chọn các bản trùng, bấm Gộp. Một bản gốc được giữ, phần còn lại vào Đã xoá gần đây trong 30 ngày. Đừng xoá file bên trong thư viện Ảnh bằng Finder."),
     ("Xoá file trùng trên Mac có an toàn không?", "An toàn nếu bạn giữ lại một bản, so file theo nội dung chứ không theo tên, và chuyển vào Thùng rác để còn hoàn tác. Kiểm trước xem có script hay dự án nào trỏ tới bản định xoá không."),
     ("macOS có sẵn công cụ tìm file trùng không?", "Với ảnh và video thì có: Ảnh › Tiện ích › Bản trùng lặp cho phép gộp. Với file khác, macOS không có công cụ tìm file trùng sẵn."),
     ("Hai file cùng tên có thể khác nhau không?", "Có. Tên và dung lượng chỉ là dấu hiệu. So nội dung (mã kiểm tra) mới chắc hai file giống hệt."),
@@ -1798,12 +1804,12 @@ dict(
   alt="remove-duplicate-files-mac",
 ),
 dict(
-  lang="en", slug="free-up-ram-mac", topic="compare", date="2026-10-29", read="6 min read",
-  title="Do Mac RAM Cleaners Help? What Actually Works | Tidymint",
-  desc="Free RAM does not make a Mac faster. What memory pressure in Activity Monitor tells you, why RAM cleaners can backfire, and what actually helps.",
+  lang="en", slug="free-up-ram-mac", topic="compare", date="2026-12-18", read="6 min read",
+  title="How to Clear RAM on Mac, and When Not To | Tidymint",
+  desc="How to clear RAM on Mac: check memory pressure in Activity Monitor, quit the apps using the most memory or restart. And why RAM cleaner apps can backfire.",
   crumb="Do RAM cleaners help?",
-  h1="Do RAM cleaners help a Mac? What actually works",
-  tldr="Usually not. macOS puts your memory <b>to work</b>, keeping recently used files cached so apps open faster. Apple says unused memory doesn't make a Mac faster. Check <b>memory pressure</b> in Activity Monitor instead: green is fine, yellow means you may eventually need more RAM, red means you need more. If it is red, quit the apps using the most memory or restart. A cleaner that empties memory throws away that cache.",
+  h1="How to clear RAM on Mac, and when RAM cleaners backfire",
+  tldr="<b>To clear RAM on a Mac</b>, quit the apps using the most memory or restart. First check if you need to. Do RAM cleaners help? Usually not. macOS puts your memory <b>to work</b>, keeping recently used files cached so apps open faster. Apple says unused memory doesn't make a Mac faster. Check <b>memory pressure</b> in Activity Monitor instead: green is fine, yellow means you may eventually need more RAM, red means you need more. If it is red, quit the apps using the most memory or restart. A cleaner that empties memory throws away that cache.",
   toc=[("myth","The myth: free RAM is fast RAM"),("check","What to check instead"),("cleaners","Why RAM cleaners can backfire"),
        ("works","What actually helps"),("tidymint","What Tidymint does with memory"),("faq","FAQ")],
   body="""
@@ -11904,7 +11910,7 @@ dict(
 <li>Check the groups. Temporary files, logs and cache are marked <b>Safe</b> and ticked. <b>Photos, videos and files in chats</b> waits for you to choose. <b>Messages and login</b> is <b>Locked</b>.</li>
 <li>Pick media by month, or choose <b>Older than 3 months</b>, <b>6 months</b> or <b>1 year</b>. Click <b>Move to Trash</b>, then confirm.</li>
 </ol>
-<figure class="fig-app wide"><img src="../byapp.jpg" alt="Clean by App in Tidymint: Telegram and WhatsApp rows show chat media apart from messages and login" width="1600" height="1079" loading="lazy"><figcaption>Clean by App in Tidymint: Telegram and WhatsApp rows show chat media apart from messages and login.</figcaption></figure>
+<figure class="fig-app wide"><img src="../telegram-detail.jpg" alt="Clean by App in Tidymint: Telegram's chat media by month, with Older than 3 months picked" width="1600" height="1079" loading="lazy"><figcaption>Clean by App in Tidymint: Telegram's chat media by month, with Older than 3 months picked.</figcaption></figure>
 <p>Chat media is never ticked for you. For Telegram, Tidymint notes that media downloads again from its servers when you open the chat. For WhatsApp, the note is stricter: media you clean is gone from this Mac, and stays on your phone only if the chat is still there. If an app is still open, Tidymint asks you to quit it first. Everything goes to the Trash, and Undo puts it back while it's still there.</p>
 <p>Tidymint covers Telegram for macOS. Telegram Desktop, the cross-platform app, isn't listed. For other big folders, see <a href="{HOME}find-large-files-mac/">how to find large files on Mac</a>.</p>
 ''',
@@ -11986,7 +11992,7 @@ dict(
 <li>Xem các nhóm. File tạm, nhật ký, bộ nhớ đệm có nhãn <b>An toàn</b> và được chọn sẵn. <b>Ảnh, video, file trong tin nhắn</b> để bạn tự chọn. <b>Tin nhắn và đăng nhập</b> luôn <b>Khoá</b>.</li>
 <li>Chọn media theo tháng, hoặc chọn <b>Cũ hơn 3 tháng</b>, <b>6 tháng</b> hay <b>1 năm</b>. Bấm <b>Chuyển vào Thùng rác</b>, rồi xác nhận.</li>
 </ol>
-<figure class="fig-app wide"><img src="../byapp.jpg" alt="Dọn theo ứng dụng trong Tidymint: dòng Telegram và WhatsApp tách media tin nhắn khỏi tin nhắn và đăng nhập" width="1600" height="1079" loading="lazy"><figcaption>Dọn theo ứng dụng trong Tidymint: dòng Telegram và WhatsApp tách media tin nhắn khỏi tin nhắn và đăng nhập.</figcaption></figure>
+<figure class="fig-app wide"><img src="../telegram-detail.jpg" alt="Dọn theo ứng dụng trong Tidymint: media Telegram theo tháng, đang chọn Cũ hơn 3 tháng" width="1600" height="1079" loading="lazy"><figcaption>Dọn theo ứng dụng trong Tidymint: media Telegram theo tháng, đang chọn Cũ hơn 3 tháng.</figcaption></figure>
 <p>Media tin nhắn không bao giờ được chọn sẵn. Với Telegram, Tidymint ghi chú media sẽ tải lại từ máy chủ khi mở lại cuộc trò chuyện. Với WhatsApp, ghi chú chặt hơn: dọn là mất trên máy này, chỉ còn trên điện thoại nếu cuộc trò chuyện còn. Nếu app còn mở, Tidymint nhắc bạn tắt trước. Mọi thứ luôn vào Thùng rác trước, và Hoàn tác trả lại khi chúng còn trong Thùng rác.</p>
 <p>Tidymint hỗ trợ Telegram for macOS. Telegram Desktop, bản dùng chung nhiều nền tảng, chưa có trong danh sách. Thư mục lớn khác trên máy: xem <a href="{HOME}tim-file-lon-tren-mac/">cách tìm file lớn trên Mac</a>.</p>
 ''',
@@ -12116,7 +12122,6 @@ dict(
   alt="capcut-chiem-dung-luong-mac"),
 
 ]
-
 
 # --- Wave 7, part B, comparisons (items 59 to 62), 18/12/2026, layout A.
 GUIDES += [
@@ -12900,5 +12905,1378 @@ dict(
         ("So sánh app gỡ ứng dụng Mac", "{HOME}app-go-ung-dung-mac/", "Pearcleaner, AppCleaner và Gỡ app của Tidymint.")],
   alt="is-cleanmymac-safe",
 ),
+
+]
+
+
+# --- Wave 8, part B, force quit, frozen Mac, hide the Dock (items 70, 71, 76), 18/12/2026, layout A.
+GUIDES += [
+
+# 70. force-quit-mac (EN)
+dict(
+  lang="en", slug="force-quit-mac", topic="start", date="2026-12-18", read="5 min read", layout="A",
+  title="How to Force Quit an App on Mac: 5 Ways (2026) | Tidymint",
+  desc="Force quit a frozen app on Mac with Option-Command-Esc, the Dock or Activity Monitor. Relaunch Finder, and what to do when Force Quit doesn't work.",
+  crumb="Force quit an app",
+  h1="How to Force Quit an App on Mac",
+  dek="An app stops answering and won't quit. Here are five ways to force it to quit, from one key to Activity Monitor, and what to do if none of them work.",
+  side="See CPU and memory at a glance, right in the menu bar.",
+  tldr="",
+  toc=[("quit", "Try to quit normally first"),
+       ("window", "Use the Force Quit window"),
+       ("dock", "Force quit from the Dock"),
+       ("activity", "Force quit in Activity Monitor"),
+       ("stuck", "If Force Quit doesn't work"),
+       ("mintbar", "Keep an eye on CPU and memory with Mintbar"),
+       ("faq", "FAQ")],
+  howto=("Force quit an app on Mac",
+         ["Press Option-Command-Esc, or choose Apple menu > Force Quit.",
+          "In the Force Quit window, select the app that isn't responding.",
+          "Click Force Quit.",
+          "If it still won't quit, choose Apple menu > Restart."]),
+  body='''
+<p>You click, and nothing happens. The app ignores every key and its window won't close. Command-Q does nothing either. Time to force it to quit.</p>
+<p class="answer"><b>The short answer:</b> press <kbd>⌥</kbd> <kbd>⌘</kbd> <kbd>Esc</kbd>, select the app in the Force Quit window and click <b>Force Quit</b>. You can also choose <b>Force Quit</b> from the Apple menu. You may lose unsaved changes. If the app still won't quit, restart your Mac.</p>
+<div class="tbl"><table class="ways"><tr><th>Way</th><th>Works on</th><th>Keys or clicks</th></tr>
+<tr><td>Force Quit window</td><td>Any app you choose</td><td><kbd>⌥</kbd> <kbd>⌘</kbd> <kbd>Esc</kbd>, or Apple menu → Force Quit</td></tr>
+<tr><td>Dock</td><td>The app you click</td><td>Hold Control and Option, click the icon</td></tr>
+<tr><td>Front app at once</td><td>The app in front</td><td><kbd>⌥</kbd> <kbd>⇧</kbd> <kbd>⌘</kbd> <kbd>Esc</kbd></td></tr>
+<tr><td>Activity Monitor</td><td>Apps and background processes</td><td>Stop button → Force Quit</td></tr></table></div>
+
+<h2 id="quit">Try to quit normally first</h2>
+<p>A normal quit lets the app do what it needs before it closes, such as saving your changes. So give it one try.</p>
+<ul>
+<li>Press <kbd>⌘</kbd> <kbd>Q</kbd>.</li>
+<li>Or choose <b>Quit</b> from the app's menu in the menu bar, for example <b>Safari → Quit Safari</b>.</li>
+</ul>
+<p>If the app doesn't respond, force it to quit with one of the ways below.</p>
+
+<h2 id="window">Use the Force Quit window</h2>
+<p>This is the main way, and it works even when the frozen app is in front.</p>
+<ol>
+<li>Press <kbd>⌥</kbd> <kbd>⌘</kbd> <kbd>Esc</kbd>. Or choose <b>Apple menu → Force Quit</b>.</li>
+<li>In the Force Quit window, select the app that isn't responding.</li>
+<li>Click <b>Force Quit</b>.</li>
+</ol>
+<p>The app closes. Changes you haven't saved in it may be lost.</p>
+<h3>When Finder is the one stuck</h3>
+<p>Finder is always open, so it can't simply be quit. Select <b>Finder</b> in the Force Quit window: the button reads <b>Relaunch</b>. Click it, and Finder starts again.</p>
+<div class="ptip"><p><b>Pro tip:</b> press <kbd>⌥</kbd> <kbd>⇧</kbd> <kbd>⌘</kbd> <kbd>Esc</kbd> to quit the app in front at once, with no window to pick from. Make sure the frozen app is the one in front first.</p></div>
+
+<h2 id="dock">Force quit from the Dock</h2>
+<p>Good for you when the app's icon is in view and you'd rather use the mouse.</p>
+<ol>
+<li>Hold <kbd>⌃</kbd> Control and <kbd>⌥</kbd> Option, then click the app's icon in the Dock.</li>
+<li>Choose <b>Force Quit</b> from the menu.</li>
+</ol>
+<p>The app quits right away.</p>
+
+<h2 id="activity">Force quit in Activity Monitor</h2>
+<p>Good for you when the app isn't in the Force Quit window, or when a background process is the problem. Activity Monitor lists every process, and marks a stuck one in red with <b>(Not Responding)</b>.</p>
+<ol>
+<li>Press <kbd>⌘</kbd> <kbd>Space</kbd>, type <b>Activity Monitor</b> and press <kbd>Return</kbd>.</li>
+<li>Select the app or process in the list.</li>
+<li>Click the <b>Stop</b> button at the top left of the window.</li>
+<li>Choose <b>Force Quit</b>.</li>
+</ol>
+<p><b>Quit</b> closes the process when it's safe to. <b>Force Quit</b> closes it at once, and files it has open may lose data. To find the app that keeps the processor busy, see <a href="{HOME}show-cpu-memory-menu-bar-mac/">how to check CPU and memory usage on Mac</a>.</p>
+
+<h2 id="stuck">If Force Quit doesn't work</h2>
+<p>Sometimes the app won't close, or the whole Mac stops answering. Apple's next step is a restart.</p>
+<ol>
+<li>Choose <b>Apple menu → Restart</b>.</li>
+<li>If your Mac won't restart, press and hold the power button for up to 10 seconds, until your Mac turns off. On a MacBook with Touch ID, hold the Touch ID button.</li>
+<li>Press and release the power button to turn your Mac back on.</li>
+</ol>
+<p>When the whole Mac is stuck, not just one app, go through <a href="{HOME}macbook-frozen/">what to do when your MacBook is frozen</a>.</p>
+
+<h2 id="mintbar">Keep an eye on CPU and memory with Mintbar</h2>
+<p>Mintbar, the menu bar tool in Tidymint, puts CPU and memory in the menu bar as live numbers. One glance tells you the Mac is busy, without opening Activity Monitor.</p>
+<ol>
+<li>In Tidymint, choose <b>Tools → Mintbar</b> and click <b>Turn on</b>.</li>
+<li>On macOS 27, allow Accessibility and Screen &amp; System Audio Recording for Tidymint when asked.</li>
+<li>Open <b>Widgets</b> and click <b>+ CPU</b> or <b>+ Memory</b>.</li>
+</ol>
+<figure class="fig-app fig-vid wide"><video src="../videos/mintbar/widgets-en.mp4" autoplay loop muted playsinline preload="metadata" width="1280" height="720" aria-label="CPU, memory and network widgets in a Mintbar group, with the details one click away"></video><figcaption>CPU, memory and network widgets in a Mintbar group, with the details one click away.</figcaption></figure>
+<p>The numbers sit next to your other icons and update every few seconds. A few things worth knowing:</p>
+<ul>
+<li><b>Colour warns you.</b> CPU turns yellow from 60% and red from 80%, after 10 seconds there. Memory turns yellow, then red, with memory pressure.</li>
+<li><b>Click for more.</b> The widget's menu shows the details, with <b>Open Activity Monitor</b> at the bottom to find the busy app and quit it.</li>
+</ul>
+<p>Widgets are part of Mintbar Plus, a one-time purchase: see the <a href="{HOME}plus/">Plus page</a>.</p>
+''',
+  faq=[("What is the shortcut to force quit on Mac?",
+        "Press Option-Command-Esc. The Force Quit window opens: select the app that isn't responding and click Force Quit. Option-Shift-Command-Esc quits the app in front at once, without the window, so check which app is in front first."),
+       ("What do I do if Force Quit doesn't work on Mac?",
+        "Choose Apple menu, then Restart. If your Mac won't restart, press and hold the power button for up to 10 seconds until it turns off, then press it again to turn your Mac back on."),
+       ("Do I lose my work if I force quit an app?",
+        "You may. Force quitting closes the app without letting it save, so unsaved changes can be lost. Try Command-Q first: a normal quit lets the app save before it closes."),
+       ("Why does an app keep freezing on my Mac?",
+        "Apple suggests checking that the app works with your version of macOS, updating it, and opening another file in case the first one is the problem. Unplug a device you just connected, and remove plug-ins from other makers.")],
+  sources=[("Apple: How to force an app to quit on Mac", "https://support.apple.com/en-us/102586"),
+           ("Apple: If an app freezes or quits unexpectedly on Mac", "https://support.apple.com/guide/mac-help/mchlp2579/mac"),
+           ("Apple: Quit an app or process in Activity Monitor on Mac", "https://support.apple.com/guide/activity-monitor/actmntr1002/mac"),
+           ("Apple: Use the Dock on Mac", "https://support.apple.com/guide/mac-help/mh35859/mac"),
+           ("Apple: Mac keyboard shortcuts", "https://support.apple.com/en-us/102650")],
+  related=[],
+  more=[("MacBook Frozen? How to Unfreeze It", "{HOME}macbook-frozen/", "Wait, force quit, restart, and why it keeps happening."),
+        ("Mac Running Slow? What to Check, in Order", "{HOME}mac-running-slow/", "Busy apps, memory pressure, free space, updates."),
+        ("How to Check CPU and Memory Usage on Mac", "{HOME}show-cpu-memory-menu-bar-mac/", "Activity Monitor, the Dock icon, the menu bar."),
+        ("How to Close and Minimize All Windows on Mac", "{HOME}close-minimize-windows-mac/", "Close, minimize, hide or quit, one key each.")],
+  alt="thoat-app-bi-treo-mac"),
+
+# 70. thoat-app-bi-treo-mac (VI)
+dict(
+  lang="vi", slug="thoat-app-bi-treo-mac", topic="start", date="2026-12-18", read="5 phút đọc", layout="A",
+  title="Cách thoát app bị treo trên Mac: 5 cách (2026) | Tidymint",
+  desc="Thoát app bị treo trên Mac bằng Option-Command-Esc, từ Dock hoặc Giám sát hoạt động. Khởi chạy lại Finder, và làm gì khi Bắt buộc thoát không được.",
+  crumb="Thoát app bị treo",
+  h1="Cách thoát app bị treo trên Mac",
+  dek="App không phản hồi và không chịu thoát. Đây là năm cách bắt buộc thoát, từ một phím tắt tới Giám sát hoạt động, và việc cần làm khi không cách nào được.",
+  side="Xem CPU, bộ nhớ ngay trên menu bar.",
+  tldr="",
+  toc=[("thoat-thuong", "Thử thoát bình thường trước"),
+       ("cua-so", "Dùng cửa sổ Bắt buộc thoát"),
+       ("dock", "Bắt buộc thoát từ Dock"),
+       ("giam-sat", "Bắt buộc thoát trong Giám sát hoạt động"),
+       ("van-treo", "Khi Bắt buộc thoát không được"),
+       ("mintbar", "Theo dõi CPU, bộ nhớ bằng Mintbar"),
+       ("faq", "Câu hỏi thường gặp")],
+  howto=("Thoát app bị treo trên Mac",
+         ["Nhấn Option-Command-Esc, hoặc chọn menu Apple > Bắt buộc thoát.",
+          "Trong cửa sổ Bắt buộc thoát, chọn app không phản hồi.",
+          "Bấm Bắt buộc thoát.",
+          "Nếu app vẫn không thoát, chọn menu Apple > Khởi động lại."]),
+  body='''
+<p>Bạn bấm mà không có gì xảy ra. App lờ mọi phím, cửa sổ không đóng được, Command-Q cũng vô ích. Lúc này cần bắt buộc app thoát.</p>
+<p class="answer"><b>Trả lời ngắn:</b> nhấn <kbd>⌥</kbd> <kbd>⌘</kbd> <kbd>Esc</kbd>, chọn app trong cửa sổ Bắt buộc thoát rồi bấm <b>Bắt buộc thoát</b>. Bạn cũng có thể chọn <b>Bắt buộc thoát</b> từ menu Apple. Thay đổi chưa lưu có thể mất. App vẫn không thoát thì khởi động lại máy.</p>
+<div class="tbl"><table class="ways"><tr><th>Cách</th><th>Áp dụng cho</th><th>Phím hoặc thao tác</th></tr>
+<tr><td>Cửa sổ Bắt buộc thoát</td><td>App bạn chọn</td><td><kbd>⌥</kbd> <kbd>⌘</kbd> <kbd>Esc</kbd>, hoặc menu Apple → Bắt buộc thoát</td></tr>
+<tr><td>Dock</td><td>App bạn bấm</td><td>Giữ Control và Option, bấm icon</td></tr>
+<tr><td>Thoát ngay app phía trước</td><td>App phía trước</td><td><kbd>⌥</kbd> <kbd>⇧</kbd> <kbd>⌘</kbd> <kbd>Esc</kbd></td></tr>
+<tr><td>Giám sát hoạt động</td><td>App và quá trình chạy nền</td><td>Nút Dừng (Stop) → Bắt buộc Thoát</td></tr></table></div>
+
+<h2 id="thoat-thuong">Thử thoát bình thường trước</h2>
+<p>Thoát bình thường cho app làm nốt việc cần làm trước khi đóng, như lưu thay đổi. Nên thử một lần.</p>
+<ul>
+<li>Nhấn <kbd>⌘</kbd> <kbd>Q</kbd>.</li>
+<li>Hoặc chọn <b>Thoát</b> từ menu của app trên menu bar, ví dụ <b>Safari → Thoát Safari</b>.</li>
+</ul>
+<p>App không phản hồi thì bắt buộc thoát bằng một trong các cách dưới đây.</p>
+
+<h2 id="cua-so">Dùng cửa sổ Bắt buộc thoát</h2>
+<p>Đây là cách chính, dùng được cả khi app bị treo đang nằm phía trước.</p>
+<ol>
+<li>Nhấn <kbd>⌥</kbd> <kbd>⌘</kbd> <kbd>Esc</kbd>. Hoặc chọn <b>menu Apple → Bắt buộc thoát</b>.</li>
+<li>Trong cửa sổ Bắt buộc thoát, chọn app không phản hồi.</li>
+<li>Bấm <b>Bắt buộc thoát</b>.</li>
+</ol>
+<p>App đóng lại. Thay đổi chưa lưu trong app có thể mất.</p>
+<h3>Khi Finder bị treo</h3>
+<p>Finder luôn mở, nên không thoát hẳn được. Chọn <b>Finder</b> trong cửa sổ Bắt buộc thoát rồi bấm <b>Khởi chạy lại</b>. Finder mở lại từ đầu.</p>
+<div class="ptip"><p><b>Mẹo:</b> nhấn <kbd>⌥</kbd> <kbd>⇧</kbd> <kbd>⌘</kbd> <kbd>Esc</kbd> để thoát ngay app phía trước, không cần chọn trong cửa sổ nào. Nhớ kiểm app bị treo đang nằm phía trước đã.</p></div>
+
+<h2 id="dock">Bắt buộc thoát từ Dock</h2>
+<p>Hợp với bạn khi icon của app đang hiện trong Dock và bạn quen dùng chuột.</p>
+<ol>
+<li>Giữ <kbd>⌃</kbd> Control và <kbd>⌥</kbd> Option, bấm icon của app trong Dock.</li>
+<li>Chọn <b>Bắt buộc thoát</b> trong menu hiện ra.</li>
+</ol>
+<p>App thoát ngay.</p>
+
+<h2 id="giam-sat">Bắt buộc thoát trong Giám sát hoạt động</h2>
+<p>Hợp với bạn khi app không có trong cửa sổ Bắt buộc thoát, hoặc khi thủ phạm là một quá trình chạy nền. Giám sát hoạt động liệt kê mọi quá trình, cái bị treo hiện màu đỏ kèm chữ <b>(Không phản hồi)</b>.</p>
+<ol>
+<li>Nhấn <kbd>⌘</kbd> <kbd>Space</kbd>, gõ <b>Giám sát hoạt động</b> rồi nhấn <kbd>Return</kbd>.</li>
+<li>Chọn app hoặc quá trình trong danh sách.</li>
+<li>Bấm nút <b>Dừng</b> (Stop) ở góc trên bên trái cửa sổ.</li>
+<li>Chọn <b>Bắt buộc Thoát</b>.</li>
+</ol>
+<p><b>Thoát</b> đóng quá trình khi an toàn. <b>Bắt buộc Thoát</b> đóng ngay, tệp đang mở có thể mất dữ liệu. Muốn tìm app làm bộ xử lý bận, xem <a href="{HOME}xem-cpu-ram-tren-thanh-menu-mac/">cách xem CPU, RAM trên Mac</a>.</p>
+
+<h2 id="van-treo">Khi Bắt buộc thoát không được</h2>
+<p>Có lúc app không chịu đóng, hoặc cả máy không phản hồi. Bước tiếp theo Apple gợi ý là khởi động lại.</p>
+<ol>
+<li>Chọn <b>menu Apple → Khởi động lại</b>.</li>
+<li>Máy không khởi động lại được thì nhấn và giữ nút nguồn tối đa 10 giây, tới khi máy tắt. MacBook có Touch ID thì giữ nút Touch ID.</li>
+<li>Nhấn rồi nhả nút nguồn để bật lại máy.</li>
+</ol>
+<p>Khi cả máy bị đơ chứ không riêng một app, xem <a href="{HOME}macbook-bi-treo/">cách xử lý MacBook bị treo</a>.</p>
+
+<h2 id="mintbar">Theo dõi CPU, bộ nhớ bằng Mintbar</h2>
+<p>Mintbar, phần gom icon menu bar của Tidymint, đưa CPU và bộ nhớ lên menu bar thành con số chạy liên tục. Liếc một cái là biết máy đang bận, không cần mở Giám sát hoạt động.</p>
+<ol>
+<li>Trong Tidymint, chọn <b>Công cụ → Mintbar</b>, bấm <b>Bật Mintbar</b>.</li>
+<li>Trên macOS 27, cho phép Trợ năng và Ghi màn hình cho Tidymint khi được hỏi.</li>
+<li>Mở mục <b>Tiện ích</b>, bấm <b>+ CPU</b> hoặc <b>+ Bộ nhớ</b>.</li>
+</ol>
+<figure class="fig-app fig-vid wide"><video src="../../videos/mintbar/widgets-vi.mp4" autoplay loop muted playsinline preload="metadata" width="1280" height="720" aria-label="Tiện ích CPU, bộ nhớ và mạng trong một nhóm Mintbar, bấm là thấy chi tiết"></video><figcaption>Tiện ích CPU, bộ nhớ và mạng trong một nhóm Mintbar, bấm là thấy chi tiết.</figcaption></figure>
+<p>Con số nằm cạnh các icon khác, vài giây cập nhật một lần. Vài điều nên biết:</p>
+<ul>
+<li><b>Màu báo trước.</b> CPU chuyển vàng từ 60%, đỏ từ 80%, khi ở mức đó liền 10 giây. Bộ nhớ chuyển vàng rồi đỏ theo áp lực bộ nhớ.</li>
+<li><b>Bấm để xem thêm.</b> Menu của tiện ích hiện chi tiết, cuối menu có nút <b>Mở Giám sát hoạt động</b> để tìm app đang bận và thoát nó.</li>
+</ul>
+<p>Tiện ích nằm trong Mintbar Plus, mua một lần: xem <a href="{HOME}plus/">trang Plus</a>.</p>
+''',
+  faq=[("Phím tắt thoát app bị treo trên Mac là gì?",
+        "Nhấn Option-Command-Esc. Cửa sổ Bắt buộc thoát mở ra: chọn app không phản hồi rồi bấm Bắt buộc thoát. Option-Shift-Command-Esc thoát ngay app phía trước, không cần cửa sổ, nên kiểm app nào đang nằm phía trước đã."),
+       ("Bắt buộc thoát không được thì làm sao?",
+        "Chọn menu Apple, rồi Khởi động lại. Máy không khởi động lại được thì nhấn và giữ nút nguồn tối đa 10 giây tới khi máy tắt, sau đó nhấn nút nguồn lần nữa để bật lại."),
+       ("Bắt buộc thoát app có mất dữ liệu không?",
+        "Có thể. Bắt buộc thoát đóng app mà không cho app lưu, nên thay đổi chưa lưu có thể mất. Hãy thử Command-Q trước: thoát bình thường cho app lưu xong rồi mới đóng."),
+       ("Vì sao một app cứ bị treo trên Mac?",
+        "Apple gợi ý kiểm app có hợp với bản macOS đang dùng không, cập nhật app, và mở thử tệp khác vì tệp cũ có thể lỗi. Rút thiết bị vừa cắm, gỡ trình cắm của hãng khác.")],
+  sources=[("Apple: Cách bắt buộc thoát ứng dụng trên máy Mac", "https://support.apple.com/vi-vn/102586"),
+           ("Apple: Nếu ứng dụng bị treo hoặc thoát bất ngờ trên máy Mac", "https://support.apple.com/vi-vn/guide/mac-help/mchlp2579/mac"),
+           ("Apple: Thoát khỏi ứng dụng hoặc quá trình trong Giám sát hoạt động trên máy Mac", "https://support.apple.com/vi-vn/guide/activity-monitor/actmntr1002/mac"),
+           ("Apple: Sử dụng Dock trên máy Mac", "https://support.apple.com/vi-vn/guide/mac-help/mh35859/mac"),
+           ("Apple: Phím tắt trên máy Mac", "https://support.apple.com/vi-vn/102650")],
+  related=[],
+  more=[("MacBook bị treo, đơ: cách xử lý từng bước", "{HOME}macbook-bi-treo/", "Chờ, thoát app, khởi động lại, và vì sao máy hay treo."),
+        ("Mac chạy chậm? Kiểm tra theo thứ tự này", "{HOME}mac-chay-cham/", "App bận, áp lực bộ nhớ, dung lượng trống, cập nhật."),
+        ("Cách xem CPU, RAM trên Mac và trên menu bar", "{HOME}xem-cpu-ram-tren-thanh-menu-mac/", "Giám sát hoạt động, icon Dock, menu bar."),
+        ("Cách đóng và thu nhỏ mọi cửa sổ trên Mac", "{HOME}dong-thu-nho-cua-so-mac/", "Đóng, thu nhỏ, ẩn hay thoát, mỗi việc một phím.")],
+  alt="force-quit-mac"),
+
+# 71. macbook-frozen (EN)
+dict(
+  lang="en", slug="macbook-frozen", topic="start", date="2026-12-18", read="6 min read", layout="A",
+  title="MacBook Frozen? How to Unfreeze It (2026) | Tidymint",
+  desc="MacBook frozen? Check whether one app or the whole Mac is stuck, force quit, restart, or hold the power button. Then see why your Mac keeps freezing.",
+  crumb="MacBook frozen",
+  h1="MacBook Frozen? How to Unfreeze Your Mac",
+  dek="The screen stops and nothing answers. Work through these steps in order, from the gentlest to the last resort, then check what keeps freezing your Mac.",
+  side="Make room on your Mac and see what's safe first. Free to clean.",
+  tldr="",
+  toc=[("wait", "Wait a moment and see what's stuck"),
+       ("app", "Force quit the stuck app"),
+       ("restart", "Restart your Mac"),
+       ("power", "If nothing responds: the power button"),
+       ("why", "Why does my Mac keep freezing?"),
+       ("space", "Make room on the startup disk with Tidymint"),
+       ("faq", "FAQ")],
+  howto=("Unfreeze a MacBook",
+         ["Wait a moment and check whether the pointer moves and other apps respond.",
+          "If one app is stuck, press Option-Command-Esc and force it to quit.",
+          "If the whole Mac is slow to respond, choose Apple menu > Restart.",
+          "If nothing responds, press and hold the power button for up to 10 seconds, then press it again to turn your Mac on."]),
+  body='''
+<p>The screen stops in the middle of your work. The pointer won't move, or it moves but every click is ignored. Don't hold the power button straight away: there are gentler steps first.</p>
+<p class="answer"><b>The short answer:</b> if only one app is stuck, press <kbd>⌥</kbd> <kbd>⌘</kbd> <kbd>Esc</kbd> and force it to quit. If the whole Mac is stuck, choose <b>Apple menu → Restart</b>. If nothing responds, press and hold the power button for up to 10 seconds until your Mac turns off, then turn it back on.</p>
+<div class="tbl"><table class="ways"><tr><th>What you see</th><th>What to do</th><th>Keys</th></tr>
+<tr><td>One app won't respond</td><td>Force quit that app</td><td><kbd>⌥</kbd> <kbd>⌘</kbd> <kbd>Esc</kbd></td></tr>
+<tr><td>The Mac responds, slowly</td><td>Restart from the Apple menu</td><td>Apple menu → Restart</td></tr>
+<tr><td>The keyboard works, the pointer doesn't</td><td>Restart with a key</td><td><kbd>⌃</kbd> and the power button (no Touch ID)</td></tr>
+<tr><td>Nothing responds</td><td>Turn the Mac off</td><td>Hold the power button up to 10 seconds</td></tr></table></div>
+
+<h2 id="wait">Wait a moment and see what's stuck</h2>
+<p>Before you do anything, give it a minute and look. The answer tells you which step comes next.</p>
+<ul>
+<li>Does the pointer move? Can you click another window, or switch apps with <kbd>⌘</kbd> <kbd>Tab</kbd>? Then only one app is stuck.</li>
+<li>Does nothing move at all? Then the whole Mac is stuck.</li>
+</ul>
+
+<h2 id="app">Force quit the stuck app</h2>
+<p>When one app is the problem, close just that app and keep the rest of your work.</p>
+<ol>
+<li>Press <kbd>⌥</kbd> <kbd>⌘</kbd> <kbd>Esc</kbd>, or choose <b>Apple menu → Force Quit</b>.</li>
+<li>Select the app that isn't responding.</li>
+<li>Click <b>Force Quit</b>. Unsaved changes in that app may be lost.</li>
+</ol>
+<p>Five ways, Finder included: <a href="{HOME}force-quit-mac/">how to force quit an app on Mac</a>.</p>
+
+<h2 id="restart">Restart your Mac</h2>
+<p>When the whole Mac is slow to respond, or Force Quit doesn't help, a restart is Apple's next step.</p>
+<ol>
+<li>Save what you can.</li>
+<li>Choose <b>Apple menu → Restart</b>.</li>
+<li>Click <b>Restart</b>.</li>
+</ol>
+<div class="ptip"><p><b>Pro tip:</b> in the restart dialog, untick <b>Reopen windows when logging back in</b>. The app that froze then doesn't open again by itself when your Mac starts.</p></div>
+<h3>When the pointer won't move</h3>
+<p>On a built-in keyboard without Touch ID, press <kbd>⌃</kbd> Control and the power button: a dialog asks whether to restart, sleep or shut down. <kbd>⌃</kbd> <kbd>⌘</kbd> and the power button restart at once, without asking to save open documents.</p>
+
+<h2 id="power">If nothing responds: the power button</h2>
+<p>This is the last resort, for when the Apple menu won't open at all.</p>
+<ol>
+<li>Press and hold the power button for up to 10 seconds, until your Mac turns off. On a MacBook with Touch ID, hold the Touch ID button.</li>
+<li>Press and release the power button to turn your Mac back on.</li>
+</ol>
+<p>You may lose unsaved changes in documents that were open.</p>
+
+<h2 id="why">Why does my Mac keep freezing?</h2>
+<p>One freeze can happen. If it keeps coming back, check the causes Apple lists for a slow Mac and for apps that stop working:</p>
+<ul>
+<li><b>Too little free space</b> on the startup disk. Check <b>System Settings → General → Storage</b>.</li>
+<li><b>An app needs more memory</b> than your Mac has free. Activity Monitor shows how memory is used.</li>
+<li><b>Apps you aren't using</b>. Quit them.</li>
+<li><b>An app that doesn't work with your macOS</b>, or one that needs an update.</li>
+<li><b>A device you just plugged in</b>, such as a printer, or plug-ins from other makers.</li>
+</ul>
+<p>Go through each one in order: <a href="{HOME}mac-running-slow/">Mac running slow? What to check</a>.</p>
+<h3>Check in safe mode</h3>
+<p>Safe mode stops some software from loading at startup, such as login items and extensions macOS doesn't need, and checks the startup disk. If the freezes stop in safe mode but come back after a normal restart, Apple says a login item or other startup software is the cause.</p>
+<ul>
+<li><b>Apple silicon:</b> shut down. Press and hold the power button until <b>Loading startup options</b> appears. Select your startup disk, hold <kbd>⇧</kbd> Shift and click <b>Continue in Safe Mode</b>.</li>
+<li><b>Intel:</b> turn on or restart your Mac and hold <kbd>⇧</kbd> Shift at once, until the login window appears.</li>
+</ul>
+<p>To leave safe mode, restart as usual.</p>
+
+<h2 id="space">Make room on the startup disk with Tidymint</h2>
+<p>Low free space is first on Apple's list. Tidymint looks for caches, logs, developer files and old downloads, and tells you what's safe to remove.</p>
+<ol>
+<li>Open Tidymint and click <b>Clean Now</b> in the sidebar.</li>
+<li>Check each group. Click <b>Review every item</b> to see the files.</li>
+<li>Click <b>Clean</b>.</li>
+</ol>
+<figure class="fig-app wide"><img src="../smart.jpg" alt="Clean Now in Tidymint: what is safe to clean in six groups, with old downloads and project drafts left for you to choose" width="1600" height="1079" loading="lazy"><figcaption>Clean Now in Tidymint: what is safe to clean in six groups, with old downloads and project drafts left for you to choose.</figcaption></figure>
+<p>Everything goes to the Trash first, so you can put a file back while it's still there. Cleaning is free. To watch CPU and memory from the menu bar, see <a href="{HOME}show-cpu-memory-menu-bar-mac/">how to check CPU and memory usage on Mac</a>.</p>
+''',
+  faq=[("How do I unfreeze my MacBook?",
+        "If one app is stuck, press Option-Command-Esc and force it to quit. If the whole Mac is stuck, choose Apple menu, then Restart. If nothing responds, hold the power button for up to 10 seconds, then turn the Mac back on."),
+       ("My MacBook is frozen and won't turn off. What do I do?",
+        "Press and hold the power button for up to 10 seconds, until the Mac turns off. On a MacBook with Touch ID, hold the Touch ID button. Then press and release it to turn your Mac back on."),
+       ("Is it bad to force shut down a Mac?",
+        "Apple's warning is that you may lose unsaved changes in open documents. That's why it's the last step: try Force Quit and Restart from the Apple menu first, and use the power button only when nothing responds."),
+       ("Why does my MacBook keep freezing?",
+        "Common causes Apple lists are too little free space on the startup disk, an app that needs more memory than your Mac has free, apps that don't work with your macOS, and new devices or plug-ins. Safe mode helps you check.")],
+  sources=[("Apple: How to force an app to quit on Mac", "https://support.apple.com/en-us/102586"),
+           ("Apple: If an app freezes or quits unexpectedly on Mac", "https://support.apple.com/guide/mac-help/mchlp2579/mac"),
+           ("Apple: If your Mac runs slowly", "https://support.apple.com/guide/mac-help/mchlp1731/mac"),
+           ("Apple: Shut down or restart your Mac", "https://support.apple.com/guide/mac-help/mchlp2522/mac"),
+           ("Apple: Mac keyboard shortcuts", "https://support.apple.com/en-us/102650"),
+           ("Apple: Start up your Mac in safe mode", "https://support.apple.com/en-us/116946")],
+  related=[],
+  more=[("How to Force Quit an App on Mac", "{HOME}force-quit-mac/", "Option-Command-Esc, the Dock, Activity Monitor."),
+        ("Mac Running Slow? What to Check, in Order", "{HOME}mac-running-slow/", "Busy apps, memory pressure, free space, updates."),
+        ("How to Stop Apps From Opening at Startup on Mac", "{HOME}stop-apps-opening-at-startup-mac/", "Login items, background items, launch agents."),
+        ("How to free up space on Mac: 10 safe ways", "{HOME}free-up-space-mac/", "Make room on the startup disk, step by step.")],
+  alt="macbook-bi-treo"),
+
+# 71. macbook-bi-treo (VI)
+dict(
+  lang="vi", slug="macbook-bi-treo", topic="start", date="2026-12-18", read="6 phút đọc", layout="A",
+  title="MacBook bị treo, đơ: cách xử lý từng bước (2026) | Tidymint",
+  desc="MacBook bị treo, đơ? Xem một app hay cả máy bị kẹt, bắt buộc thoát app, khởi động lại hoặc giữ nút nguồn. Rồi tìm hiểu vì sao máy Mac hay bị treo.",
+  crumb="MacBook bị treo",
+  h1="MacBook bị treo, đơ: xử lý thế nào?",
+  dek="Màn hình đứng im, bấm gì cũng không ăn. Làm lần lượt các bước dưới đây, từ nhẹ nhàng nhất tới cách cuối cùng, rồi kiểm điều gì làm máy hay treo.",
+  side="Dọn chỗ trên Mac, biết rõ thứ nào an toàn trước. Dọn dẹp miễn phí.",
+  tldr="",
+  toc=[("cho", "Chờ một chút, xem cái gì bị kẹt"),
+       ("app", "Bắt buộc thoát app bị treo"),
+       ("khoi-dong-lai", "Khởi động lại máy"),
+       ("nut-nguon", "Khi không gì phản hồi: nút nguồn"),
+       ("vi-sao", "Vì sao MacBook hay bị treo?"),
+       ("dung-luong", "Dọn chỗ trên ổ khởi động bằng Tidymint"),
+       ("faq", "Câu hỏi thường gặp")],
+  howto=("Xử lý MacBook bị treo",
+         ["Chờ một chút, xem con trỏ còn chạy và app khác còn phản hồi không.",
+          "Nếu chỉ một app bị treo, nhấn Option-Command-Esc để bắt buộc thoát app đó.",
+          "Nếu cả máy phản hồi chậm, chọn menu Apple > Khởi động lại.",
+          "Nếu không gì phản hồi, nhấn giữ nút nguồn tối đa 10 giây, rồi nhấn lại để bật máy."]),
+  body='''
+<p>Đang làm thì màn hình đứng im. Con trỏ không chạy, hoặc chạy mà bấm gì cũng không ăn. Đừng vội giữ nút nguồn: còn mấy bước nhẹ nhàng hơn nên thử trước.</p>
+<p class="answer"><b>Trả lời ngắn:</b> nếu chỉ một app bị treo, nhấn <kbd>⌥</kbd> <kbd>⌘</kbd> <kbd>Esc</kbd> để bắt buộc thoát app đó. Cả máy bị treo thì chọn <b>menu Apple → Khởi động lại</b>. Không gì phản hồi thì nhấn và giữ nút nguồn tối đa 10 giây tới khi máy tắt, rồi bật lại.</p>
+<div class="tbl"><table class="ways"><tr><th>Bạn thấy gì</th><th>Làm gì</th><th>Phím</th></tr>
+<tr><td>Một app không phản hồi</td><td>Bắt buộc thoát app đó</td><td><kbd>⌥</kbd> <kbd>⌘</kbd> <kbd>Esc</kbd></td></tr>
+<tr><td>Máy còn phản hồi, nhưng chậm</td><td>Khởi động lại từ menu Apple</td><td>Menu Apple → Khởi động lại</td></tr>
+<tr><td>Bàn phím còn ăn, con trỏ thì không</td><td>Khởi động lại bằng phím</td><td><kbd>⌃</kbd> cùng nút nguồn (máy không Touch ID)</td></tr>
+<tr><td>Không gì phản hồi</td><td>Tắt máy</td><td>Giữ nút nguồn tối đa 10 giây</td></tr></table></div>
+
+<h2 id="cho">Chờ một chút, xem cái gì bị kẹt</h2>
+<p>Trước khi làm gì, chờ một phút và để ý. Câu trả lời cho biết bước nào làm tiếp.</p>
+<ul>
+<li>Con trỏ còn chạy? Bấm được sang cửa sổ khác, hay chuyển app bằng <kbd>⌘</kbd> <kbd>Tab</kbd>? Vậy chỉ một app bị treo.</li>
+<li>Không có gì nhúc nhích? Vậy cả máy bị treo.</li>
+</ul>
+
+<h2 id="app">Bắt buộc thoát app bị treo</h2>
+<p>Khi chỉ một app gây chuyện, đóng riêng app đó, giữ nguyên các việc khác.</p>
+<ol>
+<li>Nhấn <kbd>⌥</kbd> <kbd>⌘</kbd> <kbd>Esc</kbd>, hoặc chọn <b>menu Apple → Bắt buộc thoát</b>.</li>
+<li>Chọn app không phản hồi.</li>
+<li>Bấm <b>Bắt buộc thoát</b>. Thay đổi chưa lưu trong app đó có thể mất.</li>
+</ol>
+<p>Đủ năm cách, kể cả khi Finder bị treo: <a href="{HOME}thoat-app-bi-treo-mac/">cách thoát app bị treo trên Mac</a>.</p>
+
+<h2 id="khoi-dong-lai">Khởi động lại máy</h2>
+<p>Khi cả máy phản hồi chậm, hoặc Bắt buộc thoát không giúp được, khởi động lại là bước Apple gợi ý tiếp theo.</p>
+<ol>
+<li>Lưu những gì lưu được.</li>
+<li>Chọn <b>menu Apple → Khởi động lại</b>.</li>
+<li>Bấm <b>Khởi động lại</b>.</li>
+</ol>
+<div class="ptip"><p><b>Mẹo:</b> trong hộp thoại khởi động lại, bỏ chọn <b>Mở lại các cửa sổ khi đăng nhập trở lại</b>. App vừa bị treo sẽ không tự mở lại khi máy lên.</p></div>
+<h3>Khi con trỏ không chạy</h3>
+<p>Trên bàn phím tích hợp không có Touch ID, nhấn <kbd>⌃</kbd> Control cùng nút nguồn: hộp thoại hỏi bạn muốn khởi động lại, ngủ hay tắt máy. <kbd>⌃</kbd> <kbd>⌘</kbd> cùng nút nguồn thì khởi động lại ngay, không nhắc lưu tài liệu đang mở.</p>
+
+<h2 id="nut-nguon">Khi không gì phản hồi: nút nguồn</h2>
+<p>Đây là cách cuối cùng, khi menu Apple cũng không mở được.</p>
+<ol>
+<li>Nhấn và giữ nút nguồn tối đa 10 giây, tới khi máy tắt. MacBook có Touch ID thì giữ nút Touch ID.</li>
+<li>Nhấn rồi nhả nút nguồn để bật lại máy.</li>
+</ol>
+<p>Thay đổi chưa lưu trong các tài liệu đang mở có thể mất.</p>
+
+<h2 id="vi-sao">Vì sao MacBook hay bị treo?</h2>
+<p>Treo một lần thì có thể gặp. Nếu cứ lặp lại, kiểm các nguyên nhân Apple nêu cho máy chạy chậm và app ngừng hoạt động:</p>
+<ul>
+<li><b>Ổ khởi động còn ít chỗ trống</b>. Kiểm ở <b>Cài đặt hệ thống → Cài đặt chung → Dung lượng</b>.</li>
+<li><b>App cần nhiều bộ nhớ</b> hơn mức máy có sẵn. Giám sát hoạt động cho thấy bộ nhớ đang dùng ra sao.</li>
+<li><b>App mở mà không dùng</b>. Thoát bớt.</li>
+<li><b>App không hợp với bản macOS</b> đang dùng, hoặc cần cập nhật.</li>
+<li><b>Thiết bị vừa cắm vào</b>, như máy in, hoặc trình cắm của hãng khác.</li>
+</ul>
+<p>Kiểm lần lượt từng mục: <a href="{HOME}mac-chay-cham/">Mac chạy chậm? Kiểm tra theo thứ tự này</a>.</p>
+<h3>Kiểm bằng chế độ an toàn</h3>
+<p>Chế độ an toàn ngăn một số phần mềm tải lúc khởi động, như mục đăng nhập và phần mở rộng macOS không cần, và kiểm tra ổ khởi động. Nếu ở chế độ an toàn máy hết treo, khởi động lại bình thường thì treo lại, Apple nói nguyên nhân là một mục đăng nhập hay phần mềm tải lúc khởi động.</p>
+<ul>
+<li><b>Máy chip Apple:</b> tắt máy. Nhấn giữ nút nguồn tới khi thấy <b>Đang tải các tùy chọn khởi động</b>. Chọn ổ khởi động, giữ <kbd>⇧</kbd> Shift rồi bấm <b>Tiếp tục trong Chế độ an toàn</b>.</li>
+<li><b>Máy Intel:</b> bật hoặc khởi động lại máy, giữ ngay <kbd>⇧</kbd> Shift tới khi thấy cửa sổ đăng nhập.</li>
+</ul>
+<p>Muốn ra khỏi chế độ an toàn, khởi động lại như thường.</p>
+
+<h2 id="dung-luong">Dọn chỗ trên ổ khởi động bằng Tidymint</h2>
+<p>Ổ còn ít chỗ trống đứng đầu danh sách của Apple. Tidymint tìm bộ nhớ đệm, nhật ký, file lập trình và bản tải về cũ, rồi nói rõ thứ nào dọn an toàn.</p>
+<ol>
+<li>Mở Tidymint, bấm <b>Dọn ngay</b> ở thanh bên.</li>
+<li>Xem từng nhóm. Bấm <b>Xem từng mục</b> để thấy từng file.</li>
+<li>Bấm <b>Dọn</b>.</li>
+</ol>
+<figure class="fig-app wide"><img src="../smart.jpg" alt="Dọn ngay trong Tidymint: thứ an toàn để dọn chia sáu nhóm, bản tải về cũ và nháp dự án để bạn tự chọn" width="1600" height="1079" loading="lazy"><figcaption>Dọn ngay trong Tidymint: thứ an toàn để dọn chia sáu nhóm, bản tải về cũ và nháp dự án để bạn tự chọn.</figcaption></figure>
+<p>Mọi thứ luôn vào Thùng rác trước, file còn trong Thùng rác thì lấy lại được. Dọn dẹp miễn phí. Muốn theo dõi CPU, bộ nhớ trên menu bar, xem <a href="{HOME}xem-cpu-ram-tren-thanh-menu-mac/">cách xem CPU, RAM trên Mac</a>.</p>
+''',
+  faq=[("MacBook bị treo phải làm sao?",
+        "Nếu chỉ một app bị treo, nhấn Option-Command-Esc để bắt buộc thoát app đó. Cả máy bị treo thì chọn menu Apple, rồi Khởi động lại. Không gì phản hồi thì giữ nút nguồn tối đa 10 giây, rồi bật lại máy."),
+       ("MacBook bị đơ, không tắt được thì làm gì?",
+        "Nhấn và giữ nút nguồn tối đa 10 giây, tới khi máy tắt. MacBook có Touch ID thì giữ nút Touch ID. Sau đó nhấn rồi nhả nút nguồn để bật lại máy."),
+       ("Tắt nguồn cưỡng bức có hại cho Mac không?",
+        "Điều Apple cảnh báo là thay đổi chưa lưu trong tài liệu đang mở có thể mất. Vì vậy đây là bước cuối: thử Bắt buộc thoát và Khởi động lại từ menu Apple trước, chỉ dùng nút nguồn khi không gì phản hồi."),
+       ("Vì sao MacBook hay bị treo?",
+        "Nguyên nhân Apple nêu gồm ổ khởi động còn ít chỗ trống, app cần nhiều bộ nhớ hơn mức máy có sẵn, app không hợp với bản macOS, và thiết bị hay trình cắm mới. Chế độ an toàn giúp bạn kiểm.")],
+  sources=[("Apple: Cách bắt buộc thoát ứng dụng trên máy Mac", "https://support.apple.com/vi-vn/102586"),
+           ("Apple: Nếu ứng dụng bị treo hoặc thoát bất ngờ trên máy Mac", "https://support.apple.com/vi-vn/guide/mac-help/mchlp2579/mac"),
+           ("Apple: Nếu máy Mac của bạn chạy chậm", "https://support.apple.com/vi-vn/guide/mac-help/mchlp1731/mac"),
+           ("Apple: Tắt hoặc khởi động lại máy Mac của bạn", "https://support.apple.com/vi-vn/guide/mac-help/mchlp2522/mac"),
+           ("Apple: Phím tắt trên máy Mac", "https://support.apple.com/vi-vn/102650"),
+           ("Apple: Khởi động máy Mac ở chế độ an toàn", "https://support.apple.com/vi-vn/116946")],
+  related=[],
+  more=[("Cách thoát app bị treo trên Mac", "{HOME}thoat-app-bi-treo-mac/", "Option-Command-Esc, Dock, Giám sát hoạt động."),
+        ("Mac chạy chậm? Kiểm tra theo thứ tự này", "{HOME}mac-chay-cham/", "App bận, áp lực bộ nhớ, dung lượng trống, cập nhật."),
+        ("Cách tắt app tự mở khi khởi động MacBook", "{HOME}tat-app-tu-mo-khi-khoi-dong-mac/", "Mục đăng nhập, mục chạy nền, launch agent."),
+        ("10 cách giải phóng dung lượng MacBook an toàn", "{HOME}giai-phong-dung-luong-macbook/", "Dọn chỗ trên ổ khởi động, từng bước.")],
+  alt="macbook-frozen"),
+
+# 76. hide-dock-mac (EN)
+dict(
+  lang="en", slug="hide-dock-mac", topic="start", date="2026-12-18", read="4 min read", layout="A",
+  title="How to Hide the Dock on Mac: 4 Ways (2026) | Tidymint",
+  desc="Hide the Dock on Mac with Option-Command-D or the auto-hide setting, show it again with the pointer, make it smaller, move it to a side, or go full screen.",
+  crumb="Hide the Dock",
+  h1="How to Hide the Dock on Mac",
+  dek="The Dock takes a strip of your screen all day. Hide it with one key or one setting, bring it back when you need it, or make it smaller and move it aside.",
+  side="Fill the screen with one key, then put it back. Free.",
+  tldr="",
+  toc=[("auto", "Turn on automatic hiding"),
+       ("key", "Hide the Dock with a key"),
+       ("show", "Show the hidden Dock"),
+       ("smaller", "Make the Dock smaller or move it"),
+       ("full", "Hide the Dock for one app: full screen"),
+       ("mintangle", "Fill the free space with Mintangle"),
+       ("faq", "FAQ")],
+  howto=("Hide the Dock on Mac",
+         ["Choose Apple menu > System Settings.",
+          "Click Desktop & Dock in the sidebar.",
+          "Turn on Automatically hide and show the Dock.",
+          "To show the Dock, move the pointer to the edge of the screen where it sits."]),
+  body='''
+<p>On a 13-inch MacBook, the Dock takes a strip at the bottom of every window. You only need it now and then. Hide it, and it comes back when you reach for it.</p>
+<p class="answer"><b>The short answer:</b> press <kbd>⌥</kbd> <kbd>⌘</kbd> <kbd>D</kbd> to hide or show the Dock. Or open <b>System Settings → Desktop &amp; Dock</b> and turn on <b>Automatically hide and show the Dock</b>. To bring it back, move the pointer to the edge of the screen where the Dock sits.</p>
+<div class="tbl"><table class="ways"><tr><th>Way</th><th>Works on</th><th>Keys or setting</th></tr>
+<tr><td>Automatic hiding</td><td>Every app, until you turn it off</td><td>Desktop &amp; Dock settings</td></tr>
+<tr><td>Keyboard shortcut</td><td>Every app</td><td><kbd>⌥</kbd> <kbd>⌘</kbd> <kbd>D</kbd></td></tr>
+<tr><td>Smaller Dock, or on a side</td><td>The Dock stays in view</td><td>Size, Dock position on screen</td></tr>
+<tr><td>Full screen</td><td>One app, while it's full screen</td><td><kbd>⌃</kbd> <kbd>⌘</kbd> <kbd>F</kbd></td></tr></table></div>
+
+<h2 id="auto">Turn on automatic hiding</h2>
+<p>Good for you when you want the Dock out of the way in every app, every day.</p>
+<ol>
+<li>Choose <b>Apple menu → System Settings</b>.</li>
+<li>Click <b>Desktop &amp; Dock</b> in the sidebar. You may need to scroll down.</li>
+<li>Under <b>Dock</b>, turn on <b>Automatically hide and show the Dock</b>.</li>
+</ol>
+<p>The Dock hides when you aren't using it. To stop hiding it, turn the setting off again.</p>
+<h3>Hide the menu bar too</h3>
+<p>Want the top strip back as well? Open <b>System Settings → Menu Bar</b> and set <b>Automatically hide and show the menu bar</b> to <b>Always</b>. It shows again when you move the pointer to the top edge. More menu bar settings: <a href="{HOME}customize-menu-bar-mac/">how to customize the menu bar on Mac</a>.</p>
+
+<h2 id="key">Hide the Dock with a key</h2>
+<p>Good for you when you switch often, for example hidden on a laptop and shown on a big monitor.</p>
+<ul>
+<li>Press <kbd>⌥</kbd> <kbd>⌘</kbd> <kbd>D</kbd> to hide the Dock.</li>
+<li>Press it again to show the Dock.</li>
+</ul>
+
+<h2 id="show">Show the hidden Dock</h2>
+<p>Move the pointer to the edge of the screen where the Dock sits, at the bottom unless you moved it. The Dock shows, and hides again when you move away.</p>
+<p>Apps open from the Dock as before. A small dot under an icon shows the app is open, if <b>Show indicators for open applications</b> is on.</p>
+
+<h2 id="smaller">Make the Dock smaller or move it</h2>
+<p>Good for you when you'd rather keep the Dock in view but take less room. All three are under <b>Dock</b> in <b>Desktop &amp; Dock</b> settings:</p>
+<ul>
+<li><b>Size</b>: drag the slider to make the Dock smaller.</li>
+<li><b>Magnification</b>: icons grow when the pointer moves over them, so a small Dock stays easy to use.</li>
+<li><b>Dock position on screen</b>: put the Dock on the left or right edge. On a wide screen, height is often the space you miss most.</li>
+</ul>
+<div class="ptip"><p><b>Pro tip:</b> turn off <b>Show suggested and recent apps in Dock</b> in the same settings. Apps you opened recently then stop adding icons at one end, and the Dock stays shorter.</p></div>
+
+<h2 id="full">Hide the Dock for one app: full screen</h2>
+<p>When one app needs the whole screen for a while, such as a film or a slide show, full screen hides both the menu bar and the Dock.</p>
+<ol>
+<li>Click the green button at the top left of the window, or press <kbd>⌃</kbd> <kbd>⌘</kbd> <kbd>F</kbd> if the app supports it.</li>
+<li>Move the pointer to the top edge to show the menu bar again.</li>
+</ol>
+<p>Every way in and out: <a href="{HOME}full-screen-mac/">how to go full screen on Mac</a>.</p>
+
+<h2 id="mintangle">Fill the free space with Mintangle</h2>
+<p>With the Dock hidden, a big window can reach the bottom of the screen. Mintangle, the window tool in Tidymint, makes a window that big with one key, and puts it back with another.</p>
+<ol>
+<li>In Tidymint, choose <b>Tools → Mintangle</b> and click <b>Turn on and grant permission</b>. macOS asks you to switch Tidymint on in <b>Privacy &amp; Security → Accessibility</b>.</li>
+<li>Click a window and press <kbd>⌃</kbd> <kbd>⌥</kbd> <kbd>Return</kbd>. It fills the screen below the menu bar, the Dock's space included.</li>
+<li>Done with it? Press <kbd>⌃</kbd> <kbd>⌥</kbd> <kbd>Delete</kbd>, and it goes back to its earlier size and place.</li>
+</ol>
+<figure class="fig-app fig-vid wide"><video src="../videos/mintangle/maximize-restore.mp4" autoplay loop muted playsinline preload="metadata" width="1280" height="720" aria-label="Maximize a window with Control-Option-Return, then restore it with Control-Option-Delete"></video><figcaption>Maximize a window with Control-Option-Return, then restore it with Control-Option-Delete.</figcaption></figure>
+<p>Unlike full screen, the window stays on your desktop, next to your other windows. Two windows instead of one?</p>
+<ul>
+<li><b>Halves:</b> <kbd>⌃</kbd> <kbd>⌥</kbd> <kbd>←</kbd> or <kbd>→</kbd>, for a document next to a browser.</li>
+<li><b>Corners:</b> <kbd>⌃</kbd> <kbd>⌥</kbd> with <kbd>U</kbd>, <kbd>I</kbd>, <kbd>J</kbd> or <kbd>K</kbd>, for four windows at once.</li>
+</ul>
+<p>All of these are free. Every key: <a href="{HOME}mintangle-window-tiling-mac/">how to split screen on Mac</a>.</p>
+''',
+  faq=[("How do I hide the Dock on my Mac?",
+        "Press Option-Command-D. Or open System Settings, click Desktop & Dock, and turn on Automatically hide and show the Dock. The Dock then hides when you aren't using it and comes back when you move the pointer to its edge."),
+       ("How do I get my Dock back on Mac?",
+        "Move the pointer to the edge of the screen where the Dock sits, and it shows. To keep it in view for good, press Option-Command-D again, or turn off Automatically hide and show the Dock in Desktop & Dock settings."),
+       ("Why does my hidden Dock keep popping up?",
+        "A hidden Dock shows whenever the pointer reaches the edge where it sits. If that edge is in your way, move the Dock to another edge with Dock position on screen in Desktop & Dock settings."),
+       ("Does hiding the Dock give windows more room?",
+        "Yes. A window you fill or maximize stops where the Dock starts. Hide the Dock, and the same window reaches the bottom of the screen. The Dock still shows whenever you move the pointer to its edge.")],
+  sources=[("Apple: Change Desktop & Dock settings on Mac", "https://support.apple.com/guide/mac-help/mchlp1119/mac"),
+           ("Apple: Use the Dock on Mac", "https://support.apple.com/guide/mac-help/mh35859/mac"),
+           ("Apple: Mac keyboard shortcuts", "https://support.apple.com/en-us/102650"),
+           ("Apple: Use apps in full screen on Mac", "https://support.apple.com/guide/mac-help/mchl9c21d2be/mac"),
+           ("Apple Developer: NSScreen visibleFrame", "https://developer.apple.com/documentation/appkit/nsscreen/visibleframe")],
+  related=[],
+  more=[("How to Go Full Screen on Mac", "{HOME}full-screen-mac/", "Enter and exit full screen, and fill the screen without it."),
+        ("How to Split Screen on Mac: Two Windows Side by Side", "{HOME}mintangle-window-tiling-mac/", "Halves and corners with one key, or drag to an edge."),
+        ("How to Customize the Menu Bar on Mac", "{HOME}customize-menu-bar-mac/", "Choose, move and hide menu bar icons."),
+        ("How to Close and Minimize All Windows on Mac", "{HOME}close-minimize-windows-mac/", "Close, minimize, hide or quit, one key each.")],
+  alt="an-dock-mac"),
+
+# 76. an-dock-mac (VI)
+dict(
+  lang="vi", slug="an-dock-mac", topic="start", date="2026-12-18", read="4 phút đọc", layout="A",
+  title="Cách ẩn Dock trên Mac và hiện lại khi cần (2026) | Tidymint",
+  desc="Ẩn Dock trên Mac bằng Option-Command-D hoặc cài đặt tự động ẩn, đưa con trỏ ra mép để hiện lại, thu nhỏ Dock, dời sang cạnh bên, hoặc mở toàn màn hình.",
+  crumb="Ẩn Dock",
+  h1="Cách ẩn Dock trên Mac",
+  dek="Dock chiếm một dải màn hình cả ngày. Ẩn nó bằng một phím hay một cài đặt, gọi lại khi cần, hoặc thu nhỏ rồi dời sang một bên.",
+  side="Phóng to cửa sổ bằng một phím, rồi trả về cỡ cũ. Miễn phí.",
+  tldr="",
+  toc=[("tu-dong", "Bật tự động ẩn Dock"),
+       ("phim", "Ẩn Dock bằng phím tắt"),
+       ("hien", "Hiện lại Dock đã ẩn"),
+       ("thu-nho", "Thu nhỏ Dock hoặc dời chỗ"),
+       ("toan-man-hinh", "Ẩn Dock cho một app: toàn màn hình"),
+       ("mintangle", "Lấp chỗ trống bằng Mintangle"),
+       ("faq", "Câu hỏi thường gặp")],
+  howto=("Ẩn Dock trên Mac",
+         ["Chọn menu Apple > Cài đặt hệ thống.",
+          "Bấm Màn hình nền & Dock ở thanh bên.",
+          "Bật Tự động ẩn và hiển thị Dock.",
+          "Muốn hiện Dock, đưa con trỏ tới cạnh màn hình nơi đặt Dock."]),
+  body='''
+<p>Trên MacBook 13 inch, Dock chiếm một dải dưới đáy mọi cửa sổ. Bạn chỉ thỉnh thoảng mới cần tới nó. Ẩn đi, khi cần thì nó hiện ra.</p>
+<p class="answer"><b>Trả lời ngắn:</b> nhấn <kbd>⌥</kbd> <kbd>⌘</kbd> <kbd>D</kbd> để ẩn hoặc hiện Dock. Hoặc mở <b>Cài đặt hệ thống → Màn hình nền &amp; Dock</b>, bật <b>Tự động ẩn và hiển thị Dock</b>. Muốn gọi lại, đưa con trỏ tới cạnh màn hình nơi đặt Dock.</p>
+<div class="tbl"><table class="ways"><tr><th>Cách</th><th>Áp dụng cho</th><th>Phím hoặc cài đặt</th></tr>
+<tr><td>Tự động ẩn</td><td>Mọi app, tới khi bạn tắt</td><td>Cài đặt Màn hình nền &amp; Dock</td></tr>
+<tr><td>Phím tắt</td><td>Mọi app</td><td><kbd>⌥</kbd> <kbd>⌘</kbd> <kbd>D</kbd></td></tr>
+<tr><td>Dock nhỏ hơn, hoặc ở cạnh bên</td><td>Dock vẫn hiện</td><td>Kích cỡ, Vị trí của Dock trên màn hình</td></tr>
+<tr><td>Toàn màn hình</td><td>Một app, lúc đang toàn màn hình</td><td><kbd>⌃</kbd> <kbd>⌘</kbd> <kbd>F</kbd></td></tr></table></div>
+
+<h2 id="tu-dong">Bật tự động ẩn Dock</h2>
+<p>Hợp với bạn khi muốn Dock tránh đường ở mọi app, mọi ngày.</p>
+<ol>
+<li>Chọn <b>menu Apple → Cài đặt hệ thống</b>.</li>
+<li>Bấm <b>Màn hình nền &amp; Dock</b> ở thanh bên. Có thể phải cuộn xuống.</li>
+<li>Trong mục <b>Dock</b>, bật <b>Tự động ẩn và hiển thị Dock</b>.</li>
+</ol>
+<p>Dock ẩn khi bạn không dùng. Muốn Dock hiện như cũ, tắt cài đặt này.</p>
+<h3>Ẩn luôn menu bar</h3>
+<p>Muốn lấy lại cả dải trên cùng? Mở <b>Cài đặt hệ thống → Thanh menu</b>, đặt <b>Tự động ẩn và hiển thị thanh menu</b> là <b>Luôn luôn</b>. Đưa con trỏ lên mép trên thì menu bar hiện lại. Thêm cài đặt khác: <a href="{HOME}tuy-chinh-thanh-menu-mac/">cách tuỳ chỉnh menu bar trên Mac</a>.</p>
+
+<h2 id="phim">Ẩn Dock bằng phím tắt</h2>
+<p>Hợp với bạn khi hay đổi qua lại, ví dụ ẩn khi dùng laptop, hiện khi cắm màn hình lớn.</p>
+<ul>
+<li>Nhấn <kbd>⌥</kbd> <kbd>⌘</kbd> <kbd>D</kbd> để ẩn Dock.</li>
+<li>Nhấn lần nữa để hiện Dock.</li>
+</ul>
+
+<h2 id="hien">Hiện lại Dock đã ẩn</h2>
+<p>Đưa con trỏ tới cạnh màn hình nơi đặt Dock, là cạnh dưới nếu bạn chưa dời. Dock hiện ra, và ẩn lại khi con trỏ rời đi.</p>
+<p>Mở app từ Dock vẫn như trước. Dấu chấm nhỏ dưới icon cho biết app đang mở, nếu bạn bật <b>Hiển thị chỉ báo cho các ứng dụng đang mở</b>.</p>
+
+<h2 id="thu-nho">Thu nhỏ Dock hoặc dời chỗ</h2>
+<p>Hợp với bạn khi vẫn muốn Dock trong tầm mắt nhưng chiếm ít chỗ hơn. Cả ba nằm trong mục <b>Dock</b> của cài đặt <b>Màn hình nền &amp; Dock</b>:</p>
+<ul>
+<li><b>Kích cỡ</b>: kéo thanh trượt để Dock nhỏ lại.</li>
+<li><b>Phóng đại</b>: icon to ra khi con trỏ lướt qua, nên Dock nhỏ vẫn dễ bấm.</li>
+<li><b>Vị trí của Dock trên màn hình</b>: đặt Dock ở cạnh trái hoặc cạnh phải. Trên màn hình rộng, chiều cao thường là chỗ bạn thiếu nhất.</li>
+</ul>
+<div class="ptip"><p><b>Mẹo:</b> tắt <b>Hiển thị ứng dụng được gợi ý và gần đây trên Dock</b> trong cùng cài đặt. App mới mở gần đây sẽ thôi thêm icon vào một đầu Dock, Dock ngắn gọn hơn.</p></div>
+
+<h2 id="toan-man-hinh">Ẩn Dock cho một app: toàn màn hình</h2>
+<p>Khi một app cần cả màn hình một lúc, như xem phim hay trình chiếu, toàn màn hình ẩn cả menu bar lẫn Dock.</p>
+<ol>
+<li>Bấm nút màu lục ở góc trên bên trái cửa sổ, hoặc nhấn <kbd>⌃</kbd> <kbd>⌘</kbd> <kbd>F</kbd> nếu app hỗ trợ.</li>
+<li>Đưa con trỏ lên mép trên để hiện lại menu bar.</li>
+</ol>
+<p>Đủ các cách vào, ra: <a href="{HOME}toan-man-hinh-mac/">cách mở toàn màn hình trên Mac</a>.</p>
+
+<h2 id="mintangle">Lấp chỗ trống bằng Mintangle</h2>
+<p>Dock ẩn rồi thì cửa sổ lớn kéo được tới đáy màn hình. Mintangle, công cụ xếp cửa sổ trong Tidymint, phóng to cửa sổ cỡ đó bằng một phím, và trả về bằng một phím khác.</p>
+<ol>
+<li>Trong Tidymint, chọn <b>Công cụ → Mintangle</b> ở thanh bên, bấm <b>Bật và cấp quyền</b>. macOS nhắc bạn bật Tidymint trong <b>Quyền riêng tư &amp; Bảo mật → Trợ năng</b>.</li>
+<li>Bấm vào một cửa sổ, nhấn <kbd>⌃</kbd> <kbd>⌥</kbd> <kbd>Return</kbd>. Cửa sổ phủ kín màn hình dưới menu bar, kể cả chỗ của Dock.</li>
+<li>Xong việc? Nhấn <kbd>⌃</kbd> <kbd>⌥</kbd> <kbd>Delete</kbd>, cửa sổ về lại cỡ và chỗ cũ.</li>
+</ol>
+<figure class="fig-app fig-vid wide"><video src="../../videos/mintangle/maximize-restore.mp4" autoplay loop muted playsinline preload="metadata" width="1280" height="720" aria-label="Phóng to cửa sổ bằng Control-Option-Return, rồi trả về cỡ cũ bằng Control-Option-Delete"></video><figcaption>Phóng to cửa sổ bằng Control-Option-Return, rồi trả về cỡ cũ bằng Control-Option-Delete.</figcaption></figure>
+<p>Khác toàn màn hình, cửa sổ vẫn nằm trên màn hình nền, cạnh các cửa sổ khác. Cần hai cửa sổ thay vì một?</p>
+<ul>
+<li><b>Nửa màn hình:</b> <kbd>⌃</kbd> <kbd>⌥</kbd> <kbd>←</kbd> hoặc <kbd>→</kbd>, để file Word nằm cạnh trình duyệt.</li>
+<li><b>Bốn góc:</b> <kbd>⌃</kbd> <kbd>⌥</kbd> cùng <kbd>U</kbd>, <kbd>I</kbd>, <kbd>J</kbd> hoặc <kbd>K</kbd>, để xếp bốn cửa sổ cùng lúc.</li>
+</ul>
+<p>Tất cả đều miễn phí. Đủ bảng phím: <a href="{HOME}mintangle-xep-cua-so-mac/">cách chia đôi màn hình MacBook</a>.</p>
+''',
+  faq=[("Làm sao ẩn Dock trên Mac?",
+        "Nhấn Option-Command-D. Hoặc mở Cài đặt hệ thống, bấm Màn hình nền & Dock, bật Tự động ẩn và hiển thị Dock. Dock sẽ ẩn khi bạn không dùng và hiện lại khi con trỏ chạm cạnh màn hình nơi đặt Dock."),
+       ("Làm sao hiện lại Dock trên Mac?",
+        "Đưa con trỏ tới cạnh màn hình nơi đặt Dock, Dock sẽ hiện ra. Muốn Dock luôn hiện, nhấn Option-Command-D lần nữa, hoặc tắt Tự động ẩn và hiển thị Dock trong cài đặt Màn hình nền & Dock."),
+       ("Vì sao Dock đã ẩn cứ hiện lên?",
+        "Dock đã ẩn sẽ hiện mỗi khi con trỏ chạm cạnh màn hình nơi đặt Dock. Nếu cạnh đó hay vướng tay, dời Dock sang cạnh khác bằng Vị trí của Dock trên màn hình trong cài đặt Màn hình nền & Dock."),
+       ("Ẩn Dock có làm cửa sổ rộng hơn không?",
+        "Có. Cửa sổ khi lấp đầy hay phóng to chỉ tới chỗ Dock bắt đầu. Ẩn Dock đi thì cũng cửa sổ đó kéo xuống tới đáy màn hình. Dock vẫn hiện mỗi khi bạn đưa con trỏ tới cạnh của nó.")],
+  sources=[("Apple: Thay đổi cài đặt Màn hình nền & Dock trên máy Mac", "https://support.apple.com/vi-vn/guide/mac-help/mchlp1119/mac"),
+           ("Apple: Sử dụng Dock trên máy Mac", "https://support.apple.com/vi-vn/guide/mac-help/mh35859/mac"),
+           ("Apple: Phím tắt trên máy Mac", "https://support.apple.com/vi-vn/102650"),
+           ("Apple: Sử dụng ứng dụng ở toàn màn hình trên máy Mac", "https://support.apple.com/vi-vn/guide/mac-help/mchl9c21d2be/mac"),
+           ("Apple Developer: NSScreen visibleFrame", "https://developer.apple.com/documentation/appkit/nsscreen/visibleframe")],
+  related=[],
+  more=[("Cách mở toàn màn hình trên Mac", "{HOME}toan-man-hinh-mac/", "Vào, thoát toàn màn hình, và phóng to mà không cần toàn màn hình."),
+        ("Cách chia đôi màn hình MacBook: hai cửa sổ cạnh nhau", "{HOME}mintangle-xep-cua-so-mac/", "Nửa màn hình và góc bằng một phím, hoặc kéo vào mép."),
+        ("Cách tuỳ chỉnh menu bar (thanh menu) trên Mac", "{HOME}tuy-chinh-thanh-menu-mac/", "Chọn, dời và ẩn icon trên menu bar."),
+        ("Cách đóng và thu nhỏ mọi cửa sổ trên Mac", "{HOME}dong-thu-nho-cua-so-mac/", "Đóng, thu nhỏ, ẩn hay thoát, mỗi việc một phím.")],
+  alt="hide-dock-mac"),
+
+]
+
+# --- Wave 8, part B, screenshots, check storage, iCloud, iPhone backups (items 72 to 75), 18/12/2026, layout A.
+GUIDES += [
+
+# 72. where-are-screenshots-saved-mac (EN)
+dict(
+  lang="en", slug="where-are-screenshots-saved-mac", topic="start", date="2026-12-18", read="5 min read", layout="A",
+  title="Where Are Screenshots Saved on Mac? (2026) | Tidymint",
+  desc="Screenshots on Mac save to the desktop as .png files. Here is how to change where they go, find every old one with a Smart Folder, and clear them out safely.",
+  crumb="Where screenshots are saved",
+  h1="Where Are Screenshots Saved on Mac?",
+  dek="Find the screenshots you took, choose a folder for the next ones, and clear out the old ones. Three steps, all built into macOS, plus one way to sort them.",
+  side="Sort a messy desktop: screenshots get a folder of their own.",
+  tldr="",
+  toc=[("where", "Where screenshots go"),
+       ("change", "Change where they are saved"),
+       ("delete", "Find and delete old screenshots"),
+       ("mintsort", "Sort them with Mintsort"),
+       ("faq", "FAQ")],
+  howto=("Change where screenshots are saved on Mac",
+         ["Press Shift-Command-5 to open Screenshot.",
+          "Click Options.",
+          "Under Save to, choose a location, or click Other Location and pick a folder.",
+          "Take the screenshot."]),
+  body='''
+<p>You pressed the shortcut, and now the screenshot is nowhere to be seen. Or you can see too many of them: the desktop is covered in files with dates in their names.</p>
+<p class="answer"><b>The short answer:</b> screenshots save to your <b>desktop</b> as .png files, with names that start with "Screenshot" and include the date and time. To save them somewhere else, press <kbd>⇧</kbd> <kbd>⌘</kbd> <kbd>5</kbd>, click <b>Options</b>, then pick a place under <b>Save to</b> or click <b>Other Location</b>.</p>
+<div class="tbl"><table class="ways"><tr><th>Task</th><th>Where</th><th>Note</th></tr>
+<tr><td>Find screenshots</td><td>The desktop</td><td>Default place, .png files; recordings are .mov</td></tr>
+<tr><td>Change the folder</td><td>⇧⌘5 → Options → Save to</td><td>Built into macOS</td></tr>
+<tr><td>Delete old ones</td><td>Finder: File → New Smart Folder</td><td>Built into macOS, goes to the Trash first</td></tr>
+<tr><td>Sort them into a folder</td><td>Mintsort: Plan, then Apply</td><td>Tidymint Plus, Undo for 30 days</td></tr></table></div>
+
+<h2 id="where">Where screenshots go on Mac</h2>
+<p>Every screenshot you take with a keyboard shortcut is saved to the desktop. Apple's guide says screenshots are .png files and screen recordings are .mov files, and their names begin with "Screenshot" or "Screen Recording" followed by the date and time.</p>
+<p>Can't find one? Two things change where it goes. If you held <kbd>⌃</kbd> Control with the shortcut, the picture went to the clipboard instead of a file. If someone picked another place under <b>Save to</b>, new screenshots land there. Press <kbd>⇧</kbd> <kbd>⌘</kbd> <kbd>5</kbd> and open <b>Options</b> to see which one is checked.</p>
+
+<h2 id="change">Change where screenshots are saved</h2>
+<p>Good if your desktop fills up fast, or you want screenshots next to the project they belong to. Apple calls this the default save location, so you set it once.</p>
+<ol>
+<li>Press <kbd>⇧</kbd> <kbd>⌘</kbd> <kbd>5</kbd> to open <b>Screenshot</b>. It is also in the Utilities folder inside Applications.</li>
+<li>Click <b>Options</b>.</li>
+<li>Under <b>Save to</b>, choose one of the listed places, or click <b>Other Location</b> and pick a folder.</li>
+<li>Take the screenshot as usual, or click <b>Capture</b>.</li>
+</ol>
+<p>The same <b>Options</b> menu turns off the small preview that appears in the corner after each shot: choose <b>Show Floating Thumbnail</b> so the checkmark disappears. Want a picture you only paste and never keep as a file? See <a href="{HOME}screenshot-to-clipboard-mac/">how to take a screenshot to the clipboard</a>.</p>
+
+<h2 id="delete">Find and delete old screenshots</h2>
+<p>Good for a one-off clean-up. A Smart Folder in Finder gathers files that match a search, wherever they are, so you can check them in one window.</p>
+<ol>
+<li>In Finder, choose <b>File → New Smart Folder</b>.</li>
+<li>Type <b>Screenshot</b> in the search field, then choose from the suggestions that appear.</li>
+<li>Press Space to preview a file. Select the ones you no longer need, or press <kbd>⌘</kbd> <kbd>A</kbd> to select all, then press <kbd>⌘</kbd> <kbd>⌫</kbd> to move them to the Trash.</li>
+<li>Empty the Trash when you are sure. Until then, the files still take up space.</li>
+</ol>
+<p>Changed your mind before emptying? Open the Trash, select the file and choose <b>File → Put Back</b>. To reuse the search, click <b>Save</b> and give the Smart Folder a name; it stays in the Finder sidebar unless you deselect <b>Add To Sidebar</b>.</p>
+<div class="ptip"><p><b>Pro tip:</b> make a folder called Screenshots inside Pictures or Documents, then pick it under <b>Save to → Other Location</b>. The desktop stays clear, and old shots are all in one place when you want to clear them out.</p></div>
+
+<h2 id="mintsort">Sort a desktop full of screenshots with Mintsort</h2>
+<p>Mintsort, part of Tidymint Plus, sorts the files in one folder into groups, and screenshots get a group of their own. A file whose name starts with Screenshot, Screen Shot, Screen Recording or CleanShot goes into a Screenshots folder.</p>
+<ol>
+<li>Open <b>Mintsort</b> under TOOLS in the sidebar.</li>
+<li>Click <b>Choose folder</b> and pick your Desktop. Mintsort starts on Downloads.</li>
+<li>Click <b>Plan</b> and look at where each file would go.</li>
+<li>Click <b>Apply</b>. For 30 days, Undo puts the files back, as long as they are still where Mintsort put them.</li>
+</ol>
+<p>Files sitting directly in the folder you chose are moved; nothing moves before you click Apply. Mintsort comes with Tidymint Plus, a one-time purchase. <a href="{HOME}plus/">See what Plus adds</a>.</p>
+''',
+  faq=[("Where do screenshots go on a Mac?",
+        "To the desktop. They are .png files whose names start with Screenshot and include the date and time. Screen recordings are .mov files in the same place. If you changed the folder under Save to in the Screenshot options, they go there instead."),
+       ("Why can't I find my screenshot on the desktop?",
+        "Either you held Control with the shortcut, which copies the picture to the clipboard instead of saving a file, or another folder is picked under Save to. Press Shift-Command-5, click Options and check which place is selected."),
+       ("How do I change where screenshots are saved on Mac?",
+        "Press Shift-Command-5, click Options, then choose a place under Save to, or click Other Location and pick any folder. Apple calls this the default save location, so the next screenshots go there too."),
+       ("Does deleting screenshots free up space?",
+        "Only after you empty the Trash. Moving files to the Trash keeps them on the disk, so you can still put them back. Once you empty it, the space is free and the files are gone.")],
+  sources=[("Apple: Take a screenshot on Mac", "https://support.apple.com/102646"),
+           ("Apple: Take screenshots or screen recordings on Mac", "https://support.apple.com/guide/mac-help/mh26782/mac"),
+           ("Apple: Create or change a Smart Folder on Mac", "https://support.apple.com/guide/mac-help/mchlp2804/mac"),
+           ("Apple: Mac keyboard shortcuts", "https://support.apple.com/102650")],
+  related=[],
+  more=[("Screenshot to clipboard on Mac", "{HOME}screenshot-to-clipboard-mac/", "Copy a screenshot and paste it, no file left behind."),
+        ("How to clear Downloads on Mac", "{HOME}clear-downloads-mac/", "Clear out old installers and files you saved once."),
+        ("How to find large files on Mac", "{HOME}find-large-files-mac/", "See which files take the most space."),
+        ("How to empty Trash on Mac", "{HOME}empty-trash-mac/", "Shortcuts, and what happens to the files.")],
+  alt="anh-chup-man-hinh-luu-o-dau-mac"),
+
+# 72. anh-chup-man-hinh-luu-o-dau-mac (VI)
+dict(
+  lang="vi", slug="anh-chup-man-hinh-luu-o-dau-mac", topic="start", date="2026-12-18", read="5 phút đọc", layout="A",
+  title="Ảnh chụp màn hình Mac lưu ở đâu? Cách đổi chỗ lưu | Tidymint",
+  desc="Ảnh chụp màn hình trên Mac lưu ra màn hình nền, dạng file .png. Cách đổi thư mục lưu, gom mọi ảnh cũ bằng Thư mục thông minh và xoá bớt cho gọn, an toàn.",
+  crumb="Ảnh chụp màn hình lưu ở đâu",
+  h1="Ảnh chụp màn hình trên Mac lưu ở đâu?",
+  dek="Tìm lại ảnh vừa chụp, chọn thư mục cho những ảnh sau, rồi dọn ảnh cũ. Ba việc đều làm được bằng công cụ có sẵn của macOS, thêm một cách xếp gọn.",
+  side="Xếp gọn màn hình nền: ảnh chụp màn hình có thư mục riêng.",
+  tldr="",
+  toc=[("o-dau", "Ảnh chụp màn hình lưu ở đâu"),
+       ("doi-cho-luu", "Đổi chỗ lưu ảnh"),
+       ("xoa", "Tìm và xoá ảnh chụp cũ"),
+       ("mintsort", "Xếp gọn bằng Mintsort"),
+       ("faq", "Câu hỏi thường gặp")],
+  howto=("Đổi chỗ lưu ảnh chụp màn hình trên Mac",
+         ["Nhấn Shift-Command-5 để mở Ảnh chụp màn hình.",
+          "Bấm Tùy chọn.",
+          "Dưới Lưu vào, chọn một vị trí, hoặc bấm Vị trí khác rồi chọn thư mục.",
+          "Chụp màn hình như bình thường."]),
+  body='''
+<p>Bạn vừa nhấn phím chụp mà không thấy ảnh đâu. Hoặc ngược lại, màn hình nền đã kín file có ngày giờ trong tên.</p>
+<p class="answer"><b>Trả lời ngắn:</b> ảnh chụp màn hình được lưu ra <b>màn hình nền</b>, dạng file .png, tên bắt đầu bằng "Ảnh chụp màn hình" kèm ngày giờ. Muốn lưu chỗ khác, nhấn <kbd>⇧</kbd> <kbd>⌘</kbd> <kbd>5</kbd>, bấm <b>Tùy chọn</b>, rồi chọn chỗ dưới <b>Lưu vào</b> hoặc bấm <b>Vị trí khác</b>.</p>
+<div class="tbl"><table class="ways"><tr><th>Việc</th><th>Ở đâu</th><th>Ghi chú</th></tr>
+<tr><td>Tìm ảnh đã chụp</td><td>Màn hình nền</td><td>Chỗ mặc định, file .png; bản ghi là .mov</td></tr>
+<tr><td>Đổi thư mục lưu</td><td>⇧⌘5 → Tùy chọn → Lưu vào</td><td>Có sẵn trong macOS</td></tr>
+<tr><td>Xoá ảnh cũ</td><td>Finder: Tệp → Thư mục thông minh mới</td><td>Có sẵn trong macOS, vào Thùng rác trước</td></tr>
+<tr><td>Gom ảnh vào một thư mục</td><td>Mintsort: Lập kế hoạch, rồi Áp dụng</td><td>Tidymint Plus, Hoàn tác trong 30 ngày</td></tr></table></div>
+
+<h2 id="o-dau">Ảnh chụp màn hình trên Mac lưu ở đâu</h2>
+<p>Ảnh chụp bằng phím tắt đều được lưu ra màn hình nền. Theo hướng dẫn của Apple, ảnh chụp màn hình là file .png, bản ghi màn hình là file .mov, tên file bắt đầu bằng "Ảnh chụp màn hình" hoặc "Ghi màn hình", theo sau là ngày và giờ.</p>
+<p>Không thấy ảnh? Có hai lý do hay gặp. Nếu bạn giữ <kbd>⌃</kbd> Control cùng phím tắt, ảnh vào Bảng nhớ tạm chứ không thành file. Nếu ai đó đã chọn chỗ khác dưới <b>Lưu vào</b>, ảnh mới sẽ nằm ở đó. Nhấn <kbd>⇧</kbd> <kbd>⌘</kbd> <kbd>5</kbd> rồi mở <b>Tùy chọn</b> để xem chỗ nào đang được chọn.</p>
+
+<h2 id="doi-cho-luu">Đổi chỗ lưu ảnh chụp màn hình</h2>
+<p>Hợp khi màn hình nền đầy nhanh, hoặc bạn muốn ảnh nằm cạnh dự án đang làm. Apple gọi đây là vị trí lưu mặc định, nên chỉ cần đặt một lần.</p>
+<ol>
+<li>Nhấn <kbd>⇧</kbd> <kbd>⌘</kbd> <kbd>5</kbd> để mở <b>Ảnh chụp màn hình</b>. Ứng dụng này cũng nằm trong thư mục Tiện ích của Ứng dụng.</li>
+<li>Bấm <b>Tùy chọn</b>.</li>
+<li>Dưới <b>Lưu vào</b>, chọn một chỗ có sẵn trong danh sách, hoặc bấm <b>Vị trí khác</b> rồi chọn thư mục.</li>
+<li>Chụp như bình thường, hoặc bấm <b>Chụp</b>.</li>
+</ol>
+<p>Cũng trong menu <b>Tùy chọn</b>, bạn tắt được ảnh xem trước nhỏ hiện ở góc sau mỗi lần chụp: chọn <b>Hiển thị hình thu nhỏ nổi</b> để bỏ dấu chọn. Chỉ cần ảnh để dán, không muốn giữ file? Xem <a href="{HOME}chup-man-hinh-macbook/">cách chụp màn hình MacBook</a>, có phần chụp vào Bảng nhớ tạm.</p>
+
+<h2 id="xoa">Tìm và xoá ảnh chụp màn hình cũ</h2>
+<p>Hợp khi dọn một lượt. Thư mục thông minh trong Finder gom các file khớp với một lần tìm, dù chúng nằm ở đâu, để bạn xem hết trong một cửa sổ.</p>
+<ol>
+<li>Trong Finder, chọn <b>Tệp → Thư mục thông minh mới</b>.</li>
+<li>Gõ <b>Ảnh chụp màn hình</b> vào trường tìm kiếm, rồi chọn trong các gợi ý hiện ra.</li>
+<li>Nhấn phím Space để xem nhanh một ảnh. Chọn những ảnh không cần nữa, hoặc nhấn <kbd>⌘</kbd> <kbd>A</kbd> để chọn hết, rồi nhấn <kbd>⌘</kbd> <kbd>⌫</kbd> để chuyển vào Thùng rác.</li>
+<li>Dọn sạch Thùng rác khi đã chắc. Trước lúc đó, file vẫn chiếm chỗ.</li>
+</ol>
+<p>Đổi ý trước khi dọn Thùng rác? Mở Thùng rác, chọn file rồi chọn <b>Tệp → Đưa trở lại</b>. Muốn dùng lại lần tìm này, bấm <b>Lưu</b> và đặt tên; Thư mục thông minh sẽ nằm ở thanh bên Finder, trừ khi bạn bỏ chọn <b>Thêm vào Thanh bên</b>.</p>
+<div class="ptip"><p><b>Mẹo:</b> tạo một thư mục tên Ảnh chụp màn hình trong Ảnh hoặc Tài liệu, rồi chọn nó ở <b>Lưu vào → Vị trí khác</b>. Màn hình nền luôn gọn, còn ảnh cũ nằm chung một chỗ khi cần dọn.</p></div>
+
+<h2 id="mintsort">Xếp gọn màn hình nền bằng Mintsort</h2>
+<p>Mintsort, phần của Tidymint Plus, xếp file trong một thư mục thành các nhóm, và ảnh chụp màn hình có nhóm riêng. File có tên bắt đầu bằng Ảnh chụp màn hình, Ảnh màn hình, Bản ghi màn hình, Screenshot hay CleanShot được đưa vào thư mục Ảnh màn hình.</p>
+<ol>
+<li>Mở <b>Mintsort</b> ở mục CÔNG CỤ trên thanh bên.</li>
+<li>Bấm <b>Chọn thư mục</b> rồi chọn Màn hình nền (Desktop). Thư mục mở sẵn là Tải về.</li>
+<li>Bấm <b>Lập kế hoạch</b>, xem từng file sẽ đi đâu.</li>
+<li>Bấm <b>Áp dụng</b>. Trong 30 ngày, Hoàn tác trả file về chỗ cũ, miễn file vẫn nằm ở chỗ Mintsort đã chuyển tới.</li>
+</ol>
+<p>Chỉ file nằm ngay trong thư mục bạn chọn được chuyển chỗ, và chưa bấm Áp dụng thì chưa có gì di chuyển. Mintsort có trong Tidymint Plus, mua một lần. <a href="{HOME}plus/">Xem Plus có gì</a>.</p>
+''',
+  faq=[("Ảnh chụp màn hình trên Mac lưu ở đâu?",
+        "Ở màn hình nền. Đó là file .png, tên bắt đầu bằng Ảnh chụp màn hình kèm ngày giờ. Bản ghi màn hình là file .mov, cũng nằm ở đó. Nếu bạn đã đổi chỗ dưới Lưu vào trong Tùy chọn, ảnh sẽ nằm ở chỗ mới."),
+       ("Vì sao chụp xong không thấy ảnh trên màn hình nền?",
+        "Có thể bạn đã giữ Control cùng phím tắt, nên ảnh vào Bảng nhớ tạm chứ không thành file. Hoặc một thư mục khác đang được chọn dưới Lưu vào. Nhấn Shift-Command-5, bấm Tùy chọn để kiểm tra."),
+       ("Làm sao đổi chỗ lưu ảnh chụp màn hình trên Mac?",
+        "Nhấn Shift-Command-5, bấm Tùy chọn, rồi chọn một chỗ dưới Lưu vào, hoặc bấm Vị trí khác và chọn thư mục bất kỳ. Apple gọi đây là vị trí lưu mặc định, nên các ảnh chụp sau cũng vào đó."),
+       ("Xoá ảnh chụp màn hình có giải phóng dung lượng không?",
+        "Có, nhưng chỉ sau khi dọn sạch Thùng rác. File trong Thùng rác vẫn nằm trên ổ, nên bạn còn lấy lại được. Dọn sạch rồi thì chỗ trống được trả lại và file mất hẳn.")],
+  sources=[("Apple: Chụp ảnh màn hình trên máy Mac", "https://support.apple.com/vi-vn/102646"),
+           ("Apple: Lấy ảnh chụp màn hình hoặc bản ghi màn hình trên máy Mac", "https://support.apple.com/vi-vn/guide/mac-help/mh26782/mac"),
+           ("Apple: Tạo hoặc thay đổi Thư mục thông minh trên máy Mac", "https://support.apple.com/vi-vn/guide/mac-help/mchlp2804/mac"),
+           ("Apple: Phím tắt trên máy Mac", "https://support.apple.com/vi-vn/102650")],
+  related=[],
+  more=[("Cách chụp màn hình MacBook", "{HOME}chup-man-hinh-macbook/", "Chụp toàn màn hình, một vùng, một cửa sổ, quay màn hình."),
+        ("Cách dọn thư mục Tải về trên Mac", "{HOME}don-thu-muc-tai-ve-mac/", "Bỏ bộ cài cũ và file tải về một lần rồi quên."),
+        ("Cách tìm file lớn trên Mac", "{HOME}tim-file-lon-tren-mac/", "Xem file nào chiếm nhiều chỗ nhất."),
+        ("Cách đổ Thùng rác trên Mac", "{HOME}do-thung-rac-mac/", "Phím tắt, và chuyện gì xảy ra với file.")],
+  alt="where-are-screenshots-saved-mac"),
+
+# 73. check-storage-mac (EN)
+dict(
+  lang="en", slug="check-storage-mac", topic="disk", date="2026-12-18", read="5 min read", layout="A",
+  title="How to Check Storage on Mac: 3 Ways (2026) | Tidymint",
+  desc="Check storage on Mac in Storage settings, see each disk's capacity in Disk Utility, or keep free space in view in the menu bar, and find what fills the disk.",
+  crumb="Check storage",
+  h1="How to Check Storage on Mac",
+  dek="See how much space is used, how much is free, and what takes it. Two ways are built into macOS, and one keeps the number in view all day.",
+  side="Free space always in view, and a map of what fills it.",
+  tldr="",
+  toc=[("settings", "Check storage in System Settings"),
+       ("diskutility", "See capacity in Disk Utility"),
+       ("tidymint", "Keep an eye on it with Tidymint"),
+       ("faq", "FAQ")],
+  howto=("Check storage on Mac",
+         ["Choose Apple menu, then System Settings.",
+          "Click General in the sidebar.",
+          "Click Storage.",
+          "Move the pointer over each color in the bar to see what it uses."]),
+  body='''
+<p>A macOS update says it needs more room, or the Mac warns that the disk is almost full. Before you delete anything, find out how much space you have and what is using it.</p>
+<p class="answer"><b>The short answer:</b> choose <b>Apple menu → System Settings</b>, click <b>General</b>, then <b>Storage</b>. The bar shows used space by category, and light gray is free space. Point at a color to see its size. For capacity and available space, open Disk Utility with <kbd>⌘</kbd> <kbd>Space</kbd> and click Info.</p>
+<div class="tbl"><table class="ways"><tr><th>Way</th><th>Shows</th><th>Note</th></tr>
+<tr><td>Storage settings</td><td>Used space by category, free space</td><td>Built into macOS, lets you remove files</td></tr>
+<tr><td>Disk Utility: Info button</td><td>Capacity, available space, format</td><td>Built into macOS, every disk and volume</td></tr>
+<tr><td>Tidymint: sidebar and menu bar</td><td>Free and used space, always in view</td><td>Free, with a low space alert</td></tr></table></div>
+
+<h2 id="settings">Check storage in System Settings</h2>
+<p>The main way, and the one that tells you what kind of files use the space. It is also where you can delete files you don't need, one category at a time.</p>
+<ol>
+<li>Choose <b>Apple menu → System Settings</b>.</li>
+<li>Click <b>General</b> in the sidebar. You may need to scroll down.</li>
+<li>Click <b>Storage</b>.</li>
+<li>Move the pointer over each color in the bar. Light gray is free storage.</li>
+</ol>
+<p>Click <b>All Volumes</b> for a bar per volume and container on the internal disk. On older versions of macOS, choose <b>Apple menu → About This Mac</b>, then click <b>Storage</b>.</p>
+<h3>What the categories mean</h3>
+<p>Applications, Documents, iCloud Drive, iOS Files, Photos, Messages, Mail and Trash can be opened: click the Info button next to one, select a file you don't need, then click <b>Delete</b>. iOS Files holds iPhone and iPad backups and firmware. macOS, Other Users &amp; Shared and System Data can't be opened, and Apple notes that System Data changes size with the state of your Mac. What is inside it: <a href="{HOME}clear-system-data-mac/">how to clear System Data</a>.</p>
+<p>The Trash counts as used until you empty it. Storage settings updates on its own as you free up space.</p>
+
+<h2 id="diskutility">See capacity in Disk Utility</h2>
+<p>Good when you want plain numbers for one disk or volume, including an external drive.</p>
+<ol>
+<li>Open <b>Disk Utility</b>. Press <kbd>⌘</kbd> <kbd>Space</kbd> and type its name.</li>
+<li>Choose <b>View → Show All Devices</b>.</li>
+<li>Select the disk or volume in the sidebar.</li>
+<li>Click the <b>Info</b> button in the toolbar.</li>
+</ol>
+<p>The panel lists the total capacity, the space available, the format and the mount point. Apple notes that available space can include free space and purgeable space: data macOS can remove when it needs the room. More on that: <a href="{HOME}purgeable-space-mac/">what purgeable space is</a>.</p>
+<div class="ptip"><p><b>Pro tip:</b> check the number again after you empty the Trash, not after you move files into it. Files in the Trash still use space, so the bar does not move until the Trash is empty.</p></div>
+
+<h2 id="tidymint">Keep an eye on free space with Tidymint</h2>
+<p>Tidymint shows free space without opening System Settings, and its Space Lens shows which folders take it. Both are free, and the free space figure is read from macOS.</p>
+<ol>
+<li>Look at the bottom of the Tidymint sidebar: free space out of the disk's size, a bar, and the space used.</li>
+<li>Glance at the menu bar: the mint leaf fills as the disk fills and shows the free gigabytes next to it.</li>
+<li>Set a warning level in <b>Settings → Alerts → Low disk space alert</b>. It starts at 30 GB; enter 0 to turn it off.</li>
+<li>Click <b>Space Lens</b> under ADVANCED to see each folder of your home folder as a bubble sized by the space it takes.</li>
+</ol>
+<figure class="fig-app wide"><img src="../lens.jpg" alt="Space Lens in Tidymint: each folder is a bubble, sized by the space it takes" width="1600" height="1079" loading="lazy"><figcaption>Space Lens in Tidymint: each folder is a bubble, sized by the space it takes.</figcaption></figure>
+<p>The leaf turns amber when free space gets close to your warning level and red below it. The <b>Statistics</b> page charts free space per day over 7, 30 or 90 days, noted once a day while Tidymint is open, so you can see when the drop started. Ready to clear some room? <a href="{HOME}free-up-space-mac/">10 safe ways to free up space</a>.</p>
+''',
+  faq=[("How do I check storage on my MacBook?",
+        "Choose Apple menu, then System Settings, click General in the sidebar and click Storage. The bar shows used space by category and free space in light gray. On older versions of macOS, choose About This Mac, then Storage."),
+       ("Why does System Data take up so much space?",
+        "System Data is what macOS cannot file under another category: mostly logs, caches and temporary files. Apple notes that its size changes with the state of your Mac, and you can't open it in Storage settings."),
+       ("What does available space mean on Mac?",
+        "In Disk Utility, available space can include free space and purgeable space, which macOS can remove when it needs the room. So available can be larger than the space that is empty right now."),
+       ("Why didn't my storage go up after deleting files?",
+        "Deleted files go to the Trash first and still use space there. Empty the Trash, then check Storage settings again; Apple notes that it updates on its own as you free space.")],
+  sources=[("Apple: See used and available storage space on your Mac", "https://support.apple.com/guide/mac-help/syspf9b375b9/mac"),
+           ("Apple: Change Storage settings on Mac", "https://support.apple.com/guide/mac-help/mchl3d437fbc/mac"),
+           ("Apple: Free up storage space on Mac", "https://support.apple.com/102624"),
+           ("Apple: Get detailed information about a disk in Disk Utility", "https://support.apple.com/guide/disk-utility/dskutl1005/mac")],
+  related=[],
+  more=[("How to free up space on Mac", "{HOME}free-up-space-mac/", "10 safe ways, biggest wins first."),
+        ("How to find large files on Mac", "{HOME}find-large-files-mac/", "See which files take the most space."),
+        ("How to clear System Data on Mac", "{HOME}clear-system-data-mac/", "What is in it, and what is safe to remove."),
+        ("What is purgeable space on Mac?", "{HOME}purgeable-space-mac/", "Space macOS frees on its own when it needs room.")],
+  alt="kiem-tra-dung-luong-macbook"),
+
+# 73. kiem-tra-dung-luong-macbook (VI)
+dict(
+  lang="vi", slug="kiem-tra-dung-luong-macbook", topic="disk", date="2026-12-18", read="5 phút đọc", layout="A",
+  title="Cách kiểm tra dung lượng MacBook: 3 cách (2026) | Tidymint",
+  desc="Kiểm tra dung lượng MacBook trong cài đặt Dung lượng, xem dung lượng ổ bằng Tiện ích ổ đĩa, hoặc luôn thấy chỗ trống trên menu bar, rồi tìm thứ đang chiếm ổ.",
+  crumb="Kiểm tra dung lượng",
+  h1="Cách kiểm tra dung lượng MacBook",
+  dek="Xem đã dùng bao nhiêu, còn trống bao nhiêu và thứ gì đang chiếm chỗ. macOS có sẵn hai cách, thêm một cách để con số luôn nằm trước mắt.",
+  side="Luôn thấy chỗ trống, kèm bản đồ thứ đang chiếm ổ.",
+  tldr="",
+  toc=[("cai-dat", "Kiểm tra trong Cài đặt hệ thống"),
+       ("tien-ich-o-dia", "Xem dung lượng bằng Tiện ích ổ đĩa"),
+       ("tidymint", "Theo dõi bằng Tidymint"),
+       ("faq", "Câu hỏi thường gặp")],
+  howto=("Kiểm tra dung lượng MacBook",
+         ["Chọn menu Apple, rồi Cài đặt hệ thống.",
+          "Bấm Cài đặt chung trong thanh bên.",
+          "Bấm Dung lượng.",
+          "Rê con trỏ lên từng màu trên thanh để xem mỗi nhóm chiếm bao nhiêu."]),
+  body='''
+<p>Bản cập nhật macOS báo cần thêm chỗ, hoặc máy báo ổ sắp đầy. Trước khi xoá gì, hãy xem máy còn bao nhiêu chỗ và thứ gì đang chiếm.</p>
+<p class="answer"><b>Trả lời ngắn:</b> chọn <b>menu Apple → Cài đặt hệ thống</b>, bấm <b>Cài đặt chung</b>, rồi <b>Dung lượng</b>. Thanh dung lượng chia phần đã dùng theo nhóm, phần xám nhạt là chỗ trống. Rê con trỏ lên một màu để xem dung lượng. Muốn thấy dung lượng tổng và dung lượng khả dụng của ổ, dùng nút Thông tin trong Tiện ích ổ đĩa. Mở app nhanh bằng <kbd>⌘</kbd> <kbd>Space</kbd>.</p>
+<div class="tbl"><table class="ways"><tr><th>Cách</th><th>Cho thấy</th><th>Ghi chú</th></tr>
+<tr><td>Cài đặt Dung lượng</td><td>Phần đã dùng theo nhóm, chỗ trống</td><td>Có sẵn trong macOS, xoá được file</td></tr>
+<tr><td>Tiện ích ổ đĩa: nút Thông tin</td><td>Dung lượng tổng, khả dụng, định dạng</td><td>Có sẵn trong macOS, mọi ổ và ổ đĩa con</td></tr>
+<tr><td>Tidymint: thanh bên và menu bar</td><td>Chỗ trống và đã dùng, luôn hiện</td><td>Miễn phí, có cảnh báo ổ sắp đầy</td></tr></table></div>
+
+<h2 id="cai-dat">Kiểm tra dung lượng trong Cài đặt hệ thống</h2>
+<p>Cách chính, và là cách cho biết loại file nào đang chiếm chỗ. Đây cũng là nơi xoá được file không cần, theo từng nhóm.</p>
+<ol>
+<li>Chọn <b>menu Apple → Cài đặt hệ thống</b>.</li>
+<li>Bấm <b>Cài đặt chung</b> trong thanh bên. Có thể phải cuộn xuống.</li>
+<li>Bấm <b>Dung lượng</b>.</li>
+<li>Rê con trỏ lên từng màu trên thanh. Phần xám nhạt là chỗ trống.</li>
+</ol>
+<p>Bấm <b>Tất cả các ổ đĩa</b> để xem thanh riêng cho từng ổ và vùng chứa trên ổ trong. Ở bản macOS cũ, chọn <b>menu Apple → Giới thiệu về máy Mac này</b>, rồi bấm <b>Dung lượng</b>.</p>
+<h3>Các nhóm có nghĩa là gì</h3>
+<p>Ứng dụng, Tài liệu, iCloud Drive, Các tệp iOS, Ảnh, Tin nhắn, Mail, Thùng rác mở được: bấm nút Thông tin cạnh một nhóm, chọn tệp không cần, rồi bấm <b>Xóa</b>. Các tệp iOS chứa bản sao lưu iPhone, iPad và vi chương trình. macOS, Người dùng khác &amp; Chia sẻ và Dữ liệu hệ thống thì không mở được; Apple lưu ý Dữ liệu hệ thống to nhỏ tuỳ trạng thái của máy. Bên trong có gì: <a href="{HOME}du-lieu-he-thong-mac/">Dữ liệu hệ thống trên Mac là gì</a>.</p>
+<p>Thùng rác vẫn tính là đã dùng cho tới khi bạn dọn sạch. Trang Dung lượng tự cập nhật khi bạn giải phóng chỗ.</p>
+
+<h2 id="tien-ich-o-dia">Xem dung lượng ổ bằng Tiện ích ổ đĩa</h2>
+<p>Hợp khi bạn cần con số gọn cho một ổ hay ổ đĩa con, kể cả ổ cứng rời.</p>
+<ol>
+<li>Mở <b>Tiện ích ổ đĩa</b>. Nhấn <kbd>⌘</kbd> <kbd>Space</kbd> rồi gõ tên app.</li>
+<li>Chọn <b>Xem → Hiển thị tất cả thiết bị</b>.</li>
+<li>Chọn ổ hoặc ổ đĩa con trong thanh bên.</li>
+<li>Bấm nút <b>Thông tin</b> trên thanh công cụ.</li>
+</ol>
+<p>Bảng thông tin ghi dung lượng tổng, dung lượng khả dụng, định dạng và điểm gắn. Apple lưu ý dung lượng khả dụng có thể gồm cả chỗ trống và dung lượng có thể xoá (purgeable): dữ liệu macOS tự bỏ khi cần chỗ. Đọc thêm: <a href="{HOME}dung-luong-co-the-xoa-mac/">dung lượng có thể xoá là gì</a>.</p>
+<div class="ptip"><p><b>Mẹo:</b> xem lại con số sau khi dọn sạch Thùng rác, đừng xem ngay sau khi kéo file vào đó. File trong Thùng rác vẫn chiếm chỗ, nên thanh dung lượng chưa đổi cho tới khi Thùng rác trống.</p></div>
+
+<h2 id="tidymint">Theo dõi chỗ trống bằng Tidymint</h2>
+<p>Tidymint cho thấy chỗ trống mà không cần mở Cài đặt hệ thống, và Bản đồ ổ đĩa cho thấy thư mục nào đang chiếm. Cả hai đều miễn phí.</p>
+<ol>
+<li>Nhìn cuối thanh bên Tidymint: số GB trống trên tổng dung lượng ổ, một thanh, và số GB đã dùng.</li>
+<li>Liếc lên menu bar: chiếc lá bạc hà đầy dần theo ổ, bên cạnh là số GB còn trống.</li>
+<li>Đặt mức cảnh báo ở <b>Cài đặt → Cảnh báo → Cảnh báo ổ sắp đầy</b>. Mặc định 30 GB; nhập 0 để tắt.</li>
+<li>Bấm <b>Bản đồ ổ đĩa</b> ở mục NÂNG CAO để thấy từng thư mục trong thư mục người dùng thành một bong bóng, to nhỏ theo dung lượng.</li>
+</ol>
+<figure class="fig-app wide"><img src="../lens.jpg" alt="Bản đồ ổ đĩa trong Tidymint: mỗi thư mục là một bong bóng, to nhỏ theo dung lượng" width="1600" height="1079" loading="lazy"><figcaption>Bản đồ ổ đĩa trong Tidymint: mỗi thư mục là một bong bóng, to nhỏ theo dung lượng.</figcaption></figure>
+<p>Chiếc lá chuyển màu hổ phách khi chỗ trống gần tới mức cảnh báo, và đỏ khi xuống dưới mức đó. Trang <b>Thống kê</b> vẽ dung lượng trống mỗi ngày trong 7, 30 hay 90 ngày, ghi một lần mỗi ngày khi Tidymint đang mở, nên bạn thấy ổ bắt đầu tụt từ hôm nào. Muốn dọn bớt? Xem <a href="{HOME}giai-phong-dung-luong-macbook/">10 cách giải phóng dung lượng MacBook</a>.</p>
+''',
+  faq=[("Làm sao kiểm tra dung lượng MacBook?",
+        "Chọn menu Apple, rồi Cài đặt hệ thống, bấm Cài đặt chung trong thanh bên và bấm Dung lượng. Thanh dung lượng chia phần đã dùng theo nhóm, phần xám nhạt là chỗ trống. Ở bản macOS cũ, chọn Giới thiệu về máy Mac này, rồi Dung lượng."),
+       ("Vì sao Dữ liệu hệ thống chiếm nhiều thế?",
+        "Dữ liệu hệ thống là phần macOS không xếp được vào nhóm khác: chủ yếu nhật ký, bộ nhớ đệm, file tạm. Apple lưu ý nhóm này to nhỏ tuỳ trạng thái của máy, và bạn không mở được nó trong cài đặt Dung lượng."),
+       ("Dung lượng khả dụng trên Mac nghĩa là gì?",
+        "Trong Tiện ích ổ đĩa, dung lượng khả dụng có thể gồm chỗ trống và dung lượng có thể xoá, tức phần macOS tự bỏ khi cần chỗ. Vì vậy con số khả dụng có thể lớn hơn phần đang thật sự trống."),
+       ("Xoá file rồi sao dung lượng không tăng?",
+        "File xoá đi vào Thùng rác trước và vẫn chiếm chỗ ở đó. Dọn sạch Thùng rác, rồi mở lại cài đặt Dung lượng; trang này tự cập nhật khi bạn giải phóng chỗ.")],
+  sources=[("Apple: Xem dung lượng lưu trữ đã sử dụng và khả dụng trên máy Mac", "https://support.apple.com/vi-vn/guide/mac-help/syspf9b375b9/mac"),
+           ("Apple: Thay đổi cài đặt Dung lượng trên máy Mac", "https://support.apple.com/vi-vn/guide/mac-help/mchl3d437fbc/mac"),
+           ("Apple: Giải phóng không gian lưu trữ trên máy Mac", "https://support.apple.com/vi-vn/102624"),
+           ("Apple: Nhận thông tin chi tiết về ổ đĩa trong Tiện ích ổ đĩa", "https://support.apple.com/vi-vn/guide/disk-utility/dskutl1005/mac")],
+  related=[],
+  more=[("10 cách giải phóng dung lượng MacBook", "{HOME}giai-phong-dung-luong-macbook/", "Cách an toàn, việc lớn làm trước."),
+        ("Cách tìm file lớn trên Mac", "{HOME}tim-file-lon-tren-mac/", "Xem file nào chiếm nhiều chỗ nhất."),
+        ("Dữ liệu hệ thống trên Mac là gì", "{HOME}du-lieu-he-thong-mac/", "Bên trong có gì, phần nào bỏ được."),
+        ("Dung lượng có thể xoá trên Mac là gì", "{HOME}dung-luong-co-the-xoa-mac/", "Phần macOS tự giải phóng khi cần chỗ.")],
+  alt="check-storage-mac"),
+
+# 74. clear-icloud-storage-mac (EN)
+dict(
+  lang="en", slug="clear-icloud-storage-mac", topic="disk", date="2026-12-18", read="6 min read", layout="A",
+  title="How to Clear iCloud Storage on Mac: 4 Ways (2026) | Tidymint",
+  desc="Clear iCloud storage from your Mac: see what fills it, delete old device backups, photos and iCloud Drive files, and know what each step removes everywhere.",
+  crumb="Clear iCloud storage",
+  h1="How to Clear iCloud Storage on Mac",
+  dek="Free up iCloud storage from your Mac, without paying for a bigger plan. See what uses it, then remove old backups, photos and files, knowing what goes from every device.",
+  side="See how much of iCloud Drive sits on this Mac, and free it.",
+  tldr="",
+  toc=[("see", "See what fills iCloud storage"),
+       ("backups", "Delete old device backups"),
+       ("photos", "Delete photos and videos"),
+       ("drive", "Delete files in iCloud Drive"),
+       ("tidymint", "Free your Mac's disk with Tidymint"),
+       ("faq", "FAQ")],
+  howto=("Clear iCloud storage on Mac",
+         ["Open System Settings and click your name at the top of the sidebar.",
+          "Click iCloud, then click Manage.",
+          "Select Backups, select a backup you no longer need and click the remove button.",
+          "Delete photos you don't need in Photos and files in iCloud Drive."]),
+  body='''
+<p>Your iPhone says iCloud storage is full, and the free 5 GB filled up long ago. Before you buy more, see what is using it, then clear the biggest part first.</p>
+<p class="answer"><b>The short answer:</b> on your Mac, open <b>System Settings</b>, click your name, then <b>iCloud → Manage</b>. The bar shows what uses your storage. Delete old device backups under <b>Backups</b>, photos you don't need in Photos, and old iCloud Drive files. Open System Settings with <kbd>⌘</kbd> <kbd>Space</kbd>.</p>
+<div class="tbl"><table class="ways"><tr><th>What to clear</th><th>Where</th><th>Note</th></tr>
+<tr><td>Old device backups</td><td>iCloud → Manage → Backups</td><td>Also turns off iCloud Backup for that device</td></tr>
+<tr><td>Photos and videos</td><td>Photos app</td><td>Gone from every device; Recently Deleted keeps them 30 days</td></tr>
+<tr><td>iCloud Drive files</td><td>Finder → iCloud Drive → Trash</td><td>In the Trash for 30 days</td></tr>
+<tr><td>Copies on your Mac (not iCloud)</td><td>Tidymint: Cloud → Remove Download</td><td>Free, frees the Mac's disk, file stays in iCloud</td></tr></table></div>
+
+<h2 id="see">See what fills your iCloud storage</h2>
+<p>Start here, so you clear the biggest thing first.</p>
+<ol>
+<li>Open <b>System Settings</b>.</li>
+<li>Click your name at the top of the sidebar.</li>
+<li>Click <b>iCloud</b>, then click <b>Manage</b>.</li>
+<li>Read the bar at the top, then click an app or feature in the list to see how it uses storage.</li>
+</ol>
+<p>iCloud comes with 5 GB of storage for free. When it runs out, devices stop backing up to iCloud, new photos and videos stop uploading, iCloud Drive stops staying up to date across your devices, and iCloud Mail can't send or receive.</p>
+
+<h2 id="backups">Delete old device backups</h2>
+<p>Good when you see a backup of a phone or iPad you sold or replaced.</p>
+<ol>
+<li>In <b>iCloud → Manage</b>, select <b>Backups</b>.</li>
+<li>Select the backup of the device you no longer need.</li>
+<li>Click the remove button <b>(–)</b> below the list.</li>
+<li>Choose <b>Delete</b> when asked to confirm.</li>
+</ol>
+<p>Deleting a backup also turns off iCloud Backup for that device. Apple warns that if you delete the backup of your current iPhone or iPad, iCloud stops backing it up. A backup that is being used to restore a device can't be deleted. Backups stored on your Mac are separate: <a href="{HOME}delete-iphone-backups-mac/">how to delete iPhone backups on Mac</a>.</p>
+
+<h2 id="photos">Delete photos and videos you don't need</h2>
+<p>Good when Photos is the biggest part of the bar. With iCloud Photos on, deleting a photo on one device deletes it on every device signed in with the same Apple Account, and from iCloud.</p>
+<ol>
+<li>Open <b>Photos</b> on your Mac.</li>
+<li>Select the photos and videos you want to remove.</li>
+<li>Press <kbd>⌫</kbd> Delete, then click <b>Delete</b> to confirm.</li>
+</ol>
+<p>They wait in <b>Recently Deleted</b> for 30 days, and items there don't count toward your iCloud storage. One exception: if you are already over your storage limit, deleted photos and videos are removed right away and can't be recovered.</p>
+<div class="ptip"><p><b>Pro tip:</b> you don't need to empty Recently Deleted to get the space back, because those items no longer count. Leave them for the 30 days in case you deleted one by mistake.</p></div>
+
+<h2 id="drive">Delete files in iCloud Drive</h2>
+<p>Good for old downloads, exports and videos you saved to iCloud Drive and no longer open.</p>
+<ol>
+<li>In Finder, click <b>iCloud Drive</b> in the sidebar.</li>
+<li>Find the files or folders you no longer need.</li>
+<li>Drag them to the Trash.</li>
+</ol>
+<p>They stay in the Trash for 30 days. On iCloud.com, deleting a file removes it from every device with iCloud Drive turned on, and it waits in Recently Deleted for 30 days. Messages and Mail use iCloud storage too: in Mail, delete messages, then choose <b>Mailbox → Erase Deleted Items</b>.</p>
+
+<h2 id="tidymint">Free your Mac's disk with Tidymint, not iCloud</h2>
+<p>Sometimes the full one is your Mac, not iCloud. Tidymint's Cloud page shows how much of iCloud Drive, Google Drive and other cloud folders is stored on this Mac. It is free.</p>
+<ol>
+<li>In Tidymint, open <b>Cloud</b> under ADVANCED in the sidebar.</li>
+<li>Click <b>iCloud Drive</b> to see its folders, biggest first. Files that live only in the cloud count as 0.</li>
+<li>Click <b>Remove Download</b> next to a folder or file to remove the copy on this Mac.</li>
+</ol>
+<p>The files stay in iCloud, so this frees your Mac's disk, not your iCloud storage. For Google Drive, macOS only lets the Drive app do this: click <b>Show in Finder</b>, then right-click and choose <b>Remove Download</b>. What macOS does on its own: <a href="{HOME}optimize-storage-mac/">Optimize Storage on Mac, explained</a>.</p>
+''',
+  faq=[("How do I clear iCloud storage from my Mac?",
+        "Open System Settings, click your name, then iCloud and Manage. Delete backups of devices you no longer use under Backups, delete photos you don't need in Photos, and drag old files from iCloud Drive in Finder to the Trash."),
+       ("What happens when iCloud storage is full?",
+        "Your devices stop backing up to iCloud, new photos and videos stop uploading to iCloud Photos, iCloud Drive and other iCloud apps stop staying up to date across devices, and you can't send or receive email at your iCloud address."),
+       ("Does deleting photos from iCloud delete them from my iPhone?",
+        "Yes, when iCloud Photos is on. Deleting a photo on one device deletes it on every device signed in with the same Apple Account and from iCloud. It stays in Recently Deleted for 30 days unless you are over your limit."),
+       ("Does Remove Download free up iCloud storage?",
+        "No. Remove Download takes the copy off your Mac and the file stays in iCloud, so it frees space on your Mac's disk only. To free iCloud storage, delete the file from iCloud Drive or remove backups and photos.")],
+  sources=[("Apple: Manage your iCloud storage on your Apple device", "https://support.apple.com/108922"),
+           ("Apple: Manage iCloud storage on Mac", "https://support.apple.com/guide/mac-help/mh36833/mac"),
+           ("Apple: Delete files in iCloud Drive on iCloud.com", "https://support.apple.com/guide/icloud/mm3b7fcd0c10/icloud"),
+           ("Apple: iCloud+ plans and pricing", "https://support.apple.com/108047")],
+  related=[],
+  more=[("How to optimize storage on Mac", "{HOME}optimize-storage-mac/", "What Store in iCloud and Optimize Storage do."),
+        ("How to delete iPhone backups on Mac", "{HOME}delete-iphone-backups-mac/", "Find old backups on your Mac and remove them."),
+        ("How to check storage on Mac", "{HOME}check-storage-mac/", "See what fills the disk, in three ways."),
+        ("How to free up space on Mac", "{HOME}free-up-space-mac/", "10 safe ways, biggest wins first.")],
+  alt="don-dung-luong-icloud-mac"),
+
+# 74. don-dung-luong-icloud-mac (VI)
+dict(
+  lang="vi", slug="don-dung-luong-icloud-mac", topic="disk", date="2026-12-18", read="6 phút đọc", layout="A",
+  title="Dọn dung lượng iCloud trên Mac: 4 cách (2026) | Tidymint",
+  desc="Dọn dung lượng iCloud ngay trên Mac: xem thứ gì chiếm chỗ, xoá bản sao lưu máy cũ, ảnh và file iCloud Drive, và biết bước nào sẽ xoá trên mọi thiết bị.",
+  crumb="Dọn dung lượng iCloud",
+  h1="Cách dọn dung lượng iCloud trên Mac",
+  dek="Giải phóng dung lượng iCloud ngay trên Mac, chưa cần mua gói lớn hơn. Xem thứ gì đang chiếm, rồi bỏ bản sao lưu, ảnh và file cũ, biết rõ thứ gì mất trên mọi thiết bị.",
+  side="Xem iCloud Drive chiếm bao nhiêu trên máy, và gỡ bớt.",
+  tldr="",
+  toc=[("xem", "Xem thứ gì chiếm dung lượng iCloud"),
+       ("sao-luu", "Xoá bản sao lưu máy cũ"),
+       ("anh", "Xoá ảnh và video"),
+       ("icloud-drive", "Xoá file trong iCloud Drive"),
+       ("tidymint", "Dọn ổ Mac bằng Tidymint"),
+       ("faq", "Câu hỏi thường gặp")],
+  howto=("Dọn dung lượng iCloud trên Mac",
+         ["Mở Cài đặt hệ thống, bấm tên của bạn ở đầu thanh bên.",
+          "Bấm iCloud, rồi bấm Quản lý.",
+          "Chọn Bản sao lưu, chọn bản không cần nữa và bấm nút xóa.",
+          "Xoá ảnh không cần trong Ảnh và file trong iCloud Drive."]),
+  body='''
+<p>iPhone báo dung lượng iCloud đã đầy, còn 5 GB miễn phí thì hết từ lâu. Trước khi mua thêm, hãy xem thứ gì đang chiếm, rồi dọn phần lớn nhất trước.</p>
+<p class="answer"><b>Trả lời ngắn:</b> trên Mac, mở <b>Cài đặt hệ thống</b>, bấm tên của bạn, rồi <b>iCloud → Quản lý</b>. Thanh dung lượng cho thấy thứ gì đang chiếm. Xoá bản sao lưu của máy không còn dùng ở <b>Bản sao lưu</b>, xoá ảnh không cần trong app Ảnh, và kéo file cũ trong iCloud Drive vào Thùng rác. Mở Cài đặt hệ thống nhanh bằng <kbd>⌘</kbd> <kbd>Space</kbd>.</p>
+<div class="tbl"><table class="ways"><tr><th>Dọn gì</th><th>Ở đâu</th><th>Ghi chú</th></tr>
+<tr><td>Bản sao lưu máy cũ</td><td>iCloud → Quản lý → Bản sao lưu</td><td>Tắt luôn Sao lưu iCloud cho máy đó</td></tr>
+<tr><td>Ảnh và video</td><td>App Ảnh</td><td>Mất trên mọi thiết bị; Đã xóa gần đây giữ 30 ngày</td></tr>
+<tr><td>File trong iCloud Drive</td><td>Finder → iCloud Drive → Thùng rác</td><td>Nằm trong Thùng rác 30 ngày</td></tr>
+<tr><td>Bản trên máy Mac (không phải iCloud)</td><td>Tidymint: Đám mây → Xoá bản trên máy</td><td>Miễn phí, dọn ổ Mac, file vẫn trên iCloud</td></tr></table></div>
+
+<h2 id="xem">Xem thứ gì chiếm dung lượng iCloud</h2>
+<p>Bắt đầu ở đây, để dọn thứ lớn nhất trước.</p>
+<ol>
+<li>Mở <b>Cài đặt hệ thống</b>.</li>
+<li>Bấm tên của bạn ở đầu thanh bên.</li>
+<li>Bấm <b>iCloud</b>, rồi bấm <b>Quản lý</b>.</li>
+<li>Đọc thanh dung lượng ở trên cùng, rồi bấm một app hay tính năng trong danh sách để xem nó dùng bao nhiêu.</li>
+</ol>
+<p>Khi thiết lập iCloud, bạn có sẵn 5 GB miễn phí. Khi hết chỗ, thiết bị ngừng sao lưu lên iCloud, ảnh và video mới không được tải lên, iCloud Drive không còn cập nhật giữa các thiết bị, và email iCloud không gửi nhận được.</p>
+
+<h2 id="sao-luu">Xoá bản sao lưu của máy cũ</h2>
+<p>Hợp khi bạn thấy bản sao lưu của chiếc điện thoại hay iPad đã bán hoặc đã thay.</p>
+<ol>
+<li>Trong <b>iCloud → Quản lý</b>, chọn <b>Bản sao lưu</b>.</li>
+<li>Chọn bản sao lưu của thiết bị không cần nữa.</li>
+<li>Bấm nút xóa <b>(–)</b> bên dưới danh sách.</li>
+<li>Chọn <b>Xóa</b> khi được hỏi xác nhận.</li>
+</ol>
+<p>Xoá bản sao lưu cũng tắt Sao lưu iCloud cho thiết bị đó. Apple cảnh báo: xoá bản sao lưu iCloud của iPhone, iPad đang dùng thì iCloud sẽ dừng tự sao lưu thiết bị này. Bản đang dùng để khôi phục máy thì không xoá được. Bản sao lưu nằm trên Mac là chuyện riêng: <a href="{HOME}xoa-ban-sao-luu-iphone-mac/">cách xoá bản sao lưu iPhone trên Mac</a>.</p>
+
+<h2 id="anh">Xoá ảnh và video không cần</h2>
+<p>Hợp khi Ảnh chiếm phần lớn thanh dung lượng. Khi bật Ảnh iCloud, xoá ảnh trên một thiết bị là xoá trên mọi thiết bị đăng nhập cùng Tài khoản Apple, và xoá khỏi iCloud.</p>
+<ol>
+<li>Mở app <b>Ảnh</b> trên Mac.</li>
+<li>Chọn ảnh và video muốn bỏ.</li>
+<li>Nhấn phím <kbd>⌫</kbd> Xóa, rồi bấm <b>Xóa</b> để xác nhận.</li>
+</ol>
+<p>Ảnh nằm trong <b>Đã xóa gần đây</b> 30 ngày, và mục ở đó không tính vào dung lượng iCloud. Ngoại lệ: nếu bạn đang vượt quá dung lượng, ảnh và video xoá đi bị bỏ ngay và không lấy lại được.</p>
+<div class="ptip"><p><b>Mẹo:</b> không cần dọn sạch Đã xóa gần đây mới có lại chỗ, vì mục ở đó không còn tính vào dung lượng. Cứ để 30 ngày, phòng khi lỡ xoá nhầm.</p></div>
+
+<h2 id="icloud-drive">Xoá file trong iCloud Drive</h2>
+<p>Hợp với file tải về, file xuất và video cũ đã lưu lên iCloud Drive mà không mở lại nữa.</p>
+<ol>
+<li>Trong Finder, bấm <b>iCloud Drive</b> ở thanh bên.</li>
+<li>Tìm file hay thư mục không cần nữa.</li>
+<li>Kéo chúng vào Thùng rác.</li>
+</ol>
+<p>File nằm trong Thùng rác 30 ngày. Trên iCloud.com, xoá một file là xoá trên mọi thiết bị bật iCloud Drive, và file chờ trong Đã xóa gần đây 30 ngày. Tin nhắn và Mail cũng dùng dung lượng iCloud: trong Mail, xoá thư rồi chọn <b>Hộp thư → Xóa các mục đã xóa</b>.</p>
+
+<h2 id="tidymint">Dọn ổ Mac bằng Tidymint, không phải iCloud</h2>
+<p>Có khi thứ đầy là ổ Mac, không phải iCloud. Trang Đám mây của Tidymint cho biết iCloud Drive, Google Drive và các thư mục mây khác đang chiếm bao nhiêu trên máy. Trang này miễn phí.</p>
+<ol>
+<li>Trong Tidymint, mở <b>Đám mây</b> ở mục NÂNG CAO trên thanh bên.</li>
+<li>Bấm <b>iCloud Drive</b> để xem các thư mục, lớn nhất xếp trước. File chỉ nằm trên mây tính là 0.</li>
+<li>Bấm <b>Xoá bản trên máy</b> cạnh một thư mục hay file để gỡ bản đang lưu trên Mac.</li>
+</ol>
+<p>File vẫn nằm trên iCloud, nên cách này dọn ổ Mac chứ không giảm dung lượng iCloud. Với Google Drive, macOS chỉ cho app Drive làm việc này: bấm <b>Mở trong Finder</b>, rồi bấm chuột phải và chọn Remove Download (Xoá bản tải xuống). macOS tự làm được gì: <a href="{HOME}toi-uu-dung-luong-mac/">Tối ưu hoá dung lượng trên Mac</a>.</p>
+''',
+  faq=[("Làm sao dọn dung lượng iCloud trên Mac?",
+        "Mở Cài đặt hệ thống, bấm tên của bạn, rồi iCloud và Quản lý. Xoá bản sao lưu của máy không còn dùng ở Bản sao lưu, xoá ảnh không cần trong app Ảnh, và kéo file cũ trong iCloud Drive trên Finder vào Thùng rác."),
+       ("iCloud đầy thì sao?",
+        "Thiết bị ngừng sao lưu lên iCloud, ảnh và video mới không tải lên Ảnh iCloud, iCloud Drive và các app iCloud khác không còn cập nhật giữa các thiết bị, và bạn không gửi nhận được email bằng địa chỉ iCloud."),
+       ("Xoá ảnh trên iCloud có mất ảnh trong iPhone không?",
+        "Có, khi bật Ảnh iCloud. Xoá ảnh trên một thiết bị là xoá trên mọi thiết bị đăng nhập cùng Tài khoản Apple và trên iCloud. Ảnh nằm trong Đã xóa gần đây 30 ngày, trừ khi bạn đang vượt quá dung lượng."),
+       ("Xoá bản trên máy có giảm dung lượng iCloud không?",
+        "Không. Thao tác này chỉ gỡ bản lưu trên Mac, file vẫn nằm trên iCloud, nên chỉ ổ Mac có thêm chỗ. Muốn giảm dung lượng iCloud, hãy xoá file khỏi iCloud Drive, hoặc bỏ bản sao lưu và ảnh.")],
+  sources=[("Apple: Quản lý dung lượng iCloud trên thiết bị Apple", "https://support.apple.com/vi-vn/108922"),
+           ("Apple: Quản lý dung lượng iCloud trên máy Mac", "https://support.apple.com/vi-vn/guide/mac-help/mh36833/mac"),
+           ("Apple: Xóa tệp trong iCloud Drive trên iCloud.com", "https://support.apple.com/vi-vn/guide/icloud/mm3b7fcd0c10/icloud"),
+           ("Apple: Gói iCloud+ và giá", "https://support.apple.com/vi-vn/108047")],
+  related=[],
+  more=[("Tối ưu hoá dung lượng trên Mac", "{HOME}toi-uu-dung-luong-mac/", "Lưu trữ trong iCloud và Tối ưu hoá dung lượng làm gì."),
+        ("Cách xoá bản sao lưu iPhone trên Mac", "{HOME}xoa-ban-sao-luu-iphone-mac/", "Tìm bản sao lưu cũ trên Mac và bỏ đi."),
+        ("Cách kiểm tra dung lượng MacBook", "{HOME}kiem-tra-dung-luong-macbook/", "Xem thứ gì chiếm ổ, ba cách."),
+        ("10 cách giải phóng dung lượng MacBook", "{HOME}giai-phong-dung-luong-macbook/", "Cách an toàn, việc lớn làm trước.")],
+  alt="clear-icloud-storage-mac"),
+
+# 75. delete-iphone-backups-mac (EN)
+dict(
+  lang="en", slug="delete-iphone-backups-mac", topic="disk", date="2026-12-18", read="5 min read", layout="A",
+  title="How to Delete iPhone Backups on Mac (2026) | Tidymint",
+  desc="Find where iPhone and iPad backups are stored on Mac, delete old ones in Finder or Storage settings, and decide which backup to keep before you remove any.",
+  crumb="Delete iPhone backups",
+  h1="How to Delete iPhone Backups on Mac",
+  dek="Old iPhone and iPad backups stay on your Mac until you remove them. Find where they are, keep the one you need, and delete the rest in Finder or Tidymint.",
+  side="See every iPhone backup on this Mac, with its date and size.",
+  tldr="",
+  toc=[("where", "Where iPhone backups are stored"),
+       ("finder", "Delete a backup in Finder"),
+       ("settings", "Check iOS Files in Storage settings"),
+       ("tidymint", "Find old backups with Tidymint"),
+       ("faq", "FAQ")],
+  howto=("Delete an iPhone backup on Mac",
+         ["Connect the iPhone to the Mac with a USB cable and open Finder.",
+          "Select the iPhone in the Finder sidebar.",
+          "Click the General tab, then click Manage Backups.",
+          "Right-click the backup, choose Delete, then click OK."]),
+  body='''
+<p>You backed up an old iPhone to this Mac years ago, then moved to a new phone. That backup is still there, and Storage settings counts it under iOS Files.</p>
+<p class="answer"><b>The short answer:</b> connect the iPhone, open <b>Finder</b>, select it in the sidebar, click the <b>General</b> tab, then <b>Manage Backups</b>. Right-click the backup and choose <b>Delete</b>. A deleted backup can't be recovered, so keep the newest one of each device you still use. To look at the folder, press <kbd>⇧</kbd> <kbd>⌘</kbd> <kbd>G</kbd> in Finder.</p>
+<div class="tbl"><table class="ways"><tr><th>Way</th><th>Works on</th><th>Note</th></tr>
+<tr><td>Finder: Manage Backups</td><td>Backups, device connected</td><td>Apple's way: Delete, Archive, Show In Finder</td></tr>
+<tr><td>Storage settings: iOS Files</td><td>iOS backups and firmware</td><td>Built into macOS</td></tr>
+<tr><td>Tidymint: What is in System Data</td><td>Every backup on this Mac</td><td>Free, nothing ticked, goes to the Trash</td></tr></table></div>
+
+<h2 id="where">Where iPhone backups are stored on Mac</h2>
+<p>Backups made with Finder live in your user Library, one folder per backup. You don't need to open this folder to delete a backup, but it helps to know where the space goes. To see it:</p>
+<ol>
+<li>In Finder, choose <b>Go → Go to Folder</b>, or press <kbd>⇧</kbd> <kbd>⌘</kbd> <kbd>G</kbd>.</li>
+<li>Type <code>~/Library/Application Support/MobileSync/Backup/</code> and press Return.</li>
+</ol>
+<p>To see which backup belongs to which device, and to delete one, use Finder's Manage Backups or Tidymint: both show the device name and date. Backups in iCloud are a different list: <a href="{HOME}clear-icloud-storage-mac/">how to clear iCloud storage</a>.</p>
+
+<h2 id="finder">Delete a backup in Finder</h2>
+<p>Apple's way, and the one to use when the device is at hand.</p>
+<ol>
+<li>Connect the iPhone or iPad with a USB cable, then open <b>Finder</b> (or the Apple Devices app).</li>
+<li>Click the device in the sidebar. If asked, tap <b>Trust</b> on the device and enter its passcode.</li>
+<li>Click the <b>General</b> tab, then click <b>Manage Backups</b>.</li>
+<li>Right-click the backup, choose <b>Delete</b>, then click <b>OK</b>.</li>
+</ol>
+<p>Apple is clear that after you delete a backup, you can't recover it. The same menu has <b>Archive</b>, which keeps a backup so later ones don't replace it, and <b>Show In Finder</b>. A lock next to the device name marks an encrypted backup: it also holds saved passwords, Wi-Fi settings, website history, Health data and call history.</p>
+<div class="ptip"><p><b>Pro tip:</b> before you delete the backup of an old phone, ask whether it is the only copy of its photos and messages. If you are not sure, archive the one you want to keep and delete only the older ones.</p></div>
+
+<h2 id="settings">Check iOS Files in Storage settings</h2>
+<p>Good for seeing how much space backups take before you decide.</p>
+<ol>
+<li>Choose <b>Apple menu → System Settings</b>, then click <b>General</b>.</li>
+<li>Click <b>Storage</b>.</li>
+<li>Click the Info button next to <b>iOS Files</b>. It holds iOS backups and firmware.</li>
+<li>Select an item you don't need, then click <b>Delete</b>, or <b>Show in Finder</b> to see where it is.</li>
+</ol>
+<p>Not sure which item belongs to which device? Check in Finder's Manage Backups first, which names each device and shows the date of each backup. The bar in Storage settings updates on its own as you free up space.</p>
+
+<h2 id="tidymint">Find old backups with Tidymint</h2>
+<p>Tidymint lists every iPhone and iPad backup on this Mac by device name and date, without connecting the device. It is free to clean.</p>
+<ol>
+<li>In Tidymint, open <b>Space Lens</b> under ADVANCED and click <b>Disk full of "System Data"? See what is in it</b>.</li>
+<li>Find the <b>iPhone and iPad backups</b> card. Each backup shows its device name, last backup date and size, biggest first.</li>
+<li>Tick only the backups you are sure you don't need. Nothing is ticked for you.</li>
+<li>Click <b>Move to Trash</b>, check the list in the dialog, and confirm.</li>
+</ol>
+<figure class="fig-app wide"><img src="../sysdata.jpg" alt="What is in System Data in Tidymint: each part shows its size and a note on where to handle it." width="1600" height="1079" loading="lazy"><figcaption>What is in System Data in Tidymint: each part shows its size and a note on where to handle it.</figcaption></figure>
+<p>The backups go to the Trash, not straight off the disk. Until you empty it, you can open the Trash and choose <b>File → Put Back</b>; once it is emptied, they are gone for good. The same page lists iOS update files, which a device downloads again when it needs them. More on the rest: <a href="{HOME}clear-system-data-mac/">how to clear System Data</a>.</p>
+''',
+  faq=[("Where are iPhone backups stored on Mac?",
+        "In ~/Library/Application Support/MobileSync/Backup/, one folder per backup. In Finder, press Shift-Command-G, type that path and press Return to open it. Manage Backups in Finder shows which device each backup belongs to."),
+       ("Is it safe to delete old iPhone backups?",
+        "Only the ones you are sure you don't need. A deleted backup can't be recovered, and an old phone's backup may be the only copy of its photos and messages. Keep the newest backup of each device you still use."),
+       ("Do I need to connect my iPhone to delete its backup?",
+        "Apple's Finder steps start by connecting the device, because Manage Backups sits on the device's General tab. Tidymint's What is in System Data page reads the backup folder itself, so it lists every backup without the device."),
+       ("Does deleting a backup on Mac delete my iCloud backup?",
+        "No. Backups on your Mac and backups in iCloud are kept and managed in different places. To see iCloud backups on your Mac, open System Settings, click your name, then iCloud, Manage and Backups.")],
+  sources=[("Apple: Locate and manage backups of your iPhone, iPad, and iPod touch", "https://support.apple.com/108809"),
+           ("Apple: About encrypted backups on your iPhone, iPad, or iPod touch", "https://support.apple.com/108353"),
+           ("Apple: Change Storage settings on Mac", "https://support.apple.com/guide/mac-help/mchl3d437fbc/mac"),
+           ("Apple: Manage your iCloud storage on your Apple device", "https://support.apple.com/108922")],
+  related=[],
+  more=[("How to clear System Data on Mac", "{HOME}clear-system-data-mac/", "What is in it, and what is safe to remove."),
+        ("How to clear iCloud storage on Mac", "{HOME}clear-icloud-storage-mac/", "Remove old backups, photos and files from iCloud."),
+        ("How to check storage on Mac", "{HOME}check-storage-mac/", "See what fills the disk, in three ways."),
+        ("Why your Mac keeps filling up", "{HOME}mac-storage-keeps-filling-up/", "Find what grows on its own, and stop it.")],
+  alt="xoa-ban-sao-luu-iphone-mac"),
+
+# 75. xoa-ban-sao-luu-iphone-mac (VI)
+dict(
+  lang="vi", slug="xoa-ban-sao-luu-iphone-mac", topic="disk", date="2026-12-18", read="5 phút đọc", layout="A",
+  title="Xoá bản sao lưu iPhone trên Mac an toàn (2026) | Tidymint",
+  desc="Bản sao lưu iPhone, iPad trên Mac nằm ở đâu, cách xoá bản cũ trong Finder hoặc cài đặt Dung lượng, và nên giữ bản nào trước khi xoá để khỏi mất dữ liệu.",
+  crumb="Xoá bản sao lưu iPhone",
+  h1="Cách xoá bản sao lưu iPhone trên Mac",
+  dek="Bản sao lưu iPhone, iPad cũ nằm lại trên Mac cho tới khi bạn bỏ đi. Tìm chúng ở đâu, giữ bản cần giữ, và xoá phần còn lại trong Finder hoặc Tidymint.",
+  side="Xem mọi bản sao lưu iPhone trên máy, kèm ngày và dung lượng.",
+  tldr="",
+  toc=[("o-dau", "Bản sao lưu iPhone nằm ở đâu"),
+       ("finder", "Xoá bản sao lưu trong Finder"),
+       ("cai-dat", "Xem Các tệp iOS trong cài đặt Dung lượng"),
+       ("tidymint", "Tìm bản sao lưu cũ bằng Tidymint"),
+       ("faq", "Câu hỏi thường gặp")],
+  howto=("Xoá bản sao lưu iPhone trên Mac",
+         ["Cắm iPhone vào Mac bằng cáp USB và mở Finder.",
+          "Chọn iPhone ở thanh bên Finder.",
+          "Bấm tab Cài đặt chung, rồi bấm Quản lý bản sao lưu.",
+          "Bấm chuột phải vào bản sao lưu, chọn Xóa, rồi bấm OK."]),
+  body='''
+<p>Mấy năm trước bạn sao lưu chiếc iPhone cũ vào Mac, rồi đổi sang máy mới. Bản sao lưu đó vẫn nằm trên ổ, và cài đặt Dung lượng tính nó vào Các tệp iOS.</p>
+<p class="answer"><b>Trả lời ngắn:</b> cắm iPhone, mở <b>Finder</b>, chọn máy ở thanh bên, bấm tab <b>Cài đặt chung</b>, rồi <b>Quản lý bản sao lưu</b>. Bấm chuột phải vào bản sao lưu và chọn <b>Xóa</b>. Bản đã xoá không khôi phục được, nên giữ bản mới nhất của máy còn dùng. Muốn xem thư mục, nhấn <kbd>⇧</kbd> <kbd>⌘</kbd> <kbd>G</kbd> trong Finder.</p>
+<div class="tbl"><table class="ways"><tr><th>Cách</th><th>Dùng cho</th><th>Ghi chú</th></tr>
+<tr><td>Finder: Quản lý bản sao lưu</td><td>Bản sao lưu, máy đang cắm</td><td>Cách của Apple: Xóa, Lưu trữ, Hiển thị trong Finder</td></tr>
+<tr><td>Cài đặt Dung lượng: Các tệp iOS</td><td>Bản sao lưu iOS và vi chương trình</td><td>Có sẵn trong macOS</td></tr>
+<tr><td>Tidymint: System Data gồm những gì</td><td>Mọi bản sao lưu trên máy</td><td>Miễn phí, không tick sẵn, vào Thùng rác</td></tr></table></div>
+
+<h2 id="o-dau">Bản sao lưu iPhone trên Mac nằm ở đâu</h2>
+<p>Bản sao lưu tạo bằng Finder nằm trong thư mục Library của bạn, mỗi bản một thư mục. Không cần mở thư mục này mới xoá được, nhưng biết chỗ thì dễ hiểu dung lượng đi đâu. Để xem:</p>
+<ol>
+<li>Trong Finder, chọn <b>Đi → Đi tới thư mục</b>, hoặc nhấn <kbd>⇧</kbd> <kbd>⌘</kbd> <kbd>G</kbd>.</li>
+<li>Gõ <code>~/Library/Application Support/MobileSync/Backup/</code> rồi nhấn Return.</li>
+</ol>
+<p>Muốn biết bản nào của máy nào, và muốn xoá, hãy dùng Quản lý bản sao lưu trong Finder hoặc Tidymint: cả hai đều hiện tên máy và ngày. Bản sao lưu trên iCloud là danh sách khác: <a href="{HOME}don-dung-luong-icloud-mac/">cách dọn dung lượng iCloud</a>.</p>
+
+<h2 id="finder">Xoá bản sao lưu trong Finder</h2>
+<p>Cách của Apple, hợp khi máy đang ở bên cạnh.</p>
+<ol>
+<li>Cắm iPhone hoặc iPad bằng cáp USB, rồi mở <b>Finder</b> (hoặc app Thiết bị Apple).</li>
+<li>Bấm vào máy ở thanh bên. Nếu được hỏi, chạm <b>Tin cậy</b> trên máy và nhập mật mã.</li>
+<li>Bấm tab <b>Cài đặt chung</b>, rồi bấm <b>Quản lý bản sao lưu</b>.</li>
+<li>Bấm chuột phải vào bản sao lưu, chọn <b>Xóa</b>, rồi bấm <b>OK</b>.</li>
+</ol>
+<p>Apple nói rõ: bản sao lưu đã xoá sẽ không thể khôi phục. Cùng menu đó có <b>Lưu trữ</b>, giữ một bản để các bản sau không thay thế nó, và <b>Hiển thị trong Finder</b>. Biểu tượng ổ khoá cạnh tên máy là bản sao lưu mã hoá: bản này còn chứa mật khẩu đã lưu, cài đặt Wi-Fi, lịch sử trang web, dữ liệu Sức khoẻ và lịch sử cuộc gọi.</p>
+<div class="ptip"><p><b>Mẹo:</b> trước khi xoá bản sao lưu của máy cũ, hỏi lại xem đó có phải bản duy nhất còn giữ ảnh và tin nhắn của máy ấy không. Chưa chắc thì Lưu trữ bản muốn giữ, và chỉ xoá các bản cũ hơn.</p></div>
+
+<h2 id="cai-dat">Xem Các tệp iOS trong cài đặt Dung lượng</h2>
+<p>Hợp khi muốn xem bản sao lưu chiếm bao nhiêu trước khi quyết.</p>
+<ol>
+<li>Chọn <b>menu Apple → Cài đặt hệ thống</b>, rồi bấm <b>Cài đặt chung</b>.</li>
+<li>Bấm <b>Dung lượng</b>.</li>
+<li>Bấm nút Thông tin cạnh <b>Các tệp iOS</b>. Nhóm này chứa bản sao lưu iOS và vi chương trình.</li>
+<li>Chọn mục không cần, rồi bấm <b>Xóa</b>, hoặc <b>Hiển thị trong Finder</b> để xem nó nằm đâu.</li>
+</ol>
+<p>Chưa rõ mục nào của máy nào? Xem trước trong Quản lý bản sao lưu của Finder, nơi ghi tên từng máy và ngày của từng bản. Thanh dung lượng tự cập nhật khi bạn giải phóng chỗ.</p>
+
+<h2 id="tidymint">Tìm bản sao lưu cũ bằng Tidymint</h2>
+<p>Tidymint liệt kê mọi bản sao lưu iPhone, iPad trên máy theo tên máy và ngày, không cần cắm máy. Dọn dẹp miễn phí.</p>
+<ol>
+<li>Trong Tidymint, mở <b>Bản đồ ổ đĩa</b> ở mục NÂNG CAO, rồi bấm <b>Ổ đầy vì "System Data"? Xem nó gồm những gì</b>.</li>
+<li>Tìm thẻ <b>Bản sao lưu iPhone, iPad</b>. Mỗi bản hiện tên máy, ngày sao lưu gần nhất và dung lượng, bản lớn xếp trước.</li>
+<li>Chỉ tick những bản bạn chắc là không cần. Không có gì được tick sẵn.</li>
+<li>Bấm <b>Chuyển vào Thùng rác</b>, xem lại danh sách trong hộp thoại, rồi xác nhận.</li>
+</ol>
+<figure class="fig-app wide"><img src="../sysdata.jpg" alt="Trang System Data gồm những gì của Tidymint: mỗi phần ghi dung lượng và chỗ để xử lý." width="1600" height="1079" loading="lazy"><figcaption>Trang System Data gồm những gì của Tidymint: mỗi phần ghi dung lượng và chỗ để xử lý.</figcaption></figure>
+<p>Bản sao lưu được chuyển vào Thùng rác, chưa rời khỏi ổ. Trước khi dọn sạch Thùng rác, bạn mở Thùng rác và chọn <b>Tệp → Đưa trở lại</b> là lấy lại được; dọn sạch rồi thì mất hẳn. Cùng trang còn có file cập nhật iOS, loại máy sẽ tải lại khi cần. Phần còn lại: <a href="{HOME}du-lieu-he-thong-mac/">Dữ liệu hệ thống trên Mac là gì</a>.</p>
+''',
+  faq=[("Bản sao lưu iPhone trên Mac nằm ở đâu?",
+        "Trong ~/Library/Application Support/MobileSync/Backup/, mỗi bản một thư mục. Trong Finder, nhấn Shift-Command-G, gõ đường dẫn đó rồi nhấn Return. Quản lý bản sao lưu trong Finder cho biết bản nào của máy nào."),
+       ("Xoá bản sao lưu iPhone cũ có an toàn không?",
+        "Chỉ an toàn với bản bạn chắc là không cần. Bản đã xoá không khôi phục được, và bản của máy cũ có thể là nơi duy nhất còn ảnh, tin nhắn của máy đó. Giữ bản mới nhất của từng máy còn dùng."),
+       ("Có cần cắm iPhone mới xoá được bản sao lưu không?",
+        "Các bước Finder của Apple bắt đầu bằng việc cắm máy, vì Quản lý bản sao lưu nằm ở tab Cài đặt chung của máy. Trang System Data gồm những gì của Tidymint đọc thẳng thư mục sao lưu, nên liệt kê được mọi bản mà không cần máy."),
+       ("Xoá bản sao lưu trên Mac có xoá bản trên iCloud không?",
+        "Không. Bản sao lưu trên Mac và trên iCloud được lưu và quản lý ở hai nơi khác nhau. Muốn xem bản trên iCloud ngay trên Mac, mở Cài đặt hệ thống, bấm tên của bạn, rồi iCloud, Quản lý và Bản sao lưu.")],
+  sources=[("Apple: Xác định vị trí và quản lý các bản sao lưu của iPhone, iPad và iPod touch", "https://support.apple.com/vi-vn/108809"),
+           ("Apple: Giới thiệu về bản sao lưu được mã hóa trên iPhone, iPad hoặc iPod touch", "https://support.apple.com/vi-vn/108353"),
+           ("Apple: Thay đổi cài đặt Dung lượng trên máy Mac", "https://support.apple.com/vi-vn/guide/mac-help/mchl3d437fbc/mac"),
+           ("Apple: Quản lý dung lượng iCloud trên thiết bị Apple", "https://support.apple.com/vi-vn/108922")],
+  related=[],
+  more=[("Dữ liệu hệ thống trên Mac là gì", "{HOME}du-lieu-he-thong-mac/", "Bên trong có gì, phần nào bỏ được."),
+        ("Cách dọn dung lượng iCloud trên Mac", "{HOME}don-dung-luong-icloud-mac/", "Bỏ bản sao lưu, ảnh và file cũ trên iCloud."),
+        ("Cách kiểm tra dung lượng MacBook", "{HOME}kiem-tra-dung-luong-macbook/", "Xem thứ gì chiếm ổ, ba cách."),
+        ("Vì sao Mac tự đầy ổ", "{HOME}mac-tu-day-o/", "Tìm thứ tự phình ra, và cách chặn.")],
+  alt="delete-iphone-backups-mac"),
 
 ]

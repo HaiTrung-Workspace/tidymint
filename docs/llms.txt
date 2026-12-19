@@ -50,6 +50,13 @@
 - (Vietnamese) Adobe chiếm bao nhiêu GB trên Mac, dọn chỗ nào: https://tidymint.app/vi/adobe-chiem-dung-luong-mac/
 - How to free up space on Mac (incl. clearing cache): https://tidymint.app/free-up-space-mac/
 - How to clear cache on Mac (Safari, Chrome, ~/Library/Caches; what to leave alone): https://tidymint.app/clear-cache-mac/
+- How to Force Quit an App on Mac: https://tidymint.app/force-quit-mac/
+- MacBook Frozen? How to Unfreeze Your Mac: https://tidymint.app/macbook-frozen/
+- How to Hide the Dock on Mac: https://tidymint.app/hide-dock-mac/
+- Where Are Screenshots Saved on Mac?: https://tidymint.app/where-are-screenshots-saved-mac/
+- How to Check Storage on Mac: https://tidymint.app/check-storage-mac/
+- How to Clear iCloud Storage on Mac: https://tidymint.app/clear-icloud-storage-mac/
+- How to Delete iPhone Backups on Mac: https://tidymint.app/delete-iphone-backups-mac/
 - OmniDiskSweeper, GrandPerspective or DaisyDisk? Disk Space Analyzers for Mac: https://tidymint.app/disk-space-analyzer-mac/
 - Pearcleaner vs AppCleaner: Mac Uninstaller Apps Compared: https://tidymint.app/mac-uninstaller-apps/
 - What Is OnyX for Mac, and Is It Safe?: https://tidymint.app/onyx-mac/
@@ -162,3 +169,10 @@
 - (Vietnamese) Pearcleaner hay AppCleaner? So sánh app gỡ ứng dụng trên Mac: https://tidymint.app/vi/app-go-ung-dung-mac/
 - (Vietnamese) OnyX trên Mac là gì, dùng có an toàn không?: https://tidymint.app/vi/onyx-tren-mac/
 - (Vietnamese) CleanMyMac có an toàn không?: https://tidymint.app/vi/cleanmymac-co-an-toan-khong/
+- (Vietnamese) Cách thoát app bị treo trên Mac: https://tidymint.app/vi/thoat-app-bi-treo-mac/
+- (Vietnamese) MacBook bị treo, đơ: xử lý thế nào?: https://tidymint.app/vi/macbook-bi-treo/
+- (Vietnamese) Cách ẩn Dock trên Mac: https://tidymint.app/vi/an-dock-mac/
+- (Vietnamese) Ảnh chụp màn hình trên Mac lưu ở đâu?: https://tidymint.app/vi/anh-chup-man-hinh-luu-o-dau-mac/
+- (Vietnamese) Cách kiểm tra dung lượng MacBook: https://tidymint.app/vi/kiem-tra-dung-luong-macbook/
+- (Vietnamese) Cách dọn dung lượng iCloud trên Mac: https://tidymint.app/vi/don-dung-luong-icloud-mac/
+- (Vietnamese) Cách xoá bản sao lưu iPhone trên Mac: https://tidymint.app/vi/xoa-ban-sao-luu-iphone-mac/
