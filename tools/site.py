@@ -73,24 +73,31 @@ SALE_BAR_T = {"vi": ("Giáng sinh", "Plus trọn gói <b>4,99 USD</b>, mỗi cô
               "en": ("Christmas", "All five Plus tools <b>$4.99</b>, one tool <b>$1.99</b>.", "See prices", "Close", "pricing")}
 # Falling snow behind the home and Plus pages while the sale runs (Chú, 17/12/2026). Drawn in a canvas under the
 # content (z-index -1: cards and text sit on top), soft dots with a few six-arm flakes, white on dark, mint on light.
+# No two six-arm flakes are alike (Chú, 23/12/2026): shape() picks one arm (side branches, core, tip), path() turns it six
+# times into a Path2D, built once when the flake appears and only moved and turned after that.
 # Off with prefers-reduced-motion; it stops by itself in a hidden tab (requestAnimationFrame). Guides have none.
 SNOW_CSS = "#snow{position:fixed;inset:0;width:100%;height:100%;z-index:-1;pointer-events:none}"
 SNOW = """<canvas id="snow" aria-hidden="true"></canvas>
 <script>
 (function(){var c=document.getElementById('snow');if(!c||!c.getContext)return;
-var g=c.getContext('2d'),R=document.documentElement,mq=matchMedia('(prefers-reduced-motion: reduce)'),W=0,H=0,F=[],col='',light=false,last=0,on=false;
+var g=c.getContext('2d'),R=document.documentElement,mq=matchMedia('(prefers-reduced-motion: reduce)'),W=0,H=0,F=[],col='',light=false,last=0,on=false,D=1;
 function tint(){light=R.getAttribute('data-theme')==='light';col=light?'22,101,52':'240,255,249'}
 function flake(top){var star=Math.random()<.3,r=star?6+Math.random()*6:1.3+Math.random()*2.9;
 return{x:Math.random()*W,y:top?-10-Math.random()*40:Math.random()*H,r:r,star:star,a:(star?.35:.2)+Math.random()*.4,
-vy:10+r*5+Math.random()*12,amp:6+Math.random()*18,f:.25+Math.random()*.5,ph:Math.random()*6.3,rot:Math.random()*6.3,vr:(Math.random()-.5)*.6}}
-function size(){var d=Math.min(devicePixelRatio||1,2);W=innerWidth;H=innerHeight;c.width=W*d;c.height=H*d;g.setTransform(d,0,0,d,0,0);
+vy:10+r*5+Math.random()*12,amp:6+Math.random()*18,f:.25+Math.random()*.5,ph:Math.random()*6.3,rot:Math.random()*6.3,vr:(Math.random()-.5)*.6,s:star?path():0}}
+function size(){D=Math.min(devicePixelRatio||1,2);W=innerWidth;H=innerHeight;c.width=W*D;c.height=H*D;g.setTransform(D,0,0,D,0,0);
 var n=Math.max(26,Math.min(90,Math.round(W*H/12000)));while(F.length<n)F.push(flake(false));F.length=n}
-function arm(x,y,a,L){var cx=Math.cos(a),sy=Math.sin(a);g.moveTo(x,y);g.lineTo(x+cx*L,y+sy*L);
-for(var s=-1;s<2;s+=2){var b=a+s*.8,px=x+cx*L*.55,py=y+sy*L*.55;g.moveTo(px,py);g.lineTo(px+Math.cos(b)*L*.32,py+Math.sin(b)*L*.32)}}
+function shape(){var s=[0,0,1,0],n=1+(Math.random()*3|0),i,t,l,h,q;
+for(i=0;i<n;i++){t=.24+(i+Math.random()*.7)*.62/n;l=Math.min(t,1.04-t,.14+Math.random()*.36);s.push(t,0,t+l*.5,l*.866,t,0,t+l*.5,-l*.866)}
+if(Math.random()<.65){h=.16+Math.random()*.26;Math.random()<.5?s.push(h*.866,h*.5,h*.866,-h*.5):s.push(h,0,h*.5,h*.866)}
+if(Math.random()<.45){q=.09+Math.random()*.1;s.push(1-2*q,0,1-q,q*.7,1-q,q*.7,1,0,1-2*q,0,1-q,-q*.7,1-q,-q*.7,1,0)}
+return s}
+function path(){var s=shape(),P=new Path2D(),k,j,u,v;for(k=0;k<6;k++){u=Math.cos(k*Math.PI/3);v=Math.sin(k*Math.PI/3);
+for(j=0;j<s.length;j+=4){P.moveTo(s[j]*u-s[j+1]*v,s[j]*v+s[j+1]*u);P.lineTo(s[j+2]*u-s[j+3]*v,s[j+2]*v+s[j+3]*u)}}return P}
 function draw(t){if(!on)return;var dt=last?Math.min((t-last)/1000,.05):0;last=t;g.clearRect(0,0,W,H);
 for(var i=0;i<F.length;i++){var p=F[i];p.y+=p.vy*dt;p.ph+=p.f*dt;p.rot+=p.vr*dt;if(p.y>H+12){F[i]=p=flake(true)}
 var x=p.x+Math.sin(p.ph)*p.amp,al=p.a*(light?.7:1);
-if(p.star){g.strokeStyle='rgba('+col+','+al+')';g.lineWidth=p.r>9?1.5:1.2;g.lineCap='round';g.beginPath();for(var k=0;k<6;k++)arm(x,p.y,p.rot+k*Math.PI/3,p.r);g.stroke()}
+if(p.star){g.strokeStyle='rgba('+col+','+al+')';g.lineWidth=(p.r>9?1.5:1.2)/p.r;g.lineCap='round';var u=Math.cos(p.rot)*p.r*D,v=Math.sin(p.rot)*p.r*D;g.setTransform(u,v,-v,u,x*D,p.y*D);g.stroke(p.s);g.setTransform(D,0,0,D,0,0)}
 else{g.fillStyle='rgba('+col+','+al+')';g.beginPath();g.arc(x,p.y,p.r,0,6.283);g.fill()}}
 requestAnimationFrame(draw)}
 function start(){if(on||mq.matches)return;on=true;c.style.display='';last=0;size();requestAnimationFrame(draw)}
