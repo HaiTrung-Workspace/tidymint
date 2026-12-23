@@ -229,16 +229,14 @@ struct Sidebar: View {
             }
             // Not cleaning: tools that organize files get their own group, always open.
             #if TIDYMINT_PRIVATE
-            if featureMintangle || featureShelf {
             HStack(alignment: .top, spacing: 1) {
                 SectionTitle(text: t("TOOLS", "CÔNG CỤ")).padding(.trailing, -12)
                 Image(systemName: "sparkle").font(.system(size: fs(8), weight: .bold)).foregroundColor(Theme.accentSolid)
                     .padding(.top, 9)
             }
-            if featureMintangle { NavItem(p: .windows, vm: vm) }
-            if featureShelf { NavItem(p: .shelf, vm: vm) }
+            NavItem(p: .windows, vm: vm)
+            NavItem(p: .shelf, vm: vm)
             NavItem(p: .menubar, vm: vm)
-            }
             #endif
             SectionTitle(text: "")
             NavItem(p: .settings, vm: vm)
@@ -410,11 +408,6 @@ func privateNavState(_ p: Page, selected: Bool) -> AnyView? {
     return nil
 }
 
-
-/// False for a private page that is not released yet: it cannot be opened from the command line either.
-func pageAvailable(_ p: Page) -> Bool {
-    return true
-}
 
 /// Text after the version number in Settings while a private feature runs as a preview; empty otherwise.
 var privateVersionNote: String { "" }

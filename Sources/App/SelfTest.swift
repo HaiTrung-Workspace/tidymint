@@ -1,6 +1,8 @@
 import AppKit
 import UserNotifications
 
+#if TIDYMINT_DEV   // self-tests are compiled into Dev builds only
+
 /// Dev build only. `--selftest <what> ... <out.txt>` drives the same code the buttons call, on test files, and writes
 /// what happened to a text file, so clean and Undo can be checked without clicking. Start it with `open` so macOS
 /// judges this app's own permissions.
@@ -207,7 +209,12 @@ enum SelfTest {
                 } else { say("no undo session") }
                 say("done"); exit(0)
             }
+        case "pulse": Pulse.selfTest()   // pulse <out>: the app's repeating timers fire on one grid, so one wake-up serves them all
+        #if TIDYMINT_PRIVATE
+        case "hotkeys": HotKeys.selfTest()   // hotkeys <out>: one handler for every global shortcut, each press to its own tool
+        #endif
         default: say("unknown test"); exit(0)
         }
     }
 }
+#endif

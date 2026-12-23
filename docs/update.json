@@ -1,18 +1,20 @@
 {
-  "version": "1.0.6",
-  "zip": "https://github.com/HaiTrung-Workspace/tidymint/releases/download/v1.0.6/Tidymint.zip",
-  "sha256": "588e10989c69a791048881cfa147b6b8357f2c83d050039b0863000beca49010",
-  "size": 10592946,
+  "version": "1.0.7",
+  "zip": "https://github.com/HaiTrung-Workspace/tidymint/releases/download/v1.0.7/Tidymint.zip",
+  "sha256": "b77b03cfa8ef6c8d46f89b13c988ef77da4cca99c372009380dfc4f5bd1d10a9",
+  "size": 9384767,
   "min_macos": "14.0",
   "inapp": true,
   "notes_en": [
-    "Clean by App finds Slack downloaded from slack.com, not only the App Store version",
-    "System Data says when macOS keeps the iPhone and iPad backups folder from Tidymint, with a button to the setting, instead of showing no backups",
-    "Fix: Mintdrop: Undo and Quick actions on the shelf switch language with the app"
+    "Fix: Mintclip: a copy made in an app on your Ignored apps list is no longer kept when you switch apps right after it, and the first copy after using such an app is kept again",
+    "Fix: Mintbar: Siri picked from a group on a second display is clicked on that display, instead of waiting a few seconds and clicking the one on the main display",
+    "Fix: Mintdrop: Undo answered with Cancel keeps the step so you can undo later, and undoing a compressed file moves nothing when another file has taken the original's place",
+    "With nobody at the Mac, Tidymint wakes it far less often"
   ],
   "notes_vi": [
-    "Dọn theo ứng dụng tìm thấy cả Slack tải từ slack.com, không chỉ bản App Store",
-    "Dữ liệu hệ thống báo rõ khi macOS không cho Tidymint đọc thư mục bản sao lưu iPhone, iPad, kèm nút mở cài đặt, thay vì trông như không có bản sao lưu",
-    "Sửa lỗi: Mintdrop: Hoàn tác và Làm nhanh trên kệ đổi theo ngôn ngữ của app"
+    "Sửa lỗi: Mintclip: lần copy trong app thuộc danh sách App bỏ qua không còn bị lưu khi bạn chuyển app ngay sau đó, và lần copy đầu tiên sau khi dùng app đó được lưu lại như bình thường",
+    "Sửa lỗi: Mintbar: chọn Siri từ nhóm ở màn hình thứ hai thì Mintbar bấm đúng icon Siri của màn hình đó, không còn chờ vài giây rồi bấm sang màn hình chính",
+    "Sửa lỗi: Mintdrop: bấm Huỷ khi Hoàn tác thì bước vẫn còn để hoàn tác sau, và hoàn tác một file đã nén không dời gì khi chỗ cũ của bản gốc đã có file khác",
+    "Lúc không ai dùng máy, Tidymint đánh thức máy ít hơn hẳn"
   ]
 }

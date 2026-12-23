@@ -51,6 +51,12 @@ let isDevBuild = Bundle.main.bundleIdentifier?.hasSuffix(".dev") == true
 #else
 let isDevBuild = false
 #endif
+/// Dev build: one more line at the end of a log file in /tmp (made when it is not there yet). Any other build: nothing.
+func devAppend(_ line: String, to file: String) {
+    guard isDevBuild else { return }
+    if let h = FileHandle(forWritingAtPath: file) { h.seekToEndOfFile(); h.write(line.data(using: .utf8)!); h.closeFile() }
+    else { try? line.write(toFile: file, atomically: true, encoding: .utf8) }
+}
 
 /// Forget the small icons, after something drawn on the icon changed.
 func resetIconCache() { iconCache = [:] }
@@ -115,7 +121,7 @@ extension NSColor {
 let sharedVM = MainActor.assumeIsolated { TrashHint.earlyProbe(); return VM() }
 
 @main
-struct DiskCleanupApp: App {
+struct TidymintApp: App {
     @NSApplicationDelegateAdaptor(AppDelegate.self) var delegate
     @ObservedObject var vm = sharedVM
     @AppStorage("showMenuBar") var showMenuBar = true

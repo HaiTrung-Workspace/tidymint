@@ -29,8 +29,8 @@ enum Page: String, CaseIterable, Identifiable {
         case .apps: return "3"
         case .trash: return "4"
         #if TIDYMINT_PRIVATE
-        case .windows: return featureMintangle ? "5" : nil
-        case .shelf: return featureShelf ? "6" : nil
+        case .windows: return "5"
+        case .shelf: return "6"
         #endif
         case .settings: return ","
         default:
@@ -289,7 +289,8 @@ enum Phase { case idle, scanning, summary, review, done }
         if UserDefaults.standard.bool(forKey: SettingsBackup.permCheckKey) { page = .settings }   // permissions to grant again
         refreshDisk(); refreshTrash(); refreshRAM()
         UNUserNotificationCenter.current().requestAuthorization(options: [.alert, .sound]) { _, _ in }
-        timer = Timer.scheduledTimer(withTimeInterval: 10, repeats: true) { [weak self] _ in
+        // Nothing here is exact to the second: on the app's shared grid, and macOS may group the wake-up with others.
+        timer = Pulse.timer(every: 10, tolerance: 2) { [weak self] _ in
             Task { @MainActor in self?.tick() }
         }
         // Memory alert: macOS's own memory pressure, the yardstick of Activity Monitor (and of the Memory widget). A Mac
@@ -315,8 +316,12 @@ enum Phase { case idle, scanning, summary, review, done }
         if r.total != ramTotal { ramTotal = r.total }
     }
     var tickCount = 0
+    /// The menu bar panel is the only place that shows the memory figure; it sets this while it is open. Read every
+    /// 10 seconds regardless, a changed figure redrew every open page of the main window for a number not on it.
+    var ramShown = false
     func tick() {
-        refreshRAM(); tickCount += 1
+        if ramShown { refreshRAM() }
+        tickCount += 1
         if tickCount % 6 == 0 { refreshDisk() }
         if tickCount % 360 == 30 { checkUpdates(source: "b") }   // once an hour while the app runs; the check itself is once a day
         if lowSpaceGB > 0 && freeGB > 0 && freeGB < lowSpaceGB && Date().timeIntervalSince(lastDiskAlert) > 6 * 3600 {

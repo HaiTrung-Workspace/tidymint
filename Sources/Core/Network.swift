@@ -243,15 +243,21 @@ enum Usage {
     static func found(_ bytes: Int64) { count(bytes < 1_000_000_000 ? "found_lt1" : bytes <= 10_000_000_000 ? "found_1_10" : "found_gt10") }
     /// The main window is on screen (`RootView` appears and goes). A minute counts when it is open, Tidymint is the app
     /// in front and the Mac had a key press, click or pointer move in the last 2 minutes, looked at once a minute.
-    static var windowOpen = false { didSet { if windowOpen { startClock() } } }
+    static var windowOpen = false { didSet { if windowOpen { startClock() } else { clock?.invalidate(); clock = nil } } }
     private static var clock: Timer?
+    /// When the clock first started: a later start keeps that beat, so stopping it with the window counts exactly the
+    /// minutes a clock left running would have counted.
+    private static var clockOrigin: Date?
     private static func startClock() {
         guard clock == nil, on else { return }
-        clock = Timer.scheduledTimer(withTimeInterval: 60, repeats: true) { _ in
+        let origin = clockOrigin ?? Date(); clockOrigin = origin
+        let beats = (Date().timeIntervalSince(origin) / 60).rounded(.down) + 1
+        let tm = Timer(fire: origin.addingTimeInterval(beats * 60), interval: 60, repeats: true) { _ in
             // Seconds since the last input of any kind; macOS answers without asking for a permission.
             let idle = CGEventSource.secondsSinceLastEventType(.combinedSessionState, eventType: CGEventType(rawValue: ~0)!)
             DispatchQueue.main.async { tick(active: NSApp.isActive, idle: idle) }
         }
+        RunLoop.main.add(tm, forMode: .default); clock = tm
     }
     /// One look of the minute clock (the self-test calls it directly).
     static func tick(active: Bool, idle: Double = 0) { if windowOpen && active && idle < 120 { count("win_min") } }

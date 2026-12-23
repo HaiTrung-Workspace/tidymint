@@ -93,13 +93,14 @@ struct MenuView: View {
         .padding(14).frame(width: 280)
         .background(MenuNavWindow())
         .onAppear {
-            vm.refreshRAM(); vm.refreshDisk(); vm.refreshTrash()
+            vm.ramShown = true; vm.refreshRAM(); vm.refreshDisk(); vm.refreshTrash()
             // Up, Down, Return and Esc work in this panel as in a macOS menu (MenuNav).
             MenuNav.shared.rows = { menuRows.map { (disabled: $0.disabled, action: $0.action) } }
             MenuNav.shared.close = menuClose
             MenuNav.shared.begin()
         }
         .onDisappear {
+            vm.ramShown = false
             MenuNav.shared.end()
         }
     }
@@ -252,8 +253,12 @@ final class AppDelegate: NSObject, NSApplicationDelegate {
             // they stay, frozen, until the process ends (seen in `--selftest usage-quit window`).
             if Usage.owed {
                 NSApp.windows.forEach { $0.orderOut(nil) }; CATransaction.flush()
+                #if TIDYMINT_DEV
                 let t0 = Date(), r = Usage.quitting()
                 UsageQuitTest.note(r, Date().timeIntervalSince(t0))   // Dev self-test only: what the quit sent
+                #else
+                _ = Usage.quitting()
+                #endif
             }
             Updater.shared.installOnQuit()
         }
@@ -295,14 +300,16 @@ final class AppDelegate: NSObject, NSApplicationDelegate {
         if !a.contains("--demo") { sharedVM.checkFullDiskAccess() }
         #if TIDYMINT_PRIVATE
         if !a.contains("--demo") && !a.contains("--selftest") { Mintangle.shared.apply() }   // shortcuts only when the user turned Mintangle on
-        if !a.contains("--demo") && !a.contains("--selftest") && featureShelf { Shelf.shared.apply() }   // shelf only when the user turned it on
+        if !a.contains("--demo") && !a.contains("--selftest") { Shelf.shared.apply() }   // shelf only when the user turned it on
         if !a.contains("--demo") && !a.contains("--selftest") { Mintbar.shared.apply(atLaunch: true) }   // only when the user turned it on
         if isDevBuild, let i = a.firstIndex(of: "--mintbar-unmatte"), i + 2 < a.count { MintbarGlyphs.unmatteFile(a[i + 1], a[i + 2]); exit(0) }
         if isDevBuild, let i = a.firstIndex(of: "--mintbar-pick"), i + 1 < a.count { let id = a[i + 1]; DispatchQueue.main.asyncAfter(deadline: .now() + 4) { Mintbar.shared.openFromGroup(id) } }
         if isDevBuild, a.contains("--mintbar-fan") { let pad = a.firstIndex(of: "--mintbar-fan").flatMap { $0 + 1 < a.count ? Int(a[$0 + 1]) : nil } ?? 0
             DispatchQueue.main.asyncAfter(deadline: .now() + 4) { MintbarFan.shared.openFirstForTest(pad: pad) }
             DispatchQueue.main.asyncAfter(deadline: .now() + 7.5) { MintbarFan.shared.hoverForTest(1) } }
+        #if TIDYMINT_DEV
         if isDevBuild, let i = a.firstIndex(of: "--mintbar-test"), i + 1 < a.count { let out = a[i + 1]; DispatchQueue.main.asyncAfter(deadline: .now() + 3) { Mintbar.selfTest(out: out) } }
+        #endif
         // Helper for screenshots: `--shelf-open path1 path2…` opens the shelf with those files (Dev build, or with `--demo`).
         if isDevBuild || a.contains("--demo"), let i = a.firstIndex(of: "--shelf-open") {
             let paths = a[(i + 1)...].prefix { !$0.hasPrefix("--") }
@@ -327,7 +334,9 @@ final class AppDelegate: NSObject, NSApplicationDelegate {
             print(DevDeps.report([URL(fileURLWithPath: a[i + 1])])); print("--- worktrees"); print(DevDeps.worktreeReport([URL(fileURLWithPath: a[i + 1])])); exit(0)
         }
         if a.contains("--demo") { Demo.load(sharedVM) }
+        #if TIDYMINT_DEV
         if isDevBuild, let i = a.firstIndex(of: "--selftest"), i + 1 < a.count { SelfTest.run(Array(a[(i + 1)...])) }
+        #endif
         // `--backup-import <file> --parts general,data`: loads a backup as the Load button does, without the panels
         // (dev test copy of the whole app; the app then reopens as after a real load).
         if isDevBuild, let i = a.firstIndex(of: "--backup-import"), i + 1 < a.count {
@@ -340,8 +349,7 @@ final class AppDelegate: NSObject, NSApplicationDelegate {
         // Screenshots: `--open-group id1,id2` shows those folded groups open (Dev build, or with `--demo`, like `--shelf-open`).
         if isDevBuild || a.contains("--demo"), let i = a.firstIndex(of: "--open-group"), i + 1 < a.count { OpenGroups.shared.ids.formUnion(a[i + 1].split(separator: ",").map(String.init)) }
         if let i = a.firstIndex(of: "--page"), i + 1 < a.count,
-           let pg = Page.allCases.first(where: { "\($0)" == a[i + 1] }),
-           pageAvailable(pg) {   // a page that is not released yet cannot be opened from the command line either
+           let pg = Page.allCases.first(where: { "\($0)" == a[i + 1] }) {
             sharedVM.page = pg
             if pg == .cleanup && a.contains("--demo") { sharedVM.phase = (a.contains("--done") || a.contains("--demo-done")) ? .done : .review }
             if pg == .byapp && a.contains("--demo") { Demo.apps(sharedVM, detail: a.contains("--detail")) }

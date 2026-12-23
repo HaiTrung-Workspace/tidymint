@@ -237,15 +237,17 @@ extension VM {
     }
 
     /// Put everything from the last run back where it was (only items still sitting in the Trash).
-    func undoLast() {
-        guard let s = undoable else { return }
+    /// Returns the entries that really went back; nil when nothing was tried (no session, demo mode, or the person
+    /// answered Cancel), so a caller that keeps its own record can tell the two apart.
+    @discardableResult func undoLast() -> [Journal.Entry]? {
+        guard let s = undoable else { return nil }
         // Demo sessions live only in memory: never touch the real Undo journal or activity log.
-        if Demo.active { undoable = nil; return }
+        if Demo.active { undoable = nil; return nil }
         let needsPassword = s.entries.contains { ((try? FileManager.default.attributesOfItem(atPath: $0.to)[.ownerAccountID] as? NSNumber)?.intValue) == 0 }
         guard confirm(t("Undo the last clean\(sessionName(s))?", "Hoàn tác lần dọn vừa rồi\(sessionName(s))?"),
                       t("\(plural(s.entries.count, "item")) (\(fmt(s.size))) \(s.entries.count == 1 ? "goes back to where it was" : "go back to where they were").", "\(s.entries.count) mục (\(fmt(s.size))) sẽ trở về chỗ cũ.")
                         + (needsPassword ? t(" macOS will ask for an administrator password.", " macOS sẽ hỏi mật khẩu quản trị.") : ""),
-                      t("Put Back", "Trả về chỗ cũ")) else { return }
+                      t("Put Back", "Trả về chỗ cũ")) else { return nil }
         let r = Journal.restore(s)
         dupAfterUndo(s.date, back: Set(r.back.map(\.from)), settled: r.failed.isEmpty)
         lastResult = t("Put back \(plural(r.ok, "item"))\(sessionName(s)).", "Đã trả về \(r.ok) mục\(sessionName(s)).") + (r.skipped > 0 ? t(" \(r.skipped) were already gone or replaced.", " \(r.skipped) mục đã mất hoặc đã có file mới ở chỗ cũ.") : "")
@@ -271,6 +273,7 @@ extension VM {
         if r.failed.isEmpty { undoable = nil; Journal.clear() }
         else { undoable = Journal.save(Journal.Session(date: s.date, label: s.label, entries: r.failed)) }
         refreshTrash(); refreshDisk()
+        return r.back
     }
 
     func emptyTrash() {

@@ -27,6 +27,9 @@ How the app code is organised. Read this before adding a file or a feature.
 | `Demo.swift` | Sample data for screenshots (`--demo`), never touches real files |
 | `SelfTest.swift` | Dev build only: `--selftest` runs clean and Undo on test files without clicking (results to a text file) |
 | `SelfTestUsage.swift` | Dev build only: `--selftest usage-days` (per-day usage counts and when they are sent, against `backend/update-dev-server.mjs`) and `--selftest usage-quit` (the owed report sent by a real quit; run every scenario with `tools/usage-quit-test.py`) |
+| `SelfTestClean.swift` | Dev build only: self-tests for the buttons that move a person's files (clean, uninstall, duplicates, Empty Trash), with the queue of answers for the confirm dialogs |
+| `SelfTestAccess.swift` | Dev build only: `--selftest diskaccess` and `unread-real`, what macOS lets the app read (part of `CleanTest`) |
+| `UpdateUI.swift` | The update card and the "Updated to" card, as an overlay in the main window (an open sheet makes macOS refuse Quit) |
 
 ### `Core/` Data model, settings, scanning, the Trash and Undo, network
 
@@ -37,6 +40,8 @@ How the app code is organised. Read this before adding a file or a feature.
 | `Scanner.swift` | Folder scanning, sizes, what is ticked by default and why; what macOS lets the app read (`DiskAccess`: full, part, none) and the folders it refused during a scan (`Unread`) |
 | `Trash.swift` | Move to Trash, Undo journal, safe-area check, iCloud handling, Trash size and Empty Trash |
 | `Network.swift` | Update check (`Updates`), usage statistics (`Usage`) and feedback sending (`Backend`) |
+| `Updater.swift` | One-click update (1.0.1): download, check, swap the app on Quit, the notes shown once after it |
+| `Pulse.swift` | One rhythm for the repeating timers: they fire on one grid so one wake-up serves them all (`Pulse.timer`), and `Pulse.away` says nobody has touched the Mac for 30 s |
 
 ### `UI/` Look and reusable views
 
@@ -82,6 +87,7 @@ Mintangle, Mintdrop and Mintbar live here from 0.6.0: the public tree holds the 
 |---|---|
 | `Mintbar.swift` | Tidy menu bar (Mintbar): arrow and separator items, hiding by separator width (macOS 14 to 26) or by the menu bar allow-list (macOS 27), reading which apps have icons, auto-hide, shortcut |
 | `MintbarGroups.swift` | Mintbar groups (macOS 27): apps behind one chosen icon, the fan that opens below it, opening an app picked from the fan |
+| `MintbarAgent.swift` | Mintbar groups: the menu bar as macOS 27 draws it (the slots of MenuBarAgent: where each icon is and whose), Control Center icons not shown in the bar |
 | `MintbarFan.swift` | Mintbar groups: the fan under a group's icon (arc or ring of tiles, hover, drag to reorder, picking an app) |
 | `MintbarGlyphs.swift` | Mintbar groups: optional capture of an app's menu bar icon (Screen Recording), cut out from the bar behind it, kept in the app's folder |
 | `MintbarPage.swift` | Mintbar: sidebar page, per-app switches, groups editor, nav badge, Settings switch |
@@ -91,12 +97,15 @@ Mintangle, Mintdrop and Mintbar live here from 0.6.0: the public tree holds the 
 | `Shelf.swift` | Drop shelf (Mintdrop): items, panel, shake and shortcut |
 | `ShelfPage.swift` | Mintdrop: dragging files out, panel content, sidebar page, Settings switch |
 | `MintIntro.swift` | The Mint tools introduction (1.0.1): a sheet shown once, a switch per tool calling the tool's own code, usage counts `intro` and `intro_on` |
+| `KeyRecord.swift` | Recording a shortcut on a keycap: the recorder (`MTRecorder`), what the three keycaps share (`KeycapNSView`), the keycap of a Mintangle row and the one for shortcuts kept outside Mintangle's rows; a click outside cancels |
+| `HotKeys.swift` | The one Carbon handler for every global shortcut: each tool gives its signature and what a press does (`HotKeys.route`); Dev self-test `--selftest hotkeys` |
 
 ### `More/` Settings, Stats and Contact pages
 
 | File | What it holds |
 |---|---|
 | `Settings.swift` | Settings page |
+| `SettingsBackup.swift` | Back up and restore: one file with the settings and, from format 2, history and statistics; the home folder written as a placeholder |
 | `Stats.swift` | Activity log, free-space history, Stats page |
 | `Growth.swift` | Daily record of the size of the big folders, and the "What grew" block on the Stats page |
 | `Contact.swift` | Contact page, check-in card, invite, footer links |

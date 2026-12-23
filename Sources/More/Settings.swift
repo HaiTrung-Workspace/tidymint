@@ -296,10 +296,10 @@ struct SettingsView: View {
             #if TIDYMINT_PRIVATE
             // The tools, one row each in one group (each had a group of its own holding one switch).
             SettingsGroup(id: "tools", icon: "wrench.and.screwdriver", title: t("Tools", "Công cụ"),
-                          summary: ([featureMintangle ? "Mintangle" : nil, featureShelf ? "Mintdrop" : nil, "Mintbar"] as [String?]).compactMap { $0 }.joined(separator: ", "),
-                          badge: featureMintangle && Mintangle.shared.enabled && !Mintangle.shared.trusted ? t("Needs permission", "Cần cấp quyền") : nil, groups: groups) {
-                if featureMintangle { MintangleSettings(open: { vm.page = .windows }) }
-                if featureShelf { ShelfSettings(open: { vm.page = .shelf }) }
+                          summary: "Mintangle, Mintdrop, Mintbar",
+                          badge: Mintangle.shared.enabled && !Mintangle.shared.trusted ? t("Needs permission", "Cần cấp quyền") : nil, groups: groups) {
+                MintangleSettings(open: { vm.page = .windows })
+                ShelfSettings(open: { vm.page = .shelf })
                 MintbarSettings(open: { vm.page = .menubar })
             }
             #endif
@@ -373,7 +373,7 @@ struct SettingsView: View {
         var out: [(String, String)] = []
         if !vm.fullDiskAccess { out.append((t("Full Disk Access", "Truy cập toàn bộ ổ đĩa"), "Privacy_AllFiles")) }
         #if TIDYMINT_PRIVATE
-        let ax = (featureMintangle && Mintangle.shared.enabled) || Mintbar.shared.enabled
+        let ax = Mintangle.shared.enabled || Mintbar.shared.enabled
         if ax && !AXIsProcessTrusted() { out.append((t("Accessibility", "Trợ năng"), "Privacy_Accessibility")) }
         if Mintbar.shared.enabled && !CGPreflightScreenCaptureAccess() { out.append((t("Screen Recording", "Ghi màn hình"), "Privacy_ScreenCapture")) }
         #endif
@@ -407,7 +407,7 @@ struct SettingsView: View {
         if !vm.fullDiskAccess { groups.ids.insert("scan") }
         if vm.newVersion != nil { groups.ids.insert("about") }
         #if TIDYMINT_PRIVATE
-        if featureMintangle && Mintangle.shared.enabled && !Mintangle.shared.trustedNow { groups.ids.insert("tools") }
+        if Mintangle.shared.enabled && !Mintangle.shared.trustedNow { groups.ids.insert("tools") }
         #endif
     }
     /// One setting. With a description: its own rounded block, the description as a note under it (System Settings style).

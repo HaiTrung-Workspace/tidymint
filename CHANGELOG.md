@@ -2,6 +2,13 @@
 
 All notable changes to Tidymint. Dates are release dates.
 
+## 1.0.7 (2026-12-23)
+
+- Fix: Mintclip: a copy made in an app on your Ignored apps list is no longer kept when you switch apps right after it, and the first copy after using such an app is kept again
+- Fix: Mintbar: Siri picked from a group on a second display is clicked on that display, instead of waiting a few seconds and clicking the one on the main display
+- Fix: Mintdrop: Undo answered with Cancel keeps the step so you can undo later, and undoing a compressed file moves nothing when another file has taken the original's place
+- With nobody at the Mac, Tidymint wakes it far less often
+
 ## 1.0.6 (2026-12-19)
 
 - Clean by App finds Slack downloaded from slack.com, not only the App Store version

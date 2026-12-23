@@ -4,6 +4,17 @@
 # A line that starts with a known label ("New:", "Fix:", "Mới:", "Sửa lỗi:"...) gets that label as a tag on the website.
 # `python3 tools/changelog.py` writes CHANGELOG.md; tools/guides.py renders /changelog/ and /vi/lich-su-cap-nhat/.
 RELEASES = [
+    dict(ver="1.0.7", date="2026-12-23", status="released",
+         intro=dict(en="1.0.7 fixes Mintclip around ignored apps, Siri in Mintbar on a second display and Undo in Mintdrop, and wakes an idle Mac far less often.",
+                    vi="1.0.7 sửa Mintclip quanh các app bị bỏ qua, Siri trong Mintbar ở màn hình thứ hai và Hoàn tác trong Mintdrop, và đánh thức máy ít hơn hẳn khi máy để yên."),
+         en=["Fix: Mintclip: a copy made in an app on your Ignored apps list is no longer kept when you switch apps right after it, and the first copy after using such an app is kept again",
+             "Fix: Mintbar: Siri picked from a group on a second display is clicked on that display, instead of waiting a few seconds and clicking the one on the main display",
+             "Fix: Mintdrop: Undo answered with Cancel keeps the step so you can undo later, and undoing a compressed file moves nothing when another file has taken the original's place",
+             "With nobody at the Mac, Tidymint wakes it far less often"],
+         vi=["Sửa lỗi: Mintclip: lần copy trong app thuộc danh sách App bỏ qua không còn bị lưu khi bạn chuyển app ngay sau đó, và lần copy đầu tiên sau khi dùng app đó được lưu lại như bình thường",
+             "Sửa lỗi: Mintbar: chọn Siri từ nhóm ở màn hình thứ hai thì Mintbar bấm đúng icon Siri của màn hình đó, không còn chờ vài giây rồi bấm sang màn hình chính",
+             "Sửa lỗi: Mintdrop: bấm Huỷ khi Hoàn tác thì bước vẫn còn để hoàn tác sau, và hoàn tác một file đã nén không dời gì khi chỗ cũ của bản gốc đã có file khác",
+             "Lúc không ai dùng máy, Tidymint đánh thức máy ít hơn hẳn"]),
     dict(ver="1.0.6", date="2026-12-19", status="released",
          vt=dict(score="0/66", date="2026-12-19", sha="588e10989c69a791048881cfa147b6b8357f2c83d050039b0863000beca49010"),
          intro=dict(en="1.0.6 finds Slack downloaded from slack.com, says when macOS keeps your iPhone backups from Tidymint, and keeps Mintdrop in your language.",

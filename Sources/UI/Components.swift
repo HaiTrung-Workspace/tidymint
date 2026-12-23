@@ -518,8 +518,7 @@ enum ClickAway {
             let r = w.firstResponder
             if isDevBuild {   // Dev build: what had focus at each click, to check this keeps working (SwiftUI may change)
                 let line = "\(Date().timeIntervalSince1970) click responder=\(r.map { String(describing: type(of: $0)) } ?? "nil") key=\(w.isKeyWindow) active=\(NSApp.isActive) at=\(Int(e.locationInWindow.x)),\(Int(w.frame.height - e.locationInWindow.y))\n"
-                if let h = FileHandle(forWritingAtPath: "/tmp/clickaway.log") { h.seekToEndOfFile(); h.write(line.data(using: .utf8)!); h.closeFile() }
-                else { try? line.write(toFile: "/tmp/clickaway.log", atomically: true, encoding: .utf8) }
+                devAppend(line, to: "/tmp/clickaway.log")
             }
             // The caret sits in the window's field editor (an NSTextView) while an NSTextField is edited.
             guard let fe = r as? NSTextView, fe.isFieldEditor else { return e }

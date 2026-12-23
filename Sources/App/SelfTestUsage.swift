@@ -1,6 +1,8 @@
 import AppKit
 import SwiftUI
 
+#if TIDYMINT_DEV   // self-tests are compiled into Dev builds only
+
 /// `--selftest usage-days <base URL> <out>` (04/12/2026): the usage counts kept by day, what the update check adds,
 /// what one report carries, that a report the server refuses is kept for the next one, and what the update Worker
 /// writes from it. From 1.0.2 also when the report goes: not with the first check of a run of the app but as the app
@@ -356,3 +358,4 @@ enum UsageQuitTest {
         SelfTest.say("result \(ok)/\(ok + bad)"); exit(bad == 0 ? 0 : 1)
     }
 }
+#endif
