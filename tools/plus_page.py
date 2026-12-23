@@ -106,6 +106,8 @@ CSS = """
 .sub .h>.a,.sub .h>.b{padding-top:14px;font-weight:700}
 .sub .h>.b{color:var(--leaf)}
 .plan .nocredit{margin:auto 0 0;padding-top:12px;color:var(--sub);font-size:13px}
+.plan .refund{margin:10px 0 0;color:var(--sub);font-size:13px;text-align:center}
+.plan.one .refund{margin-top:6px;text-align:left}
 .planfine{max-width:760px;margin:18px auto 0;text-align:center;color:var(--sub);font-size:13px}
 .trial,.safe{display:grid;gap:16px;max-width:1080px;margin:0 auto;padding:0;list-style:none}
 .trial{grid-template-columns:repeat(3,minmax(0,1fr))}
@@ -115,7 +117,7 @@ CSS = """
 .trial p,.safe p{margin:0;color:var(--sub);font-size:14px;line-height:1.5}
 .trial-go{margin-top:22px;text-align:center}
 .trial-go p{margin:10px 0 0;color:var(--sub);font-size:13px}
-.safe{grid-template-columns:repeat(4,minmax(0,1fr))}
+.safe{grid-template-columns:repeat(5,minmax(0,1fr))}
 .safe svg{display:block;margin-bottom:14px;color:var(--leaf)}
 .safe a{display:inline-block;margin-top:10px;font-size:14px;font-weight:600}
 .sr{position:absolute;width:1px;height:1px;overflow:hidden;clip:rect(0 0 0 0);white-space:nowrap}
@@ -193,6 +195,7 @@ T = {
              mintclip=("100 mục", "500 mục"), mintsort=("Không có", "Đủ tính năng")),
   cols=("Công cụ", "Miễn phí", "Plus"), adds="Xem %d điểm Plus thêm", only_plus="Xem %d tính năng", feature="Tính năng",
   buy="Mua", nocredit="Mua lẻ không được trừ vào giá trọn gói.",
+  refund="Hoàn đủ tiền trong 14 ngày, không cần lý do.",
   fine="Mỗi key dùng cho 2 máy Mac. Thanh toán qua Polar. Ở Mỹ, Canada, Ấn Độ, thuế có thể tính thêm khi thanh toán. Hoàn đủ tiền trong 14 ngày kể từ lúc mua, không cần lý do: gửi số biên nhận tới hello@tidymint.app. Quá 14 ngày thì không hoàn. <a href=\"../dieu-khoan/\">Điều khoản</a> · <a href=\"../giay-phep/\">Giấy phép</a>",
   yes="Có", no="Không",
   groups=[
@@ -270,6 +273,7 @@ T = {
   safe_id="yen-tam", safe_h="Mua yên tâm",
   safe=[("free", "Dọn dẹp vẫn miễn phí", "Dọn, gỡ app, tìm file trùng: trọn vẹn, mã nguồn mở.", None),
         ("check", "Mua một lần", "Không thuê bao, không có khoản trừ hằng tháng.", None),
+        ("undo", "Hoàn tiền 14 ngày", "Hoàn đủ, không cần lý do. Gửi số biên nhận tới hello@tidymint.app.", None),
         ("listed", "Polar lo thanh toán", "Tidymint không thấy đầy đủ số thẻ của bạn.", None),
         ("privacy", "File không rời máy", "Đồng bộ iCloud tắt sẵn, chỉ chạy khi bạn bật.", ("../quyen-rieng-tu-tidymint/", "Quyền riêng tư của Tidymint"))],
   qid="hoi-dap", faq_h="Hỏi trước khi mua",
@@ -281,6 +285,7 @@ T = {
     ("Hết 14 ngày thử thì sao?", "Phần Plus mờ đi, những gì bạn đã tạo vẫn còn. Phần miễn phí chạy tiếp và bạn không bị trừ tiền."),
     ("Công cụ ra sau này có trong trọn gói không?", "Không tự có. Trọn gói hôm nay gồm 5 công cụ, thêm tự dọn Thùng rác và đồng bộ cài đặt."),
     ("Thanh toán thế nào?", "Polar bán và xử lý thanh toán cho Tidymint. Hoá đơn gửi qua email."),
+    ("Mua rồi muốn hoàn tiền thì sao?", "Hoàn đủ tiền trong 14 ngày kể từ lúc mua, không cần lý do: gửi số biên nhận tới hello@tidymint.app. Quá 14 ngày thì không hoàn."),
     ("Tidymint biết gì về tôi khi dùng Plus?", "Dùng thử và key chỉ cần nhận ra máy Mac của bạn, không cần tên. Khi bạn mua, Tidymint biết thông tin đơn hàng, để hỗ trợ và thống kê công cụ nào được mua. Tidymint không thấy đầy đủ số thẻ. Chi tiết ở trang Quyền riêng tư.")],
   end_h="Giữ MacBook luôn <span class=\"hl\">như mới.</span>", end_p="Tải Tidymint rồi thử cả Plus trong 14 ngày.",
 ),
@@ -314,6 +319,7 @@ T = {
              mintclip=("100 items", "500 items"), mintsort=("None", "All features")),
   cols=("Tool", "Free", "Plus"), adds="See %d Plus additions", only_plus="See all %d features", feature="Feature",
   buy="Buy", nocredit="Single tools don't count toward the price of all five.",
+  refund="Full refund within 14 days, no reason needed.",
   fine="Each key works on 2 Macs. Payment through Polar. In the US, Canada and India, tax may be added at checkout. Full refund within 14 days of purchase, no reason needed: write to hello@tidymint.app with your receipt number. After 14 days, purchases are final. <a href=\"../terms/\">Terms</a> · <a href=\"../licenses/\">Licences</a>",
   yes="Yes", no="No",
   groups=[
@@ -391,6 +397,7 @@ T = {
   safe_id="buy-safely", safe_h="Buy with peace of mind",
   safe=[("free", "Cleaning stays free", "Clean, uninstall, find duplicates: complete and open source.", None),
         ("check", "Pay once", "No subscription, no monthly charge.", None),
+        ("undo", "14-day refund", "Full refund, no reason needed. Write to hello@tidymint.app.", None),
         ("listed", "Polar handles payment", "Tidymint never sees your full card number.", None),
         ("privacy", "Files stay on your Mac", "iCloud sync is off until you turn it on.", ("../tidymint-privacy/", "Tidymint privacy"))],
   qid="faq", faq_h="Before you buy",
@@ -402,6 +409,7 @@ T = {
     ("What happens when the 14-day trial ends?", "Plus features dim and what you made stays. The free part keeps working and you are not charged."),
     ("Are future tools included in the full set?", "Not automatically. Today's full set has five tools, plus Trash rules and settings sync."),
     ("How do I pay?", "Polar sells Tidymint Plus and handles payment. Your receipt comes by email."),
+    ("Can I get a refund?", "Yes. Full refund within 14 days of purchase, no reason needed: write to hello@tidymint.app with your receipt number. After 14 days, purchases are final."),
     ("What does Tidymint know about me with Plus?", "The trial and a key only need to recognize your Mac, with no name. When you buy, Tidymint knows your order details, to help you and to count which tools are bought. It never sees your full card number. Details are on the Privacy page.")],
   end_h="Keep your Mac in <span class=\"hl\">mint condition.</span>", end_p="Download Tidymint and try all of Plus for 14 days.",
 )}
@@ -480,7 +488,7 @@ def body(k):
       <p class="pitch">{t["pitch"]}</p>
       <ul>{li(t["full_li"])}</ul>
       <div class="only"><h3>{t["only_h"]}</h3><ul>{li(t["only"])}</ul></div>
-      <div class="full-buy">{buy_button("plus", t["buy_full"], "primary lg wide")}</div>
+      <div class="full-buy">{buy_button("plus", t["buy_full"], "primary lg wide")}<p class="refund">{t["refund"]}</p></div>
     </div>
     <div class="plan one">
       <div class="top"><h2>{t["single_h"]}</h2></div>
@@ -489,6 +497,7 @@ def body(k):
       <div class="colhead" aria-hidden="true"><span class="name">{t["cols"][0]}</span><span class="a">{t["cols"][1]}</span><span class="b">{t["cols"][2]}</span></div>
       <ul class="singles" id="singles">{singles}</ul>
       <p class="nocredit">{t["nocredit"]}</p>
+      <p class="refund">{t["refund"]}</p>
     </div>
   </div>
   <div class="sums"><p>{t["sums_h"]}</p>{sums}</div>
