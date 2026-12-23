@@ -5,6 +5,7 @@
 # `python3 tools/changelog.py` writes CHANGELOG.md; tools/guides.py renders /changelog/ and /vi/lich-su-cap-nhat/.
 RELEASES = [
     dict(ver="1.0.7", date="2026-12-23", status="released",
+         vt=dict(score="0/66", date="2026-12-23", sha="b77b03cfa8ef6c8d46f89b13c988ef77da4cca99c372009380dfc4f5bd1d10a9"),
          intro=dict(en="1.0.7 fixes Mintclip around ignored apps, Siri in Mintbar on a second display and Undo in Mintdrop, and wakes an idle Mac far less often.",
                     vi="1.0.7 sửa Mintclip quanh các app bị bỏ qua, Siri trong Mintbar ở màn hình thứ hai và Hoàn tác trong Mintdrop, và đánh thức máy ít hơn hẳn khi máy để yên."),
          en=["Fix: Mintclip: a copy made in an app on your Ignored apps list is no longer kept when you switch apps right after it, and the first copy after using such an app is kept again",
