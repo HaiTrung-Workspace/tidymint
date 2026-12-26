@@ -5,6 +5,7 @@
 # `python3 tools/changelog.py` writes CHANGELOG.md; tools/guides.py renders /changelog/ and /vi/lich-su-cap-nhat/.
 RELEASES = [
     dict(ver="1.0.8", date="2026-12-26", status="released",
+         vt=dict(score="0/67", date="2026-12-26", sha="3e75cacff736585dff46920b68cd44463980b09a3f112e54600eb75f2bcdefc8"),
          intro=dict(en="1.0.8 shows the new macOS 27.3 steps for the permission Mintangle and Mintbar need, and fixes Undo on the Mintdrop shelf.",
                     vi="1.0.8 chỉ đúng các bước cấp quyền mới của macOS 27.3 cho Mintangle và Mintbar, và sửa Hoàn tác trên kệ Mintdrop."),
          en=["Fix: macOS 27.3: Mintangle and Mintbar show the new steps to grant their permission in System Settings, where macOS no longer asks by itself",
