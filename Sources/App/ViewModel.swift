@@ -318,9 +318,11 @@ enum Phase { case idle, scanning, summary, review, done }
     var tickCount = 0
     /// The menu bar panel is the only place that shows the memory figure; it sets this while it is open. Read every
     /// 10 seconds regardless, a changed figure redrew every open page of the main window for a number not on it.
-    var ramShown = false
+    /// A count, not a flag: a change of theme builds the panel anew, and the new one can appear before the old one
+    /// goes, which left a flag off with the panel still open (review of 1.0.7, D2).
+    var ramShown = 0
     func tick() {
-        if ramShown { refreshRAM() }
+        if ramShown > 0 { refreshRAM() }
         tickCount += 1
         if tickCount % 6 == 0 { refreshDisk() }
         if tickCount % 360 == 30 { checkUpdates(source: "b") }   // once an hour while the app runs; the check itself is once a day
@@ -641,7 +643,7 @@ enum Phase { case idle, scanning, summary, review, done }
 
     func log(_ s: String) {
         // Self-tests work on their own files: their lines must not land in the user's activity log (18/11/2026).
-        if CommandLine.arguments.contains("--selftest") { return }
+        if selfTesting { return }
         let p = Stats.path
         let df = DateFormatter(); df.dateFormat = "yyyy-MM-dd HH:mm"
         Usage.logged(s)

@@ -93,14 +93,14 @@ struct MenuView: View {
         .padding(14).frame(width: 280)
         .background(MenuNavWindow())
         .onAppear {
-            vm.ramShown = true; vm.refreshRAM(); vm.refreshDisk(); vm.refreshTrash()
+            vm.ramShown += 1; vm.refreshRAM(); vm.refreshDisk(); vm.refreshTrash()
             // Up, Down, Return and Esc work in this panel as in a macOS menu (MenuNav).
             MenuNav.shared.rows = { menuRows.map { (disabled: $0.disabled, action: $0.action) } }
             MenuNav.shared.close = menuClose
             MenuNav.shared.begin()
         }
         .onDisappear {
-            vm.ramShown = false
+            vm.ramShown = max(0, vm.ramShown - 1)
             MenuNav.shared.end()
         }
     }
@@ -231,7 +231,8 @@ final class AppDelegate: NSObject, NSApplicationDelegate {
     func applicationDidBecomeActive(_ n: Notification) {
         if !CommandLine.arguments.contains("--demo") { sharedVM.checkFullDiskAccess(); TrashHint.apply() }
         #if TIDYMINT_PRIVATE
-        if !CommandLine.arguments.contains("--demo") && !CommandLine.arguments.contains("--selftest") && Mintangle.shared.enabled { Mintangle.shared.apply() }
+        if !CommandLine.arguments.contains("--demo") && !selfTesting && Mintangle.shared.enabled { Mintangle.shared.apply() }
+        if !CommandLine.arguments.contains("--demo") && !selfTesting && Mintbar.shared.enabled { Mintbar.shared.refreshAccess() }
         #endif
     }
 
@@ -240,7 +241,7 @@ final class AppDelegate: NSObject, NSApplicationDelegate {
     func applicationWillFinishLaunching(_ n: Notification) {
         let a = CommandLine.arguments
         if a.contains("--export-icon") || a.contains("--export-menubar") { NSApp.setActivationPolicy(.prohibited) }
-        else if a.contains("--selftest") { NSApp.setActivationPolicy(.accessory) }
+        else if selfTesting { NSApp.setActivationPolicy(.accessory) }
     }
 
     /// The usage report this run owes goes first (`Usage.quitting`, Core/Network.swift): the windows leave the screen
@@ -288,7 +289,7 @@ final class AppDelegate: NSObject, NSApplicationDelegate {
         // so the menu bar never shows two Tidymint icons. Screenshot/demo runs and self-tests are exempt so tooling can run
         // beside a live app (a self-test used to quit the running copy, 18/11/2026); a self-test then stays off the
         // shortcuts and the shelf below, so the two copies never both answer a key or a shake.
-        if !a.contains("--demo") && !a.contains("--selftest"), let bid = Bundle.main.bundleIdentifier {
+        if !a.contains("--demo") && !selfTesting, let bid = Bundle.main.bundleIdentifier {
             let me = ProcessInfo.processInfo.processIdentifier
             for other in NSRunningApplication.runningApplications(withBundleIdentifier: bid) where other.processIdentifier != me {
                 other.terminate()
@@ -299,9 +300,9 @@ final class AppDelegate: NSObject, NSApplicationDelegate {
         NSApp.applicationIconImage = dockIcon(Theme.p)
         if !a.contains("--demo") { sharedVM.checkFullDiskAccess() }
         #if TIDYMINT_PRIVATE
-        if !a.contains("--demo") && !a.contains("--selftest") { Mintangle.shared.apply() }   // shortcuts only when the user turned Mintangle on
-        if !a.contains("--demo") && !a.contains("--selftest") { Shelf.shared.apply() }   // shelf only when the user turned it on
-        if !a.contains("--demo") && !a.contains("--selftest") { Mintbar.shared.apply(atLaunch: true) }   // only when the user turned it on
+        if !a.contains("--demo") && !selfTesting { Mintangle.shared.apply() }   // shortcuts only when the user turned Mintangle on
+        if !a.contains("--demo") && !selfTesting { Shelf.shared.apply() }   // shelf only when the user turned it on
+        if !a.contains("--demo") && !selfTesting { Mintbar.shared.apply(atLaunch: true) }   // only when the user turned it on
         if isDevBuild, let i = a.firstIndex(of: "--mintbar-unmatte"), i + 2 < a.count { MintbarGlyphs.unmatteFile(a[i + 1], a[i + 2]); exit(0) }
         if isDevBuild, let i = a.firstIndex(of: "--mintbar-pick"), i + 1 < a.count { let id = a[i + 1]; DispatchQueue.main.asyncAfter(deadline: .now() + 4) { Mintbar.shared.openFromGroup(id) } }
         if isDevBuild, a.contains("--mintbar-fan") { let pad = a.firstIndex(of: "--mintbar-fan").flatMap { $0 + 1 < a.count ? Int(a[$0 + 1]) : nil } ?? 0
@@ -317,7 +318,7 @@ final class AppDelegate: NSObject, NSApplicationDelegate {
         }
         #endif
         PreviewLinks.clear()   // leftovers from a run that quit with the month viewer open
-        if !a.contains("--demo") && !a.contains("--selftest") { Updater.shared.launched() }   // after an update: old copy out, notes once
+        if !a.contains("--demo") && !selfTesting { Updater.shared.launched() }   // after an update: old copy out, notes once
         if !a.contains("--demo") { _ = CheckIn.shared.firstOpen }   // saved once, on the first launch
         // Developer helper for README screenshots: `--demo` fills every page with sample data (no real files),
         // `--page <name> --window <W>x<H>` opens a page at a fixed size.
@@ -344,7 +345,7 @@ final class AppDelegate: NSObject, NSApplicationDelegate {
             DispatchQueue.main.asyncAfter(deadline: .now() + 1) { SettingsBackup.load(URL(fileURLWithPath: a[i + 1]), only: only) }
         }
         // A self-test only touches its own test files: no Trash watcher and no sorting of the real Downloads meanwhile.
-        let testing = a.contains("--selftest")
+        let testing = selfTesting
         if !a.contains("--demo") && !testing { TrashHint.apply() }
         // Screenshots: `--open-group id1,id2` shows those folded groups open (Dev build, or with `--demo`, like `--shelf-open`).
         if isDevBuild || a.contains("--demo"), let i = a.firstIndex(of: "--open-group"), i + 1 < a.count { OpenGroups.shared.ids.formUnion(a[i + 1].split(separator: ",").map(String.init)) }

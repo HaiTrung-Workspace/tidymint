@@ -50,7 +50,7 @@ Files over 100 MB, sorted by size or by when you last opened them. You pick what
 ![Large files](docs/large.jpg)
 
 ### 7. Mintangle: put every window in its place
-Snap a window to a half or a corner of the screen with one shortcut, or by dragging it to a screen edge. The keys match Rectangle. Off by default; macOS asks for Accessibility permission only when you turn it on. [Guide](https://tidymint.app/mintangle-window-tiling-mac/)
+Snap a window to a half or a corner of the screen with one shortcut, or by dragging it to a screen edge. The keys match Rectangle. Off by default; it needs Accessibility permission only once you turn it on. [Guide](https://tidymint.app/mintangle-window-tiling-mac/)
 
 ![Mintangle](docs/mintangle.jpg)
 
@@ -60,7 +60,7 @@ A small shelf that floats on your screen. Shake while dragging or press ⌃⌥S,
 ![Mintdrop](docs/mintdrop.jpg)
 
 ### 9. Mintbar: a tidy menu bar
-Gather menu bar icons behind one group icon you choose: click the group to fan its apps out, then click an app to open its menu. Two groups of up to 4 apps. Off by default; on macOS 27, macOS asks for Accessibility and Screen Recording only when you turn it on. [Guide](https://tidymint.app/mintbar-tidy-menu-bar-mac/)
+Gather menu bar icons behind one group icon you choose: click the group to fan its apps out, then click an app to open its menu. Two groups of up to 4 apps. Off by default; on macOS 27 it needs Accessibility and Screen Recording, only once you turn it on. [Guide](https://tidymint.app/mintbar-tidy-menu-bar-mac/)
 
 ![Mintbar](docs/mintbar.jpg)
 

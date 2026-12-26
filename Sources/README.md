@@ -96,6 +96,7 @@ Mintangle, Mintdrop and Mintbar live here from 0.6.0: the public tree holds the 
 | `MintanglePage.swift` | Mintangle: sidebar page, shortcut grid, Settings switch |
 | `Shelf.swift` | Drop shelf (Mintdrop): items, panel, shake and shortcut |
 | `ShelfPage.swift` | Mintdrop: dragging files out, panel content, sidebar page, Settings switch |
+| `AccessScope.swift` | The Accessibility permission from macOS 27.3 (the System & App Protection Override page): which apps macOS lets Tidymint control (none, chosen apps, every app), the words and steps of the permission cards of Mintangle, Mintbar and the introduction, the button that opens System Settings; Dev build only: `--selftest ax-scope` |
 | `MintIntro.swift` | The Mint tools introduction (1.0.1): a sheet shown once, a switch per tool calling the tool's own code, usage counts `intro` and `intro_on` |
 | `KeyRecord.swift` | Recording a shortcut on a keycap: the recorder (`MTRecorder`), what the three keycaps share (`KeycapNSView`), the keycap of a Mintangle row and the one for shortcuts kept outside Mintangle's rows; a click outside cancels |
 | `HotKeys.swift` | The one Carbon handler for every global shortcut: each tool gives its signature and what a press does (`HotKeys.route`); Dev self-test `--selftest hotkeys` |

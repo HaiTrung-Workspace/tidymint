@@ -2,6 +2,12 @@
 
 All notable changes to Tidymint. Dates are release dates.
 
+## 1.0.8 (2026-12-26)
+
+- Fix: macOS 27.3: Mintangle and Mintbar show the new steps to grant their permission in System Settings, where macOS no longer asks by itself
+- macOS 27.3: when macOS lets Tidymint control only the apps you chose, Mintangle and Mintbar say so and show how to allow every app
+- Fix: Mintdrop: Undo on the shelf takes the newest step that can still be undone; a step that cannot be undone no longer hides the ones before it
+
 ## 1.0.7 (2026-12-23)
 
 - Fix: Mintclip: a copy made in an app on your Ignored apps list is no longer kept when you switch apps right after it, and the first copy after using such an app is kept again

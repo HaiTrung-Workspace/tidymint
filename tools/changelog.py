@@ -4,6 +4,15 @@
 # A line that starts with a known label ("New:", "Fix:", "Mới:", "Sửa lỗi:"...) gets that label as a tag on the website.
 # `python3 tools/changelog.py` writes CHANGELOG.md; tools/guides.py renders /changelog/ and /vi/lich-su-cap-nhat/.
 RELEASES = [
+    dict(ver="1.0.8", date="2026-12-26", status="released",
+         intro=dict(en="1.0.8 shows the new macOS 27.3 steps for the permission Mintangle and Mintbar need, and fixes Undo on the Mintdrop shelf.",
+                    vi="1.0.8 chỉ đúng các bước cấp quyền mới của macOS 27.3 cho Mintangle và Mintbar, và sửa Hoàn tác trên kệ Mintdrop."),
+         en=["Fix: macOS 27.3: Mintangle and Mintbar show the new steps to grant their permission in System Settings, where macOS no longer asks by itself",
+             "macOS 27.3: when macOS lets Tidymint control only the apps you chose, Mintangle and Mintbar say so and show how to allow every app",
+             "Fix: Mintdrop: Undo on the shelf takes the newest step that can still be undone; a step that cannot be undone no longer hides the ones before it"],
+         vi=["Sửa lỗi: macOS 27.3: Mintangle và Mintbar ghi sẵn các bước cấp quyền mới trong Cài đặt hệ thống, vì macOS không còn tự hỏi",
+             "macOS 27.3: khi macOS chỉ cho Tidymint điều khiển những app bạn chọn, Mintangle và Mintbar báo rõ và chỉ cách cho phép mọi app",
+             "Sửa lỗi: Mintdrop: Hoàn tác trên kệ lấy bước mới nhất còn hoàn tác được; bước không hoàn tác được không còn che các bước trước nó"]),
     dict(ver="1.0.7", date="2026-12-23", status="released",
          vt=dict(score="0/66", date="2026-12-23", sha="b77b03cfa8ef6c8d46f89b13c988ef77da4cca99c372009380dfc4f5bd1d10a9"),
          intro=dict(en="1.0.7 fixes Mintclip around ignored apps, Siri in Mintbar on a second display and Undo in Mintdrop, and wakes an idle Mac far less often.",

@@ -51,6 +51,10 @@ let isDevBuild = Bundle.main.bundleIdentifier?.hasSuffix(".dev") == true
 #else
 let isDevBuild = false
 #endif
+/// A self-test run: `--selftest` given to a Dev build. Every place that keeps a self-test quiet (no tools, no Trash
+/// rules, no update steps, nothing in the user's history) asks this. A release has no self-tests, so there the
+/// argument changes nothing (review of 1.0.7, D1: it used to switch those off in the released app too).
+let selfTesting = isDevBuild && CommandLine.arguments.contains("--selftest")
 /// Dev build: one more line at the end of a log file in /tmp (made when it is not there yet). Any other build: nothing.
 func devAppend(_ line: String, to file: String) {
     guard isDevBuild else { return }

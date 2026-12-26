@@ -2256,7 +2256,7 @@ GUIDES.append(dict(
        ("Phần mềm diệt virus trên máy tôi báo Tidymint thì sao?", "Hãy gửi email cho chúng tôi kèm tên phần mềm và ảnh chụp thông báo. Bạn cũng có thể so mã SHA-256 và xem kết quả VirusTotal như hướng dẫn ở trên để biết file có đúng là bản chính thức không."),
        ("Vì sao macOS báo không thể xác minh nhà phát triển?", "Bản 0.6.0 trở về trước chưa được công chứng. Hãy tải bản mới nhất. Bản mới vẫn báo như vậy thì đừng mở: tải lại từ tidymint.app và làm mục Cách bạn tự kiểm file vừa tải về."),
        ("Tidymint có đọc nội dung file của tôi không?", "Khi dọn, phần lớn chỉ đọc tên, kích thước, ngày. Nội dung chỉ được đọc khi tìm file trùng và khi kiểm script trong thư mục dự án bạn tự khai. Các công cụ Mint đọc nội dung khi làm việc bạn giao, ví dụ tìm chữ trong ảnh hay đổi định dạng. Việc đọc đều diễn ra trên máy."),
-       ("Mintangle xin quyền Trợ năng để làm gì?", "Để dời và đổi cỡ cửa sổ khi bạn bấm phím tắt hoặc kéo cửa sổ vào mép màn hình. Mintangle tắt sẵn, chỉ khi bạn bật thì macOS mới hỏi quyền. Tidymint không đọc nội dung cửa sổ, không ghi phím bạn gõ. Vị trí và cỡ cửa sổ không rời máy. Tắt Mintangle, hoặc tắt Tidymint trong Quyền riêng tư & Bảo mật › Trợ năng, lúc nào cũng được."),
+       ("Mintangle xin quyền Trợ năng để làm gì?", "Để dời và đổi cỡ cửa sổ khi bạn bấm phím tắt hoặc kéo cửa sổ vào mép màn hình. Mintangle tắt sẵn, chỉ khi bạn bật mới cần quyền này. Tidymint không đọc nội dung cửa sổ, không ghi phím bạn gõ. Vị trí và cỡ cửa sổ không rời máy. Tắt Mintangle, hoặc gỡ quyền của Tidymint trong Quyền riêng tư & Bảo mật, lúc nào cũng được."),
        ("Mintbar xin quyền Trợ năng và Ghi màn hình để làm gì?", "Chỉ trên macOS 27, và chỉ khi bạn bật Mintbar. Trợ năng để biết app nào có icon trên menu bar và mở icon bạn chọn trong nhóm. Ghi màn hình để chụp đúng ô icon menu bar của các app trong nhóm; hình lưu trên máy, bị xoá khi app rời nhóm hoặc khi bạn tắt Mintbar. Hình icon không rời máy.")],
   sources=[("VirusTotal: kết quả quét Tidymint.zip 1.0.7", "https://www.virustotal.com/gui/file/b77b03cfa8ef6c8d46f89b13c988ef77da4cca99c372009380dfc4f5bd1d10a9"),
            ("AreWeCleanYet: trang đánh giá Tidymint", "https://arewecleanyet.org/apps/tidymint/"),
@@ -2357,7 +2357,7 @@ GUIDES.append(dict(
        ("My antivirus flags Tidymint. What now?", "Email us with the name of the antivirus and a screenshot of the warning. You can also compare the SHA-256 and check the VirusTotal result as shown above, to confirm the file is the official one."),
        ("Why does macOS say it can't verify the developer?", "Version 0.6.0 and earlier are not notarized. Download the latest version instead. If the latest version says the same, don't open it: download it again from tidymint.app and follow How to check the file you downloaded."),
        ("Does Tidymint read the contents of my files?", "When cleaning, mostly it reads only names, sizes and dates, and contents only when finding duplicates and when checking scripts in project folders you add yourself. The Mint tools read contents to do what you ask, like finding text in an image or converting it. All of that reading happens on your Mac."),
-       ("Why does Mintangle ask for Accessibility permission?", "To move and resize windows when you press a shortcut or drag a window to a screen edge. Mintangle is off by default, and macOS asks only when you turn it on. Tidymint does not read what is inside windows and does not record the keys you type. Window positions and sizes never leave your Mac. Turn Mintangle off, or switch Tidymint off in Privacy & Security › Accessibility, at any time."),
+       ("Why does Mintangle ask for Accessibility permission?", "To move and resize windows when you press a shortcut or drag a window to a screen edge. Mintangle is off by default and needs the permission only once you turn it on. Tidymint does not read what is inside windows and does not record the keys you type. Window positions and sizes never leave your Mac. Turn Mintangle off, or remove Tidymint's permission in Privacy & Security, at any time."),
        ("Why does Mintbar ask for Accessibility and Screen Recording?", "Only on macOS 27, and only when you turn Mintbar on. Accessibility is used to see which apps have a menu bar icon and to open the one you pick from a group. Screen Recording is used to capture just the menu bar slot of each app in a group; the pictures stay on your Mac and are deleted when the app leaves the group or when you turn Mintbar off. They are never sent.")],
   sources=[("VirusTotal: scan of Tidymint.zip 1.0.7", "https://www.virustotal.com/gui/file/b77b03cfa8ef6c8d46f89b13c988ef77da4cca99c372009380dfc4f5bd1d10a9"),
            ("AreWeCleanYet: Tidymint review page", "https://arewecleanyet.org/apps/tidymint/"),
@@ -2637,12 +2637,12 @@ def _mt_table(vi):
     return '<div class="tbl"><table>' + head + "".join("<tr><td>%s</td><td><code>%s</code></td></tr>" % (a if vi else b, k) for a, b, k in _MT_KEYS) + "</table></div>"
 
 GUIDES.append(dict(
-  lang="vi", slug="mintangle-xep-cua-so-mac", topic="start", date="2026-12-18", read="4 phút đọc",
+  lang="vi", slug="mintangle-xep-cua-so-mac", topic="start", date="2026-12-26", read="4 phút đọc",
   title="Cách chia đôi màn hình MacBook bằng một phím | Tidymint",
   desc="Cách chia đôi màn hình MacBook bằng Split View có sẵn, hoặc một phím tắt với Mintangle: nửa màn hình, một góc, kéo vào mép. Tắt sẵn, bật mới hỏi quyền.",
   crumb="Mintangle",
   h1="Cách chia đôi màn hình MacBook: hai cửa sổ cạnh nhau",
-  tldr="Hai cửa sổ cạnh nhau giúp vừa xem vừa làm, khỏi chuyển qua lại. Bài này chỉ hai cách có sẵn của macOS và cách dùng Mintangle: một phím là nửa màn hình hay một góc, bộ phím giống Rectangle. Mintangle <b>tắt sẵn</b>, bạn bật thì macOS mới hỏi quyền <b>Trợ năng</b>.",
+  tldr="Hai cửa sổ cạnh nhau giúp vừa xem vừa làm, khỏi chuyển qua lại. Bài này chỉ hai cách có sẵn của macOS và cách dùng Mintangle: một phím là nửa màn hình hay một góc, bộ phím giống Rectangle. Mintangle <b>tắt sẵn</b>, bật mới cần quyền <b>Trợ năng</b>.",
   toc=[("vi-sao","Cách có sẵn của macOS"),("bat","Bật và cấp quyền"),("phim-tat","Phím tắt mặc định"),("keo","Kéo cửa sổ vào mép"),
        ("tuy-chinh","Đổi phím tắt"),("rieng-tu","Quyền Trợ năng dùng để làm gì"),("faq","Câu hỏi thường gặp")],
   body="""<h2 id="vi-sao">Chia đôi màn hình bằng cách có sẵn của macOS</h2>
@@ -2651,8 +2651,10 @@ GUIDES.append(dict(
 <p>Phím tắt của Apple <b>không có cho 4 góc</b>, và cách xếp cửa sổ không có trên macOS 14. Mintangle bổ sung hai phần đó: một phím là nửa màn hình hay một góc.</p>
 <h2 id="bat">Bật và cấp quyền</h2>
 <ol class="steps"><li>Trong Tidymint, chọn <b>CÔNG CỤ › Mintangle</b> ở thanh bên, bấm <b>Bật và cấp quyền</b>.</li>
-<li>macOS hiện hộp thoại hỏi quyền. Mở <b>Cài đặt hệ thống › Quyền riêng tư &amp; Bảo mật › Trợ năng</b> (Accessibility), bật công tắc cạnh Tidymint.</li>
+<li>Bấm <b>Mở Cài đặt hệ thống</b> trên trang Mintangle.</li>
+<li>macOS 27.3 trở lên: bấm <b>+</b>, chọn Tidymint, bấm <b>Ghi đè biện pháp bảo vệ hệ thống</b>, bấm OK ở cả 5 mục, rồi bấm <b>Cho phép Ghi đè biện pháp bảo vệ hệ thống &amp; ứng dụng</b>. Bản macOS cũ hơn: bật công tắc cạnh Tidymint ở mục <b>Trợ năng</b> (Accessibility).</li>
 <li>Quay lại Tidymint: trang Mintangle tự nhận quyền và bắt đầu chạy.</li></ol>
+<p>Ở macOS 27.3, hộp hỏi còn có nút <b>Chọn ứng dụng</b>. Chọn nút đó thì Mintangle chỉ xếp cửa sổ ở những app bạn chọn và đặt <b>Luôn luôn</b>. Muốn dùng ở mọi app, bấm <b>Ghi đè biện pháp bảo vệ hệ thống</b>.</p>
 <figure class="fig-app"><img src="../mintangle.jpg" alt="Trang Mintangle của Tidymint liệt kê phím tắt cho nửa màn hình, góc và vị trí" width="1600" height="1079" loading="lazy"><figcaption>Mọi phím tắt nằm ngay trên trang Mintangle, kèm hình nhỏ cho biết cửa sổ sẽ về đâu.</figcaption></figure>
 <h2 id="phim-tat">Phím tắt mặc định</h2>
 <p>Mỗi phím tắt đưa cửa sổ đang dùng vào đúng chỗ. ⌃ là Control, ⌥ là Option, ⇧ là Shift, ⌘ là Command.</p>
@@ -2668,13 +2670,13 @@ GUIDES.append(dict(
 <li><b>Khôi phục mặc định</b> trả bộ phím về như bảng trên.</li></ul>
 <p>Xem từng phím trong clip ngắn ở <a href="{HOME}meo-mintangle/">Mẹo Mintangle</a>.</p>
 <h2 id="rieng-tu">Quyền Trợ năng dùng để làm gì</h2>
-<p>Theo Apple, quyền Trợ năng cho phép app điều khiển máy, và bạn chỉ nên cấp cho app mình tin. Tidymint dùng quyền này để đọc vị trí, kích thước cửa sổ và dời, đổi cỡ chúng: cửa sổ đang mở phía trước khi bạn bấm phím tắt, và cửa sổ dưới con trỏ khi bạn kéo. Tidymint không đọc nội dung cửa sổ, không ghi phím bạn gõ (phím tắt đăng ký với macOS, macOS chỉ báo khi đúng phím của Mintangle được bấm). Vị trí và cỡ cửa sổ không rời máy. Tắt Mintangle, hoặc tắt Tidymint trong Quyền riêng tư &amp; Bảo mật › Trợ năng, lúc nào cũng được. Chi tiết: <a href="{HOME}an-toan/">Tidymint có an toàn không</a>.</p>
+<p>Theo Apple, quyền Trợ năng cho phép app điều khiển máy, và bạn chỉ nên cấp cho app mình tin. Tidymint dùng quyền này để đọc vị trí, kích thước cửa sổ và dời, đổi cỡ chúng: cửa sổ đang mở phía trước khi bạn bấm phím tắt, và cửa sổ dưới con trỏ khi bạn kéo. Tidymint không đọc nội dung cửa sổ, không ghi phím bạn gõ (phím tắt đăng ký với macOS, macOS chỉ báo khi đúng phím của Mintangle được bấm). Vị trí và cỡ cửa sổ không rời máy. Tắt Mintangle, hoặc gỡ quyền của Tidymint trong Quyền riêng tư &amp; Bảo mật, lúc nào cũng được. Chi tiết: <a href="{HOME}an-toan/">Tidymint có an toàn không</a>.</p>
 """,
-  faq=[("Phím tắt không chạy?", "Kiểm tra Tidymint đã được bật trong Quyền riêng tư & Bảo mật › Trợ năng. Nếu trang Mintangle báo phím bị app khác giữ, bấm vào dòng đó để chọn phím khác, hoặc thoát app kia (Rectangle, Magnet)."),
+  faq=[("Phím tắt không chạy?", "Kiểm tra Tidymint đã được cấp quyền trong Quyền riêng tư & Bảo mật: mục Ghi đè biện pháp bảo vệ hệ thống & ứng dụng từ macOS 27.3, mục Trợ năng ở bản cũ hơn. Nếu trang Mintangle báo phím bị app khác giữ, bấm vào dòng đó để chọn phím khác, hoặc thoát app kia (Rectangle, Magnet)."),
        ("Có cửa sổ không xếp được?", "Một số app đặt cỡ tối thiểu hoặc không cho đổi cỡ, khi đó cửa sổ chỉ được dời, không co lại vừa khung."),
-       ("Đã cấp quyền mà vẫn không chạy?", "Vào Quyền riêng tư & Bảo mật › Trợ năng, tắt công tắc Tidymint rồi bật lại, sau đó mở lại Tidymint. macOS đôi khi giữ quyền cũ sau khi app được cập nhật."),
+       ("Đã cấp quyền mà vẫn không chạy?", "Từ macOS 27.3, xem dòng dưới tên Tidymint ở mục Ghi đè biện pháp bảo vệ hệ thống & ứng dụng. Dòng đó ghi số ứng dụng thì Tidymint chỉ điều khiển được các app đó: chọn Tidymint, bấm − để gỡ, bấm + thêm lại rồi bấm Ghi đè biện pháp bảo vệ hệ thống. Bản cũ hơn: tắt công tắc Tidymint ở mục Trợ năng rồi bật lại, sau đó mở lại Tidymint."),
        ("Bắt dính cửa sổ vào mép màn hình (snap) trên Mac thế nào?", "Từ macOS 15, kéo cửa sổ vào mép trái hoặc phải, dùng menu Cửa sổ, hoặc nhấn Fn-Control với phím mũi tên. Mintangle thêm một phím cho mỗi nửa và mỗi góc, chạy cả trên macOS 14."),
-       ("Tắt Mintangle thì sao?", "Phím tắt và kéo xếp ngừng ngay. Quyền Trợ năng vẫn nằm trong Cài đặt cho tới khi bạn tự tắt, Tidymint không dùng tới nó.")],
+       ("Tắt Mintangle thì sao?", "Phím tắt và kéo xếp ngừng ngay. Quyền Trợ năng vẫn nằm trong Cài đặt cho tới khi bạn tự tắt hoặc gỡ, Tidymint không dùng tới nó.")],
   sources=[("Apple: Dùng app trong Split View trên Mac", "https://support.apple.com/guide/mac-help/mchl4fbe2921/mac"), ("Apple: Cho phép app trợ năng truy cập máy Mac", "https://support.apple.com/guide/mac-help/mh43185/mac"),
            ("Apple: Xếp cửa sổ trên Mac", "https://support.apple.com/guide/mac-help/mchlef287e5d/mac"),
            ("Apple: Phím tắt xếp cửa sổ", "https://support.apple.com/guide/mac-help/mchl9674d0b0/mac"),
@@ -2684,12 +2686,12 @@ GUIDES.append(dict(
 ))
 
 GUIDES.append(dict(
-  lang="en", slug="mintangle-window-tiling-mac", topic="start", date="2026-12-18", read="4 min read",
+  lang="en", slug="mintangle-window-tiling-mac", topic="start", date="2026-12-26", read="4 min read",
   title="How to Split Screen on Mac, With One Key | Tidymint",
   desc="Split screen on Mac with built-in Split View, or snap windows with one shortcut in Mintangle: halves, corners, drag to an edge. Off until you turn it on.",
   crumb="Mintangle",
   h1="How to Split Screen on Mac: Two Windows Side by Side",
-  tldr="Two windows side by side let you read and work without switching back and forth. This guide shows the two built-in ways in macOS, then Mintangle: one key for a half or a corner, with Rectangle-style keys. Mintangle is <b>off by default</b>; macOS asks for <b>Accessibility</b> only when you turn it on.",
+  tldr="Two windows side by side let you read and work without switching back and forth. This guide shows the two built-in ways in macOS, then Mintangle: one key for a half or a corner, with Rectangle-style keys. Mintangle is <b>off by default</b> and needs the <b>Accessibility</b> permission only once you turn it on.",
   toc=[("why","What macOS already has"),("turn-on","Turn on and grant permission"),("shortcuts","Default shortcuts"),("drag","Drag windows to an edge"),
        ("customize","Change shortcuts"),("privacy","What the Accessibility permission is for"),("faq","FAQ")],
   body="""<h2 id="why">Split screen with what macOS already has</h2>
@@ -2698,8 +2700,10 @@ GUIDES.append(dict(
 <p>Apple's shortcuts have <b>no keys for the four corners</b>, and tiling is not on macOS 14. Mintangle adds both: one key for a half or a corner.</p>
 <h2 id="turn-on">Turn on and grant permission</h2>
 <ol class="steps"><li>In Tidymint, choose <b>TOOLS › Mintangle</b> in the sidebar and click <b>Turn on and grant permission</b>.</li>
-<li>macOS asks for permission. Open <b>System Settings › Privacy &amp; Security › Accessibility</b> and switch Tidymint on.</li>
+<li>Click <b>Open System Settings</b> on the Mintangle page.</li>
+<li>On macOS 27.3 or later: click <b>+</b>, choose Tidymint, click <b>Override System Protections</b>, click OK on all five items, then click <b>Allow System &amp; App Protection Override</b>. On earlier versions: switch Tidymint on under <b>Accessibility</b>.</li>
 <li>Back in Tidymint, the Mintangle page picks up the permission and starts working.</li></ol>
+<p>On macOS 27.3 the prompt also offers <b>Choose Apps</b>. With it, Mintangle moves windows only in the apps you choose and set to <b>Always</b>. To use it in every app, click <b>Override System Protections</b>.</p>
 <figure class="fig-app"><img src="../mintangle.jpg" alt="The Mintangle page in Tidymint listing shortcuts for halves, corners and position" width="1600" height="1079" loading="lazy"><figcaption>Every shortcut is listed on the Mintangle page, with a small picture of where the window goes.</figcaption></figure>
 <h2 id="shortcuts">Default shortcuts</h2>
 <p>Each shortcut snaps the front window into place. ⌃ is Control, ⌥ is Option, ⇧ is Shift, ⌘ is Command.</p>
@@ -2715,13 +2719,13 @@ GUIDES.append(dict(
 <li><b>Restore defaults</b> puts the keys back as in the table above.</li></ul>
 <p>Each shortcut in a short clip: <a href="{HOME}mintangle-tips/">Mintangle tips</a>.</p>
 <h2 id="privacy">What the Accessibility permission is for</h2>
-<p>Apple says Accessibility lets an app control your Mac, and that you should grant it only to apps you trust. Tidymint uses it to read the position and size of windows and to move or resize them: the front window when you press a shortcut, and the window under the pointer when you drag it. Tidymint does not read what is inside windows, does not record your keystrokes (shortcuts are registered with macOS, which tells Tidymint only when one of its own keys is pressed). Window positions and sizes never leave your Mac. Turn Mintangle off, or switch Tidymint off in Privacy &amp; Security › Accessibility, at any time. Details: <a href="{HOME}safety/">Is Tidymint safe?</a></p>
+<p>Apple says Accessibility lets an app control your Mac, and that you should grant it only to apps you trust. Tidymint uses it to read the position and size of windows and to move or resize them: the front window when you press a shortcut, and the window under the pointer when you drag it. Tidymint does not read what is inside windows, does not record your keystrokes (shortcuts are registered with macOS, which tells Tidymint only when one of its own keys is pressed). Window positions and sizes never leave your Mac. Turn Mintangle off, or remove Tidymint's permission in Privacy &amp; Security, at any time. Details: <a href="{HOME}safety/">Is Tidymint safe?</a></p>
 """,
-  faq=[("A shortcut does nothing?", "Check that Tidymint is on in Privacy & Security › Accessibility. If the Mintangle page says a key is taken by another app, click that row to pick another key, or quit the other app (Rectangle, Magnet)."),
+  faq=[("A shortcut does nothing?", "Check that Tidymint is allowed in Privacy & Security: under System & App Protection Override from macOS 27.3, under Accessibility on earlier versions. If the Mintangle page says a key is taken by another app, click that row to pick another key, or quit the other app (Rectangle, Magnet)."),
        ("Some window will not tile?", "Some apps set a minimum size or cannot be resized; then the window is moved but not shrunk to fit."),
-       ("Permission granted but nothing happens?", "In Privacy & Security › Accessibility, switch Tidymint off and on again, then reopen Tidymint. macOS sometimes keeps a stale permission after an app update."),
+       ("Permission granted but nothing happens?", "From macOS 27.3, look at the line under Tidymint in System & App Protection Override. If it shows a number of apps, Tidymint may control only those: select Tidymint, click − to remove it, add it again with + and click Override System Protections. On earlier versions, switch Tidymint off and on under Accessibility, then reopen Tidymint."),
        ("How do I snap windows on Mac?", "On macOS 15 and later, drag a window to the left or right edge, use the Window menu, or press Fn-Control with an arrow key. Mintangle adds one key for each half and corner, on macOS 14 too."),
-       ("What happens if I turn Mintangle off?", "Shortcuts and drag tiling stop at once. The Accessibility switch stays in System Settings until you turn it off; Tidymint no longer uses it.")],
+       ("What happens if I turn Mintangle off?", "Shortcuts and drag tiling stop at once. The permission stays in System Settings until you turn it off or remove it; Tidymint no longer uses it.")],
   sources=[("Apple: Use apps in Split View on Mac", "https://support.apple.com/guide/mac-help/mchl4fbe2921/mac"), ("Apple: Allow accessibility apps to access your Mac", "https://support.apple.com/guide/mac-help/mh43185/mac"),
            ("Apple: Tile windows on Mac", "https://support.apple.com/guide/mac-help/mchlef287e5d/mac"),
            ("Apple: Window tiling keyboard shortcuts", "https://support.apple.com/guide/mac-help/mchl9674d0b0/mac"),
@@ -2733,12 +2737,12 @@ GUIDES.append(dict(
 # --- 0.6.0 tool: Mintbar (linked from the home page) ---
 
 GUIDES.append(dict(
-  lang="vi", slug="mintbar-gon-thanh-menu-mac", topic="start", date="2026-11-22", read="4 phút đọc",
+  lang="vi", slug="mintbar-gon-thanh-menu-mac", topic="start", date="2026-12-26", read="4 phút đọc",
   title="Gom icon thanh menu Mac vào một nhóm: Mintbar | Tidymint",
   desc="Mintbar gom icon trên thanh menu Mac vào sau một icon nhóm: bấm icon nhóm, các app mở ra ngay bên dưới; bấm một app để mở menu của nó. Miễn phí 2 nhóm, Plus không giới hạn.",
   crumb="Mintbar",
   h1="Menu bar (thanh menu) gọn lại, icon nào cần vẫn chỉ một cú bấm",
-  tldr="Mintbar gom nhiều icon trên menu bar (thanh menu) vào sau <b>một icon nhóm do bạn chọn</b>. Bấm icon nhóm, các app mở ra ngay bên dưới; bấm một app để mở menu của nó. Miễn phí <b>2 nhóm, mỗi nhóm 4 app</b>, Plus không giới hạn. Có trong Tidymint từ bản 0.6.0, <b>mặc định tắt</b>. Trên macOS 27, khi bạn bật, macOS mới hỏi quyền Trợ năng và Ghi màn hình.",
+  tldr="Mintbar gom nhiều icon trên menu bar (thanh menu) vào sau <b>một icon nhóm do bạn chọn</b>. Bấm icon nhóm, các app mở ra ngay bên dưới; bấm một app để mở menu của nó. Miễn phí <b>2 nhóm, mỗi nhóm 4 app</b>, Plus không giới hạn. Có trong Tidymint từ bản 0.6.0, <b>mặc định tắt</b>. Trên macOS 27, bật mới cần quyền Trợ năng và Ghi màn hình.",
   toc=[("khi-nao","Dùng khi nào"),("bat","Bật Mintbar"),("tao-nhom","Tạo nhóm"),("dung","Mở app trong nhóm"),
        ("luu-y","Vài điều cần biết"),("macos-cu","macOS 14 đến 26"),("rieng-tu","Hai quyền dùng để làm gì"),("faq","Câu hỏi thường gặp")],
   body="""<h2 id="khi-nao">Dùng khi nào</h2>
@@ -2750,8 +2754,10 @@ GUIDES.append(dict(
 <figure class="fig-app"><img src="../../mintbar-after.jpg" alt="Cùng menu bar khi bật Mintbar: các app nằm sau bốn icon nhóm" width="900" height="60" loading="lazy"><figcaption>Sau: gom vào các nhóm.</figcaption></figure>
 <h2 id="bat">Bật Mintbar</h2>
 <ol class="steps"><li>Mở Tidymint, ở thanh bên chọn nhóm <b>CÔNG CỤ › Mintbar</b>, bấm <b>Bật Mintbar</b>.</li>
-<li>Trên macOS 27, macOS hỏi hai quyền. Mở <b>Cài đặt hệ thống › Quyền riêng tư &amp; Bảo mật</b>, bật Tidymint ở mục <b>Trợ năng</b> và mục <b>Bản ghi âm thanh hệ thống &amp; màn hình</b>.</li>
-<li>Cấp quyền Ghi màn hình xong, mở lại Tidymint.</li></ol>
+<li>Trên macOS 27, bấm <b>Cấp quyền</b> ở dòng <b>Chưa có quyền Trợ năng</b> trên trang Mintbar.</li>
+<li>macOS 27.3 trở lên: bấm <b>+</b>, chọn Tidymint, bấm <b>Ghi đè biện pháp bảo vệ hệ thống</b>, bấm OK ở cả 5 mục, rồi bấm <b>Cho phép Ghi đè biện pháp bảo vệ hệ thống &amp; ứng dụng</b>. Bản macOS cũ hơn: bật Tidymint ở mục <b>Trợ năng</b>.</li>
+<li>Bật Tidymint ở mục <b>Bản ghi âm thanh hệ thống &amp; màn hình</b>, rồi mở lại Tidymint.</li></ol>
+<p>Mintbar đọc icon menu bar của mọi app. Ở macOS 27.3, nút <b>Chọn ứng dụng</b> vì vậy chưa đủ cho Mintbar: bấm <b>Ghi đè biện pháp bảo vệ hệ thống</b>.</p>
 <p>Tidymint cần nằm trong thư mục <b>Ứng dụng</b> (Applications). Chạy từ chỗ khác, Mintbar sẽ không ẩn gì và trang Mintbar báo rõ lý do.</p>
 <h2 id="tao-nhom">Tạo nhóm</h2>
 <ol class="steps"><li>Ở mục <b>Nhóm</b>, bấm <b>Thêm nhóm</b>.</li>
@@ -2781,8 +2787,8 @@ GUIDES.append(dict(
   faq=[("Mintbar gom được bao nhiêu icon?", "Bản miễn phí có 2 nhóm, mỗi nhóm tối đa 4 app. Plus không giới hạn. Một app có thể nằm trong nhiều nhóm."),
        ("Vì sao Mintbar cần quyền Ghi màn hình?", "Để nhóm hiện đúng icon menu bar của từng app. Trên macOS 27, muốn lấy hình icon đó thì cần quyền này. Mintbar chỉ chụp đúng ô của icon trên menu bar. Hình lưu trên máy, bị xoá khi app rời nhóm hoặc khi bạn tắt Mintbar."),
        ("Bật Mintbar xong, icon Tập trung hay Đang phát biến mất?", "Trên macOS 27, khi có icon đang được giấu, macOS tự cất các icon này. Cho chúng vào một nhóm là bấm tới được."),
-       ("Mintbar báo chưa ẩn được icon?", "Kiểm tra Tidymint đang nằm trong thư mục Ứng dụng và đã được bật ở cả hai mục Trợ năng, Ghi màn hình. Cấp quyền Ghi màn hình xong cần mở lại Tidymint."),
-       ("Tắt Mintbar thì sao?", "Mọi icon trở lại menu bar ngay, hình icon đã chụp bị xoá. Hai quyền vẫn nằm trong Cài đặt hệ thống cho tới khi bạn tự tắt.")],
+       ("Mintbar báo chưa ẩn được icon?", "Kiểm tra Tidymint đang nằm trong thư mục Ứng dụng và đã có cả hai quyền Trợ năng (từ macOS 27.3 là mục Ghi đè biện pháp bảo vệ hệ thống & ứng dụng) và Ghi màn hình. Cấp quyền Ghi màn hình xong cần mở lại Tidymint."),
+       ("Tắt Mintbar thì sao?", "Mọi icon trở lại menu bar ngay, hình icon đã chụp bị xoá. Hai quyền vẫn nằm trong Cài đặt hệ thống cho tới khi bạn tự tắt hoặc gỡ.")],
   sources=[("Apple: Thanh menu trên Mac có gì (giữ Command rồi kéo để đổi thứ tự icon)", "https://support.apple.com/guide/mac-help/mchlp1446/mac"),
            ("Apple: Thay đổi cài đặt Thanh menu trên Mac", "https://support.apple.com/guide/mac-help/mchlad96d366/mac"),
            ("Apple: Cho phép app trợ năng truy cập máy Mac", "https://support.apple.com/guide/mac-help/mh43185/mac"),
@@ -2793,12 +2799,12 @@ GUIDES.append(dict(
 ))
 
 GUIDES.append(dict(
-  lang="en", slug="mintbar-tidy-menu-bar-mac", topic="start", date="2026-11-22", read="4 min read",
+  lang="en", slug="mintbar-tidy-menu-bar-mac", topic="start", date="2026-12-26", read="4 min read",
   title="Tidy a Crowded Mac Menu Bar With Groups: Mintbar | Tidymint",
   desc="Mintbar gathers Mac menu bar icons behind one group icon: click the group and its apps open right below, click an app to open its menu. 2 groups free, no limit with Plus.",
   crumb="Mintbar",
   h1="A Tidy Menu Bar, With Every Icon Still One Click Away",
-  tldr="Mintbar gathers several menu bar icons behind <b>one group icon you choose</b>. Click the group and its apps open right below; click an app to open its menu. Free: <b>2 groups of 4 apps</b>, no limit with Plus. Part of Tidymint from 0.6.0, <b>off by default</b>. On macOS 27, macOS asks for Accessibility and Screen Recording only when you turn it on.",
+  tldr="Mintbar gathers several menu bar icons behind <b>one group icon you choose</b>. Click the group and its apps open right below; click an app to open its menu. Free: <b>2 groups of 4 apps</b>, no limit with Plus. Part of Tidymint from 0.6.0, <b>off by default</b>. On macOS 27 it needs Accessibility and Screen Recording, only once you turn it on.",
   toc=[("when","When to use it"),("turn-on","Turn on Mintbar"),("group","Make a group"),("use","Open an app from a group"),
        ("notes","Good to know"),("older","macOS 14 to 26"),("privacy","What the two permissions are for"),("faq","FAQ")],
   body="""<h2 id="when">When to use it</h2>
@@ -2810,8 +2816,10 @@ GUIDES.append(dict(
 <figure class="fig-app"><img src="../mintbar-after.jpg" alt="The same menu bar with Mintbar on: the apps sit behind four group icons" width="900" height="60" loading="lazy"><figcaption>After: gathered into groups.</figcaption></figure>
 <h2 id="turn-on">Turn on Mintbar</h2>
 <ol class="steps"><li>Open Tidymint, choose <b>TOOLS › Mintbar</b> in the sidebar, and click <b>Turn on</b>.</li>
-<li>On macOS 27, macOS asks for two permissions. Open <b>System Settings › Privacy &amp; Security</b> and switch Tidymint on under <b>Accessibility</b> and under <b>Screen &amp; System Audio Recording</b>.</li>
-<li>After allowing Screen Recording, reopen Tidymint.</li></ol>
+<li>On macOS 27, click <b>Grant access</b> next to <b>Accessibility is off</b> on the Mintbar page.</li>
+<li>On macOS 27.3 or later: click <b>+</b>, choose Tidymint, click <b>Override System Protections</b>, click OK on all five items, then click <b>Allow System &amp; App Protection Override</b>. On earlier versions: switch Tidymint on under <b>Accessibility</b>.</li>
+<li>Switch Tidymint on under <b>Screen &amp; System Audio Recording</b>, then reopen Tidymint.</li></ol>
+<p>Mintbar reads the menu bar icons of every app. On macOS 27.3, <b>Choose Apps</b> is therefore not enough for it: click <b>Override System Protections</b>.</p>
 <p>Tidymint has to be in the <b>Applications</b> folder. From anywhere else Mintbar hides nothing, and its page says why.</p>
 <h2 id="group">Make a group</h2>
 <ol class="steps"><li>Under <b>Groups</b>, click <b>New group</b>.</li>
@@ -2841,8 +2849,8 @@ GUIDES.append(dict(
   faq=[("How many icons can Mintbar gather?", "The free version has 2 groups of up to 4 apps each. Plus has no limit. An app can sit in several groups."),
        ("Why does Mintbar need Screen Recording?", "So the group can show each app's own menu bar icon. On macOS 27, getting that picture takes this permission. Mintbar captures only the icon's slot in the menu bar. The pictures stay on your Mac and are deleted when the app leaves the group or when you turn Mintbar off."),
        ("Focus or Now Playing disappeared after I turned Mintbar on?", "On macOS 27, while any icon is hidden, macOS puts these icons away by itself. Add them to a group and you can reach them again."),
-       ("Mintbar says it could not hide the icons?", "Check that Tidymint is in the Applications folder and switched on under both Accessibility and Screen Recording. After allowing Screen Recording, reopen Tidymint."),
-       ("What happens if I turn Mintbar off?", "Every icon returns to the menu bar at once and the icon pictures are deleted. The two permission switches stay in System Settings until you turn them off yourself.")],
+       ("Mintbar says it could not hide the icons?", "Check that Tidymint is in the Applications folder and allowed under both Accessibility (System & App Protection Override from macOS 27.3) and Screen Recording. After allowing Screen Recording, reopen Tidymint."),
+       ("What happens if I turn Mintbar off?", "Every icon returns to the menu bar at once and the icon pictures are deleted. The two permissions stay in System Settings until you turn them off or remove them yourself.")],
   sources=[("Apple: What's in the menu bar on Mac? (hold Command and drag to rearrange)", "https://support.apple.com/guide/mac-help/mchlp1446/mac"),
            ("Apple: Change Menu Bar settings on Mac", "https://support.apple.com/guide/mac-help/mchlad96d366/mac"),
            ("Apple: Allow accessibility apps to access your Mac", "https://support.apple.com/guide/mac-help/mh43185/mac"),
@@ -3863,7 +3871,7 @@ GUIDES.extend([{'lang': 'en',
           'is quit.</p>\n'
           '<ol>\n'
           '<li>In Tidymint, choose <b>Tools → Mintbar</b> and click <b>Turn on</b>.</li>\n'
-          '<li>On macOS 27, allow Accessibility and Screen &amp; System Audio Recording for Tidymint when asked.</li>\n'
+          '<li>On macOS 27, allow Accessibility and Screen &amp; System Audio Recording for Tidymint: the Mintbar page shows where.</li>\n'
           '<li>Under <b>Groups</b>, click <b>New group</b>, then tick the apps to gather.</li>\n'
           '</ol>\n'
           '<figure class="fig-app wide"><img src="../mintbar.jpg" alt="The Mintbar page in Tidymint: the apps with a menu bar icon and two groups, AI and Connection" width="1600" height="1079" '
@@ -4133,7 +4141,7 @@ GUIDES.extend([{'lang': 'en',
           'nào bị tắt.</p>\n'
           '<ol>\n'
           '<li>Trong Tidymint, chọn <b>Công cụ → Mintbar</b>, bấm <b>Bật Mintbar</b>.</li>\n'
-          '<li>Trên macOS 27, cho phép Trợ năng và Ghi màn hình cho Tidymint khi được hỏi.</li>\n'
+          '<li>Trên macOS 27, cho phép Trợ năng và Ghi màn hình cho Tidymint: trang Mintbar chỉ chỗ cấp.</li>\n'
           '<li>Ở mục <b>Nhóm</b>, bấm <b>Thêm nhóm</b>, rồi tick các app muốn gom.</li>\n'
           '</ol>\n'
           '<figure class="fig-app wide"><img src="../mintbar.jpg" alt="Trang Mintbar của Tidymint: danh sách app có icon trên menu bar và hai nhóm AI, Kết nối" width="1600" height="1079" '
@@ -4848,7 +4856,7 @@ GUIDES.extend([{'lang': 'en',
           '<h2 id="start">Getting started with Mintangle</h2>\n'
           '<ol>\n'
           '<li>Download Tidymint and open it.</li>\n'
-          '<li>Choose <b>Tools → Mintangle</b> and click <b>Turn on and grant permission</b>. Switch Tidymint on under Accessibility.</li>\n'
+          '<li>Choose <b>Tools → Mintangle</b> and click <b>Turn on and grant permission</b>, then allow Tidymint in System Settings: the page shows the steps.</li>\n'
           '<li>Press <kbd>⌃</kbd> <kbd>⌥</kbd> <kbd>←</kbd> to put the front window on the left half.</li>\n'
           '</ol>\n'
           '<p>The full walk-through: <a href="{HOME}mintangle-window-tiling-mac/">how to split screen on Mac with one key</a>. Each shortcut in a short clip: <a href="{HOME}mintangle-tips/">Mintangle tips</a>.</p>\n',
@@ -4859,7 +4867,7 @@ GUIDES.extend([{'lang': 'en',
           ('Does macOS have window snapping?',
            'Since macOS 15, yes: drag a window to the left or right edge, use the Window menu, or press Fn-Control with an arrow key. There are no keys for corners.'),
           ('Why does a window manager need Accessibility permission?',
-           "macOS only lets an app move and resize other apps' windows when you allow it under Privacy & Security, Accessibility. Grant it only to apps you trust.")],
+           "macOS only lets an app move and resize other apps' windows when you allow it in Privacy & Security: under Accessibility, or under System & App Protection Override from macOS 27.3. Grant it only to apps you trust.")],
   'sources': [('Rectangle', 'https://rectangleapp.com'),
               ('Rectangle (GitHub)', 'https://github.com/rxhanson/Rectangle'),
               ('Magnet on the Mac App Store', 'https://apps.apple.com/app/id441258766'),
@@ -5293,7 +5301,7 @@ GUIDES.extend([{'lang': 'en',
           '<h2 id="bat-dau">Bắt đầu với Mintangle</h2>\n'
           '<ol>\n'
           '<li>Tải Tidymint và mở app.</li>\n'
-          '<li>Chọn <b>Công cụ → Mintangle</b>, bấm <b>Bật và cấp quyền</b>. Bật Tidymint trong mục Trợ năng.</li>\n'
+          '<li>Chọn <b>Công cụ → Mintangle</b>, bấm <b>Bật và cấp quyền</b>, rồi cấp quyền trong Cài đặt hệ thống theo các bước trang này ghi.</li>\n'
           '<li>Nhấn <kbd>⌃</kbd> <kbd>⌥</kbd> <kbd>←</kbd> để đưa cửa sổ đang dùng về nửa trái.</li>\n'
           '</ol>\n'
           '<p>Hướng dẫn đủ: <a href="{HOME}mintangle-xep-cua-so-mac/">cách chia đôi màn hình MacBook bằng một phím</a>. Xem từng phím trong clip ngắn: <a href="{HOME}meo-mintangle/">Mẹo Mintangle</a>.</p>\n',
@@ -5301,7 +5309,7 @@ GUIDES.extend([{'lang': 'en',
           ('Rectangle và Magnet khác nhau thế nào?',
            'Rectangle miễn phí, mã nguồn mở, có app Pro trả phí riêng. Magnet là 4,99 USD mua một lần trên App Store. Cả hai dùng phím tắt và thao tác kéo để xếp cửa sổ.'),
           ('macOS có tự xếp cửa sổ không?', 'Từ macOS 15 thì có: kéo cửa sổ vào mép trái hay phải, dùng menu Cửa sổ, hoặc nhấn Fn-Control kèm phím mũi tên. macOS chưa có phím cho bốn góc.'),
-          ('Vì sao app xếp cửa sổ cần quyền Trợ năng?', 'macOS chỉ cho một app dời và đổi cỡ cửa sổ của app khác khi bạn cho phép ở Quyền riêng tư & Bảo mật, Trợ năng. Chỉ cấp cho app bạn tin.')],
+          ('Vì sao app xếp cửa sổ cần quyền Trợ năng?', 'macOS chỉ cho một app dời và đổi cỡ cửa sổ của app khác khi bạn cho phép ở Quyền riêng tư & Bảo mật: mục Trợ năng, hoặc mục Ghi đè biện pháp bảo vệ hệ thống & ứng dụng từ macOS 27.3. Chỉ cấp cho app bạn tin.')],
   'sources': [('Rectangle', 'https://rectangleapp.com'),
               ('Rectangle (GitHub)', 'https://github.com/rxhanson/Rectangle'),
               ('Magnet trên Mac App Store', 'https://apps.apple.com/app/id441258766'),
@@ -6506,7 +6514,7 @@ GUIDES.extend([{'lang': 'en',
           ('faq', 'FAQ')],
   'howto': ('Show CPU usage in the Mac menu bar with Mintbar',
             ['In Tidymint, choose Tools, Mintbar and click Turn on.',
-             'On macOS 27, allow Accessibility and Screen &amp; System Audio Recording when asked.',
+             'On macOS 27, allow Accessibility and Screen &amp; System Audio Recording: the Mintbar page shows where.',
              'Open Widgets and click + CPU, + Memory or + Network.',
              'Pick an icon or the word, and how often the number updates.']),
   'body': '\n'
@@ -6558,7 +6566,7 @@ GUIDES.extend([{'lang': 'en',
           'Mintbar, the menu bar tool in Tidymint, adds them as widgets: a live number next to your other icons.</p>\n'
           '<ol>\n'
           '<li>In Tidymint, choose <b>Tools → Mintbar</b> and click <b>Turn on</b>.</li>\n'
-          '<li>On macOS 27, allow Accessibility and Screen &amp; System Audio Recording for Tidymint when asked.</li>\n'
+          '<li>On macOS 27, allow Accessibility and Screen &amp; System Audio Recording for Tidymint: the Mintbar page shows where.</li>\n'
           '<li>Open <b>Widgets</b> and click <b>+ CPU</b>, <b>+ Memory</b> or <b>+ Network</b>.</li>\n'
           '<li>For each widget, pick an icon or the word, and how often it updates: every 1, 2, 5 or 10 seconds.</li>\n'
           '</ol>\n'
@@ -6611,7 +6619,7 @@ GUIDES.extend([{'lang': 'en',
           ('faq', 'Câu hỏi thường gặp')],
   'howto': ('Hiện CPU trên thanh menu Mac bằng Mintbar',
             ['Trong Tidymint, chọn Công cụ, Mintbar rồi bấm Bật Mintbar.',
-             'Trên macOS 27, cho phép Trợ năng và Ghi màn hình khi được hỏi.',
+             'Trên macOS 27, cho phép Trợ năng và Ghi màn hình: trang Mintbar chỉ chỗ cấp.',
              'Mở mục Tiện ích, bấm + CPU, + Bộ nhớ hoặc + Mạng.',
              'Chọn icon hay chữ, và bao lâu cập nhật số một lần.']),
   'body': '\n'
@@ -6663,7 +6671,7 @@ GUIDES.extend([{'lang': 'en',
           'Mac</a>). Mintbar, phần gom icon menu bar của Tidymint, thêm các số này thành tiện ích: con số chạy liên tục cạnh các icon khác.</p>\n'
           '<ol>\n'
           '<li>Trong Tidymint, chọn <b>Công cụ → Mintbar</b>, bấm <b>Bật Mintbar</b>.</li>\n'
-          '<li>Trên macOS 27, cho phép Trợ năng và Ghi màn hình cho Tidymint khi được hỏi.</li>\n'
+          '<li>Trên macOS 27, cho phép Trợ năng và Ghi màn hình cho Tidymint: trang Mintbar chỉ chỗ cấp.</li>\n'
           '<li>Mở mục <b>Tiện ích</b>, bấm <b>+ CPU</b>, <b>+ Bộ nhớ</b> hoặc <b>+ Mạng</b>.</li>\n'
           '<li>Với mỗi tiện ích, chọn icon hay chữ, và bao lâu cập nhật một lần: 1, 2, 5 hoặc 10 giây.</li>\n'
           '</ol>\n'
@@ -7218,7 +7226,7 @@ GUIDES.append(dict(
    ("setup", "Setting it up.", "Your keys, and the one permission it needs.", [
      ("Change a shortcut", "On the Mintangle page, click a row and press the new combination. It must include <kbd>⌃</kbd> or <kbd>⌘</kbd>.",
       "<p>Since macOS 15, Apple refuses system-wide shortcuts that use only Option or Shift. If a key matches a macOS shortcut, Mintangle warns you.</p>", None, False),
-     ("Accessibility permission", "Mintangle needs Accessibility to move and resize windows. macOS asks only when you turn it on.",
+     ("Accessibility permission", "Mintangle needs Accessibility to move and resize windows, only once you turn it on.",
       "<p>It reads the position and size of windows, never what is inside them, and does not record your keystrokes.</p>", None, False),
    ]),
   ],
@@ -7269,7 +7277,7 @@ GUIDES.append(dict(
    ("cai-dat", "Cài đặt.", "Phím của bạn, và một quyền cần cấp.", [
      ("Đổi phím tắt", "Ở trang Mintangle, bấm vào một dòng rồi nhấn tổ hợp mới. Tổ hợp phải có <kbd>⌃</kbd> hoặc <kbd>⌘</kbd>.",
       "<p>Từ macOS 15, Apple không nhận phím tắt toàn máy chỉ dùng Option hay Shift. Nếu phím trùng phím tắt của macOS, Mintangle sẽ báo.</p>", None, False),
-     ("Quyền Trợ năng", "Mintangle cần quyền Trợ năng để dời và đổi cỡ cửa sổ. macOS chỉ hỏi khi bạn bật Mintangle.",
+     ("Quyền Trợ năng", "Mintangle cần quyền Trợ năng để dời và đổi cỡ cửa sổ, chỉ khi bạn bật Mintangle.",
       "<p>Mintangle đọc vị trí và cỡ cửa sổ, không đọc nội dung bên trong, không ghi phím bạn gõ.</p>", None, False),
    ]),
   ],
@@ -8710,7 +8718,7 @@ dict(
 <h2 id="mintangle">Put two windows side by side with Mintangle</h2>
 <p>Switching between the same two windows all day? Put them next to each other instead. Mintangle, the window tool in Tidymint, snaps the front window to half of the screen with one key.</p>
 <ol>
-<li>In Tidymint, choose <b>TOOLS › Mintangle</b> in the sidebar and click <b>Turn on and grant permission</b>. macOS asks you to switch Tidymint on in <b>Privacy &amp; Security › Accessibility</b>.</li>
+<li>In Tidymint, choose <b>TOOLS › Mintangle</b> in the sidebar and click <b>Turn on and grant permission</b>, then allow Tidymint in <b>Privacy &amp; Security</b>: the Mintangle page shows the steps for your macOS.</li>
 <li>Click the first window and press <kbd>⌃</kbd> <kbd>⌥</kbd> <kbd>←</kbd>. It takes the left half.</li>
 <li>Click the second window and press <kbd>⌃</kbd> <kbd>⌥</kbd> <kbd>→</kbd>. It takes the right half.</li>
 </ol>
@@ -8826,7 +8834,7 @@ dict(
 <h2 id="mintangle">Đặt hai cửa sổ cạnh nhau bằng Mintangle</h2>
 <p>Cả ngày chuyển qua lại giữa đúng hai cửa sổ? Đặt chúng cạnh nhau là xong. Mintangle, công cụ xếp cửa sổ trong Tidymint, đưa cửa sổ phía trước vào nửa màn hình bằng một phím.</p>
 <ol>
-<li>Trong Tidymint, chọn <b>CÔNG CỤ › Mintangle</b> ở thanh bên, bấm <b>Bật và cấp quyền</b>. macOS nhắc bạn bật Tidymint trong <b>Quyền riêng tư &amp; Bảo mật › Trợ năng</b>.</li>
+<li>Trong Tidymint, chọn <b>CÔNG CỤ › Mintangle</b> ở thanh bên, bấm <b>Bật và cấp quyền</b>, rồi cấp quyền trong <b>Quyền riêng tư &amp; Bảo mật</b>: trang Mintangle ghi sẵn các bước cho bản macOS của bạn.</li>
 <li>Bấm vào cửa sổ thứ nhất, nhấn <kbd>⌃</kbd> <kbd>⌥</kbd> <kbd>←</kbd>. Cửa sổ chiếm nửa trái.</li>
 <li>Bấm vào cửa sổ thứ hai, nhấn <kbd>⌃</kbd> <kbd>⌥</kbd> <kbd>→</kbd>. Cửa sổ chiếm nửa phải.</li>
 </ol>
@@ -8918,7 +8926,7 @@ dict(
 <h2 id="mintangle">Maximize and restore with Mintangle</h2>
 <p>Full screen and maximize are not the same thing. Apple puts it simply: a maximized window still shows the menu bar and the Dock, while full screen hides both. Mintangle, the window tool in Tidymint, maximizes the front window with one key and puts it back with another. Handy if you already use Mintangle for halves and corners.</p>
 <ol>
-<li>In Tidymint, choose <b>TOOLS › Mintangle</b> in the sidebar and click <b>Turn on and grant permission</b>, then switch Tidymint on in <b>Privacy &amp; Security › Accessibility</b>.</li>
+<li>In Tidymint, choose <b>TOOLS › Mintangle</b> in the sidebar and click <b>Turn on and grant permission</b>, then allow Tidymint in <b>Privacy &amp; Security</b>: the Mintangle page shows the steps for your macOS.</li>
 <li>Click the window and press <kbd>⌃</kbd> <kbd>⌥</kbd> <kbd>Return</kbd>. It grows to the size of the screen, leaving room for the menu bar and Dock.</li>
 <li>Press <kbd>⌃</kbd> <kbd>⌥</kbd> <kbd>Delete</kbd> to bring back the size it had before.</li>
 </ol>
@@ -9010,7 +9018,7 @@ dict(
 <h2 id="mintangle">Phóng to và trả về bằng Mintangle</h2>
 <p>Toàn màn hình và phóng to là hai việc khác nhau. Apple nói gọn: cửa sổ phóng to vẫn hiện menu bar và Dock, còn toàn màn hình ẩn cả hai. Mintangle, công cụ xếp cửa sổ trong Tidymint, phóng to cửa sổ phía trước bằng một phím và trả về bằng một phím khác. Tiện nếu bạn đã dùng Mintangle cho nửa màn hình và góc.</p>
 <ol>
-<li>Trong Tidymint, chọn <b>CÔNG CỤ › Mintangle</b> ở thanh bên, bấm <b>Bật và cấp quyền</b>, rồi bật Tidymint trong <b>Quyền riêng tư &amp; Bảo mật › Trợ năng</b>.</li>
+<li>Trong Tidymint, chọn <b>CÔNG CỤ › Mintangle</b> ở thanh bên, bấm <b>Bật và cấp quyền</b>, rồi cấp quyền trong <b>Quyền riêng tư &amp; Bảo mật</b>: trang Mintangle ghi sẵn các bước cho bản macOS của bạn.</li>
 <li>Bấm vào cửa sổ, nhấn <kbd>⌃</kbd> <kbd>⌥</kbd> <kbd>Return</kbd>. Cửa sổ to bằng màn hình, chừa chỗ cho menu bar và Dock.</li>
 <li>Nhấn <kbd>⌃</kbd> <kbd>⌥</kbd> <kbd>Delete</kbd> để trả cửa sổ về cỡ cũ.</li>
 </ol>
@@ -9658,7 +9666,7 @@ dict(
 <h2 id="mintangle">Keep what you need in view with Mintangle</h2>
 <p>Often you close windows only because they cover each other. Mintangle, the window tool in Tidymint, places the front window with one key, so the ones you need fit side by side.</p>
 <ol>
-<li>In Tidymint, choose <b>TOOLS › Mintangle</b> in the sidebar and click <b>Turn on and grant permission</b>. macOS asks you to switch Tidymint on in <b>Privacy &amp; Security › Accessibility</b>.</li>
+<li>In Tidymint, choose <b>TOOLS › Mintangle</b> in the sidebar and click <b>Turn on and grant permission</b>, then allow Tidymint in <b>Privacy &amp; Security</b>: the Mintangle page shows the steps for your macOS.</li>
 <li>Click a window and press <kbd>⌃</kbd> <kbd>⌥</kbd> with <kbd>U</kbd>, <kbd>I</kbd>, <kbd>J</kbd> or <kbd>K</kbd>. It takes the top left, top right, bottom left or bottom right of the screen.</li>
 <li>Need one window big for a while? Press <kbd>⌃</kbd> <kbd>⌥</kbd> <kbd>Return</kbd> to maximize it, and <kbd>⌃</kbd> <kbd>⌥</kbd> <kbd>Delete</kbd> to give it back its earlier size.</li>
 </ol>
@@ -9770,7 +9778,7 @@ dict(
 <h2 id="mintangle">Giữ cửa sổ cần dùng trong tầm mắt bằng Mintangle</h2>
 <p>Nhiều khi bạn đóng cửa sổ chỉ vì chúng che nhau. Mintangle, công cụ xếp cửa sổ trong Tidymint, đặt cửa sổ phía trước vào chỗ bằng một phím, nên các cửa sổ cần dùng nằm vừa cạnh nhau.</p>
 <ol>
-<li>Trong Tidymint, chọn <b>CÔNG CỤ › Mintangle</b> ở thanh bên, bấm <b>Bật và cấp quyền</b>. macOS nhắc bạn bật Tidymint trong <b>Quyền riêng tư &amp; Bảo mật › Trợ năng</b>.</li>
+<li>Trong Tidymint, chọn <b>CÔNG CỤ › Mintangle</b> ở thanh bên, bấm <b>Bật và cấp quyền</b>, rồi cấp quyền trong <b>Quyền riêng tư &amp; Bảo mật</b>: trang Mintangle ghi sẵn các bước cho bản macOS của bạn.</li>
 <li>Bấm vào một cửa sổ, nhấn <kbd>⌃</kbd> <kbd>⌥</kbd> cùng <kbd>U</kbd>, <kbd>I</kbd>, <kbd>J</kbd> hoặc <kbd>K</kbd>. Cửa sổ vào góc trên trái, trên phải, dưới trái hoặc dưới phải.</li>
 <li>Cần một cửa sổ to một lúc? Nhấn <kbd>⌃</kbd> <kbd>⌥</kbd> <kbd>Return</kbd> để phóng to hết, và <kbd>⌃</kbd> <kbd>⌥</kbd> <kbd>Delete</kbd> để trả về cỡ cũ.</li>
 </ol>
@@ -9862,7 +9870,7 @@ dict(
 <h2 id="mintangle">Move a window with one key: Mintangle Plus</h2>
 <p>Dragging works, but not if you move windows between desktops all day. Mintangle, the window tool in Tidymint, sends the front window to the desktop on the right or left with one key, part of Mintangle Plus.</p>
 <ol>
-<li>In Tidymint, choose <b>TOOLS › Mintangle</b> in the sidebar and click <b>Turn on and grant permission</b>. macOS asks you to switch Tidymint on in <b>Privacy &amp; Security › Accessibility</b>.</li>
+<li>In Tidymint, choose <b>TOOLS › Mintangle</b> in the sidebar and click <b>Turn on and grant permission</b>, then allow Tidymint in <b>Privacy &amp; Security</b>: the Mintangle page shows the steps for your macOS.</li>
 <li>Click the window you want to move.</li>
 <li>Press <kbd>⌃</kbd> <kbd>⌥</kbd> <kbd>⇧</kbd> <kbd>→</kbd> for the desktop on the right, or <kbd>⌃</kbd> <kbd>⌥</kbd> <kbd>⇧</kbd> <kbd>←</kbd> for the one on the left.</li>
 </ol>
@@ -9972,7 +9980,7 @@ dict(
 <h2 id="mintangle">Đưa cửa sổ đi bằng một phím: Mintangle Plus</h2>
 <p>Kéo thì được, nhưng mệt nếu cả ngày bạn đưa cửa sổ qua lại. Mintangle, công cụ xếp cửa sổ trong Tidymint, đưa cửa sổ phía trước sang Desktop bên phải hoặc bên trái bằng một phím, có trong Mintangle Plus.</p>
 <ol>
-<li>Trong Tidymint, chọn <b>CÔNG CỤ › Mintangle</b> ở thanh bên, bấm <b>Bật và cấp quyền</b>. macOS nhắc bạn bật Tidymint trong <b>Quyền riêng tư &amp; Bảo mật › Trợ năng</b>.</li>
+<li>Trong Tidymint, chọn <b>CÔNG CỤ › Mintangle</b> ở thanh bên, bấm <b>Bật và cấp quyền</b>, rồi cấp quyền trong <b>Quyền riêng tư &amp; Bảo mật</b>: trang Mintangle ghi sẵn các bước cho bản macOS của bạn.</li>
 <li>Bấm vào cửa sổ muốn đưa đi.</li>
 <li>Nhấn <kbd>⌃</kbd> <kbd>⌥</kbd> <kbd>⇧</kbd> <kbd>→</kbd> để sang Desktop bên phải, hoặc <kbd>⌃</kbd> <kbd>⌥</kbd> <kbd>⇧</kbd> <kbd>←</kbd> để sang bên trái.</li>
 </ol>
@@ -10078,7 +10086,7 @@ dict(
 <h2 id="mintbar">Gather icons into groups with Mintbar</h2>
 <p>Turning icons off means losing them. Mintbar, the menu bar tool in Tidymint, gathers several icons behind one group icon you choose, so the bar is shorter and every app stays one click away. It quits nothing.</p>
 <ol>
-<li>Open Tidymint, choose <b>TOOLS › Mintbar</b> in the sidebar, and click <b>Turn on</b>. On macOS 27, switch Tidymint on under <b>Accessibility</b> and <b>Screen &amp; System Audio Recording</b> in <b>Privacy &amp; Security</b>, then reopen Tidymint.</li>
+<li>Open Tidymint, choose <b>TOOLS › Mintbar</b> in the sidebar, and click <b>Turn on</b>. On macOS 27, allow Tidymint under <b>Accessibility</b> (<b>System &amp; App Protection Override</b> from macOS 27.3) and <b>Screen &amp; System Audio Recording</b> in <b>Privacy &amp; Security</b>, then reopen Tidymint.</li>
 <li>Under <b>Groups</b>, click <b>New group</b>, then name it and pick an icon.</li>
 <li>Click <b>Add apps</b> and tick the apps to gather. Their icons leave the menu bar.</li>
 <li>Click the group icon: its apps open right below. Click one to open its menu.</li>
@@ -10175,7 +10183,7 @@ dict(
 <h2 id="mintbar">Gom icon vào nhóm bằng Mintbar</h2>
 <p>Tắt icon thì mất icon. Mintbar, công cụ gọn menu bar trong Tidymint, gom nhiều icon vào sau một icon nhóm do bạn chọn, nên menu bar ngắn lại mà app nào cũng một cú bấm là tới. Mintbar không tắt app nào.</p>
 <ol>
-<li>Mở Tidymint, chọn <b>CÔNG CỤ › Mintbar</b> ở thanh bên, bấm <b>Bật Mintbar</b>. Trên macOS 27, bật Tidymint ở <b>Trợ năng</b> và <b>Bản ghi âm thanh hệ thống &amp; màn hình</b> trong <b>Quyền riêng tư &amp; Bảo mật</b>, rồi mở lại Tidymint.</li>
+<li>Mở Tidymint, chọn <b>CÔNG CỤ › Mintbar</b> ở thanh bên, bấm <b>Bật Mintbar</b>. Trên macOS 27, cho phép Tidymint ở <b>Trợ năng</b> (từ macOS 27.3 là <b>Ghi đè biện pháp bảo vệ hệ thống &amp; ứng dụng</b>) và <b>Bản ghi âm thanh hệ thống &amp; màn hình</b> trong <b>Quyền riêng tư &amp; Bảo mật</b>, rồi mở lại Tidymint.</li>
 <li>Ở mục <b>Nhóm</b>, bấm <b>Thêm nhóm</b>, đặt tên và chọn icon.</li>
 <li>Bấm <b>Thêm app</b> và tick các app muốn gom. Icon của chúng rời menu bar.</li>
 <li>Bấm icon nhóm: các app hiện ngay bên dưới. Bấm một app để mở menu của nó.</li>
@@ -13007,7 +13015,7 @@ dict(
 <p>Mintbar, the menu bar tool in Tidymint, puts CPU and memory in the menu bar as live numbers. One glance tells you the Mac is busy, without opening Activity Monitor.</p>
 <ol>
 <li>In Tidymint, choose <b>Tools → Mintbar</b> and click <b>Turn on</b>.</li>
-<li>On macOS 27, allow Accessibility and Screen &amp; System Audio Recording for Tidymint when asked.</li>
+<li>On macOS 27, allow Accessibility and Screen &amp; System Audio Recording for Tidymint: the Mintbar page shows where.</li>
 <li>Open <b>Widgets</b> and click <b>+ CPU</b> or <b>+ Memory</b>.</li>
 </ol>
 <figure class="fig-app fig-vid wide"><video src="../videos/mintbar/widgets-en.mp4" autoplay loop muted playsinline preload="metadata" width="1280" height="720" aria-label="CPU, memory and network widgets in a Mintbar group, with the details one click away"></video><figcaption>CPU, memory and network widgets in a Mintbar group, with the details one click away.</figcaption></figure>
@@ -13121,7 +13129,7 @@ dict(
 <p>Mintbar, phần gom icon menu bar của Tidymint, đưa CPU và bộ nhớ lên menu bar thành con số chạy liên tục. Liếc một cái là biết máy đang bận, không cần mở Giám sát hoạt động.</p>
 <ol>
 <li>Trong Tidymint, chọn <b>Công cụ → Mintbar</b>, bấm <b>Bật Mintbar</b>.</li>
-<li>Trên macOS 27, cho phép Trợ năng và Ghi màn hình cho Tidymint khi được hỏi.</li>
+<li>Trên macOS 27, cho phép Trợ năng và Ghi màn hình cho Tidymint: trang Mintbar chỉ chỗ cấp.</li>
 <li>Mở mục <b>Tiện ích</b>, bấm <b>+ CPU</b> hoặc <b>+ Bộ nhớ</b>.</li>
 </ol>
 <figure class="fig-app fig-vid wide"><video src="../../videos/mintbar/widgets-vi.mp4" autoplay loop muted playsinline preload="metadata" width="1280" height="720" aria-label="Tiện ích CPU, bộ nhớ và mạng trong một nhóm Mintbar, bấm là thấy chi tiết"></video><figcaption>Tiện ích CPU, bộ nhớ và mạng trong một nhóm Mintbar, bấm là thấy chi tiết.</figcaption></figure>
@@ -13456,7 +13464,7 @@ dict(
 <h2 id="mintangle">Fill the free space with Mintangle</h2>
 <p>With the Dock hidden, a big window can reach the bottom of the screen. Mintangle, the window tool in Tidymint, makes a window that big with one key, and puts it back with another.</p>
 <ol>
-<li>In Tidymint, choose <b>Tools → Mintangle</b> and click <b>Turn on and grant permission</b>. macOS asks you to switch Tidymint on in <b>Privacy &amp; Security → Accessibility</b>.</li>
+<li>In Tidymint, choose <b>Tools → Mintangle</b> and click <b>Turn on and grant permission</b>, then allow Tidymint in <b>Privacy &amp; Security</b>: the Mintangle page shows the steps for your macOS.</li>
 <li>Click a window and press <kbd>⌃</kbd> <kbd>⌥</kbd> <kbd>Return</kbd>. It fills the screen below the menu bar, the Dock's space included.</li>
 <li>Done with it? Press <kbd>⌃</kbd> <kbd>⌥</kbd> <kbd>Delete</kbd>, and it goes back to its earlier size and place.</li>
 </ol>
@@ -13561,7 +13569,7 @@ dict(
 <h2 id="mintangle">Lấp chỗ trống bằng Mintangle</h2>
 <p>Dock ẩn rồi thì cửa sổ lớn kéo được tới đáy màn hình. Mintangle, công cụ xếp cửa sổ trong Tidymint, phóng to cửa sổ cỡ đó bằng một phím, và trả về bằng một phím khác.</p>
 <ol>
-<li>Trong Tidymint, chọn <b>Công cụ → Mintangle</b> ở thanh bên, bấm <b>Bật và cấp quyền</b>. macOS nhắc bạn bật Tidymint trong <b>Quyền riêng tư &amp; Bảo mật → Trợ năng</b>.</li>
+<li>Trong Tidymint, chọn <b>Công cụ → Mintangle</b> ở thanh bên, bấm <b>Bật và cấp quyền</b>, rồi cấp quyền trong <b>Quyền riêng tư &amp; Bảo mật</b>: trang Mintangle ghi sẵn các bước cho bản macOS của bạn.</li>
 <li>Bấm vào một cửa sổ, nhấn <kbd>⌃</kbd> <kbd>⌥</kbd> <kbd>Return</kbd>. Cửa sổ phủ kín màn hình dưới menu bar, kể cả chỗ của Dock.</li>
 <li>Xong việc? Nhấn <kbd>⌃</kbd> <kbd>⌥</kbd> <kbd>Delete</kbd>, cửa sổ về lại cỡ và chỗ cũ.</li>
 </ol>

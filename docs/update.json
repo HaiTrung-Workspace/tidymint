@@ -1,20 +1,18 @@
 {
-  "version": "1.0.7",
-  "zip": "https://github.com/HaiTrung-Workspace/tidymint/releases/download/v1.0.7/Tidymint.zip",
-  "sha256": "b77b03cfa8ef6c8d46f89b13c988ef77da4cca99c372009380dfc4f5bd1d10a9",
-  "size": 9384767,
+  "version": "1.0.8",
+  "zip": "https://github.com/HaiTrung-Workspace/tidymint/releases/download/v1.0.8/Tidymint.zip",
+  "sha256": "3e75cacff736585dff46920b68cd44463980b09a3f112e54600eb75f2bcdefc8",
+  "size": 9412755,
   "min_macos": "14.0",
   "inapp": true,
   "notes_en": [
-    "Fix: Mintclip: a copy made in an app on your Ignored apps list is no longer kept when you switch apps right after it, and the first copy after using such an app is kept again",
-    "Fix: Mintbar: Siri picked from a group on a second display is clicked on that display, instead of waiting a few seconds and clicking the one on the main display",
-    "Fix: Mintdrop: Undo answered with Cancel keeps the step so you can undo later, and undoing a compressed file moves nothing when another file has taken the original's place",
-    "With nobody at the Mac, Tidymint wakes it far less often"
+    "Fix: macOS 27.3: Mintangle and Mintbar show the new steps to grant their permission in System Settings, where macOS no longer asks by itself",
+    "macOS 27.3: when macOS lets Tidymint control only the apps you chose, Mintangle and Mintbar say so and show how to allow every app",
+    "Fix: Mintdrop: Undo on the shelf takes the newest step that can still be undone; a step that cannot be undone no longer hides the ones before it"
   ],
   "notes_vi": [
-    "Sửa lỗi: Mintclip: lần copy trong app thuộc danh sách App bỏ qua không còn bị lưu khi bạn chuyển app ngay sau đó, và lần copy đầu tiên sau khi dùng app đó được lưu lại như bình thường",
-    "Sửa lỗi: Mintbar: chọn Siri từ nhóm ở màn hình thứ hai thì Mintbar bấm đúng icon Siri của màn hình đó, không còn chờ vài giây rồi bấm sang màn hình chính",
-    "Sửa lỗi: Mintdrop: bấm Huỷ khi Hoàn tác thì bước vẫn còn để hoàn tác sau, và hoàn tác một file đã nén không dời gì khi chỗ cũ của bản gốc đã có file khác",
-    "Lúc không ai dùng máy, Tidymint đánh thức máy ít hơn hẳn"
+    "Sửa lỗi: macOS 27.3: Mintangle và Mintbar ghi sẵn các bước cấp quyền mới trong Cài đặt hệ thống, vì macOS không còn tự hỏi",
+    "macOS 27.3: khi macOS chỉ cho Tidymint điều khiển những app bạn chọn, Mintangle và Mintbar báo rõ và chỉ cách cho phép mọi app",
+    "Sửa lỗi: Mintdrop: Hoàn tác trên kệ lấy bước mới nhất còn hoàn tác được; bước không hoàn tác được không còn che các bước trước nó"
   ]
 }

@@ -146,7 +146,7 @@ enum Usage {
     static var test: (d: UserDefaults, base: URL, now: () -> Date)? = nil
     private static var d: UserDefaults { test?.d ?? .standard }
     private static let q = DispatchQueue(label: "app.tidymint.usage")
-    private static var quiet: Bool { test == nil && (Uncounted.on || CommandLine.arguments.contains("--demo") || CommandLine.arguments.contains("--selftest")) }
+    private static var quiet: Bool { test == nil && (Uncounted.on || CommandLine.arguments.contains("--demo") || selfTesting) }
     /// Days kept on the Mac until a report goes out.
     static let keepDays = 14
 
@@ -257,6 +257,7 @@ enum Usage {
             let idle = CGEventSource.secondsSinceLastEventType(.combinedSessionState, eventType: CGEventType(rawValue: ~0)!)
             DispatchQueue.main.async { tick(active: NSApp.isActive, idle: idle) }
         }
+        tm.tolerance = 6   // macOS may fire it with other timers; the beat itself stays on the minute
         RunLoop.main.add(tm, forMode: .default); clock = tm
     }
     /// One look of the minute clock (the self-test calls it directly).

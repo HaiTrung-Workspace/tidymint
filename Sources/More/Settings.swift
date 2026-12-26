@@ -297,7 +297,8 @@ struct SettingsView: View {
             // The tools, one row each in one group (each had a group of its own holding one switch).
             SettingsGroup(id: "tools", icon: "wrench.and.screwdriver", title: t("Tools", "Công cụ"),
                           summary: "Mintangle, Mintdrop, Mintbar",
-                          badge: Mintangle.shared.enabled && !Mintangle.shared.trusted ? t("Needs permission", "Cần cấp quyền") : nil, groups: groups) {
+                          badge: Mintangle.shared.enabled && !Mintangle.shared.trusted ? t("Needs permission", "Cần cấp quyền")
+                                 : Mintangle.shared.enabled && Mintangle.shared.someApps ? t("Some apps only", "Chỉ một số app") : nil, groups: groups) {
                 MintangleSettings(open: { vm.page = .windows })
                 ShelfSettings(open: { vm.page = .shelf })
                 MintbarSettings(open: { vm.page = .menubar })
@@ -374,7 +375,7 @@ struct SettingsView: View {
         if !vm.fullDiskAccess { out.append((t("Full Disk Access", "Truy cập toàn bộ ổ đĩa"), "Privacy_AllFiles")) }
         #if TIDYMINT_PRIVATE
         let ax = Mintangle.shared.enabled || Mintbar.shared.enabled
-        if ax && !AXIsProcessTrusted() { out.append((t("Accessibility", "Trợ năng"), "Privacy_Accessibility")) }
+        if ax && !AXIsProcessTrusted() { out.append((AccessScope.paneName, "Privacy_Accessibility")) }   // named as this macOS names it
         if Mintbar.shared.enabled && !CGPreflightScreenCaptureAccess() { out.append((t("Screen Recording", "Ghi màn hình"), "Privacy_ScreenCapture")) }
         #endif
         return out
