@@ -30,6 +30,8 @@
 - Install, update and uninstall step by step with screenshots: https://tidymint.app/install/
 - (Vietnamese) Cài đặt, cập nhật và gỡ từng bước có ảnh: https://tidymint.app/vi/cai-dat/
 - Does Tidymint send your data anywhere (privacy, runs on your Mac): https://tidymint.app/tidymint-privacy/
+- How to allow an app in System & App Protection Override on macOS 27.3 (the steps, every app or chosen apps, how to change or remove it, what Tidymint uses the permission for): https://tidymint.app/system-app-protection-override-mac/
+- (Vietnamese) Cách cấp quyền Trợ năng cho app trên macOS 27.3: https://tidymint.app/vi/cap-quyen-tro-nang-macos-27-3/
 - Is Tidymint safe: evidence, who has checked it, release process, how to verify the download: https://tidymint.app/safety/
 - Mintdrop drop shelf (gather files from several folders, drag each one out or all at once with Plus, Undo; move vs copy explained): https://tidymint.app/mintdrop-drop-shelf-mac/
 - Mintdrop tips (short clips: shake to open, ⌃⌥S, drag all out, Undo, convert HEIC to JPEG, clear and hide the shelf): https://tidymint.app/mintdrop-tips/

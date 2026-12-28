@@ -2656,7 +2656,7 @@ GUIDES.append(dict(
 <li>Bấm <b>Mở Cài đặt hệ thống</b> trên trang Mintangle.</li>
 <li>macOS 27.3 trở lên: bấm <b>+</b>, chọn Tidymint, bấm <b>Ghi đè biện pháp bảo vệ hệ thống</b>, bấm OK ở cả 5 mục, rồi bấm <b>Cho phép Ghi đè biện pháp bảo vệ hệ thống &amp; ứng dụng</b>. Bản macOS cũ hơn: bật công tắc cạnh Tidymint ở mục <b>Trợ năng</b> (Accessibility).</li>
 <li>Quay lại Tidymint: trang Mintangle tự nhận quyền và bắt đầu chạy.</li></ol>
-<p>Ở macOS 27.3, hộp hỏi còn có nút <b>Chọn ứng dụng</b>. Chọn nút đó thì Mintangle chỉ xếp cửa sổ ở những app bạn chọn và đặt <b>Luôn luôn</b>. Muốn dùng ở mọi app, bấm <b>Ghi đè biện pháp bảo vệ hệ thống</b>.</p>
+<p>Ở macOS 27.3, hộp hỏi còn có nút <b>Chọn ứng dụng</b>. Chọn nút đó thì Mintangle chỉ xếp cửa sổ ở những app bạn chọn và đặt <b>Luôn luôn</b>. Muốn dùng ở mọi app, bấm <b>Ghi đè biện pháp bảo vệ hệ thống</b>. Từng cú bấm ở trang đó, và cách đổi lại về sau: <a href="{HOME}cap-quyen-tro-nang-macos-27-3/">cách cấp quyền Trợ năng cho app trên macOS 27.3</a>.</p>
 <figure class="fig-app"><img src="../mintangle.jpg" alt="Trang Mintangle của Tidymint liệt kê phím tắt cho nửa màn hình, góc và vị trí" width="1600" height="1079" loading="lazy"><figcaption>Mọi phím tắt nằm ngay trên trang Mintangle, kèm hình nhỏ cho biết cửa sổ sẽ về đâu.</figcaption></figure>
 <h2 id="phim-tat">Phím tắt mặc định</h2>
 <p>Mỗi phím tắt đưa cửa sổ đang dùng vào đúng chỗ. ⌃ là Control, ⌥ là Option, ⇧ là Shift, ⌘ là Command.</p>
@@ -2705,7 +2705,7 @@ GUIDES.append(dict(
 <li>Click <b>Open System Settings</b> on the Mintangle page.</li>
 <li>On macOS 27.3 or later: click <b>+</b>, choose Tidymint, click <b>Override System Protections</b>, click OK on all five items, then click <b>Allow System &amp; App Protection Override</b>. On earlier versions: switch Tidymint on under <b>Accessibility</b>.</li>
 <li>Back in Tidymint, the Mintangle page picks up the permission and starts working.</li></ol>
-<p>On macOS 27.3 the prompt also offers <b>Choose Apps</b>. With it, Mintangle moves windows only in the apps you choose and set to <b>Always</b>. To use it in every app, click <b>Override System Protections</b>.</p>
+<p>On macOS 27.3 the prompt also offers <b>Choose Apps</b>. With it, Mintangle moves windows only in the apps you choose and set to <b>Always</b>. To use it in every app, click <b>Override System Protections</b>. Every click on that page, and how to change it later: <a href="{HOME}system-app-protection-override-mac/">how to allow an app in System &amp; App Protection Override</a>.</p>
 <figure class="fig-app"><img src="../mintangle.jpg" alt="The Mintangle page in Tidymint listing shortcuts for halves, corners and position" width="1600" height="1079" loading="lazy"><figcaption>Every shortcut is listed on the Mintangle page, with a small picture of where the window goes.</figcaption></figure>
 <h2 id="shortcuts">Default shortcuts</h2>
 <p>Each shortcut snaps the front window into place. ⌃ is Control, ⌥ is Option, ⇧ is Shift, ⌘ is Command.</p>
@@ -2759,6 +2759,7 @@ GUIDES.append(dict(
 <li>Trên macOS 27, bấm <b>Cấp quyền</b> ở dòng <b>Chưa có quyền Trợ năng</b> trên trang Mintbar.</li>
 <li>macOS 27.3 trở lên: bấm <b>+</b>, chọn Tidymint, bấm <b>Ghi đè biện pháp bảo vệ hệ thống</b>, bấm OK ở cả 5 mục, rồi bấm <b>Cho phép Ghi đè biện pháp bảo vệ hệ thống &amp; ứng dụng</b>. Bản macOS cũ hơn: bật Tidymint ở mục <b>Trợ năng</b>.</li>
 <li>Bật Tidymint ở mục <b>Bản ghi âm thanh hệ thống &amp; màn hình</b>, rồi mở lại Tidymint.</li></ol>
+<p>Từng cú bấm ở trang mới của macOS 27.3: <a href="{HOME}cap-quyen-tro-nang-macos-27-3/">cách cấp quyền Trợ năng cho app trên macOS 27.3</a>.</p>
 <p>Mintbar đọc icon menu bar của mọi app. Ở macOS 27.3, nút <b>Chọn ứng dụng</b> vì vậy chưa đủ cho Mintbar: bấm <b>Ghi đè biện pháp bảo vệ hệ thống</b>.</p>
 <p>Tidymint cần nằm trong thư mục <b>Ứng dụng</b> (Applications). Chạy từ chỗ khác, Mintbar sẽ không ẩn gì và trang Mintbar báo rõ lý do.</p>
 <h2 id="tao-nhom">Tạo nhóm</h2>
@@ -2821,6 +2822,7 @@ GUIDES.append(dict(
 <li>On macOS 27, click <b>Grant access</b> next to <b>Accessibility is off</b> on the Mintbar page.</li>
 <li>On macOS 27.3 or later: click <b>+</b>, choose Tidymint, click <b>Override System Protections</b>, click OK on all five items, then click <b>Allow System &amp; App Protection Override</b>. On earlier versions: switch Tidymint on under <b>Accessibility</b>.</li>
 <li>Switch Tidymint on under <b>Screen &amp; System Audio Recording</b>, then reopen Tidymint.</li></ol>
+<p>Every click on the new macOS 27.3 page: <a href="{HOME}system-app-protection-override-mac/">how to allow an app in System &amp; App Protection Override</a>.</p>
 <p>Mintbar reads the menu bar icons of every app. On macOS 27.3, <b>Choose Apps</b> is therefore not enough for it: click <b>Override System Protections</b>.</p>
 <p>Tidymint has to be in the <b>Applications</b> folder. From anywhere else Mintbar hides nothing, and its page says why.</p>
 <h2 id="group">Make a group</h2>
@@ -16220,5 +16222,233 @@ dict(
         ("Mẹo Mintdrop, có clip ngắn", "{HOME}meo-mintdrop/", "Lắc chuột mở kệ, kéo cả kệ, hoàn tác khi thả nhầm."),
         ("Tidymint có an toàn không?", "{HOME}an-toan/", "Mọi thứ vào Thùng rác trước, và cách tự kiểm.")],
   alt="how-to-undo-on-mac"),
+
+]
+
+
+# --- The permission page of macOS 27.3 (items 94, 95), 28/12/2026, layout A.
+GUIDES += [
+
+# 94. system-app-protection-override-mac (EN)
+dict(
+  lang="en", slug="system-app-protection-override-mac", topic="start", date="2026-12-28", read="5 min read", layout="A",
+  title="System & App Protection Override on Mac (2026) | Tidymint",
+  desc="From macOS 27.3, apps that move windows or tidy the menu bar are allowed in System & App Protection Override. The steps, the right button, how to undo it.",
+  crumb="System & App Protection Override",
+  h1="How to Allow an App in System & App Protection Override on Mac",
+  dek="macOS 27.3 moved the permission that lets one app control others to a new page. See which button to click, what each choice means, and how to take it back.",
+  side="Arrange windows with one key and group menu bar icons. Free.",
+  tldr="",
+  toc=[("changed", "What changed in macOS 27.3"),
+       ("allow", "Allow an app to control every app"),
+       ("choose", "Limit an app to the apps you choose"),
+       ("change", "Change or remove an app's access"),
+       ("tidymint", "Grant it to Tidymint"),
+       ("faq", "FAQ")],
+  howto=("Allow an app in System & App Protection Override on Mac",
+         ["Choose Apple menu > System Settings, click Privacy & Security, then System & App Protection Override.",
+          "Click + under the list and pick the app.",
+          "Click Override System Protections.",
+          "Click OK on each of the five items, click Allow System & App Protection Override, and enter your password."]),
+  body='''
+<p>You update to macOS 27.3, turn on a window manager, press its shortcut, and no window moves. The permission it needs has moved to a new page in System Settings, and you add the app there yourself.</p>
+<p class="answer"><b>The short answer:</b> open <b>System Settings → Privacy &amp; Security → System &amp; App Protection Override</b>, click <b>+</b> and pick the app. Click <b>Override System Protections</b>, click <b>OK</b> on all five items, then click <b>Allow System &amp; App Protection Override</b> and enter your password. To limit the app to a few apps instead, click <b>Choose Apps</b>.</p>
+<div class="tbl"><table class="ways"><tr><th>Choice</th><th>Good for</th><th>What you do</th></tr>
+<tr><td>Override System Protections</td><td>Apps that work in every app: window managers, menu bar tools</td><td>Confirm five items, then enter your password</td></tr>
+<tr><td>Choose Apps</td><td>Apps that only need to control one or two others</td><td>Pick the apps, set each to Ask First or Always</td></tr>
+<tr><td>Accessibility switch</td><td>macOS 27.2 and earlier</td><td>Turn the app on in the list</td></tr></table></div>
+
+<h2 id="changed">What changed in macOS 27.3</h2>
+<p>Before macOS 27.3, an app that moves windows or clicks for you asked for <b>Accessibility</b>, and you turned on one switch. From 27.3, apps like these are listed on a new page, <b>System &amp; App Protection Override</b>, and you get two choices: let the app control every app, or only the apps you pick.</p>
+<p>Accessibility is still there, for screen readers and voice control tools, which you allow or don't. Permissions you granted before updating stay as they were, so an app that already worked keeps working.</p>
+
+<h2 id="allow">Allow an app to control every app</h2>
+<p>Good for you when the app has to work wherever you are, like a window manager or a menu bar tool. Apple's advice is to do this only when you're certain the app is from a trustworthy source and needs this level of access.</p>
+<ol>
+<li>Choose <b>Apple menu → System Settings</b>, click <b>Privacy &amp; Security</b>, then <b>System &amp; App Protection Override</b>.</li>
+<li>Click <b>+</b> under the list and pick the app. For a few minutes after an app asks, it's listed under <b>Recently Requested</b>. Otherwise click <b>Choose App…</b> and find it in Applications.</li>
+<li>Click <b>Override System Protections</b>. The highlighted button, <b>Choose Apps</b>, is the other choice, covered below.</li>
+<li>Click <b>OK</b> on each of the five items, click <b>Allow System &amp; App Protection Override</b>, and enter your password.</li>
+</ol>
+<p>The app now shows in the list, and it can control every app on your Mac.</p>
+<h3>What the five items mean</h3>
+<p>macOS lists what the permission makes possible, the same five for every app that gets it:</p>
+<ul>
+<li>Read, Change, Delete, and Export All Your Data</li>
+<li>View Hidden and Recently Deleted Photos</li>
+<li>View History and Browse As You on Websites</li>
+<li>Control Your Mac, Apps, and Settings</li>
+<li>Read and Monitor Everything</li>
+</ul>
+<p>They describe the permission, not what one app does with it. That part you learn from the app itself: read what it says it uses the permission for before you click <b>OK</b>.</p>
+
+<h2 id="choose">Limit an app to the apps you choose</h2>
+<p>Good for you when the app only has to reach one or two other apps. Apple recommends starting here, because system protections stay in place for everything you didn't pick.</p>
+<ol>
+<li>Open <b>System &amp; App Protection Override</b>, click <b>+</b> and pick the app, as above.</li>
+<li>Click <b>Choose Apps</b>.</li>
+<li>Pick only the apps it needs. Check the app's setup instructions for which ones.</li>
+<li>In the menu next to each app, choose <b>Ask First</b> or <b>Always</b>.</li>
+</ol>
+<p>The app can now control the apps on that list and nothing else. Some tools can't work this way, so check the app's instructions before you choose. Apple's help page calls the second choice <b>At Any Time</b>; on macOS 27.3.1 the menu says <b>Always</b>.</p>
+
+<h2 id="change">Change or remove an app's access</h2>
+<p>Open <b>System Settings → Privacy &amp; Security → System &amp; App Protection Override</b>. What you click depends on what you want:</p>
+<ul>
+<li><b>Change which apps it may control:</b> click the Info button <b>(i)</b> next to the app, make your changes, then click <b>Done</b>.</li>
+<li><b>From chosen apps to every app:</b> select the app, click <b>−</b> to remove it, add it again with <b>+</b>, and click <b>Override System Protections</b>. The Info button can't do this: it only edits the list.</li>
+<li><b>From every app to chosen apps:</b> remove the app, add it again with <b>+</b>, and click <b>Choose Apps</b>.</li>
+<li><b>Take the permission back:</b> select the app and click <b>−</b>. Enter your password if asked.</li>
+</ul>
+<p>After you remove an app's access, the app might not work as expected. A window manager, for one, stops moving windows.</p>
+
+<h2 id="tidymint">Grant it to Tidymint</h2>
+<p>Cleaning with Tidymint needs none of this. The permission only comes up when you turn on <b>Mintangle</b> (windows), turn on <b>Mintbar</b> (menu bar) on macOS 27, or want Mintclip to paste straight into an app.</p>
+<ol>
+<li>In Tidymint, choose <b>TOOLS › Mintangle</b> in the sidebar and click <b>Turn on and grant permission</b>. For Mintbar, click <b>Turn on</b> on its page, then <b>Grant access</b>.</li>
+<li>Click <b>Open System Settings</b> on the Mintangle page. Tidymint opens the right page, and for a few minutes it's listed under <b>Recently Requested</b>.</li>
+<li>Click <b>+</b>, choose Tidymint, click <b>Override System Protections</b>, click <b>OK</b> on all five items, then click <b>Allow System &amp; App Protection Override</b>.</li>
+</ol>
+<p>Tidymint picks the permission up within a second, and you don't need to reopen it. Mintbar also needs Screen Recording, which is a separate permission.</p>
+<figure class="fig-app wide"><img src="../mintangle-permission.jpg" alt="The Mintangle page while Tidymint waits for the permission: the steps for macOS 27.3, and the Open System Settings button" width="1600" height="1079" loading="lazy"><figcaption>The Mintangle page while Tidymint waits for the permission: the steps for macOS 27.3, and the Open System Settings button.</figcaption></figure>
+<h3>What Tidymint does with it</h3>
+<ul>
+<li><b>Mintangle</b> reads the position and size of windows and moves or resizes them: the front window when you press a shortcut, the window under the pointer when you drag it.</li>
+<li><b>Mintbar</b>, on macOS 27, sees which apps have a menu bar icon and where each one is, and opens the icon you pick from a group.</li>
+<li><b>Mintclip</b> presses <kbd>⌘</kbd> <kbd>V</kbd> for you, to paste the item you picked into the app in front. Without the permission it copies the item, and you press the keys.</li>
+</ul>
+<p>Tidymint does not read what is inside your windows and does not record the keys you type. None of this is sent anywhere. More on each permission: <a href="{HOME}tidymint-privacy/">does Tidymint send your data anywhere?</a></p>
+<h3>If you clicked Choose Apps for Tidymint</h3>
+<p>Mintangle's shortcuts then work only in the apps you chose and set to <b>Always</b>. Mintbar can't read menu bar icons, and hold a key and drag (Mintangle Plus) doesn't run. The Mintangle and Mintbar pages tell you when this is the case, with the steps to allow every app. We checked this on macOS 27.3.1.</p>
+<div class="ptip"><p><b>Pro tip:</b> an app is under <b>Recently Requested</b> only for a few minutes after it asks. Missed it? Have the app ask again (in Tidymint, click <b>Open System Settings</b> once more), then click <b>+</b> again.</p></div>
+''',
+  faq=[("Is it safe to allow System & App Protection Override?",
+        "The permission is broad: Apple says an app with it can fully control your Mac and apps. Grant it only to an app you trust and that needs it, read what the app does with it, and remove it when you stop using the app."),
+       ("I allowed the app, but nothing happens. Why?",
+        "Look at the line under the app's name in System & App Protection Override. If it shows a number of apps, the app may control only those. Select it, click − to remove it, add it again with + and click Override System Protections."),
+       ("Where did Accessibility go?",
+        "It is still in Privacy & Security, for screen readers and voice control tools. From macOS 27.3, other apps that control your Mac are listed under System & App Protection Override. On macOS 27.2 and earlier, they are all under Accessibility."),
+       ("Do I have to grant it again after updating to macOS 27.3?",
+        "No. Permissions you granted before the update stay as they were. You only meet the new page when you add an app, or when you remove one and add it again.")],
+  sources=[("Apple: If an app asks for Full Disk Access or System & App Protection Override on your Mac", "https://support.apple.com/en-us/149699"),
+           ("Apple Developer News, 16 November 2026", "https://developer.apple.com/news?id=oqng0zjk"),
+           ("Tidymint privacy policy (PRIVACY.md)", "https://github.com/HaiTrung-Workspace/tidymint/blob/main/PRIVACY.md")],
+  related=[],
+  more=[("How to Split Screen on Mac: Two Windows Side by Side", "{HOME}mintangle-window-tiling-mac/", "Halves and corners with one key, or drag to an edge."),
+        ("Tidy a Crowded Mac Menu Bar With Groups: Mintbar", "{HOME}mintbar-tidy-menu-bar-mac/", "Several icons behind one group icon, one click away."),
+        ("Does Tidymint Send Your Data Anywhere?", "{HOME}tidymint-privacy/", "Your files stay on your Mac, and what each permission is for."),
+        ("Is Tidymint Safe?", "{HOME}safety/", "The evidence, and how to check it yourself.")],
+  alt="cap-quyen-tro-nang-macos-27-3"),
+
+# 95. cap-quyen-tro-nang-macos-27-3 (VI)
+dict(
+  lang="vi", slug="cap-quyen-tro-nang-macos-27-3", topic="start", date="2026-12-28", read="5 phút đọc", layout="A",
+  title="Cấp quyền Trợ năng cho app trên macOS 27.3 (2026) | Tidymint",
+  desc="Từ macOS 27.3, app xếp cửa sổ hay gom icon menu bar được cấp quyền ở trang Ghi đè biện pháp bảo vệ hệ thống & ứng dụng. Các bước, nút cần bấm, cách thu lại.",
+  crumb="Cấp quyền trên macOS 27.3",
+  h1="Cách cấp quyền Trợ năng cho app trên macOS 27.3",
+  dek="macOS 27.3 dời quyền cho một app điều khiển app khác sang một trang mới. Bài này chỉ nút cần bấm, từng lựa chọn nghĩa là gì, và cách thu lại quyền.",
+  side="Xếp cửa sổ bằng một phím, gom icon menu bar vào nhóm. Miễn phí.",
+  tldr="",
+  toc=[("thay-doi", "macOS 27.3 đổi gì"),
+       ("moi-app", "Cho app điều khiển mọi app"),
+       ("chon-app", "Chỉ cho điều khiển app bạn chọn"),
+       ("doi-quyen", "Đổi hoặc thu lại quyền"),
+       ("tidymint", "Cấp quyền cho Tidymint"),
+       ("faq", "Câu hỏi thường gặp")],
+  howto=("Cấp quyền cho app ở trang Ghi đè biện pháp bảo vệ hệ thống & ứng dụng trên Mac",
+         ["Chọn menu Apple > Cài đặt hệ thống, bấm Quyền riêng tư & Bảo mật, rồi Ghi đè biện pháp bảo vệ hệ thống & ứng dụng.",
+          "Bấm + dưới danh sách rồi chọn app.",
+          "Bấm Ghi đè biện pháp bảo vệ hệ thống.",
+          "Bấm OK ở từng mục trong năm mục, bấm Cho phép Ghi đè biện pháp bảo vệ hệ thống & ứng dụng, rồi nhập mật khẩu."]),
+  body='''
+<p>Bạn vừa lên macOS 27.3, bật một app xếp cửa sổ, nhấn phím tắt mà không cửa sổ nào nhúc nhích. Quyền app cần đã dời sang một trang mới trong Cài đặt hệ thống, và bạn tự thêm app vào đó.</p>
+<p class="answer"><b>Trả lời ngắn:</b> mở <b>Cài đặt hệ thống → Quyền riêng tư &amp; Bảo mật → Ghi đè biện pháp bảo vệ hệ thống &amp; ứng dụng</b>, bấm <b>+</b> rồi chọn app. Bấm <b>Ghi đè biện pháp bảo vệ hệ thống</b>, bấm <b>OK</b> ở cả năm mục, rồi bấm <b>Cho phép Ghi đè biện pháp bảo vệ hệ thống &amp; ứng dụng</b> và nhập mật khẩu. Chỉ muốn app điều khiển vài app thì bấm <b>Chọn ứng dụng</b>.</p>
+<div class="tbl"><table class="ways"><tr><th>Lựa chọn</th><th>Hợp với</th><th>Bạn làm gì</th></tr>
+<tr><td>Ghi đè biện pháp bảo vệ hệ thống</td><td>App chạy ở mọi app: xếp cửa sổ, gom icon menu bar</td><td>Bấm OK ở năm mục, rồi nhập mật khẩu</td></tr>
+<tr><td>Chọn ứng dụng</td><td>App chỉ cần điều khiển một hai app khác</td><td>Chọn app, đặt từng app Hỏi trước hoặc Luôn luôn</td></tr>
+<tr><td>Công tắc Trợ năng</td><td>macOS 27.2 trở về trước</td><td>Bật app trong danh sách</td></tr></table></div>
+
+<h2 id="thay-doi">macOS 27.3 đổi gì</h2>
+<p>Trước macOS 27.3, app nào dời cửa sổ hay bấm thay bạn thì xin quyền <b>Trợ năng</b>, và bạn bật một công tắc. Từ 27.3, những app như vậy nằm ở trang mới, <b>Ghi đè biện pháp bảo vệ hệ thống &amp; ứng dụng</b>, và bạn có hai lựa chọn: cho app điều khiển mọi app, hoặc chỉ những app bạn chọn.</p>
+<p>Mục Trợ năng vẫn còn, dành cho trình đọc màn hình và công cụ điều khiển bằng giọng nói: với chúng bạn chỉ cho phép hoặc không. Quyền bạn cấp trước khi cập nhật được giữ nguyên, app đang chạy tốt vẫn chạy tiếp.</p>
+
+<h2 id="moi-app">Cho app điều khiển mọi app</h2>
+<p>Hợp với bạn khi app phải chạy ở bất cứ đâu bạn đang làm việc, như app xếp cửa sổ hay app gom icon menu bar. Apple khuyên chỉ làm vậy khi bạn chắc đây là app của nơi tin cậy và nó cần mức quyền này.</p>
+<ol>
+<li>Chọn <b>menu Apple → Cài đặt hệ thống</b>, bấm <b>Quyền riêng tư &amp; Bảo mật</b>, rồi <b>Ghi đè biện pháp bảo vệ hệ thống &amp; ứng dụng</b>.</li>
+<li>Bấm <b>+</b> dưới danh sách rồi chọn app. Trong vài phút sau khi app xin quyền, tên app nằm dưới <b>Đã yêu cầu gần đây</b>. Không thấy thì bấm <b>Chọn ứng dụng…</b> và tìm trong thư mục Ứng dụng.</li>
+<li>Bấm <b>Ghi đè biện pháp bảo vệ hệ thống</b>. Nút được tô nổi, <b>Chọn ứng dụng</b>, là lựa chọn kia, nói ở mục dưới.</li>
+<li>Bấm <b>OK</b> ở từng mục trong năm mục, bấm <b>Cho phép Ghi đè biện pháp bảo vệ hệ thống &amp; ứng dụng</b>, rồi nhập mật khẩu.</li>
+</ol>
+<p>App hiện trong danh sách, và từ giờ điều khiển được mọi app trên máy.</p>
+<h3>Năm mục đó nghĩa là gì</h3>
+<p>macOS liệt kê những việc quyền này cho phép. App nào được cấp cũng cùng năm mục:</p>
+<ul>
+<li>Đọc, thay đổi, xóa và xuất tất cả dữ liệu của bạn</li>
+<li>Xem các ảnh bị ẩn và đã xóa gần đây</li>
+<li>Xem lịch sử và duyệt web như thể bạn đang thao tác trên trang web</li>
+<li>Điều khiển máy Mac, các ứng dụng và cài đặt của bạn</li>
+<li>Đọc và giám sát mọi thứ</li>
+</ul>
+<p>Năm mục nói về quyền, không nói app đó dùng quyền làm gì. Phần ấy bạn xem ở chính app: đọc app ghi nó dùng quyền vào việc gì rồi hãy bấm <b>OK</b>.</p>
+
+<h2 id="chon-app">Chỉ cho điều khiển app bạn chọn</h2>
+<p>Hợp với bạn khi app chỉ cần với tới một hai app khác. Apple khuyên bắt đầu từ lựa chọn này, vì mọi thứ bạn không chọn vẫn được macOS bảo vệ.</p>
+<ol>
+<li>Mở trang <b>Ghi đè biện pháp bảo vệ hệ thống &amp; ứng dụng</b>, bấm <b>+</b> rồi chọn app, như trên.</li>
+<li>Bấm <b>Chọn ứng dụng</b>.</li>
+<li>Chỉ chọn những app nó cần. Xem hướng dẫn cài đặt của app để biết là app nào.</li>
+<li>Ở menu cạnh từng app, chọn <b>Hỏi trước</b> hoặc <b>Luôn luôn</b>.</li>
+</ol>
+<p>App chỉ điều khiển được những app trong danh sách đó. Có công cụ không chạy được theo cách này, nên xem hướng dẫn của app trước khi chọn. Bài hỗ trợ của Apple gọi lựa chọn sau là <b>Bất cứ lúc nào</b>; trên macOS 27.3.1 menu ghi <b>Luôn luôn</b>.</p>
+
+<h2 id="doi-quyen">Đổi hoặc thu lại quyền</h2>
+<p>Mở <b>Cài đặt hệ thống → Quyền riêng tư &amp; Bảo mật → Ghi đè biện pháp bảo vệ hệ thống &amp; ứng dụng</b>. Bấm gì tuỳ việc bạn muốn:</p>
+<ul>
+<li><b>Đổi danh sách app nó được điều khiển:</b> bấm nút Thông tin <b>(i)</b> cạnh app, sửa, rồi bấm <b>Xong</b>.</li>
+<li><b>Từ vài app lên mọi app:</b> chọn app, bấm <b>−</b> để gỡ, thêm lại bằng <b>+</b>, rồi bấm <b>Ghi đè biện pháp bảo vệ hệ thống</b>. Nút Thông tin không làm được việc này: nó chỉ sửa danh sách.</li>
+<li><b>Từ mọi app về vài app:</b> gỡ app, thêm lại bằng <b>+</b>, rồi bấm <b>Chọn ứng dụng</b>.</li>
+<li><b>Thu lại quyền:</b> chọn app rồi bấm <b>−</b>. Máy hỏi mật khẩu thì nhập.</li>
+</ul>
+<p>Gỡ quyền rồi thì app có thể không chạy như trước. App xếp cửa sổ chẳng hạn sẽ thôi dời cửa sổ.</p>
+
+<h2 id="tidymint">Cấp quyền cho Tidymint</h2>
+<p>Dọn dẹp bằng Tidymint không cần quyền này. Quyền chỉ cần khi bạn bật <b>Mintangle</b> (xếp cửa sổ), bật <b>Mintbar</b> (gom icon menu bar) trên macOS 27, hoặc muốn Mintclip dán thẳng vào app.</p>
+<ol>
+<li>Trong Tidymint, chọn <b>CÔNG CỤ › Mintangle</b> ở thanh bên, bấm <b>Bật và cấp quyền</b>. Với Mintbar, bấm <b>Bật Mintbar</b> ở trang Mintbar, rồi bấm <b>Cấp quyền</b>.</li>
+<li>Bấm <b>Mở Cài đặt hệ thống</b> trên trang Mintangle. Tidymint mở đúng trang, và trong vài phút tên Tidymint nằm dưới <b>Đã yêu cầu gần đây</b>.</li>
+<li>Bấm <b>+</b>, chọn Tidymint, bấm <b>Ghi đè biện pháp bảo vệ hệ thống</b>, bấm <b>OK</b> ở cả năm mục, rồi bấm <b>Cho phép Ghi đè biện pháp bảo vệ hệ thống &amp; ứng dụng</b>.</li>
+</ol>
+<p>Tidymint nhận quyền trong vòng một giây, bạn không cần mở lại app. Mintbar còn cần quyền Ghi màn hình, là một quyền riêng.</p>
+<figure class="fig-app wide"><img src="../mintangle-permission.jpg" alt="Trang Mintangle lúc Tidymint đang chờ quyền: các bước cho macOS 27.3 và nút Mở Cài đặt hệ thống" width="1600" height="1079" loading="lazy"><figcaption>Trang Mintangle lúc Tidymint đang chờ quyền: các bước cho macOS 27.3 và nút Mở Cài đặt hệ thống.</figcaption></figure>
+<h3>Tidymint dùng quyền này làm gì</h3>
+<ul>
+<li><b>Mintangle</b> đọc vị trí và kích cỡ cửa sổ, rồi dời hoặc đổi cỡ: cửa sổ đang ở trước khi bạn nhấn phím tắt, cửa sổ dưới con trỏ khi bạn kéo.</li>
+<li><b>Mintbar</b>, trên macOS 27, xem app nào có icon trên menu bar và icon nằm ở đâu, rồi mở icon bạn chọn trong nhóm.</li>
+<li><b>Mintclip</b> nhấn <kbd>⌘</kbd> <kbd>V</kbd> thay bạn, để dán mục bạn chọn vào app đang ở trước. Không có quyền thì Mintclip chỉ copy mục đó, bạn tự nhấn phím.</li>
+</ul>
+<p>Tidymint không đọc nội dung trong cửa sổ và không ghi lại phím bạn gõ. Không thứ gì trong số này được gửi đi đâu. Từng quyền dùng vào việc gì: <a href="{HOME}quyen-rieng-tu-tidymint/">Tidymint có gửi dữ liệu của bạn đi không?</a></p>
+<h3>Nếu bạn lỡ bấm Chọn ứng dụng cho Tidymint</h3>
+<p>Phím tắt Mintangle khi đó chỉ chạy ở những app bạn đã chọn và đặt <b>Luôn luôn</b>. Mintbar không đọc được icon menu bar, và giữ phím rồi kéo (Mintangle Plus) không chạy. Trang Mintangle và trang Mintbar báo khi máy đang ở mức này, kèm các bước để cho phép mọi app. Tidymint đã thử điều này trên macOS 27.3.1.</p>
+<div class="ptip"><p><b>Mẹo:</b> tên app chỉ nằm dưới <b>Đã yêu cầu gần đây</b> vài phút sau khi app xin quyền. Lỡ quá giờ thì cho app xin lại (với Tidymint, bấm <b>Mở Cài đặt hệ thống</b> lần nữa), rồi bấm <b>+</b> lại.</p></div>
+''',
+  faq=[("Cho phép Ghi đè biện pháp bảo vệ hệ thống & ứng dụng có an toàn không?",
+        "Đây là quyền rộng: Apple ghi app có quyền này điều khiển được toàn bộ máy Mac và các app. Chỉ cấp cho app bạn tin và cần tới quyền này, đọc app ghi nó dùng quyền làm gì, và gỡ quyền khi bạn thôi dùng app."),
+       ("Đã cho phép mà app vẫn không chạy?",
+        "Xem dòng dưới tên app ở trang Ghi đè biện pháp bảo vệ hệ thống & ứng dụng. Nếu dòng đó ghi một số app, app chỉ điều khiển được những app đó. Chọn app, bấm − để gỡ, thêm lại bằng + rồi bấm Ghi đè biện pháp bảo vệ hệ thống."),
+       ("Mục Trợ năng đi đâu rồi?",
+        "Vẫn ở Quyền riêng tư & Bảo mật, dành cho trình đọc màn hình và công cụ điều khiển bằng giọng nói. Từ macOS 27.3, các app khác điều khiển máy nằm ở trang Ghi đè biện pháp bảo vệ hệ thống & ứng dụng. Ở macOS 27.2 trở về trước, tất cả nằm ở mục Trợ năng."),
+       ("Lên macOS 27.3 có phải cấp quyền lại không?",
+        "Không. Quyền bạn cấp trước khi cập nhật được giữ nguyên. Bạn chỉ gặp trang mới khi thêm một app, hoặc khi gỡ một app rồi thêm lại.")],
+  sources=[("Apple: Nếu một ứng dụng yêu cầu Quyền truy cập đầy đủ vào ổ đĩa hoặc Ghi đè biện pháp bảo vệ hệ thống & ứng dụng trên máy Mac", "https://support.apple.com/vi-vn/149699"),
+           ("Apple Developer News, 16/11/2026", "https://developer.apple.com/news?id=oqng0zjk"),
+           ("Chính sách quyền riêng tư của Tidymint (PRIVACY.md)", "https://github.com/HaiTrung-Workspace/tidymint/blob/main/PRIVACY.md")],
+  related=[],
+  more=[("Cách chia đôi màn hình MacBook bằng một phím", "{HOME}mintangle-xep-cua-so-mac/", "Nửa màn hình và góc bằng một phím, hoặc kéo vào mép."),
+        ("Gom icon menu bar vào một nhóm: Mintbar", "{HOME}mintbar-gon-thanh-menu-mac/", "Nhiều icon gom sau một icon nhóm, bấm là mở."),
+        ("Tidymint có gửi dữ liệu của bạn đi không?", "{HOME}quyen-rieng-tu-tidymint/", "File ở lại trên máy, và từng quyền dùng vào việc gì."),
+        ("Tidymint có an toàn không?", "{HOME}an-toan/", "Mọi thứ vào Thùng rác trước, và cách tự kiểm.")],
+  alt="system-app-protection-override-mac"),
 
 ]

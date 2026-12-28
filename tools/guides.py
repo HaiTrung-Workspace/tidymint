@@ -332,7 +332,7 @@ TOPICS = [
 HUB_SHOW = 6
 SECTIONS = [
     ("about", "Bắt đầu với Tidymint", "Getting started with Tidymint",
-     ["install", "safety", "tidymint-privacy", "mac-keyboard-shortcuts", "how-to-undo-on-mac"]),
+     ["install", "safety", "tidymint-privacy", "system-app-protection-override-mac", "mac-keyboard-shortcuts", "how-to-undo-on-mac"]),
     ("disk", "Ổ đĩa và dọn dẹp", "Disk space and cleanup",
      ["free-up-space-mac", "clear-system-data-mac", "clear-cache-mac", "mac-storage-keeps-filling-up", "find-large-files-mac",
       "check-storage-mac", "uninstall-apps-mac", "empty-trash-mac", "show-hidden-files-mac", "clear-downloads-mac",
