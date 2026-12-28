@@ -75,6 +75,7 @@ SALE_BAR_T = {"vi": ("Giáng sinh", "Plus trọn gói <b>4,99 USD</b>, mỗi cô
 # content (z-index -1: cards and text sit on top), soft dots with a few six-arm flakes, white on dark, mint on light.
 # No two six-arm flakes are alike (Chú, 23/12/2026): shape() picks one arm (side branches, core, tip), path() turns it six
 # times into a Path2D, built once when the flake appears and only moved and turned after that.
+# A six-arm flake is 8 to 12 px in radius (Chú, 28/12/2026; it was 6 to 12): under 8 px the arms run together into a dot.
 # Off with prefers-reduced-motion; it stops by itself in a hidden tab (requestAnimationFrame). Guides have none.
 SNOW_CSS = "#snow{position:fixed;inset:0;width:100%;height:100%;z-index:-1;pointer-events:none}"
 SNOW = """<canvas id="snow" aria-hidden="true"></canvas>
@@ -82,7 +83,7 @@ SNOW = """<canvas id="snow" aria-hidden="true"></canvas>
 (function(){var c=document.getElementById('snow');if(!c||!c.getContext)return;
 var g=c.getContext('2d'),R=document.documentElement,mq=matchMedia('(prefers-reduced-motion: reduce)'),W=0,H=0,F=[],col='',light=false,last=0,on=false,D=1;
 function tint(){light=R.getAttribute('data-theme')==='light';col=light?'22,101,52':'240,255,249'}
-function flake(top){var star=Math.random()<.3,r=star?6+Math.random()*6:1.3+Math.random()*2.9;
+function flake(top){var star=Math.random()<.3,r=star?8+Math.random()*4:1.3+Math.random()*2.9;
 return{x:Math.random()*W,y:top?-10-Math.random()*40:Math.random()*H,r:r,star:star,a:(star?.35:.2)+Math.random()*.4,
 vy:10+r*5+Math.random()*12,amp:6+Math.random()*18,f:.25+Math.random()*.5,ph:Math.random()*6.3,rot:Math.random()*6.3,vr:(Math.random()-.5)*.6,s:star?path():0}}
 function size(){D=Math.min(devicePixelRatio||1,2);W=innerWidth;H=innerHeight;c.width=W*D;c.height=H*D;g.setTransform(D,0,0,D,0,0);
