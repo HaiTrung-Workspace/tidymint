@@ -123,6 +123,10 @@ html[data-theme=light]{--body:#0A0A0A;--bad:#9F1239;--warn-bg:#FEFCE8;--warn-edg
  .art .sends td:nth-child(3):before{content:"What it sends"}
  .art .sends td:nth-child(2):lang(vi):before{content:"Tidymint làm gì"}
  .art .sends td:nth-child(3):lang(vi):before{content:"Gửi đi thông tin gì"}
+ .art .perms td:nth-child(2):before{content:"Permission"}
+ .art .perms td:nth-child(3):before{content:"Used to"}
+ .art .perms td:nth-child(2):lang(vi):before{content:"Quyền"}
+ .art .perms td:nth-child(3):lang(vi):before{content:"Dùng để"}
  .art p,.art li{font-size:16px}.fig-dlg img{max-width:100%}
 }
 /* Layout A (context/61 §4, copied from Raycast Guides 18/12/2026): sticky left column, line under the H1, short answer,

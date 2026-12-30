@@ -2023,42 +2023,48 @@ dict(
 ]
 
 GUIDES.append(dict(
-  lang="vi", slug="quyen-rieng-tu-tidymint", topic="start", date="2026-12-14", read="6 phút đọc",
+  lang="vi", slug="quyen-rieng-tu-tidymint", topic="start", date="2026-12-30", read="6 phút đọc",
   title="Tidymint có gửi dữ liệu của bạn đi không? | Tidymint",
   desc="App dọn máy được đọc cả ổ đĩa. Tidymint quét và dọn không cần mạng, không tài khoản. Xem app gửi gì, lúc nào, và Plus cần biết gì.",
   crumb="Quyền riêng tư",
   h1="Tidymint làm gì với dữ liệu của bạn? File ở lại trên máy",
-  tldr="Tidymint quét và dọn <b>ngay trên máy bạn</b>, giống người thợ dọn nhà làm việc trong nhà bạn, không mang món đồ nào về. App không có tài khoản, không quảng cáo, và <b>tắt mạng vẫn quét, dọn bình thường</b>. Tidymint không nhận file, tên file hay nội dung file của bạn. App lên mạng để <b>kiểm tra bản mới</b> (kèm vài số liệu sử dụng nếu bạn đồng ý), khi <b>bạn gửi góp ý</b>, và khi bạn dùng <b>Tidymint Plus</b>: dùng thử, key, đồng bộ iCloud. Mã phần dọn dẹp công khai, ai cũng kiểm được.",
+  tldr="Tidymint quét và dọn <b>ngay trên máy bạn</b>, tắt Wi-Fi vẫn chạy. Tidymint không nhận file, tên file hay nội dung file của bạn. Không tài khoản, không quảng cáo. App chỉ lên mạng để <b>kiểm tra bản mới</b>, khi <b>bạn gửi góp ý</b>, và khi bạn dùng <b>Tidymint Plus</b>. Số liệu sử dụng chỉ gửi khi bạn đồng ý.",
   toc=[("vi-sao-can-quyen","Vì sao app dọn máy cần quyền đọc cả ổ"),("chay-tren-may","Tidymint làm việc thế nào"),
        ("khi-nao-len-mang","Lúc nào Tidymint kết nối mạng"),("tu-kiem","Tự kiểm chứng trong 2 phút"),
        ("web","Còn trang web tidymint.app?"),("faq","Câu hỏi thường gặp")],
   body="""
 <h2 id="vi-sao-can-quyen">Vì sao app dọn máy cần quyền đọc cả ổ</h2>
 <p>Để biết chỗ nào đang chiếm dung lượng, app dọn dẹp phải nhìn được các thư mục macOS giấu đi: bộ nhớ đệm, nhật ký, dữ liệu của Zalo, Chrome, Mail. macOS khoá các thư mục này, chỉ mở khi bạn cấp quyền <b>Truy cập toàn bộ ổ đĩa</b> (Full Disk Access) trong <b>Cài đặt hệ thống › Quyền riêng tư &amp; Bảo mật</b>.</p>
-<p>Theo Apple, quyền này cho app <b>truy cập mọi tệp trên máy</b>, kể cả dữ liệu của Mail, Tin nhắn, Safari và bản sao lưu Time Machine. Nói cách khác: <b>chọn app dọn máy cũng là chọn ai được nhìn vào máy mình</b>. Vì vậy câu hỏi \"app này có gửi gì đi không\" rất đáng hỏi.</p>
-
-<p>Từ bản 0.5.0 có thêm một quyền tuỳ chọn: <b>Trợ năng</b> (Accessibility), chỉ dành cho Mintangle (xếp cửa sổ). Mintangle tắt sẵn, bạn không bật thì Tidymint không bao giờ hỏi quyền này. Bật lên, app chỉ dùng quyền để dời và đổi cỡ cửa sổ, không đọc nội dung, không ghi phím gõ.</p>
-<p>Từ bản 0.6.0, <b>Mintbar</b> (menu bar gọn) cũng tắt sẵn. Trên macOS 27, khi bạn bật, Mintbar xin quyền <b>Trợ năng</b> để biết app nào có icon trên menu bar và mở icon bạn chọn trong nhóm (có thể bấm chuột hộ vào icon đó rồi đưa con trỏ về chỗ cũ), và quyền <b>Ghi màn hình</b> để chụp hình icon menu bar của các app trong nhóm. Chỉ chụp đúng ô của icon đó, hình lưu trên máy và bị xoá khi app rời nhóm hoặc khi bạn tắt Mintbar. Trên macOS 14 đến 26, Mintbar không cần quyền nào.</p>
-<p><b>Mintclip</b> (lịch sử copy) cũng tắt sẵn. Khi bạn bật, Mintclip đọc những gì bạn copy và lưu trên máy. macOS hỏi quyền dán từ app khác, và muốn bấm là dán thẳng thì cần thêm quyền <b>Trợ năng</b>. Trình quản lý mật khẩu và app bạn chọn được bỏ qua.</p>
+<p>Theo Apple, quyền này cho app <b>truy cập mọi tệp trên máy</b>, kể cả dữ liệu của Mail, Tin nhắn, Safari và bản sao lưu Time Machine. Vì vậy trang này ghi đủ Tidymint đọc gì và gửi gì.</p>
+<p>Các công cụ Mint đều tắt sẵn. Bật công cụ nào thì công cụ đó mới cần quyền riêng:</p>
+<div class="tbl sends perms"><table>
+<tr><th>Công cụ</th><th>Quyền</th><th>Dùng để</th></tr>
+<tr><td>Mintangle (xếp cửa sổ)</td><td><b>Trợ năng</b></td><td>Dời và đổi cỡ cửa sổ</td></tr>
+<tr><td>Mintbar (gọn menu bar), trên macOS 27</td><td><b>Trợ năng</b></td><td>Biết app nào có icon trên menu bar và mở icon bạn chọn trong nhóm. Tidymint có thể bấm hộ vào icon đó rồi đưa con trỏ về chỗ cũ</td></tr>
+<tr><td>Mintbar, trên macOS 27</td><td><b>Ghi màn hình</b></td><td>Chụp hình icon menu bar của các app trong nhóm. Chỉ chụp đúng ô của icon. Hình lưu trên máy, bị xoá khi app rời nhóm hoặc khi bạn tắt Mintbar</td></tr>
+<tr><td>Mintclip (lịch sử copy)</td><td>macOS hỏi cho dán từ app khác. Muốn bấm là dán thẳng thì cần thêm <b>Trợ năng</b></td><td>Lưu những gì bạn copy, ngay trên máy. Trình quản lý mật khẩu và app bạn chọn được bỏ qua</td></tr>
+</table></div>
+<p>Với quyền Trợ năng, Tidymint không đọc nội dung cửa sổ và không ghi phím bạn gõ. Trên macOS 14 đến 26, Mintbar không cần quyền nào.</p>
+<p>Từ macOS 27.3, macOS không còn tự hỏi quyền Trợ năng: bạn tự thêm Tidymint trong Cài đặt hệ thống. Các bước có ở bài <a href=\"{HOME}cap-quyen-tro-nang-macos-27-3/\">Cấp quyền Trợ năng trên macOS 27.3</a>.</p>
 <h2 id="chay-tren-may">Tidymint làm việc thế nào: mọi thứ chạy ngay trên máy bạn</h2>
-<p>Hình dung Tidymint như <b>người thợ dọn nhà làm việc ngay trong nhà bạn</b>: đi từng phòng, ghi lại thứ gì to, thứ gì cũ, đưa bạn tờ danh sách. Bạn đánh dấu thứ muốn bỏ, thợ mang ra Thùng rác. Thợ không chụp ảnh đồ đạc gửi về công ty, và không mang món đồ nào về.</p>
+<p>Hình dung <b>một người thợ dọn nhà làm việc ngay trong nhà bạn</b>: đi từng phòng, ghi lại thứ gì lớn, thứ gì cũ, rồi mang ra Thùng rác những thứ bạn đánh dấu. Không món nào rời khỏi nhà.</p>
 <ol class="steps">
-<li><b>Quét:</b> Tidymint đọc <b>tên, kích thước, ngày</b> của các tệp trong những thư mục nó biết là hay đầy. Việc tính toán dùng chính bộ xử lý của máy bạn, không cần internet.</li>
-<li><b>Tìm file trùng:</b> app so nội dung từng file bằng một phép tính ra \"dấu vân tay\" của file, cũng ngay trên máy. Ảnh thu nhỏ do macOS tạo sẵn.</li>
-<li><b>Dọn:</b> thứ bạn chọn được chuyển vào <b>Thùng rác</b> của macOS. Không có gì bị gửi lên mạng, cũng không có gì bị xoá thẳng. Đổi ý thì bấm Hoàn tác.</li>
+<li><b>Quét:</b> Tidymint đọc <b>tên, kích thước, ngày</b> của các tệp trong những thư mục hay đầy. Không cần internet.</li>
+<li><b>Tìm file trùng:</b> app so nội dung file bằng \"dấu vân tay\" tính ngay trên máy. Ảnh thu nhỏ do macOS tạo.</li>
+<li><b>Dọn:</b> thứ bạn chọn được chuyển vào <b>Thùng rác</b> của macOS. Không gửi lên mạng, không xoá thẳng. Đổi ý thì bấm Hoàn tác.</li>
 </ol>
-<p>Hai tính năng thêm ở bản 0.5.2 đọc thêm một chút, vẫn chỉ trên máy bạn:</p>
+<p>Hai tính năng đọc thêm một chút, vẫn chỉ trên máy bạn:</p>
 <ul>
-<li><b>Gợi ý khi bỏ app vào Thùng rác</b> (tắt sẵn): khi bạn bật, Tidymint theo dõi thư mục Thùng rác trong lúc app đang chạy. Có app rơi vào đó thì Tidymint tìm trong Library các thư mục mang mã định danh của app ấy. Thông báo chỉ hiện tên app và nằm trên máy bạn. Không tick sẵn, không chuyển, không gửi đi đâu.</li>
-<li><b>Thư viện dự án cũ:</b> Tidymint đọc tên và ngày của tệp trong các thư mục dự án bạn khai ở Cài đặt, cùng thư mục bản sao làm việc của Codex và Cursor trong thư mục cá nhân, và hỏi macOS xem chương trình đang chạy làm việc ở thư mục nào, để dự án đang dùng được giữ nguyên.</li>
+<li><b>Gợi ý khi bỏ app vào Thùng rác</b> (tắt sẵn): lúc đang chạy, Tidymint theo dõi thư mục Thùng rác. Có app rơi vào đó thì Tidymint tìm trong Library các thư mục mang mã định danh của app ấy, rồi hiện thông báo kèm tên app. Không tick sẵn, không chuyển, không gửi đi đâu.</li>
+<li><b>Thư viện dự án cũ:</b> Tidymint đọc tên và ngày của tệp trong các thư mục dự án bạn khai ở Cài đặt, và trong thư mục bản sao làm việc của Codex, Cursor. Tidymint hỏi macOS xem chương trình đang chạy dùng thư mục nào, để dự án đang dùng được giữ nguyên.</li>
 </ul>
-<p>Tidymint <b>không có tài khoản</b> và <b>không quảng cáo</b>. Không máy chủ nào nhận file hay tên file của bạn.</p>
 
 <h2 id="khi-nao-len-mang">Lúc nào Tidymint kết nối mạng</h2>
-<p>Chỉ có các trường hợp dưới đây, và bạn biết rõ từng cái:</p>
+<p>Tidymint chỉ kết nối trong các trường hợp sau:</p>
 <div class="tbl sends"><table>
 <tr><th>Khi nào</th><th>Tidymint làm gì</th><th>Gửi đi thông tin gì</th></tr>
-<tr><td>Kiểm tra bản mới</td><td>Hỏi update.tidymint.app số phiên bản mới nhất (dự phòng: tidymint.app, GitHub). Việc kiểm tự chạy, không có nút tắt. Số liệu sử dụng chỉ đi kèm, mỗi ngày một lần, khi bạn đồng ý: từ 1.0.3, Tidymint hỏi một lần ở Dọn ngay, đổi được trong Cài đặt › Cập nhật và thông tin › Chia sẻ số liệu sử dụng. Chưa đồng ý thì app chỉ hỏi tidymint.app (hoặc GitHub, nếu web không trả lời) số bản mới nhất, không đếm gì. Yêu cầu gửi tới máy chủ của Tidymint được lưu kèm địa chỉ IP trong tối đa ba tháng. Mã nguồn phần nhận công khai trong kho</td><td>Phiên bản app và macOS, quốc gia, ngôn ngữ, app cài được bao lâu, công cụ nào đang bật, có mở cùng máy không, có hiện trên menu bar không, có phải lần gửi đầu không, có phải app tự gửi theo giờ không, số lần dùng (từng kiểu dọn, gỡ app, Hoàn tác, Đổ Thùng rác), màn giới thiệu công cụ Mint đã hiện chưa và bật được mấy công cụ từ đó, trang nào trong app được mở, công cụ nào được dùng, cửa sổ Plus có hiện không và có bấm link xem các gói không, lượt quét nào chạy xong, lượng rác quét thấy (chia ba mức), số phút dùng cửa sổ, số mục không dọn được, từ 1.0.2 kèm lý do (macOS không cho phép, nằm ngoài vùng an toàn, file đã mất, hoặc lý do khác), và số lần Finder báo lỗi (đếm theo ngày trên lịch của máy, từ 1.0.1), dung lượng đã dọn, đã cấp quyền Truy cập toàn bộ ổ đĩa, Trợ năng, Ghi màn hình chưa, chủ đề màu, có tự cài bản mới khi thoát không, chip Apple hay Intel, bản miễn phí, dùng thử hay đã mua, và một số ngẫu nhiên của bản cài. Không có tệp, tên tệp hay thứ bạn gõ</td></tr>
+<tr><td>Kiểm tra bản mới</td><td>Hỏi tidymint.app số phiên bản mới nhất (dự phòng: GitHub). Việc kiểm tự chạy, không có nút tắt</td><td>Chỉ câu hỏi số phiên bản. Không đếm gì</td></tr>
+<tr><td>Số liệu sử dụng, chỉ khi bạn đồng ý</td><td>Tidymint hỏi một lần ở Dọn ngay. Đổi được trong Cài đặt › Cập nhật và thông tin › Chia sẻ số liệu sử dụng. Đồng ý thì lượt kiểm bản mới mỗi ngày đi qua update.tidymint.app và mang theo số liệu. Yêu cầu gửi tới máy chủ của Tidymint được lưu kèm địa chỉ IP tối đa ba tháng. Mã nguồn phần nhận công khai trong kho</td><td>Vài con số, mỗi ngày một lần, <a href=\"#so-lieu\">liệt kê bên dưới</a>. Không có tệp, tên tệp hay thứ bạn gõ</td></tr>
 <tr><td>Bạn trả lời "Tidymint có giúp ích cho bạn không?" ở trang Dọn ngay</td><td>Gửi câu trả lời (hữu ích, bình thường, chưa hữu ích), lý do bạn tick và dòng bạn gõ thêm nếu có</td><td>Những thứ đó, cùng phiên bản app, ngôn ngữ và công cụ đang bật. Không email, không đời máy. Hỏi tối đa hai lần</td></tr>
 <tr><td>Bạn bấm Gửi trong mục Liên hệ</td><td>Gửi góp ý cho người làm app, lưu trong một Google Sheet riêng</td><td>Email và nội dung bạn tự gõ. Nếu bạn tick ô kèm thông tin máy: phiên bản app, phiên bản macOS, đời máy</td></tr>
 <tr><td>Bạn đăng ký nhận bản tin</td><td>Ghi lại đăng ký của bạn</td><td>Email và câu đồng ý bạn đã bấm. Không ô nào tick sẵn</td></tr>
@@ -2067,26 +2073,34 @@ GUIDES.append(dict(
 <tr><td>Bạn bật đồng bộ iCloud của Plus (tắt sẵn)</td><td>Ghi cài đặt, hoặc lịch sử Mintclip, vào iCloud Drive của bạn</td><td>Dữ liệu đó đi tới iCloud của bạn, không qua máy chủ của Tidymint</td></tr>
 <tr><td>Bạn bấm một đường link hay nút Tải về</td><td>Mở trình duyệt tới trang web, GitHub, mạng xã hội</td><td>Như mọi lần bạn tự mở web. Nút Tải về kèm số phiên bản đang dùng</td></tr>
 </table></div>
-<p>Ngoài các trường hợp trên, Tidymint không tự kết nối đi đâu. Script hay Phím tắt bạn tự thêm vào app thì làm đúng việc bạn viết trong đó. <b>Rút mạng, tắt Wi-Fi, quét và dọn vẫn chạy bình thường.</b></p>
+<p>Ngoài các trường hợp trên, Tidymint không tự kết nối đi đâu. Script hay Phím tắt bạn tự thêm vào app thì làm đúng việc bạn viết trong đó.</p>
+<h3 id="so-lieu">Số liệu sử dụng gồm những gì</h3>
+<ul>
+<li><b>Máy và bản cài:</b> phiên bản app và macOS, quốc gia, ngôn ngữ, chip Apple hay Intel, app cài được bao lâu, bản miễn phí, dùng thử hay đã mua, và một số ngẫu nhiên của bản cài.</li>
+<li><b>Thứ đang bật:</b> công cụ nào, mở cùng máy, icon trên menu bar, tự cài bản mới khi thoát, chủ đề màu, và đã cấp quyền Truy cập toàn bộ ổ đĩa, Trợ năng, Ghi màn hình chưa.</li>
+<li><b>Thứ bạn dùng:</b> trang nào được mở, công cụ nào được dùng, lượt quét nào chạy xong, số phút dùng cửa sổ, số lần của từng kiểu dọn, gỡ app, Hoàn tác, Đổ Thùng rác.</li>
+<li><b>Kết quả dọn:</b> dung lượng đã dọn, lượng rác quét thấy (chia ba mức), số mục không dọn được kèm lý do (macOS không cho phép, nằm ngoài vùng an toàn, file đã mất, hoặc lý do khác), số lần Finder báo lỗi.</li>
+<li><b>Plus và màn giới thiệu:</b> cửa sổ Plus có hiện không, có bấm link xem các gói không; màn giới thiệu công cụ Mint đã hiện chưa, bật được mấy công cụ từ đó.</li>
+<li><b>Về lượt gửi:</b> có phải lần đầu không, có phải app tự gửi theo giờ không.</li>
+</ul>
+<p>Phần lớn được đếm theo ngày, theo lịch của máy bạn.</p>
 
 <h2 id="tu-kiem">Tự kiểm chứng trong 2 phút</h2>
-<p>Không cần tin lời, bạn tự kiểm được:</p>
 <ol class="steps">
-<li><b>Tắt Wi-Fi</b> rồi mở Tidymint, bấm Quét và dọn thử. Mọi thứ chạy như lúc có mạng.</li>
-<li>Mở <b>Giám sát hoạt động</b> (Activity Monitor), chọn thẻ <b>Mạng</b> (Network). Danh sách hiện từng app kèm lượng dữ liệu đã gửi đi (Sent Bytes). Dùng Tidymint một lúc rồi nhìn dòng Tidymint: con số gần như không đổi.</li>
-<li><b>Đọc mã nguồn</b>: mã phần dọn dẹp của Tidymint công khai trên <a href=\"https://github.com/HaiTrung-Workspace/tidymint\">GitHub</a>, giấy phép MIT. Bạn không đọc code cũng không sao: ai rành đọc được, và có chuyện gì thì cộng đồng sẽ thấy.</li>
+<li><b>Tắt Wi-Fi</b> rồi mở Tidymint, quét và dọn thử. Mọi thứ chạy như lúc có mạng.</li>
+<li>Mở <b>Giám sát hoạt động</b> (Activity Monitor), chọn thẻ <b>Mạng</b> (Network). Dùng Tidymint một lúc rồi nhìn dòng Tidymint: cột dữ liệu đã gửi (Sent Bytes) gần như không đổi.</li>
+<li><b>Đọc mã nguồn</b>: mã phần dọn dẹp của Tidymint công khai trên <a href=\"https://github.com/HaiTrung-Workspace/tidymint\">GitHub</a>, giấy phép MIT.</li>
 <li><b>Thu hồi quyền bất cứ lúc nào</b>: vào Quyền riêng tư &amp; Bảo mật › Truy cập toàn bộ ổ đĩa, tắt Tidymint. App vẫn chạy, chỉ thấy ít thư mục hơn.</li>
 </ol>
-<p><b>Từ bản 1.0.0, Tidymint được Apple công chứng</b>: Apple quét app tìm mã độc trước khi phát hành. Công chứng không phải kiểm toán quyền riêng tư.</p>
+<p><b>Tidymint được Apple công chứng</b>: Apple quét app tìm mã độc trước khi phát hành. Công chứng không phải kiểm toán quyền riêng tư.</p>
 
 <h2 id="web">Còn trang web tidymint.app thì sao?</h2>
-<p>Nói rõ cho minh bạch: <b>trang web</b> dùng Google Analytics để đếm lượt xem, và <b>chỉ khi bạn bấm Đồng ý</b> ở ô cookie. Bấm Từ chối thì không lưu cookie đo lường.</p>
-<p>Bản crack của các app dọn máy trả phí là đường lây mã độc đánh cắp mật khẩu khá phổ biến. Đọc thêm ở bài <a href=\"{HOME}cleanmymac-mien-phi/\">CleanMyMac miễn phí: cách thay bản crack hợp pháp</a>.</p>
+<p><b>Trang web</b> dùng Google Analytics để đếm lượt xem, <b>chỉ khi bạn bấm Đồng ý</b> ở ô cookie. Bấm Từ chối thì không lưu cookie đo lường.</p>
 """,
-  faq=[("Tidymint có đọc nội dung file của tôi không?", "Khi dọn, phần lớn chỉ đọc tên, kích thước, ngày. Hai chỗ đọc nội dung: tìm file trùng (so nội dung để biết hai file giống hệt nhau) và kiểm script trong thư mục dự án bạn tự khai. Các công cụ Mint đọc nội dung để làm việc bạn giao: Mintclip đọc thứ bạn copy và chữ trong ảnh, Mintdrop đọc file để xem trước hay đổi định dạng, Mintsort đọc ảnh và PDF nếu bạn bật. Việc đọc đều diễn ra trên máy."),
+  faq=[("Tidymint có đọc nội dung file của tôi không?", "Khi dọn, phần lớn chỉ đọc tên, kích thước, ngày. Hai chỗ đọc nội dung: tìm file trùng (để biết hai file giống hệt nhau) và kiểm script trong thư mục dự án bạn tự khai. Các công cụ Mint đọc thứ bạn giao: Mintclip đọc thứ bạn copy và chữ trong ảnh, Mintdrop đọc file để xem trước hay đổi định dạng, Mintsort đọc ảnh và PDF nếu bạn bật. Tất cả diễn ra trên máy."),
        ("Có bắt buộc cấp quyền Truy cập toàn bộ ổ đĩa không?", "Không. Không cấp thì Tidymint vẫn chạy, chỉ thấy ít thư mục hơn nên tìm được ít dung lượng hơn. Bạn bật, tắt quyền này lúc nào cũng được trong Cài đặt hệ thống."),
        ("Gỡ Tidymint thì còn lại gì?", "Trên máy còn cài đặt, lịch sử dọn và dữ liệu của các công cụ Mint bạn đã bật, trong thư mục Library của bạn. Trên máy chủ còn những gì app đã gửi theo bảng ở trên, và thông tin key nếu bạn đã dùng thử hoặc mua. Không có file hay tên file."),
-       ("Vì sao miễn phí mà không bán dữ liệu?", "Dọn dẹp miễn phí, còn Tidymint Plus là phần trả tiền. Tidymint không có quảng cáo và không bán dữ liệu. Mã phần dọn dẹp công khai để ai cũng kiểm được.")],
+       ("Vì sao miễn phí mà không bán dữ liệu?", "Dọn dẹp miễn phí, còn Tidymint Plus là phần trả tiền. Tidymint không có quảng cáo và không bán dữ liệu.")],
   sources=[("Apple: Thay đổi cài đặt Quyền riêng tư & Bảo mật trên máy Mac (Truy cập toàn bộ ổ đĩa)", "https://support.apple.com/vi-vn/guide/mac-help/mchl211c911f/mac"),
            ("Apple: Xem hoạt động mạng trong Giám sát hoạt động", "https://support.apple.com/vi-vn/guide/activity-monitor/actmntr1006/mac"),
            ("Mã nguồn Tidymint trên GitHub (giấy phép MIT)", "https://github.com/HaiTrung-Workspace/tidymint")],
@@ -2095,42 +2109,48 @@ GUIDES.append(dict(
 ))
 
 GUIDES.append(dict(
-  lang="en", slug="tidymint-privacy", topic="start", date="2026-12-14", read="6 min read",
+  lang="en", slug="tidymint-privacy", topic="start", date="2026-12-30", read="6 min read",
   title="Does Tidymint Send Your Data Anywhere? | Tidymint",
   desc="A Mac cleaner can read your whole disk. Tidymint scans and cleans offline, with no account. See what the app sends, when, and what Plus needs to know.",
   crumb="Privacy",
   h1="What Does Tidymint Do With Your Data? Your Files Stay on Your Mac",
-  tldr="Tidymint scans and cleans <b>right on your Mac</b>, like a cleaner who works inside your home and takes none of your things. There is no account and there are no ads, and <b>scanning and cleaning work with Wi-Fi off</b>. Tidymint never receives your files, their names or what is in them. The app goes online to <b>check for a new version</b> (with a few usage statistics if you say yes), when <b>you send feedback</b>, and when you use <b>Tidymint Plus</b>: the trial, a key, iCloud sync. The cleaning code is public, so anyone can check.",
+  tldr="Tidymint scans and cleans <b>on your Mac</b>, and both work with Wi-Fi off. It never receives your files, their names or what is in them. No account, no ads. The app goes online only to <b>check for a new version</b>, when <b>you send feedback</b>, and when you use <b>Tidymint Plus</b>. Usage statistics go only if you say yes.",
   toc=[("why-access","Why a cleaner needs to read your whole disk"),("on-your-mac","How Tidymint works"),
        ("when-online","When Tidymint goes online"),("check-yourself","Check it yourself in 2 minutes"),
        ("website","What about the tidymint.app website?"),("faq","FAQ")],
   body="""
 <h2 id="why-access">Why a cleaner needs to read your whole disk</h2>
 <p>To find what is taking up space, a cleaner has to look inside folders macOS keeps hidden: caches, logs, and data from Chrome, Slack or Mail. macOS locks these folders until you grant <b>Full Disk Access</b> in <b>System Settings › Privacy &amp; Security</b>.</p>
-<p>Apple describes this permission as letting an app <b>access all files on your computer</b>, including data from Mail, Messages and Safari, and Time Machine backups. In other words, <b>choosing a cleaner means choosing who gets to look inside your Mac</b>. So \"does this app send anything out?\" is exactly the right question to ask.</p>
-
-<p>From 0.5.0 there is one more optional permission: <b>Accessibility</b>, used only by Mintangle (window tiling). Mintangle is off by default, and Tidymint never asks for this permission unless you turn it on. When on, the app uses it only to move and resize windows. It does not read their content or record your keystrokes.</p>
-<p>From 0.6.0, <b>Mintbar</b> (tidy menu bar) is off by default too. On macOS 27, when you turn it on, Mintbar asks for <b>Accessibility</b>, to see which apps have a menu bar icon and to open the one you pick from a group (it may click that icon for you, then puts the pointer back), and for <b>Screen Recording</b>, to take a picture of the menu bar icon of each app in a group. Only that icon's own slot is captured; the pictures stay on your Mac and are deleted when the app leaves the group or when you turn Mintbar off. On macOS 14 to 26, Mintbar needs no permission.</p>
-<p><b>Mintclip</b> (clipboard history) is off by default too. When you turn it on, Mintclip reads what you copy and keeps it on your Mac. macOS asks to allow pasting from other apps, and pasting straight in with a click also needs <b>Accessibility</b>. Password managers and the apps you choose are skipped.</p>
+<p>Apple describes this permission as letting an app <b>access all files on your computer</b>, including data from Mail, Messages and Safari, and Time Machine backups. So this page lists everything Tidymint reads and everything it sends.</p>
+<p>The Mint tools are off by default. A tool needs its own permission only once you turn it on:</p>
+<div class="tbl sends perms"><table>
+<tr><th>Tool</th><th>Permission</th><th>Used to</th></tr>
+<tr><td>Mintangle (window tiling)</td><td><b>Accessibility</b></td><td>Move and resize windows</td></tr>
+<tr><td>Mintbar (tidy menu bar), on macOS 27</td><td><b>Accessibility</b></td><td>See which apps have a menu bar icon and open the one you pick from a group. Tidymint may click that icon for you, then puts the pointer back</td></tr>
+<tr><td>Mintbar, on macOS 27</td><td><b>Screen Recording</b></td><td>Take a picture of the menu bar icon of each app in a group. Only that icon's own slot is captured. The pictures stay on your Mac and are deleted when the app leaves the group or when you turn Mintbar off</td></tr>
+<tr><td>Mintclip (clipboard history)</td><td>macOS asks to allow pasting from other apps. Pasting straight in with a click also needs <b>Accessibility</b></td><td>Keep what you copy, on your Mac. Password managers and the apps you choose are skipped</td></tr>
+</table></div>
+<p>With Accessibility, Tidymint does not read what is inside windows or record the keys you type. On macOS 14 to 26, Mintbar needs no permission.</p>
+<p>From macOS 27.3, macOS no longer asks for Accessibility by itself: you add Tidymint in System Settings. The steps are in <a href=\"{HOME}system-app-protection-override-mac/\">How to allow an app in System &amp; App Protection Override</a>.</p>
 <h2 id="on-your-mac">How Tidymint works: everything happens on your Mac</h2>
-<p>Think of Tidymint as <b>a cleaner working inside your home</b>: it walks through each room, notes what is big or old, and hands you a list. You mark what to throw out, and it carries those things to the Trash. It doesn't photograph your belongings for head office, and it takes none of your things.</p>
+<p>Think of <b>a cleaner working inside your home</b>: it walks through each room, notes what is big or old, and carries what you mark to the Trash. Nothing leaves the house.</p>
 <ol class="steps">
-<li><b>Scan:</b> Tidymint reads the <b>name, size and date</b> of files in the folders that usually fill up. The work runs on your Mac's own processor, with no internet needed.</li>
-<li><b>Find duplicates:</b> the app compares file contents by computing a \"fingerprint\" for each file, also on your Mac. Thumbnails come from macOS itself.</li>
+<li><b>Scan:</b> Tidymint reads the <b>name, size and date</b> of files in the folders that usually fill up. No internet needed.</li>
+<li><b>Find duplicates:</b> the app compares file contents with a \"fingerprint\" computed on your Mac. Thumbnails come from macOS.</li>
 <li><b>Clean:</b> whatever you select moves to the macOS <b>Trash</b>. Nothing is uploaded, and nothing is deleted outright. Changed your mind? Click Undo.</li>
 </ol>
-<p>Two features added in 0.5.2 read a little more, still only on your Mac:</p>
+<p>Two features read a little more, still only on your Mac:</p>
 <ul>
-<li><b>Hint when an app goes to the Trash</b> (off by default): when you turn it on, Tidymint watches the Trash folder while it is running. When an app lands there, it looks in your Library for folders named after that app's identifier. The notification shows the app's name and stays on your Mac. Nothing is ticked, moved or sent anywhere.</li>
-<li><b>Old project libraries:</b> Tidymint reads file names and dates inside the project folders you set in Settings, plus the working-copy folders of Codex and Cursor in your home folder, and asks macOS which folders running programs are working in, so a project in use is left alone.</li>
+<li><b>Hint when an app goes to the Trash</b> (off by default): while it runs, Tidymint watches the Trash folder. When an app lands there, it looks in your Library for folders named after that app's identifier, then shows a notification with the app's name. Nothing is ticked, moved or sent anywhere.</li>
+<li><b>Old project libraries:</b> Tidymint reads file names and dates inside the project folders you set in Settings, and in the working-copy folders of Codex and Cursor. It asks macOS which folders running programs are using, so a project in use is left alone.</li>
 </ul>
-<p>Tidymint has <b>no account</b> and <b>no ads</b>. No server receives your files or their names.</p>
 
 <h2 id="when-online">When Tidymint goes online</h2>
-<p>Only in these cases, and you know about each one:</p>
+<p>Tidymint connects only in these cases:</p>
 <div class="tbl sends"><table>
 <tr><th>When</th><th>What Tidymint does</th><th>What it sends</th></tr>
-<tr><td>Checking for updates</td><td>Asks update.tidymint.app for the latest version number (backup: tidymint.app, GitHub). The check runs by itself and has no off switch. Usage statistics go with it, once a day, only if you say yes: from 1.0.3, Tidymint asks once on Clean Now, and Settings › Updates and about › Share usage data changes your answer. Until you say yes, the app asks only tidymint.app (or GitHub, if the website does not answer) for the latest version number, and counts nothing. Requests to our servers are kept with their IP address for up to three months. The code that receives it is public in the repository</td><td>App version and macOS version, country, language, how long ago the app was installed, which tools are switched on, whether it opens at login, whether it shows in the menu bar, whether this is the first report, whether it was sent on a timer, how often they were used (each kind of clean, uninstalls, Undo, Empty Trash), whether the Mint tools introduction was shown and how many tools were switched on from it, which pages of the app were opened, which tools were used, whether the Plus window was shown and a link to the plans was clicked, which scans finished, how much junk a scan found (as one of three sizes), minutes the window was in use, items a clean could not move, from 1.0.2 with the reason (macOS refused, outside the safe area, already gone, or another reason), and Finder steps that failed (counted per day by the Mac's own calendar, from 1.0.1), how much was cleaned, whether Full Disk Access, Accessibility and Screen Recording are on, the color theme, whether updates install on quit, whether the Mac has an Apple or Intel chip, whether the copy is free, on trial or paid, and a random number for this copy of the app. Never files, file names or anything you type</td></tr>
+<tr><td>Checking for updates</td><td>Asks tidymint.app for the latest version number (backup: GitHub). The check runs by itself and has no off switch</td><td>Only the question. Nothing is counted</td></tr>
+<tr><td>Usage statistics, only if you say yes</td><td>Tidymint asks once on Clean Now. Settings › Updates and about › Share usage data changes your answer. With a yes, the daily update check goes through update.tidymint.app and carries the numbers. Requests to our servers are kept with their IP address for up to three months. The code that receives them is public in the repository</td><td>A few numbers, once a day, <a href=\"#usage-stats\">listed below</a>. Never files, file names or anything you type</td></tr>
 <tr><td>You answer "Is Tidymint helping you?" on Clean Now</td><td>Sends your answer (helpful, okay, not yet), the reasons you tick and the optional line you type</td><td>Those, plus app version, language and which tools are switched on. No email, no Mac model. Asked at most twice</td></tr>
 <tr><td>You click Send in Contact</td><td>Sends your feedback to the developer, who keeps it in a private Google Sheet</td><td>The email and message you typed. If you tick the box: app version, macOS version and Mac model</td></tr>
 <tr><td>You sign up for the newsletter</td><td>Records your sign-up</td><td>Your email and the consent text you clicked. Nothing is pre-ticked</td></tr>
@@ -2139,26 +2159,34 @@ GUIDES.append(dict(
 <tr><td>You turn on iCloud sync in Plus (off by default)</td><td>Writes your settings, or your Mintclip history, to your iCloud Drive</td><td>That data goes to your own iCloud, not through Tidymint's servers</td></tr>
 <tr><td>You click a link or the Download button</td><td>Opens the website, GitHub or social pages in your browser</td><td>The same as opening any website yourself. The Download button adds the version you are using</td></tr>
 </table></div>
-<p>Beyond these, Tidymint doesn't connect anywhere by itself. A script or Shortcut you add to the app does what you wrote in it. <b>Unplug, turn off Wi-Fi, and scanning and cleaning still work.</b></p>
+<p>Beyond these, Tidymint doesn't connect anywhere by itself. A script or Shortcut you add to the app does what you wrote in it.</p>
+<h3 id="usage-stats">What the usage statistics hold</h3>
+<ul>
+<li><b>Your Mac and this copy:</b> app and macOS version, country, language, Apple or Intel chip, how long ago the app was installed, whether the copy is free, on trial or paid, and a random number for this copy.</li>
+<li><b>What is switched on:</b> which tools, open at login, the menu bar icon, install on quit, the color theme, and whether Full Disk Access, Accessibility and Screen Recording are on.</li>
+<li><b>What you used:</b> which pages were opened, which tools were used, which scans finished, minutes the window was in use, and how often each kind of clean, uninstall, Undo and Empty Trash ran.</li>
+<li><b>What a clean did:</b> how much was cleaned, how much junk a scan found (as one of three sizes), items a clean could not move and why (macOS refused, outside the safe area, already gone, or another reason), and Finder steps that failed.</li>
+<li><b>Plus and the introduction:</b> whether the Plus window was shown and a link to the plans was clicked; whether the Mint tools introduction was shown and how many tools were switched on from it.</li>
+<li><b>The report itself:</b> whether it is the first one, and whether it was sent on a timer.</li>
+</ul>
+<p>Most are counted per day, by your Mac's own calendar.</p>
 
 <h2 id="check-yourself">Check it yourself in 2 minutes</h2>
-<p>You don't have to take our word for it:</p>
 <ol class="steps">
 <li><b>Turn off Wi-Fi</b>, open Tidymint, then scan and clean something. It all works the same.</li>
-<li>Open <b>Activity Monitor</b> and choose the <b>Network</b> tab. It lists each app with the data it has sent (Sent Bytes). Use Tidymint for a while and look at its row: the number barely moves.</li>
-<li><b>Read the code</b>: the source of Tidymint's cleaning core is public on <a href=\"https://github.com/HaiTrung-Workspace/tidymint\">GitHub</a> under the MIT license. You don't need to read code yourself: people who can, do, and anything odd would be visible.</li>
+<li>Open <b>Activity Monitor</b> and choose the <b>Network</b> tab. Use Tidymint for a while and look at its row: Sent Bytes barely moves.</li>
+<li><b>Read the code</b>: the source of Tidymint's cleaning core is public on <a href=\"https://github.com/HaiTrung-Workspace/tidymint\">GitHub</a> under the MIT license.</li>
 <li><b>Revoke access any time</b>: go to Privacy &amp; Security › Full Disk Access and turn Tidymint off. The app still runs; it just sees fewer folders.</li>
 </ol>
-<p><b>From 1.0.0 Tidymint is notarized by Apple</b>, which scans it for malware before release. Notarization is not a privacy audit.</p>
+<p><b>Tidymint is notarized by Apple</b>, which scans it for malware before release. Notarization is not a privacy audit.</p>
 
 <h2 id="website">What about the tidymint.app website?</h2>
-<p>To be fully transparent: <b>the website</b> uses Google Analytics to count visits, <b>only if you click Accept</b> on the cookie banner. Click Decline and no analytics cookies are stored.</p>
-<p>Cracked copies of paid cleaners are a known way password-stealing malware spreads. More on that in <a href=\"{HOME}cleanmymac-alternative/\">Free CleanMyMac alternatives</a>.</p>
+<p><b>The website</b> uses Google Analytics to count visits, <b>only if you click Accept</b> on the cookie banner. Click Decline and no analytics cookies are stored.</p>
 """,
-  faq=[("Does Tidymint read the contents of my files?", "When cleaning, mostly it reads only names, sizes and dates. It reads contents in two places: finding duplicates (to confirm two files are identical) and checking scripts in project folders you add yourself. The Mint tools read contents to do what you ask: Mintclip what you copy and text in images, Mintdrop a file to preview or convert it, Mintsort images and PDFs if you turn that on. All of that reading happens on your Mac."),
+  faq=[("Does Tidymint read the contents of my files?", "When cleaning, mostly it reads only names, sizes and dates. It reads contents in two places: finding duplicates (to confirm two files are identical) and checking scripts in project folders you add yourself. The Mint tools read what you hand them: Mintclip what you copy and text in images, Mintdrop a file to preview or convert it, Mintsort images and PDFs if you turn that on. All of it happens on your Mac."),
        ("Do I have to grant Full Disk Access?", "No. Without it Tidymint still runs, it just sees fewer folders, so it finds less space. You can turn the permission on or off at any time in System Settings."),
        ("What's left after I uninstall Tidymint?", "On your Mac: its settings, cleaning history and the data of the Mint tools you turned on, in your Library folder. On our servers: what the app sent, as in the table above, and key details if you started a trial or bought. Never files or their names."),
-       ("It's free. Is my data the product?", "No. Cleaning is free and Tidymint Plus is the paid part. Tidymint has no ads and does not sell your data. The cleaning code is public, so anyone can check.")],
+       ("It's free. Is my data the product?", "No. Cleaning is free and Tidymint Plus is the paid part. Tidymint has no ads and does not sell your data.")],
   sources=[("Apple: Change Privacy & Security settings on Mac (Full Disk Access)", "https://support.apple.com/guide/mac-help/mchl211c911f/mac"),
            ("Apple: View network activity in Activity Monitor", "https://support.apple.com/guide/activity-monitor/actmntr1006/mac"),
            ("Tidymint source code on GitHub (MIT license)", "https://github.com/HaiTrung-Workspace/tidymint")],
