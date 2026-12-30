@@ -4,38 +4,38 @@ All notable changes to Tidymint. Dates are release dates.
 
 ## 1.0.8 (2026-12-26)
 
-- Fix: macOS 27.3: Mintangle and Mintbar show the new steps to grant their permission in System Settings, where macOS no longer asks by itself
-- macOS 27.3: when macOS lets Tidymint control only the apps you chose, Mintangle and Mintbar say so and show how to allow every app
-- Fix: Mintdrop: Undo on the shelf takes the newest step that can still be undone; a step that cannot be undone no longer hides the ones before it
+- Fix: on macOS 27.3, Mintangle and Mintbar show the steps to grant their permission, now that macOS no longer asks
+- Improved: when macOS lets Tidymint control only some apps, Mintangle and Mintbar say so and show how to allow every app
+- Fix: Mintdrop: Undo on the shelf undoes the newest step it still can
 
 ## 1.0.7 (2026-12-23)
 
-- Fix: Mintclip: a copy made in an app on your Ignored apps list is no longer kept when you switch apps right after it, and the first copy after using such an app is kept again
-- Fix: Mintbar: Siri picked from a group on a second display is clicked on that display, instead of waiting a few seconds and clicking the one on the main display
-- Fix: Mintdrop: Undo answered with Cancel keeps the step so you can undo later, and undoing a compressed file moves nothing when another file has taken the original's place
-- With nobody at the Mac, Tidymint wakes it far less often
+- Fix: Mintclip: a copy from an app on your Ignored apps list is no longer kept, even when you switch apps right after
+- Fix: Mintbar: Siri picked from a group on a second display opens on that display
+- Fix: Mintdrop: an Undo you cancel keeps its step, so you can undo later
+- Improved: with nobody at the Mac, Tidymint wakes it far less often
 
 ## 1.0.6 (2026-12-19)
 
-- Clean by App finds Slack downloaded from slack.com, not only the App Store version
-- System Data says when macOS keeps the iPhone and iPad backups folder from Tidymint, with a button to the setting, instead of showing no backups
+- Improved: Clean by App finds Slack downloaded from slack.com, not only the App Store version
+- Improved: System Data says when macOS keeps the iPhone and iPad backups folder from Tidymint, with a button to the setting
 - Fix: Mintdrop: Undo and Quick actions on the shelf switch language with the app
 
 ## 1.0.5 (2026-12-17)
 
 - New: try every Plus feature for 14 days from the first time you open Tidymint. No card, nothing renews
-- A reminder two days before the trial ends, so nothing locks by surprise
+- New: a reminder two days before the trial ends, so nothing locks by surprise
 - Fix: Mintbar: Siri in a group opens its search bar again on macOS 27.3, and no longer takes Time Machine's icon
 
 ## 1.0.4 (2026-12-14)
 
-- The usage data question is shorter and says what it's for. The switch in Settings is now called Share usage data. Your earlier answer stays as it was
+- Improved: the switch in Settings is now called Share usage data. Your earlier answer stays as it was
 
 ## 1.0.3 (2026-12-14)
 
 - Usage numbers are sent only if you say yes. Tidymint asks once, and you can change it in Settings. Details in Privacy
-- Fix: Mintclip uses much less memory with many copied pictures, and the arrow keys keep the selected item in view
-- Fix: Clean Now also leaves out folders locked by their own permissions, and the message for an item that can't be moved no longer points only to Full Disk Access
+- Fix: Mintclip uses much less memory with many copied pictures
+- Fix: Clean Now also leaves out folders locked by their own permissions
 
 ## 1.0.2 (2026-12-11)
 
@@ -44,8 +44,8 @@ All notable changes to Tidymint. Dates are release dates.
 
 ## 1.0.1 (2026-12-05)
 
-- New: from this version, Tidymint updates in one click. It checks the download's signature and Apple notarization before replacing the app. By default the update installs when you quit; you can turn this off in Settings
-- New: What grew, on the Statistics page, lists the folders that grew by 100 MB or more over 1, 7 or 30 days. Measured once a day, and the record stays on your Mac. On a laptop running on battery, it waits for the charger
+- New: one-click updates. Tidymint checks the download's signature and Apple notarization, then installs when you quit. You can turn this off in Settings
+- New: What grew, on the Statistics page, lists the folders that grew by 100 MB or more over 1, 7 or 30 days. The record stays on your Mac
 - New: Clean by App lists Claude. Scratch folders of old Claude Code sessions are shown for you to review, never ticked. Conversation history and the Cowork virtual machine stay locked
 - New: System Data shows apps' temporary files and suggests a restart when the Mac has been on for a week with 10 GB or more of them. Tidymint never restarts the Mac
 - New: Clean Now offers the compiler module cache (clang, Swift)
@@ -53,8 +53,8 @@ All notable changes to Tidymint. Dates are release dates.
 - Fix: System Data shows swap again
 - Fix: a Mintbar group shows the current state of an icon, such as a VPN or Wi-Fi icon, instead of an old picture
 - Fix: Siri in a Mintbar group opens its small chat panel instead of full-screen voice mode
-- Fix: Undo on Duplicates and Clean Now puts the list back as it was, with only the files that really came back. After Empty Trash, the old "Put back" line goes away, and an app removed outside Tidymint leaves the Uninstall list
-- Fix: with Hold keys and drag on, removing Tidymint from Accessibility and adding it back while it runs no longer stops the mouse on the whole Mac. The option comes back by itself once macOS allows it again
+- Fix: Undo on Duplicates and Clean Now puts the list back as it was, with only the files that really came back
+- Fix: with Hold keys and drag on, removing Tidymint from Accessibility and adding it back while it runs no longer stops the mouse on the whole Mac
 
 ## 1.0.0 (2026-11-22)
 
@@ -98,8 +98,8 @@ All notable changes to Tidymint. Dates are release dates.
 - Duplicates recognises copies that macOS made without using extra space (APFS clones). Removing one frees nothing, so Tidymint never picks it for removal
 - The Uninstaller also removes the extension folders of the app being removed. Extensions of apps that are still installed are no longer called leftovers
 - Safer: Space Lens no longer lets you move the home folder's own Library, Desktop, Documents or Trash folders to the Trash, and Empty Trash no longer freezes the window on a large Trash
-- Fixed: moving files from Desktop and Documents synced with iCloud to the Trash could fail with error 513. The Trash page also counts the iCloud Drive Trash
-- Fixed: the app could quit after cleaning, or after uninstalling the last app in the list
+- Fix: moving files from Desktop and Documents synced with iCloud to the Trash could fail with error 513. The Trash page also counts the iCloud Drive Trash
+- Fix: the app could quit after cleaning, or after uninstalling the last app in the list
 
 ## 0.4.0 (2026-11-05)
 
@@ -108,15 +108,15 @@ All notable changes to Tidymint. Dates are release dates.
 - New: the Uninstaller has a search box, remembers how you sorted it, and also finds the app's own cache and temp folders in /private/var/folders
 - New: switches in Settings to hide the menu bar icon and to turn off the daily check for a new version (Check Now still works). Add files or folders to the Ignore List yourself
 - New: Space Lens can also map an external drive that is plugged in
-- Fixed: the Trash page could count a folder on an external drive that Finder does not treat as Trash, so the number stayed the same after emptying. It now shows what is left on each drive
+- Fix: the Trash page could count a folder on an external drive that Finder does not treat as Trash, so the number stayed the same after emptying. It now shows what is left on each drive
 
 ## 0.3.8 (2026-11-04)
 
 - New: Duplicates and Large & Old Files can also scan external drives and extra folders you add in Settings. When the same file is on your Mac and on a drive, you choose which copy to keep
 - New: a one-line question on Clean Now after two weeks of use, "Is Tidymint helping you?". One click, no email, asked at most twice
 - New look for the Scan button: the mint leaf, with the word showing when you hover
-- Fixed: Ignore in the Uninstaller and in Duplicates did not take effect, so an ignored file could still go to the Trash
-- Fixed: the Trash page counts drives too, Undo goes away once you empty the Trash, Uninstall waits until related files are listed, and the month viewer frees space right after the Trash is emptied
+- Fix: Ignore in the Uninstaller and in Duplicates did not take effect, so an ignored file could still go to the Trash
+- Fix: the Trash page counts drives too, Undo goes away once you empty the Trash, Uninstall waits until related files are listed, and the month viewer frees space right after the Trash is emptied
 - The daily update check now goes through update.tidymint.app and is counted by app and macOS version only; nothing else about your Mac is sent (see Privacy)
 
 ## 0.3.7 (2026-11-03)

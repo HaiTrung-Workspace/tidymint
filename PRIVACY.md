@@ -2,7 +2,7 @@
 
 The Tidymint app does its work on your Mac and shows no ads. It never sends your files, their names or what is in them anywhere, except Mintclip's iCloud sync if you turn it on. The website tidymint.app is covered separately below.
 
-## What leaves your Mac
+## What you choose to send
 
 From **Contact**, the newsletter invitation, or the "Is Tidymint helping you?" card on Clean Now, only what you choose to send:
 
@@ -16,13 +16,32 @@ From **Contact**, the newsletter invitation, or the "Is Tidymint helping you?" c
 
 Submissions are stored in a private Google Sheet owned by the developer. If you answer the "Is Tidymint helping you?" card while offline, the answer is kept on your Mac and sent the next time the app opens (at most 5 tries).
 
-## Update check and usage statistics
+## Update check
 
-From 1.0.3, the usage numbers are sent only if you say yes. A card on Clean Now asks once, and Settings > Updates and about > Share usage data changes your answer at any time. Until you answer, and after a no, nothing is counted, the update check asks only tidymint.app for the latest version number (or GitHub, if the website does not answer), and a new version is downloaded straight from GitHub. Turning it off also clears the numbers waiting on your Mac and the random id. Your first answer starts a new random id, so what an earlier version sent before asking is not tied to what is sent with your yes. Your answer is kept on your Mac only, with when you gave it, where (the card or Settings) and which version of the question you answered; if what is sent changes, you are asked again.
+The app checks for updates by itself. It asks tidymint.app for the latest version number, or GitHub if the website does not answer. A new version is downloaded in the background, straight from GitHub, and installed when you quit Tidymint, unless you turn this off in Settings.
 
-The app checks for updates by itself. With your yes, it adds a few usage numbers once a day: the app and macOS version, your language and country, how long it has been installed, which tools are switched on, whether it opens at login and shows in the menu bar, whether this is the first report and whether it was sent on a timer, which tools you use and how much (each kind of clean, uninstalls, Undo, Empty Trash), how much was cleaned, whether the Mint tools introduction was shown and how many tools were switched on from it, and whether this copy is free, on trial or paid. From 1.0.1 it also counts, per day by the Mac's own calendar, which pages of the app you open, which tools you use, whether the Plus window was shown and a link to the plans was clicked, which scans finish, how much junk a scan finds (as one of three sizes), how many minutes the window is in use (in front, with a key press or pointer move in the last two minutes), how many items a clean could not move (from 1.0.2 with the reason: macOS refused, outside the safe area, already gone, or another reason) and how many Finder steps failed. It also says whether Full Disk Access, Accessibility and Screen Recording are on, which color theme you use, whether updates install on quit, and whether the Mac has an Apple or Intel chip. They travel under a random id for this install, never your name. Never files, file names, or anything you type or copy. Requests are kept with their IP address for up to three months.
+## Usage statistics, only if you say yes
 
-From 1.0.1, a new version is downloaded in the background and installed when you quit Tidymint, unless you turn this off in Settings. With usage counts on, the download goes through update.tidymint.app, which counts it, then comes from GitHub; with them off, it comes straight from GitHub.
+A card on Clean Now asks once. Settings > Updates and about > Share usage data changes your answer at any time.
+
+- **Until you answer, and after a no:** nothing is counted.
+- **With a yes:** once a day the update check goes through update.tidymint.app and carries the numbers below. The download of a new version also goes through update.tidymint.app, which counts it, then comes from GitHub.
+- **Turning it off** also clears the numbers waiting on your Mac and the random id.
+- **Your first answer starts a new random id**, so what a version that did not ask sent is not tied to what is sent with your yes.
+- **Your answer is kept on your Mac only**, with when you gave it, where (the card or Settings) and which version of the question you answered. If what is sent changes, you are asked again.
+
+What is sent, under a random id for this install, never your name:
+
+- **Your Mac and this copy:** the app and macOS version, your language and country, whether the Mac has an Apple or Intel chip, how long the app has been installed, and whether this copy is free, on trial or paid.
+- **What is switched on:** which tools, whether the app opens at login and shows in the menu bar, whether updates install on quit, which color theme you use, and whether Full Disk Access, Accessibility and Screen Recording are on.
+- **What you use:** which pages of the app you open, which tools you use and how much (each kind of clean, uninstalls, Undo, Empty Trash), which scans finish, and how many minutes the window is in use (in front, with a key press or pointer move in the last two minutes).
+- **What a clean did:** how much was cleaned, how much junk a scan finds (as one of three sizes), how many items a clean could not move and why (macOS refused, outside the safe area, already gone, or another reason), and how many Finder steps failed.
+- **Plus and the introduction:** whether the Plus window was shown and a link to the plans was clicked; whether the Mint tools introduction was shown and how many tools were switched on from it.
+- **The report itself:** whether this is the first report and whether it was sent on a timer.
+
+Most are counted per day, by the Mac's own calendar. Never files, file names, or anything you type or copy. Requests are kept with their IP address for up to three months.
+
+Versions 1.0.0 to 1.0.2 sent these numbers without asking first.
 
 ## Tidymint Plus: trial, keys and purchases
 
@@ -38,24 +57,39 @@ The trial and a key only need to recognise your Mac: no name, no account.
 
 **Purchase.** Payment is handled by Polar. Tidymint never sees your full card number. Polar shows Tidymint your email, what you bought, and your name, billing address and tax ID if you gave them. The order also notes which tool led you to the purchase page. This is used to help you when you write, and to count which tools are bought.
 
-## Accessibility permission (Mintangle, from 0.5.0)
+## Permissions of the Mint tools
 
-Mintangle is off by default. Only when you turn it on does Tidymint ask macOS for Accessibility permission. It uses it to read the position and size of windows and to move or resize them: the front window when you press a Mintangle shortcut, and the window under the pointer when you click and drag it (to know whether it reaches a screen edge). It does not read what is inside windows and does not record the keys you type: shortcuts are registered with macOS, which tells Tidymint only when one of its own shortcuts is pressed. When you set a shortcut, Tidymint reads the shortcut settings of your other apps to warn you if the keys are already taken, keeping only the key combinations, on your Mac. Nothing is sent anywhere. Apple notes that this permission is broad, so you can turn Mintangle off, or switch Tidymint off in System Settings > Privacy & Security > Accessibility, at any time. Mintdrop needs no extra permission: while the mouse button is held it checks whether files are being dragged, and only then follows the pointer, to notice a shake.
+Every Mint tool is off by default and needs its permission only once you turn it on.
 
-## Mintbar: Accessibility and Screen Recording (from 0.6.0)
+### Mintangle: Accessibility
 
-Mintbar is off by default. On macOS 14 to 26 it needs no permission and reads nothing from the screen. On macOS 27, when you turn it on, Tidymint asks for two permissions:
+- **Used to** read the position and size of windows and to move or resize them: the front window when you press a Mintangle shortcut, and the window under the pointer when you click and drag it (to know whether it reaches a screen edge).
+- **Never** reads what is inside windows or records the keys you type. Shortcuts are registered with macOS, which tells Tidymint only when one of its own shortcuts is pressed.
+- **When you set a shortcut**, Tidymint reads the shortcut settings of your other apps to warn you if the keys are already taken. It keeps only the key combinations, on your Mac.
+
+Nothing is sent anywhere. Mintdrop needs no extra permission: while the mouse button is held it checks whether files are being dragged, and only then follows the pointer, to notice a shake.
+
+### Mintbar: Accessibility and Screen Recording
+
+On macOS 14 to 26 Mintbar needs no permission and reads nothing from the screen. On macOS 27 it needs two:
 
 - **Accessibility**: to see which apps have an icon in the menu bar and where each icon is, and to open the icon you pick from a group. To open it, Tidymint may click that icon for you and then puts the pointer back where it was. A click on the clock is passed on the same way while icons are hidden, because macOS would otherwise ignore it. Tidymint does not read what is inside windows and does not record the keys you type.
 - **Screen Recording**: to take a picture of the menu bar icon of each app you put in a group. Only that icon's own slot in the menu bar is captured, and only while the icon is in view. The pictures are kept in `~/Library/Application Support/Tidymint/mintbar-icons/` and are deleted when the app leaves its last group or when you turn Mintbar off.
 
 Tidymint also reads (and never changes) the macOS Menu Bar settings, to list the apps whose "Allow in the Menu Bar" switch is off. The names of the apps that have menu bar icons are kept in Tidymint's settings. Nothing is sent anywhere.
 
-## Mintclip (clipboard history)
+### Giving and taking back Accessibility
 
-Mintclip is off by default. When you turn it on, it keeps what you copy on your Mac so you can paste it again. Its iCloud sync is a separate switch, also off by default; only then does your copy history travel through your own iCloud to your other Macs. None of it goes to Tidymint, and it is never part of the settings backup.
+Apple notes that this permission is broad. You can turn the tool off at any time, or take the permission back in System Settings > Privacy & Security:
 
-## Trash hint and project folders (from 0.5.2)
+- **macOS 27.3 and later:** macOS shows no prompt. You add Tidymint yourself in System & App Protection Override, for every app or only for the apps you choose. Mintbar needs every app, because it reads the menu bar icons of every app. To take the permission back, select Tidymint there and click the minus button.
+- **Earlier versions:** Tidymint asks macOS for the permission when you turn the tool on. To take it back, open Accessibility and switch Tidymint off.
+
+### Mintclip (clipboard history)
+
+When you turn it on, it keeps what you copy on your Mac so you can paste it again. Its iCloud sync is a separate switch, also off by default; only then does your copy history travel through your own iCloud to your other Macs. None of it goes to Tidymint, and it is never part of the settings backup.
+
+## Trash hint and project folders
 
 The hint shown when an app goes to the Trash is off by default. When you turn it on, Tidymint watches the Trash folder while it is running, and when an app lands there it looks in your Library for folders named after that app's identifier. It needs Full Disk Access to see the Trash. The notification shows the app's name and stays on your Mac. Nothing is ticked, moved or sent anywhere.
 
