@@ -2195,27 +2195,26 @@ GUIDES.append(dict(
 ))
 
 GUIDES.append(dict(
-  lang="vi", slug="an-toan", topic="start", date="2026-11-22", read="7 phút đọc",
+  lang="vi", slug="an-toan", topic="start", date="2026-12-30", read="7 phút đọc",
   title="Tidymint có an toàn không? Bằng chứng và cách tự kiểm",
   desc="Tidymint dọn vào Thùng rác, file không rời máy, lõi mã nguồn mở. Xem ai đã kiểm, mỗi bản mới qua bước nào, và cách bạn tự kiểm tra.",
   crumb="An toàn và minh bạch",
-  h1="Tidymint có an toàn không? Đây là bằng chứng, và cách bạn tự kiểm",
-  tldr="App dọn máy được đọc cả ổ đĩa, nên bạn cần biết nó làm gì. Bài này gom đủ: <b>5 lời hứa</b> kèm cách tự kiểm, <b>ai đã kiểm Tidymint</b> (trên VirusTotal, 66 phần mềm diệt virus cùng quét, không phần mềm nào báo vấn đề) và <b>các bước mỗi bản cập nhật phải đi qua</b>. Không cần rành công nghệ, mỗi mục đều có hướng dẫn từng bước.",
+  h1="Tidymint có an toàn không? Bằng chứng, và cách tự kiểm",
+  tldr="App dọn máy được đọc cả ổ đĩa, nên bạn cần biết nó làm gì. Trang này có <b>5 lời hứa</b> kèm cách tự kiểm, <b>ai đã kiểm Tidymint</b> (trên VirusTotal, hơn 60 phần mềm diệt virus cùng quét, không phần mềm nào báo vấn đề) và <b>các bước mỗi bản cập nhật phải đi qua</b>.",
   toc=[("loi-hua", "5 lời hứa của Tidymint, và cách kiểm tra"), ("ai-da-kiem", "Những ai đã kiểm tra Tidymint"), ("quy-trinh", "Một bản mới phải qua những bước nào"), ("tu-kiem-file", "Cách bạn tự kiểm file vừa tải về"), ("khong-dung", "Những thứ Tidymint không bao giờ đụng"), ("chua-co", "Tidymint chưa có gì?"), ("nhat-ky", "Nhật ký minh bạch"), ("bao-loi", "Thấy lỗi bảo mật?"), ("faq", "Câu hỏi thường gặp")],
   body="""
 <h2 id="loi-hua">5 lời hứa của Tidymint, và cách kiểm tra</h2>
-<p>Không chỉ nghe lời nói, hãy nhìn vào hành động.</p>
 <div class="tbl"><table>
 <tr><th>Lời hứa</th><th>Tidymint làm thế nào</th><th>Bạn tự kiểm thế nào</th></tr>
-<tr><td><b>Dọn nhầm vẫn lấy lại được</b></td><td>Dọn không xoá thẳng thứ gì: mọi dữ liệu chỉ vào Thùng rác của macOS. Nút Hoàn tác trả lần dọn gần nhất về đúng chỗ cũ (trừ khi bạn đã xoá trong đó, tất nhiên rồi). Đổ Thùng rác, Tidymint luôn xác nhận lại trước. <b>Một ngoại lệ, tắt sẵn:</b> Tự dọn Thùng rác của Plus trọn gói. Khi bạn bật, nó tự xoá hẳn món cũ trong Thùng rác, không lấy lại được. Lúc bật, app hỏi trước nếu có món bị xoá ngay. Nó chừa món vào Thùng rác chưa đủ một ngày và món của lần dọn còn Hoàn tác được.</td><td>Dọn thử một mục nhỏ, kiểm tra Thùng rác trong Finder. Bấm Hoàn tác: mọi thứ về chỗ cũ.</td></tr>
+<tr><td><b>Dọn nhầm vẫn lấy lại được</b></td><td>Dọn không xoá thẳng thứ gì: mọi dữ liệu chỉ vào Thùng rác của macOS. Nút Hoàn tác trả lần dọn gần nhất về đúng chỗ cũ, khi đồ còn trong Thùng rác. Đổ Thùng rác, Tidymint luôn xác nhận lại trước. <b>Một ngoại lệ, tắt sẵn:</b> Tự dọn Thùng rác của Plus trọn gói tự xoá hẳn món cũ trong Thùng rác, không lấy lại được. Lúc bật, app hỏi trước nếu có món bị xoá ngay. Nó chừa món vào Thùng rác chưa đủ một ngày và món của lần dọn còn Hoàn tác được.</td><td>Dọn thử một mục nhỏ, kiểm tra Thùng rác trong Finder. Bấm Hoàn tác: mọi thứ về chỗ cũ.</td></tr>
 <tr><td><b>Không đụng đồ riêng tư</b></td><td>Thư viện Ảnh, Mail, mật khẩu (Keychain), iCloud Drive và thư mục đám mây không bao giờ được đưa ra dọn. Trong Dọn theo ứng dụng, tin nhắn và đăng nhập bị khoá, Tidymint tuyệt đối không đọc hay đụng tới.</td><td>Danh sách thư mục cấm nằm công khai trong mã nguồn (biến <code>neverBase</code>). Mục bị khoá hiện biểu tượng ổ khoá trong app.</td></tr>
 <tr><td><b>File không rời máy</b></td><td>Quét và dọn chạy ngay trên máy, tắt mạng vẫn chạy. App tự kiểm bản mới. Vài số liệu sử dụng chỉ đi kèm, mỗi ngày một lần, khi bạn đồng ý. Dùng thử, key và đồng bộ iCloud của Plus cũng cần mạng. Góp ý chỉ đi khi bạn tự gửi.</td><td>Tắt Wi-Fi rồi quét thử. Chi tiết và cách xem lưu lượng mạng: <a href="{HOME}quyen-rieng-tu-tidymint/">Tidymint có gửi dữ liệu đi không</a>.</td></tr>
 <tr><td><b>Không chạy ngầm quyền quản trị</b></td><td>Tidymint không cài tiến trình chạy ngầm với quyền cao nhất của máy. Khi gỡ app cài cho mọi tài khoản (ví dụ app từ App Store), chính macOS hỏi mật khẩu trong cửa sổ của hệ thống, Tidymint không thấy mật khẩu.</td><td>Trang đánh giá độc lập <a href="https://arewecleanyet.org/apps/tidymint/">AreWeCleanYet</a> ghi Tidymint ở mục chạy quyền cao: <b>Never</b> (không bao giờ).</td></tr>
-<tr><td><b>Dọn dẹp miễn phí, lõi mã nguồn mở</b></td><td>Không tài khoản, không quảng cáo. Mã phần dọn dẹp công khai theo giấy phép MIT. Các công cụ Mint và Tidymint Plus là mã đóng.</td><td>Mã phần dọn dẹp công khai trên <a href="https://github.com/HaiTrung-Workspace/tidymint">GitHub</a>. Bạn không đọc code cũng không sao: ai rành đọc được, có gì bất thường cộng đồng sẽ thấy.</td></tr>
+<tr><td><b>Dọn dẹp miễn phí, lõi mã nguồn mở</b></td><td>Không tài khoản, không quảng cáo. Mã phần dọn dẹp công khai theo giấy phép MIT. Các công cụ Mint và Tidymint Plus là mã đóng.</td><td>Mã phần dọn dẹp công khai trên <a href="https://github.com/HaiTrung-Workspace/tidymint">GitHub</a>.</td></tr>
 </table></div>
 
 <h2 id="ai-da-kiem">Những ai đã kiểm tra Tidymint</h2>
-<p>Đây là những nơi độc lập, không do Tidymint điều hành. Bấm vào để xem tận nơi.</p>
+<p>Đây là những nơi độc lập, không do Tidymint điều hành.</p>
 <div class="tbl"><table>
 <tr><th>Nơi</th><th>Họ làm gì</th><th>Kết quả</th></tr>
 <tr><td><a href="https://www.virustotal.com/gui/file/3e75cacff736585dff46920b68cd44463980b09a3f112e54600eb75f2bcdefc8">VirusTotal</a></td><td>Dịch vụ của Google, cho hơn 60 phần mềm diệt virus cùng quét một file</td><td>File cài bản 1.0.8: <b>0/67</b>, không phần mềm nào phát hiện bất kì thứ gì gây hại cho Mac của bạn (quét 26/12/2026)</td></tr>
@@ -2228,9 +2227,9 @@ GUIDES.append(dict(
 <h2 id="quy-trinh">Một bản Tidymint mới phải qua những bước nào</h2>
 <ol class="steps">
 <li><b>Không để người dùng "thử nghiệm" tính năng chưa hoàn thiện.</b></li>
-<li><b>Mỗi file cài có một "dấu vân tay"</b> (mã SHA-256) ghi trên trang phát hành. File bị sửa dù chỉ một chút thì dấu vân tay đổi hẳn. So dấu vân tay của file bạn tải với dòng ghi trên trang (cách làm ở mục dưới) là biết file có đúng bản gốc không.</li>
-<li><b>Quét VirusTotal</b> và đưa link kết quả lên trang phát hành (đã áp dụng từ bản 0.3.6).</li>
-<li><b>Ký Developer ID và gửi Apple công chứng</b> (áp dụng từ bản 1.0.0).</li>
+<li><b>Mỗi file cài có một "dấu vân tay"</b> (mã SHA-256) ghi trên trang phát hành. File bị sửa dù chỉ một chút thì dấu vân tay đổi hẳn, nên khớp dấu vân tay là đúng bản gốc (cách so ở mục dưới).</li>
+<li><b>Quét VirusTotal</b> và đưa link kết quả lên trang phát hành.</li>
+<li><b>Ký Developer ID và gửi Apple công chứng.</b></li>
 <li><b>Ghi chú thay đổi bằng lời dễ hiểu</b> trên trang <a href="{HOME}lich-su-cap-nhat/">Lịch sử cập nhật</a>. Nhãn của mỗi bản đã phát hành được khoá trên GitHub, không xoá hay dời được.</li>
 </ol>
 
@@ -2252,26 +2251,26 @@ GUIDES.append(dict(
 </ul>
 
 <h2 id="nhat-ky">Nhật ký minh bạch</h2>
-<p>Mỗi bước làm Tidymint đáng tin hơn đều được ghi ở đây, mới nhất trên cùng.</p>
+<p>Việc đã kiểm, bản đã phát hành và thay đổi trong kho mã, mới nhất trên cùng. Từ 1.0.0, mọi bản đều ký Developer ID, được Apple công chứng và build trên máy của nhà phát triển.</p>
 <ul>
-<li><b>26/12/2026</b>: Phát hành 1.0.8, VirusTotal quét 0/67. Ký Developer ID, được Apple công chứng, build trên máy của nhà phát triển.</li>
-<li><b>23/12/2026</b>: Phát hành 1.0.7, VirusTotal quét 0/66. Ký Developer ID, được Apple công chứng, build trên máy của nhà phát triển.</li>
-<li><b>19/12/2026</b>: Phát hành 1.0.6, VirusTotal quét 0/66. Ký Developer ID, được Apple công chứng, build trên máy của nhà phát triển.</li>
-<li><b>17/12/2026</b>: Phát hành 1.0.5, VirusTotal quét 0/64. Ký Developer ID, được Apple công chứng, build trên máy của nhà phát triển.</li>
-<li><b>14/12/2026</b>: Phát hành 1.0.4, VirusTotal quét 0/66. Ký Developer ID, được Apple công chứng, build trên máy của nhà phát triển.</li>
-<li><b>14/12/2026</b>: Phát hành 1.0.3, VirusTotal quét 0/65. Ký Developer ID, được Apple công chứng, build trên máy của nhà phát triển.</li>
-<li><b>11/12/2026</b>: Phát hành 1.0.2, VirusTotal quét 0/65. Ký Developer ID, được Apple công chứng, build trên máy của nhà phát triển.</li>
-<li><b>05/12/2026</b>: Phát hành 1.0.1, VirusTotal quét 0/66. Thêm cập nhật một chạm: trước khi thay app, Tidymint kiểm chữ ký Developer ID và công chứng Apple của file tải về. Ký Developer ID, được Apple công chứng, build trên máy của nhà phát triển.</li>
-<li><b>22/11/2026</b>: Phát hành 1.0.0, VirusTotal quét 0/66. Đây là bản đầu tiên ký Developer ID và được Apple công chứng. Build trên máy của nhà phát triển.</li>
-<li><b>15/11/2026</b>: Phát hành 0.6.0, VirusTotal quét 0/66. Thêm Mintbar (gom icon menu bar vào nhóm, tắt sẵn), diện mạo mới và phím chuyển trang. Trước khi phát hành, phần thay đổi được rà theo 7 nhóm, mỗi nhóm kiểm hai lượt độc lập: 17 điểm được nêu, 10 điểm sửa ngay trong bản này (trong đó có Hoàn tác xoá sổ ghi cả khi một mục chưa trả về được), các điểm còn lại để bản sau.</li>
-<li><b>15/11/2026</b>: Mã các công cụ Mint (Mintangle, Mintdrop, Mintbar) không còn nằm trong kho công khai, kể cả trong lịch sử các bản 0.5.0 đến 0.5.2. Lõi dọn dẹp vẫn mở. App và file tải của các phiên bản không đổi, mã SHA-256 giữ nguyên. Mã commit của các bản này trong kho thay đổi do việc gỡ.</li>
-<li><b>12/11/2026</b>: Gỡ mã một tính năng chưa phát hành khỏi kho công khai. Phần mã của tính năng sắp xếp thư mục được gỡ khỏi kho mã, kể cả trong lịch sử các bản 0.3.6 đến 0.5.2. Tính năng này luôn bị ẩn trong mọi bản đã phát hành, nên app và file tải của các phiên bản không đổi, mã SHA-256 giữ nguyên. Mã commit của các bản này trong kho thay đổi do việc gỡ.</li>
-<li><b>10/11/2026</b>: Phát hành 0.5.2, VirusTotal quét 0/66. Thêm mô hình AI chạy trên máy vào Dọn theo ứng dụng, thư viện của dự án bỏ yên vào Dọn ngay, và gợi ý (tắt sẵn) khi kéo app vào Thùng rác. Trước khi phát hành, phần thay đổi được rà theo 7 nhóm, mỗi nhóm kiểm độc lập: 39 điểm được nêu, 28 điểm sửa ngay trong bản này (trong đó có lỗi Gỡ app tick sẵn thư mục của app khác có mã gần giống, và Hoàn tác thiếu mục khi thư mục cha và con cùng được dọn), các điểm nhỏ còn lại để bản sau. Dựng trên máy của GitHub, tự quét VirusTotal và tự cập nhật Homebrew trong quy trình phát hành.</li>
-<li><b>06/11/2026</b>: Phát hành 0.5.1, VirusTotal quét 0/66. Bản vá 2 lỗi hiển thị (nút Chọn mọi bản thừa ở File trùng, Thùng rác trống vẫn báo vài KB); phần thay đổi được kiểm độc lập trước khi phát hành, lỗi duy nhất tìm thấy nằm ở chế độ chụp ảnh minh hoạ và đã sửa. Dựng trên máy của GitHub, tự quét VirusTotal và tự cập nhật Homebrew trong quy trình phát hành.</li>
-<li><b>06/11/2026</b>: Phát hành 0.5.0, VirusTotal quét 0/67. Bản này được rà code theo 7 nhóm file trước khi khoá, rồi kiểm độc lập lại từng mục (34 mục báo, không mục nào bị bác; sửa 13 mục mức cao và vừa, các mục nhẹ còn lại để bản sau). Dựng trên máy của GitHub và tự quét VirusTotal trong quy trình phát hành. Mintangle cần quyền Trợ năng, chỉ khi bạn tự bật; chi tiết trong Chính sách quyền riêng tư. Thêm một lớp chặn: Bản đồ ổ đĩa luôn từ chối chuyển vào Thùng rác các thư mục chuẩn của máy (như Library, Documents) và gốc iCloud Drive.</li>
-<li><b>05/11/2026</b>: Phát hành 0.4.0, VirusTotal quét 0/65. Bản này được rà mã độc lập trước khi khoá (tìm 9 lỗi, sửa 7 lỗi mức vừa và nhẹ, không lỗi nào phạm lời hứa của app). Máy build của GitHub quá tải nên bản này được build trên máy của nhà phát triển, từ đúng nhãn v0.4.0 trong kho mã, rồi tải lên VirusTotal để quét trước khi công khai. Sửa lỗi có từ bản trước: trang Thùng rác có thể đếm cả một thư mục trên ổ rời mà Finder không coi là Thùng rác.</li>
-<li><b>04/11/2026</b>: Phát hành 0.3.8, VirusTotal quét 0/66. Bản này được rà mã độc lập trước khi khoá (ba lượt, tìm và sửa 5 lỗi mức vừa và nhẹ ở lượt cuối), dựng trên máy của GitHub và tự quét VirusTotal trong quy trình phát hành. Sửa lỗi có từ bản trước: file đã Bỏ qua ở Gỡ app và File trùng vẫn có thể bị đưa vào Thùng rác.</li>
-<li><b>03/11/2026</b>: Phát hành 0.3.7, VirusTotal quét 0/65. Bản này sửa một lỗi có từ 0.3.6: mục Telegram trong Dọn theo ứng dụng có thể liệt kê lẫn vài file cơ sở dữ liệu của chính Telegram (không có đuôi file) cùng ảnh, video. Không file nào được chọn sẵn và mọi thứ chỉ vào Thùng rác nên vẫn hoàn tác được; 0.3.7 chặn hẳn.</li>
+<li><b>26/12/2026</b>: Phát hành 1.0.8, VirusTotal 0/67.</li>
+<li><b>23/12/2026</b>: Phát hành 1.0.7, VirusTotal 0/66.</li>
+<li><b>19/12/2026</b>: Phát hành 1.0.6, VirusTotal 0/66.</li>
+<li><b>17/12/2026</b>: Phát hành 1.0.5, VirusTotal 0/64.</li>
+<li><b>14/12/2026</b>: Phát hành 1.0.4, VirusTotal 0/66.</li>
+<li><b>14/12/2026</b>: Phát hành 1.0.3, VirusTotal 0/65.</li>
+<li><b>11/12/2026</b>: Phát hành 1.0.2, VirusTotal 0/65.</li>
+<li><b>05/12/2026</b>: Phát hành 1.0.1, VirusTotal 0/66. Từ bản này có cập nhật một chạm: trước khi thay app, Tidymint kiểm chữ ký Developer ID và công chứng Apple của file tải về.</li>
+<li><b>22/11/2026</b>: Phát hành 1.0.0, VirusTotal 0/66. Bản đầu tiên ký Developer ID và được Apple công chứng.</li>
+<li><b>15/11/2026</b>: Phát hành 0.6.0, VirusTotal 0/66. Rà theo 7 nhóm, mỗi nhóm hai lượt độc lập: nêu 17 điểm, sửa 10 điểm trong bản này, còn lại để bản sau.</li>
+<li><b>15/11/2026</b>: Mã các công cụ Mint (Mintangle, Mintdrop, Mintbar) không còn nằm trong kho công khai, kể cả trong lịch sử các bản 0.5.0 đến 0.5.2. Lõi dọn dẹp vẫn mở. File tải của mọi phiên bản không đổi, mã SHA-256 giữ nguyên; mã commit của các bản này thay đổi do việc gỡ.</li>
+<li><b>12/11/2026</b>: Gỡ mã của một tính năng chưa phát hành (sắp xếp thư mục) khỏi kho công khai, kể cả trong lịch sử các bản 0.3.6 đến 0.5.2. Tính năng này luôn bị ẩn trong mọi bản đã phát hành, nên file tải không đổi, mã SHA-256 giữ nguyên; mã commit của các bản này thay đổi do việc gỡ.</li>
+<li><b>10/11/2026</b>: Phát hành 0.5.2, VirusTotal 0/66. Rà theo 7 nhóm, mỗi nhóm kiểm độc lập: nêu 39 điểm, sửa 28 điểm trong bản này, các điểm nhỏ còn lại để bản sau. Dựng trên máy của GitHub.</li>
+<li><b>06/11/2026</b>: Phát hành 0.5.1, VirusTotal 0/66. Bản vá 2 lỗi hiển thị, được kiểm độc lập trước khi phát hành. Dựng trên máy của GitHub.</li>
+<li><b>06/11/2026</b>: Phát hành 0.5.0, VirusTotal 0/67. Rà theo 7 nhóm file, kiểm độc lập lại từng mục: 34 mục báo, sửa 13 mục mức cao và vừa, các mục nhẹ để bản sau. Dựng trên máy của GitHub. Thêm một lớp chặn: Bản đồ ổ đĩa luôn từ chối chuyển vào Thùng rác các thư mục chuẩn của máy (như Library, Documents) và gốc iCloud Drive.</li>
+<li><b>05/11/2026</b>: Phát hành 0.4.0, VirusTotal 0/65. Rà mã độc lập: tìm 9 lỗi, sửa 7 lỗi mức vừa và nhẹ, không lỗi nào phạm lời hứa của app. Máy build của GitHub quá tải nên bản này build trên máy của nhà phát triển, từ đúng nhãn v0.4.0 trong kho mã, rồi quét VirusTotal trước khi công khai.</li>
+<li><b>04/11/2026</b>: Phát hành 0.3.8, VirusTotal 0/66. Rà mã độc lập ba lượt (lượt cuối tìm và sửa 5 lỗi mức vừa và nhẹ), dựng trên máy của GitHub. Sửa lỗi có từ bản trước: file đã Bỏ qua ở Gỡ app và File trùng vẫn có thể bị đưa vào Thùng rác.</li>
+<li><b>03/11/2026</b>: Phát hành 0.3.7, VirusTotal 0/65. Sửa lỗi có từ 0.3.6: mục Telegram trong Dọn theo ứng dụng có thể liệt kê lẫn vài file cơ sở dữ liệu của chính Telegram cùng ảnh, video. Không file nào được chọn sẵn và mọi thứ chỉ vào Thùng rác; 0.3.7 chặn hẳn.</li>
 <li><b>01/11/2026</b>: VirusTotal quét bản 0.3.6, 0/66. Thêm chính sách bảo mật, nút báo lỗi kín trên GitHub, tệp security.txt. SaaSHub duyệt Tidymint. AreWeCleanYet có trang đánh giá Tidymint.</li>
 <li><b>31/10/2026</b>: Open Source Alternatives duyệt Tidymint.</li>
 <li><b>30/10/2026</b>: Phát hành 0.3.6, bản đầu tiên do máy GitHub dựng từ mã công khai. Khoá nhánh chính và nhãn phiên bản trên GitHub. MacNative duyệt Tidymint.</li>
@@ -2284,9 +2283,9 @@ GUIDES.append(dict(
   faq=[("Dọn dẹp miễn phí thì kiếm tiền từ đâu?", "Tidymint không bán dữ liệu và không chạy quảng cáo. Phần trả tiền là Tidymint Plus, mua một lần, giá ở trang Plus. Ngoài ra có tiền ủng hộ tự nguyện qua GitHub Sponsors. Dọn dẹp vẫn miễn phí."),
        ("Phần mềm diệt virus trên máy tôi báo Tidymint thì sao?", "Hãy gửi email cho chúng tôi kèm tên phần mềm và ảnh chụp thông báo. Bạn cũng có thể so mã SHA-256 và xem kết quả VirusTotal như hướng dẫn ở trên để biết file có đúng là bản chính thức không."),
        ("Vì sao macOS báo không thể xác minh nhà phát triển?", "Bản 0.6.0 trở về trước chưa được công chứng. Hãy tải bản mới nhất. Bản mới vẫn báo như vậy thì đừng mở: tải lại từ tidymint.app và làm mục Cách bạn tự kiểm file vừa tải về."),
-       ("Tidymint có đọc nội dung file của tôi không?", "Khi dọn, phần lớn chỉ đọc tên, kích thước, ngày. Nội dung chỉ được đọc khi tìm file trùng và khi kiểm script trong thư mục dự án bạn tự khai. Các công cụ Mint đọc nội dung khi làm việc bạn giao, ví dụ tìm chữ trong ảnh hay đổi định dạng. Việc đọc đều diễn ra trên máy."),
-       ("Mintangle xin quyền Trợ năng để làm gì?", "Để dời và đổi cỡ cửa sổ khi bạn bấm phím tắt hoặc kéo cửa sổ vào mép màn hình. Mintangle tắt sẵn, chỉ khi bạn bật mới cần quyền này. Tidymint không đọc nội dung cửa sổ, không ghi phím bạn gõ. Vị trí và cỡ cửa sổ không rời máy. Tắt Mintangle, hoặc gỡ quyền của Tidymint trong Quyền riêng tư & Bảo mật, lúc nào cũng được."),
-       ("Mintbar xin quyền Trợ năng và Ghi màn hình để làm gì?", "Chỉ trên macOS 27, và chỉ khi bạn bật Mintbar. Trợ năng để biết app nào có icon trên menu bar và mở icon bạn chọn trong nhóm. Ghi màn hình để chụp đúng ô icon menu bar của các app trong nhóm; hình lưu trên máy, bị xoá khi app rời nhóm hoặc khi bạn tắt Mintbar. Hình icon không rời máy.")],
+       ("Tidymint có đọc nội dung file của tôi không?", "Khi dọn, phần lớn chỉ đọc tên, kích thước, ngày. Nội dung chỉ được đọc khi tìm file trùng và khi kiểm script trong thư mục dự án bạn tự khai. Các công cụ Mint đọc thứ bạn giao, ví dụ tìm chữ trong ảnh hay đổi định dạng. Tất cả diễn ra trên máy."),
+       ("Mintangle cần quyền Trợ năng để làm gì?", "Để dời và đổi cỡ cửa sổ khi bạn bấm phím tắt hoặc kéo cửa sổ vào mép màn hình. Mintangle tắt sẵn, bật mới cần quyền này. Tidymint không đọc nội dung cửa sổ, không ghi phím bạn gõ. Vị trí và cỡ cửa sổ không rời máy. Tắt Mintangle, hoặc gỡ quyền của Tidymint trong Quyền riêng tư & Bảo mật, lúc nào cũng được."),
+       ("Mintbar cần quyền Trợ năng và Ghi màn hình để làm gì?", "Chỉ trên macOS 27, và chỉ khi bạn bật Mintbar. Trợ năng để biết app nào có icon trên menu bar và mở icon bạn chọn trong nhóm. Ghi màn hình để chụp đúng ô icon menu bar của các app trong nhóm; hình lưu trên máy, bị xoá khi app rời nhóm hoặc khi bạn tắt Mintbar. Hình icon không rời máy.")],
   sources=[("VirusTotal: kết quả quét Tidymint.zip 1.0.8", "https://www.virustotal.com/gui/file/3e75cacff736585dff46920b68cd44463980b09a3f112e54600eb75f2bcdefc8"),
            ("AreWeCleanYet: trang đánh giá Tidymint", "https://arewecleanyet.org/apps/tidymint/"),
            ("Chính sách bảo mật của Tidymint (SECURITY.md)", "https://github.com/HaiTrung-Workspace/tidymint/security/policy"),
@@ -2297,27 +2296,26 @@ GUIDES.append(dict(
 ))
 
 GUIDES.append(dict(
-  lang="en", slug="safety", topic="start", date="2026-11-22", read="6 min read",
+  lang="en", slug="safety", topic="start", date="2026-12-30", read="6 min read",
   title="Is Tidymint safe? The evidence, and how to check it",
   desc="Tidymint cleans into the Trash, files stay on your Mac, and the cleaning code is public. See who has checked it, what every update goes through, and how to verify it.",
   crumb="Safety and transparency",
-  h1="Is Tidymint safe? Here is the evidence, and how you can check it yourself",
-  tldr="A Mac cleaner can read your whole disk, so you should know what it does. This page has it all: <b>5 promises</b> with a way to check each one, <b>who has checked Tidymint</b> (on VirusTotal, 66 antivirus engines scanned it and none found a problem) and <b>the steps every update goes through</b>. No technical knowledge needed: each part walks you through it.",
+  h1="Is Tidymint safe? The evidence, and how to check it",
+  tldr="A Mac cleaner can read your whole disk, so you should know what it does. This page gives <b>5 promises</b> with a way to check each one, <b>who has checked Tidymint</b> (on VirusTotal, none of more than 60 antivirus engines found a problem) and <b>the steps every update goes through</b>.",
   toc=[("promises", "Tidymint's 5 promises, and how to check them"), ("checked-by", "Who has checked Tidymint"), ("release-steps", "What every new version goes through"), ("verify-download", "How to check the file you downloaded"), ("never", "What Tidymint never touches, read from the code"), ("not-yet", "What Tidymint doesn't have yet"), ("log", "Transparency log"), ("report", "Found a security issue?"), ("faq", "FAQ")],
   body="""
 <h2 id="promises">Tidymint's 5 promises, and how to check them</h2>
-<p>Don't just listen to what we say. Look at what we do.</p>
 <div class="tbl"><table>
 <tr><th>Promise</th><th>How Tidymint does it</th><th>How you can check</th></tr>
-<tr><td><b>A wrong clean can be undone</b></td><td>Cleaning deletes nothing outright: everything only goes to the macOS Trash. The Undo button puts the most recent clean back where it was (unless you've already deleted it from the Trash, of course). Before emptying the Trash, Tidymint always asks you to confirm. <b>One exception, off by default:</b> Trash rules in the full Plus set. Once you turn them on, they delete old Trash items for good, with no way back. When you turn one on, the app asks first if anything would be deleted right away. They spare items in their first day in the Trash and the last clean while it can be undone.</td><td>Clean one small item, then look in the Trash in Finder. Press Undo: everything goes back.</td></tr>
+<tr><td><b>A wrong clean can be undone</b></td><td>Cleaning deletes nothing outright: everything only goes to the macOS Trash. The Undo button puts the most recent clean back where it was, while the items are still in the Trash. Before emptying the Trash, Tidymint always asks you to confirm. <b>One exception, off by default:</b> Trash rules in the full Plus set delete old Trash items for good, with no way back. When you turn one on, the app asks first if anything would be deleted right away. They spare items in their first day in the Trash and the last clean while it can be undone.</td><td>Clean one small item, then look in the Trash in Finder. Press Undo: everything goes back.</td></tr>
 <tr><td><b>Your private data is off limits</b></td><td>Your Photos library, Mail, passwords (Keychain), iCloud Drive and cloud folders are never offered for cleaning. In Clean by App, messages and logins are locked: Tidymint never reads or touches them.</td><td>The list of protected folders is public in the source code (<code>neverBase</code>). Locked items show a lock icon in the app.</td></tr>
 <tr><td><b>Your files stay on your Mac</b></td><td>Scanning and cleaning run on your Mac and work offline. The app checks for updates by itself. It adds a few usage numbers once a day only if you say yes. The trial, a key and iCloud sync in Plus need the internet too. Feedback goes only when you send it.</td><td>Turn off Wi-Fi and run a scan. Details, and how to watch network traffic: <a href="{HOME}tidymint-privacy/">Does Tidymint send your data anywhere?</a></td></tr>
 <tr><td><b>No hidden admin-level process</b></td><td>Tidymint installs no background process with full system privileges. When you remove an app installed for every user (an App Store app, for example), macOS itself asks for your password in its own window. Tidymint never sees it.</td><td>The independent review site <a href="https://arewecleanyet.org/apps/tidymint/">AreWeCleanYet</a> lists Tidymint as runs elevated: <b>Never</b>.</td></tr>
-<tr><td><b>Free to clean, open-source core</b></td><td>No account, no ads. The code of the cleaning core is public under the MIT license. The Mint tools and Tidymint Plus are closed source.</td><td>The source code of the cleaning core is public on <a href="https://github.com/HaiTrung-Workspace/tidymint">GitHub</a>. You don't need to read code yourself: people who can read it can, and anything unusual would be noticed.</td></tr>
+<tr><td><b>Free to clean, open-source core</b></td><td>No account, no ads. The code of the cleaning core is public under the MIT license. The Mint tools and Tidymint Plus are closed source.</td><td>The source code of the cleaning core is public on <a href="https://github.com/HaiTrung-Workspace/tidymint">GitHub</a>.</td></tr>
 </table></div>
 
 <h2 id="checked-by">Who has checked Tidymint</h2>
-<p>These are independent places, not run by Tidymint. Click through and see for yourself.</p>
+<p>These are independent places, not run by Tidymint.</p>
 <div class="tbl"><table>
 <tr><th>Where</th><th>What they do</th><th>Result</th></tr>
 <tr><td><a href="https://www.virustotal.com/gui/file/3e75cacff736585dff46920b68cd44463980b09a3f112e54600eb75f2bcdefc8">VirusTotal</a></td><td>A Google service that runs a file through more than 60 antivirus engines at once</td><td>Tidymint 1.0.8 installer: <b>0/67</b>, none of the engines found anything harmful to your Mac (scanned 26 Dec 2026)</td></tr>
@@ -2330,9 +2328,9 @@ GUIDES.append(dict(
 <h2 id="release-steps">What every new version goes through</h2>
 <ol class="steps">
 <li><b>You are never asked to "test" unfinished features.</b></li>
-<li><b>Every installer has a "fingerprint"</b> (a SHA-256 checksum) listed on the release page. If the file is changed even slightly, the fingerprint changes completely. Compare the fingerprint of your download with the one on the page (how-to below) to know it's the original.</li>
-<li><b>A VirusTotal scan</b> is linked on the release page (since version 0.3.6).</li>
-<li><b>Signed with Developer ID and notarized by Apple</b> (since version 1.0.0).</li>
+<li><b>Every installer has a "fingerprint"</b> (a SHA-256 checksum) listed on the release page. If the file is changed even slightly, the fingerprint changes completely, so a match means the file is the original (how-to below).</li>
+<li><b>A VirusTotal scan</b> is linked on the release page.</li>
+<li><b>Signed with Developer ID and notarized by Apple.</b></li>
 <li><b>Changes are explained in plain words</b> on the <a href="{HOME}changelog/">Changelog</a>. Each release tag is locked on GitHub and can't be deleted or moved.</li>
 </ol>
 
@@ -2354,26 +2352,26 @@ GUIDES.append(dict(
 </ul>
 
 <h2 id="log">Transparency log</h2>
-<p>Every step that makes Tidymint more trustworthy is recorded here, newest first.</p>
+<p>What was checked, released or changed in the repository, newest first. From 1.0.0, every release is signed with Developer ID, notarized by Apple and built on the developer's Mac.</p>
 <ul>
-<li><b>26 Dec 2026</b>: Released 1.0.8, VirusTotal scan 0/67. Signed with Developer ID, notarized by Apple, built on the developer's Mac.</li>
-<li><b>23 Dec 2026</b>: Released 1.0.7, VirusTotal scan 0/66. Signed with Developer ID, notarized by Apple, built on the developer's Mac.</li>
-<li><b>19 Dec 2026</b>: Released 1.0.6, VirusTotal scan 0/66. Signed with Developer ID, notarized by Apple, built on the developer's Mac.</li>
-<li><b>17 Dec 2026</b>: Released 1.0.5, VirusTotal scan 0/64. Signed with Developer ID, notarized by Apple, built on the developer's Mac.</li>
-<li><b>14 Dec 2026</b>: Released 1.0.4, VirusTotal scan 0/66. Signed with Developer ID, notarized by Apple, built on the developer's Mac.</li>
-<li><b>14 Dec 2026</b>: Released 1.0.3, VirusTotal scan 0/65. Signed with Developer ID, notarized by Apple, built on the developer's Mac.</li>
-<li><b>11 Dec 2026</b>: Released 1.0.2, VirusTotal scan 0/65. Signed with Developer ID, notarized by Apple, built on the developer's Mac.</li>
-<li><b>5 Dec 2026</b>: Released 1.0.1, VirusTotal scan 0/66. Adds one-click updates: before replacing the app, Tidymint checks the Developer ID signature and Apple notarization of the download. Signed with Developer ID, notarized by Apple, built on the developer's Mac.</li>
-<li><b>22 Nov 2026</b>: Released 1.0.0, VirusTotal scan 0/66. It is the first version signed with Developer ID and notarized by Apple. Built on the developer's Mac.</li>
-<li><b>15 Nov 2026</b>: Released 0.6.0, VirusTotal scan 0/66. Adds Mintbar (menu bar icons gathered into groups, off by default), a new look and page shortcuts. Before release the changes were reviewed in 7 groups, each checked in two independent passes: 17 points were raised and 10 were fixed in this version (among them Undo dropping its record even when an item could not be put back); the rest are left for the next version.</li>
-<li><b>15 Nov 2026</b>: The code of the Mint tools (Mintangle, Mintdrop, Mintbar) is no longer in the public repository, including the history of versions 0.5.0 to 0.5.2. The cleaning core stays open. The app and the download of every version are unchanged and their SHA-256 values stay the same. The commit IDs of those versions changed because of the removal.</li>
-<li><b>12 Nov 2026</b>: Removed the code of an unreleased feature from the public repository. The folder organizing code was taken out, including from the history of versions 0.3.6 to 0.5.2. The feature was always hidden in released versions, so the app and the download of every version are unchanged and their SHA-256 values stay the same. The commit IDs of those versions changed because of the removal.</li>
-<li><b>10 Nov 2026</b>: Released 0.5.2, VirusTotal scan 0/66. Adds local AI models to Clean by App, libraries of projects left alone to Clean Now, and a hint (off by default) when an app is dragged to the Trash. Before release the changes were reviewed in 7 groups, each checked independently: 39 points were raised and 28 were fixed in this version (among them the Uninstaller ticking folders of another app with a similar identifier, and Undo missing items when a folder and something inside it were cleaned together); the remaining minor ones are left for the next version. Built on GitHub's machines, scanned on VirusTotal and pushed to Homebrew as part of the release workflow.</li>
-<li><b>6 Nov 2026</b>: Released 0.5.1, VirusTotal scan 0/66. A patch for 2 display issues (Select all extra copies in Duplicates, an empty Trash still showing a few KB). The changes were reviewed independently before release; the only issue found was in the screenshot demo mode and was fixed. Built on GitHub's machines, scanned on VirusTotal and pushed to Homebrew as part of the release workflow.</li>
-<li><b>6 Nov 2026</b>: Released 0.5.0, VirusTotal scan 0/67. Before it was locked, the code was reviewed in 7 groups of files, then every finding was re-checked independently (34 reported, none rejected; 13 high and medium ones fixed, the remaining low ones planned for a later version). Built on GitHub's machines and scanned on VirusTotal as part of the release workflow. Mintangle needs the Accessibility permission, only if you turn it on; details in the Privacy Policy. New safeguard: Space Lens always refuses to move standard folders of your Mac (such as Library or Documents) or the root of iCloud Drive to the Trash.</li>
-<li><b>5 Nov 2026</b>: Released 0.4.0, VirusTotal scan 0/65. This version's code was reviewed independently before it was locked (9 issues found, 7 medium and low ones fixed, none breaking a promise of the app). GitHub's build machines were overloaded, so this version was built on the developer's Mac from the v0.4.0 tag in the repository, then uploaded to VirusTotal and scanned before going public. Fixes an issue from the previous version: the Trash page could count a folder on an external drive that Finder does not treat as Trash.</li>
-<li><b>4 Nov 2026</b>: Released 0.3.8, VirusTotal scan 0/66. This version's code was reviewed independently before it was locked (three passes; the last one found and fixed 5 medium and low issues), built on GitHub's machines and scanned on VirusTotal as part of the release workflow. Fixes an issue from the previous version: files marked Ignore in the Uninstaller and in Duplicates could still be sent to the Trash.</li>
-<li><b>3 Nov 2026</b>: Released 0.3.7, VirusTotal scan 0/65. This version fixes an issue present since 0.3.6: the Telegram section of Clean by App could list a few of Telegram's own database files (they have no file extension) next to photos and videos. None were pre-selected and everything goes to the Trash, so it could be undone; 0.3.7 blocks them for good.</li>
+<li><b>26 Dec 2026</b>: Released 1.0.8, VirusTotal 0/67.</li>
+<li><b>23 Dec 2026</b>: Released 1.0.7, VirusTotal 0/66.</li>
+<li><b>19 Dec 2026</b>: Released 1.0.6, VirusTotal 0/66.</li>
+<li><b>17 Dec 2026</b>: Released 1.0.5, VirusTotal 0/64.</li>
+<li><b>14 Dec 2026</b>: Released 1.0.4, VirusTotal 0/66.</li>
+<li><b>14 Dec 2026</b>: Released 1.0.3, VirusTotal 0/65.</li>
+<li><b>11 Dec 2026</b>: Released 1.0.2, VirusTotal 0/65.</li>
+<li><b>5 Dec 2026</b>: Released 1.0.1, VirusTotal 0/66. From this version there are one-click updates: before replacing the app, Tidymint checks the Developer ID signature and Apple notarization of the download.</li>
+<li><b>22 Nov 2026</b>: Released 1.0.0, VirusTotal 0/66. The first version signed with Developer ID and notarized by Apple.</li>
+<li><b>15 Nov 2026</b>: Released 0.6.0, VirusTotal 0/66. Reviewed in 7 groups, each in two independent passes: 17 points raised, 10 fixed in this version, the rest left for the next.</li>
+<li><b>15 Nov 2026</b>: The code of the Mint tools (Mintangle, Mintdrop, Mintbar) is no longer in the public repository, including the history of versions 0.5.0 to 0.5.2. The cleaning core stays open. The download of every version is unchanged and keeps its SHA-256; the commit IDs of those versions changed because of the removal.</li>
+<li><b>12 Nov 2026</b>: The code of an unreleased feature (folder organizing) was removed from the public repository, including the history of versions 0.3.6 to 0.5.2. The feature was always hidden in released versions, so the download of every version is unchanged and keeps its SHA-256; the commit IDs of those versions changed because of the removal.</li>
+<li><b>10 Nov 2026</b>: Released 0.5.2, VirusTotal 0/66. Reviewed in 7 groups, each checked independently: 39 points raised, 28 fixed in this version, the remaining minor ones left for the next. Built on GitHub's machines.</li>
+<li><b>6 Nov 2026</b>: Released 0.5.1, VirusTotal 0/66. A patch for 2 display issues, reviewed independently before release. Built on GitHub's machines.</li>
+<li><b>6 Nov 2026</b>: Released 0.5.0, VirusTotal 0/67. Reviewed in 7 groups of files, then every finding re-checked independently: 34 reported, 13 high and medium ones fixed, the low ones left for a later version. Built on GitHub's machines. New safeguard: Space Lens always refuses to move standard folders of your Mac (such as Library or Documents) or the root of iCloud Drive to the Trash.</li>
+<li><b>5 Nov 2026</b>: Released 0.4.0, VirusTotal 0/65. Reviewed independently: 9 issues found, 7 medium and low ones fixed, none breaking a promise of the app. GitHub's build machines were overloaded, so this version was built on the developer's Mac from the v0.4.0 tag in the repository, then scanned on VirusTotal before going public.</li>
+<li><b>4 Nov 2026</b>: Released 0.3.8, VirusTotal 0/66. Reviewed independently in three passes (the last one found and fixed 5 medium and low issues), built on GitHub's machines. Fixes an issue from the previous version: files marked Ignore in the Uninstaller and in Duplicates could still be sent to the Trash.</li>
+<li><b>3 Nov 2026</b>: Released 0.3.7, VirusTotal 0/65. Fixes an issue present since 0.3.6: the Telegram section of Clean by App could list a few of Telegram's own database files next to photos and videos. None were pre-selected and everything goes to the Trash; 0.3.7 blocks them for good.</li>
 <li><b>1 Nov 2026</b>: VirusTotal scanned version 0.3.6: 0/66. Added a security policy, private vulnerability reporting on GitHub, and a security.txt file. SaaSHub approved Tidymint. AreWeCleanYet published a review page for Tidymint.</li>
 <li><b>31 Oct 2026</b>: Open Source Alternatives approved Tidymint.</li>
 <li><b>30 Oct 2026</b>: Released 0.3.6, the first version built by GitHub from the public source. Locked the main branch and release tags on GitHub. MacNative approved Tidymint.</li>
@@ -2386,9 +2384,9 @@ GUIDES.append(dict(
   faq=[("If it's free, how does Tidymint make money?", "Tidymint doesn't sell data and shows no ads. The paid part is Tidymint Plus, a one-time purchase; prices are on the Plus page. There is also voluntary support through GitHub Sponsors. Cleaning stays free."),
        ("My antivirus flags Tidymint. What now?", "Email us with the name of the antivirus and a screenshot of the warning. You can also compare the SHA-256 and check the VirusTotal result as shown above, to confirm the file is the official one."),
        ("Why does macOS say it can't verify the developer?", "Version 0.6.0 and earlier are not notarized. Download the latest version instead. If the latest version says the same, don't open it: download it again from tidymint.app and follow How to check the file you downloaded."),
-       ("Does Tidymint read the contents of my files?", "When cleaning, mostly it reads only names, sizes and dates, and contents only when finding duplicates and when checking scripts in project folders you add yourself. The Mint tools read contents to do what you ask, like finding text in an image or converting it. All of that reading happens on your Mac."),
-       ("Why does Mintangle ask for Accessibility permission?", "To move and resize windows when you press a shortcut or drag a window to a screen edge. Mintangle is off by default and needs the permission only once you turn it on. Tidymint does not read what is inside windows and does not record the keys you type. Window positions and sizes never leave your Mac. Turn Mintangle off, or remove Tidymint's permission in Privacy & Security, at any time."),
-       ("Why does Mintbar ask for Accessibility and Screen Recording?", "Only on macOS 27, and only when you turn Mintbar on. Accessibility is used to see which apps have a menu bar icon and to open the one you pick from a group. Screen Recording is used to capture just the menu bar slot of each app in a group; the pictures stay on your Mac and are deleted when the app leaves the group or when you turn Mintbar off. They are never sent.")],
+       ("Does Tidymint read the contents of my files?", "When cleaning, mostly it reads only names, sizes and dates, and contents only when finding duplicates and when checking scripts in project folders you add yourself. The Mint tools read what you hand them, like finding text in an image or converting it. All of it happens on your Mac."),
+       ("Why does Mintangle need Accessibility?", "To move and resize windows when you press a shortcut or drag a window to a screen edge. Mintangle is off by default and needs the permission only once you turn it on. Tidymint does not read what is inside windows and does not record the keys you type. Window positions and sizes never leave your Mac. Turn Mintangle off, or remove Tidymint's permission in Privacy & Security, at any time."),
+       ("Why does Mintbar need Accessibility and Screen Recording?", "Only on macOS 27, and only when you turn Mintbar on. Accessibility is used to see which apps have a menu bar icon and to open the one you pick from a group. Screen Recording is used to capture just the menu bar slot of each app in a group; the pictures stay on your Mac and are deleted when the app leaves the group or when you turn Mintbar off. They are never sent.")],
   sources=[("VirusTotal: scan of Tidymint.zip 1.0.8", "https://www.virustotal.com/gui/file/3e75cacff736585dff46920b68cd44463980b09a3f112e54600eb75f2bcdefc8"),
            ("AreWeCleanYet: Tidymint review page", "https://arewecleanyet.org/apps/tidymint/"),
            ("Tidymint security policy (SECURITY.md)", "https://github.com/HaiTrung-Workspace/tidymint/security/policy"),
