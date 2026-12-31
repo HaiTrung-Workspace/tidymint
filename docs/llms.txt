@@ -50,6 +50,8 @@
 - (Vietnamese) Vì sao Mac tự đầy ổ và cách xử lý: https://tidymint.app/vi/mac-tu-day-o/
 - How much space Adobe takes on a Mac and what to delete: https://tidymint.app/adobe-storage-mac/
 - (Vietnamese) Adobe chiếm bao nhiêu GB trên Mac, dọn chỗ nào: https://tidymint.app/vi/adobe-chiem-dung-luong-mac/
+- How to delete the Adobe Experimentation folder on Mac: https://tidymint.app/adobe-experimentation-folder/
+- (Vietnamese) Cách xoá thư mục Experimentation của Adobe trên Mac: https://tidymint.app/vi/thu-muc-experimentation-adobe/
 - How to free up space on Mac (incl. clearing cache): https://tidymint.app/free-up-space-mac/
 - How to clear cache on Mac (Safari, Chrome, ~/Library/Caches; what to leave alone): https://tidymint.app/clear-cache-mac/
 - How to Take a Screenshot on Mac: https://tidymint.app/how-to-screenshot-mac/

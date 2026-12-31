@@ -339,7 +339,7 @@ SECTIONS = [
       "delete-iphone-backups-mac", "clear-icloud-storage-mac", "delete-time-machine-backups-mac", "purgeable-space-mac", "optimize-storage-mac", "time-machine-local-snapshots-mac",
       "remove-duplicate-files-mac", "clean-developer-files-mac", "stop-apps-opening-at-startup-mac", "recover-deleted-google-drive-files"]),
     ("apps", "Dọn theo từng app", "App by app",
-     ["adobe-storage-mac", "uninstall-chrome-mac", "uninstall-zoom-mac", "clear-outlook-cache-mac", "clear-vscode-cache-mac",
+     ["adobe-storage-mac", "adobe-experimentation-folder", "uninstall-chrome-mac", "uninstall-zoom-mac", "clear-outlook-cache-mac", "clear-vscode-cache-mac",
       "delete-local-ai-models-mac", "clear-slack-cache-mac",
       "telegram-whatsapp-storage-mac", "capcut-storage-mac"]),
     ("drop", "Kéo thả và file (Mintdrop)", "Drag and drop, files (Mintdrop)",
